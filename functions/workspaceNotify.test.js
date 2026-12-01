@@ -32,6 +32,11 @@ describe("workspaceNotifyAudience", () => {
     assert.equal(workspaceNotifyAudience(board, "tutor-2"), "board_student");
   });
 
+  it("does not email anyone while the student has not joined", () => {
+    assert.equal(workspaceNotifyAudience({ ...board, joinStatus: "waiting" }, "tutor-1"), null);
+    assert.equal(parentNotifyAudience({ ...board, joinStatus: "claiming" }, "tutor-1"), null);
+  });
+
   it("does not email a different student's address, only this board's student", () => {
     const otherBoard = { ...board, id: "student-2", studentUid: "student-2", studentEmail: "other@school.edu" };
     assert.equal(workspaceNotifyAudience(otherBoard, "tutor-1"), "board_student");

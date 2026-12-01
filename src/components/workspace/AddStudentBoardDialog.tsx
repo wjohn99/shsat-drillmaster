@@ -8,6 +8,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import {
   Select,
   SelectContent,
@@ -25,9 +26,16 @@ import {
   DEFAULT_WORKSPACE_BOARD_TEMPLATE_ID,
   WORKSPACE_BOARD_TEMPLATE_OPTIONS,
 } from "@/lib/workspaceBoardTemplates";
-import { createWorkspaceBoard, fetchStudentsWithoutBoard } from "@/lib/workspaceService";
+import {
+  createPendingStudentBoard,
+  createWorkspaceBoard,
+  fetchStudentsWithoutBoard,
+} from "@/lib/workspaceService";
+import { toast } from "@/hooks/use-toast";
 import type { StudentOption } from "@/types/assignment";
 import { cn } from "@/lib/utils";
+
+const NEW_STUDENT = "new";
 
 interface AddStudentBoardDialogProps {
   open: boolean;
@@ -43,7 +51,8 @@ export function AddStudentBoardDialog({
   const [students, setStudents] = useState<StudentOption[]>([]);
   const [loading, setLoading] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [selectedUid, setSelectedUid] = useState("");
+  const [selectedUid, setSelectedUid] = useState(NEW_STUDENT);
+  const [studentName, setStudentName] = useState("");
   const [templateId, setTemplateId] = useState(DEFAULT_WORKSPACE_BOARD_TEMPLATE_ID);
   const [boardColor, setBoardColor] = useState(DEFAULT_WORKSPACE_BOARD_COLOR);
   const [error, setError] = useState<string | null>(null);
@@ -55,7 +64,8 @@ export function AddStudentBoardDialog({
     (async () => {
       setLoading(true);
       setError(null);
-      setSelectedUid("");
+      setSelectedUid(NEW_STUDENT);
+      setStudentName("");
       setTemplateId(DEFAULT_WORKSPACE_BOARD_TEMPLATE_ID);
       setBoardColor(DEFAULT_WORKSPACE_BOARD_COLOR);
       try {
@@ -75,23 +85,29 @@ export function AddStudentBoardDialog({
     };
   }, [open]);
 
+  const creatingNew = selectedUid === NEW_STUDENT;
+  const selectedStudent = students.find((student) => student.uid === selectedUid) ?? null;
+
   const handleCreate = async () => {
-    const student = students.find((s) => s.uid === selectedUid);
-    if (!student) return;
+    if (creatingNew && !studentName.trim()) return;
+    if (!creatingNew && !selectedStudent) return;
 
     setSubmitting(true);
     setError(null);
     try {
-      const boardId = await createWorkspaceBoard(student, { color: boardColor });
+      const boardId = creatingNew
+        ? (await createPendingStudentBoard(studentName, { color: boardColor })).boardId
+        : await createWorkspaceBoard(selectedStudent!, { color: boardColor });
       try {
         await applyWorkspaceBoardTemplate(boardId, templateId);
       } catch (err) {
-        setError(
-          err instanceof Error
-            ? `Board created, but the template did not finish. ${err.message}`
-            : "Board created, but the template did not finish.",
-        );
+        const detail = err instanceof Error ? err.message : "The template did not finish.";
+        toast({
+          title: "Board created",
+          description: `The template did not finish. ${detail}`,
+        });
         onCreated(boardId);
+        onOpenChange(false);
         return;
       }
       onCreated(boardId);
@@ -109,8 +125,8 @@ export function AddStudentBoardDialog({
         <DialogHeader>
           <DialogTitle>Add student workspace</DialogTitle>
           <DialogDescription>
-            Creates a board for a signed-up student. Pick a template for the lists and files, or
-            start blank. All tutors can view and manage it; the student only sees their own.
+            Type a name to set up a board before the student has an account. You will get a link
+            to send them. If they already signed up, pick them from the list.
           </DialogDescription>
         </DialogHeader>
 
@@ -118,29 +134,40 @@ export function AddStudentBoardDialog({
           <div className="flex justify-center py-8">
             <Loader2 className="h-6 w-6 animate-spin text-primary" />
           </div>
-        ) : students.length === 0 ? (
-          <p className="text-sm text-muted-foreground py-4 text-center">
-            Every registered student already has a workspace board, or no students have signed in
-            yet.
-          </p>
         ) : (
           <div className="space-y-4">
-            <div className="space-y-2">
-              <Label>Student</Label>
-              <Select value={selectedUid} onValueChange={setSelectedUid}>
-                <SelectTrigger>
-                  <SelectValue placeholder="Select a student" />
-                </SelectTrigger>
-                <SelectContent>
-                  {students.map((student) => (
-                    <SelectItem key={student.uid} value={student.uid}>
-                      {student.displayName}
-                      {student.email ? ` (${student.email})` : ""}
-                    </SelectItem>
-                  ))}
-                </SelectContent>
-              </Select>
-            </div>
+            {students.length > 0 ? (
+              <div className="space-y-2">
+                <Label>Student</Label>
+                <Select value={selectedUid} onValueChange={setSelectedUid}>
+                  <SelectTrigger>
+                    <SelectValue placeholder="Select a student" />
+                  </SelectTrigger>
+                  <SelectContent>
+                    <SelectItem value={NEW_STUDENT}>They have not signed up yet</SelectItem>
+                    {students.map((student) => (
+                      <SelectItem key={student.uid} value={student.uid}>
+                        {student.displayName}
+                        {student.email ? ` (${student.email})` : ""}
+                      </SelectItem>
+                    ))}
+                  </SelectContent>
+                </Select>
+              </div>
+            ) : null}
+
+            {creatingNew ? (
+              <div className="space-y-2">
+                <Label htmlFor="new-student-name">Student name</Label>
+                <Input
+                  id="new-student-name"
+                  value={studentName}
+                  onChange={(event) => setStudentName(event.target.value)}
+                  placeholder="Student name"
+                  autoComplete="off"
+                />
+              </div>
+            ) : null}
 
             <div className="space-y-2">
               <Label>Template</Label>
@@ -192,15 +219,19 @@ export function AddStudentBoardDialog({
 
             <Button
               className="w-full"
-              disabled={!selectedUid || submitting}
-              onClick={handleCreate}
+              disabled={submitting || (creatingNew ? !studentName.trim() : !selectedStudent)}
+              onClick={() => void handleCreate()}
             >
               {submitting ? (
                 <Loader2 className="h-4 w-4 mr-2 animate-spin" />
               ) : (
                 <UserPlus className="h-4 w-4 mr-2" />
               )}
-              {submitting ? "Creating board..." : "Create board"}
+              {submitting
+                ? "Creating board..."
+                : creatingNew
+                  ? "Create board and get a link"
+                  : "Create board"}
             </Button>
           </div>
         )}

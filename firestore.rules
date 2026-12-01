@@ -349,6 +349,17 @@ service cloud.firestore {
         && request.resource.data.diff(resource.data).affectedKeys()
           .hasOnly(['assignedTutorUid', 'assignedTutorName', 'assignedTutorEmail', 'updatedAt']);
 
+      // A tutor can replace an unused student join link. The claim itself is a Cloud Function.
+      allow update: if isTutor()
+        && resource.data.joinStatus == 'waiting'
+        && request.resource.data.joinStatus == 'waiting'
+        && request.resource.data.studentUid == resource.data.studentUid
+        && request.resource.data.joinToken is string
+        && request.resource.data.joinToken.size() == 64
+        && request.resource.data.joinToken.matches('^[a-f0-9]{64}$')
+        && request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['joinToken', 'updatedAt']);
+
       // Demo tutors edit only their sample boards, and cannot turn them into live boards.
       allow update: if isDemo()
         && resource.data.demoAccount == true
@@ -709,6 +720,10 @@ service cloud.firestore {
             .hasOnly(['status', 'studentUid', 'studentName', 'updatedAt']);
 
       allow delete: if false;
+    }
+
+    match /board_joins/{token} {
+      allow read, write: if false;
     }
 
     match /question_reviews/{questionId} {

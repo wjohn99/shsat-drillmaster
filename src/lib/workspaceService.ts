@@ -8,6 +8,7 @@ import {
   query,
   runTransaction,
   serverTimestamp,
+  setDoc,
   updateDoc,
   where,
   writeBatch,
@@ -32,6 +33,7 @@ import type {
   WorkspaceCardSessionMeta,
   WorkspaceList,
 } from "@/types/workspace";
+import { isJoinToken, newJoinToken, newPendingBoardId } from "@/lib/studentJoin";
 import type { StudentOption } from "@/types/assignment";
 
 const BOARDS_COLLECTION = "workspace_boards";
@@ -86,6 +88,11 @@ function parseBoard(
           typeof data.roadmap === "object" &&
           (data.roadmap as { diagnosticAssigned?: unknown }).diagnosticAssigned),
     ),
+    joinToken: isJoinToken(typeof data.joinToken === "string" ? data.joinToken : null)
+      ? (data.joinToken as string)
+      : undefined,
+    joinStatus:
+      data.joinStatus === "waiting" || data.joinStatus === "claiming" ? data.joinStatus : undefined,
     demoAccount: Boolean(data.demoAccount),
     roadmap: parseStudentRoadmap(data.roadmap),
     roadmapUpdatedAt: data.roadmapUpdatedAt ?? null,
@@ -287,6 +294,51 @@ export async function createWorkspaceBoard(
   // New boards start with no lists. Trello import may also land on boards that
   // already have lists and cards; the importer matches Trello list count and names.
   return student.uid;
+}
+
+export async function createPendingStudentBoard(
+  studentName: string,
+  opts?: { color?: string },
+): Promise<{ boardId: string; joinToken: string }> {
+  const auth = getFirebaseAuth();
+  const tutorUid = auth.currentUser?.uid;
+  if (!tutorUid) {
+    throw new Error("You must be signed in to create a workspace board.");
+  }
+  const name = studentName.trim().slice(0, 200);
+  if (!name) throw new Error("Enter the student's name.");
+
+  const db = getFirebaseDb();
+  const boardId = newPendingBoardId();
+  const joinToken = newJoinToken();
+  const boardRef = doc(db, BOARDS_COLLECTION, boardId);
+  const now = Timestamp.now();
+  await setDoc(boardRef, {
+    studentUid: boardId,
+    studentName: name,
+    studentEmail: "",
+    color: opts?.color ?? DEFAULT_WORKSPACE_BOARD_COLOR,
+    createdByUid: tutorUid,
+    assignedTutorUid: tutorUid,
+    assignedTutorName: auth.currentUser?.displayName || auth.currentUser?.email || "Tutor",
+    assignedTutorEmail: auth.currentUser?.email || "",
+    joinToken,
+    joinStatus: "waiting",
+    roadmap: serializeStudentRoadmap(emptyStudentRoadmap()),
+    roadmapUpdatedAt: now,
+    createdAt: now,
+    updatedAt: now,
+  });
+  return { boardId, joinToken };
+}
+
+export async function replaceStudentJoinToken(boardId: string): Promise<string> {
+  const joinToken = newJoinToken();
+  await updateDoc(doc(getFirebaseDb(), BOARDS_COLLECTION, boardId), {
+    joinToken,
+    updatedAt: serverTimestamp(),
+  });
+  return joinToken;
 }
 
 export async function updateWorkspaceBoardDetails(

@@ -18,6 +18,7 @@
 
 const { initializeApp } = require("firebase-admin/app");
 const { getFirestore, FieldValue } = require("firebase-admin/firestore");
+const { getStorage } = require("firebase-admin/storage");
 const { onDocumentCreated, onDocumentUpdated } = require("firebase-functions/v2/firestore");
 const { onCall, HttpsError } = require("firebase-functions/v2/https");
 const { defineSecret } = require("firebase-functions/params");
@@ -30,6 +31,7 @@ const {
   workspaceBoardUrl,
   workspaceNotifyAudience,
 } = require("./workspaceNotify");
+const { STORAGE_BUCKET, claimStudentBoardForUser } = require("./boardJoin");
 
 initializeApp();
 const db = getFirestore();
@@ -475,3 +477,35 @@ exports.onTutorProgressUpdate = onDocumentUpdated(
     }
   },
 );
+
+exports.claimStudentBoard = onCall({ region: "us-central1" }, async (request) => {
+  if (!request.auth) {
+    throw new HttpsError("unauthenticated", "Sign in with Google first.");
+  }
+  const userSnap = await db.doc(`users/${request.auth.uid}`).get();
+  const role = userSnap.exists ? userSnap.data()?.role : null;
+  let bucket = null;
+  try {
+    bucket = getStorage().bucket(process.env.STORAGE_BUCKET || STORAGE_BUCKET);
+  } catch (err) {
+    logger.warn("Student join could not open the storage bucket", err);
+  }
+  let result;
+  try {
+    result = await claimStudentBoardForUser({
+      db,
+      bucket,
+      uid: request.auth.uid,
+      email: request.auth.token.email || "",
+      role,
+      token: request.data?.token,
+    });
+  } catch (err) {
+    logger.error("Student board join failed", err);
+    throw new HttpsError("internal", "Could not open your board. Try again.");
+  }
+  if (!result.ok) {
+    throw new HttpsError(result.code, result.message);
+  }
+  return { boardId: result.boardId };
+});

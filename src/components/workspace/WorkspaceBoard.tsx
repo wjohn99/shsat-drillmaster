@@ -33,6 +33,7 @@ import {
   fetchWorkspaceLists,
   isWorkspaceBoardArchived,
   isWorkspaceConflictError,
+  replaceStudentJoinToken,
   setWorkspaceBoardArchived,
   updateWorkspaceBoardDiagnosticAssigned,
   updateWorkspaceBoardDiagnosticExtendedTime,
@@ -44,6 +45,7 @@ import {
   workspaceBoardPath,
   workspaceCardFocusesActivity,
 } from "@/lib/workspaceNavigation";
+import { copyStudentJoinLink, isWaitingStudentBoard, studentJoinUrl } from "@/lib/studentJoin";
 import { toast } from "@/hooks/use-toast";
 import type { TutorOption, WorksheetAssignment } from "@/types/assignment";
 import type { PracticeSessionRecord } from "@/types/practiceSession";
@@ -121,6 +123,7 @@ export function WorkspaceBoard({
   const [editDetailsOpen, setEditDetailsOpen] = useState(false);
   const [archiveOpen, setArchiveOpen] = useState(false);
   const [archiving, setArchiving] = useState(false);
+  const [replacingJoinLink, setReplacingJoinLink] = useState(false);
   const [tutors, setTutors] = useState<TutorOption[]>([]);
   const roadmapUpdatedAtMsRef = useRef(0);
 
@@ -464,6 +467,37 @@ export function WorkspaceBoard({
 
   const boardAccent = workspaceBoardAccentColor(board.color);
   const archived = isWorkspaceBoardArchived(board);
+  const waitingForStudent = isWaitingStudentBoard(board);
+
+  const copyJoinLink = async () => {
+    if (!board.joinToken) return;
+    try {
+      await copyStudentJoinLink(board.joinToken);
+      toast({ title: "Link copied. Send it to the student." });
+    } catch {
+      toast({
+        title: "Could not copy the link. Select it and copy it yourself.",
+        variant: "destructive",
+      });
+    }
+  };
+
+  const makeNewJoinLink = async () => {
+    setReplacingJoinLink(true);
+    try {
+      const joinToken = await replaceStudentJoinToken(board.id);
+      setBoard((prev) => (prev ? { ...prev, joinToken, joinStatus: "waiting" } : prev));
+      toast({ title: "New link ready. The old link no longer works." });
+    } catch (err) {
+      toast({
+        title: "Could not make a new link",
+        description: err instanceof Error ? err.message : "Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setReplacingJoinLink(false);
+    }
+  };
 
   const handleArchive = async () => {
     setArchiving(true);
@@ -552,12 +586,14 @@ export function WorkspaceBoard({
                     </Button>
                   ) : null}
                 </div>
-                {board.studentEmail ? (
+                {waitingForStudent ? (
+                  <p className="truncate text-sm text-muted-foreground">Has not joined</p>
+                ) : board.studentEmail ? (
                   <p className="truncate text-sm text-muted-foreground">{board.studentEmail}</p>
                 ) : null}
               </div>
             </div>
-            {!readOnly ? (
+            {!readOnly && !waitingForStudent ? (
               <StudentQuickActions
                 tourId="board-actions"
                 layout="board"
@@ -575,6 +611,40 @@ export function WorkspaceBoard({
               />
             ) : null}
           </div>
+          {waitingForStudent && board.joinToken ? (
+            <div className="border-t border-border/70 px-3 py-3 sm:px-5">
+              <p className="text-sm">
+                This student has not joined yet. Send them this link. The first student who signs in
+                with it gets this board.
+              </p>
+              <Input
+                readOnly
+                className="mt-2 text-sm"
+                aria-label="Student join link"
+                value={studentJoinUrl(board.joinToken, window.location.origin)}
+                onFocus={(event) => event.currentTarget.select()}
+              />
+              <div className="mt-2 flex flex-wrap gap-2">
+                <Button type="button" size="sm" onClick={() => void copyJoinLink()}>
+                  Copy join link
+                </Button>
+                <Button
+                  type="button"
+                  size="sm"
+                  variant="outline"
+                  disabled={replacingJoinLink}
+                  onClick={() => void makeNewJoinLink()}
+                >
+                  {replacingJoinLink ? "Making a new link..." : "New link"}
+                </Button>
+                {!archived ? (
+                  <Button type="button" size="sm" variant="outline" onClick={() => setArchiveOpen(true)}>
+                    Archive
+                  </Button>
+                ) : null}
+              </div>
+            </div>
+          ) : null}
       {snapshot ? (
         <StudentRoadmapPanel
           snapshot={snapshot}

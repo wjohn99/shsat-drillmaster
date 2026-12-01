@@ -126,6 +126,9 @@ export interface WorkspaceBoard {
   diagnosticExtendedTime?: boolean;
   /** Tutor must turn this on before the student can start a new diagnostic sitting. */
   diagnosticAssigned?: boolean;
+  /** Present while this board is waiting for a new student to open their one-time link. */
+  joinToken?: string;
+  joinStatus?: "waiting" | "claiming";
   /** Board created for a tutor testing student/demo account mode. Hidden from tutor rosters. */
   demoAccount?: boolean;
   roadmap: StudentRoadmap;

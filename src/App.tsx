@@ -17,6 +17,7 @@ import Index from "./pages/Index";
 import TutorDemo from "./pages/TutorDemo";
 import Privacy from "./pages/Privacy";
 import Login from "./pages/Login";
+import JoinBoard from "./pages/JoinBoard";
 import Dashboard from "./pages/Dashboard";
 import QuestionBank from "./pages/QuestionBank";
 import Worksheets from "./pages/Worksheets";
@@ -66,6 +67,7 @@ const App = () => (
           <WorksheetResumeGate>
           <Routes>
             <Route path="/login" element={<Login />} />
+            <Route path="/join/:token" element={<JoinBoard />} />
             <Route path="/" element={<Index />} />
             {/* Ad funnel. Reachable only by URL. Do not add it to site navigation. */}
             <Route path="/demo-tutor" element={<TutorDemo />} />

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { Loader2, Pencil, UserPlus } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardTitle } from "@/components/ui/card";
@@ -21,6 +21,7 @@ import { toast } from "@/hooks/use-toast";
 import type { TutorOption, WorksheetAssignment } from "@/types/assignment";
 import type { PracticeSessionRecord } from "@/types/practiceSession";
 import type { WorkspaceBoard } from "@/types/workspace";
+import { copyStudentJoinLink, isWaitingStudentBoard } from "@/lib/studentJoin";
 import { assignToStudentNavState, WORKSPACE_HOME_PATH } from "@/types/worksheetsNavigation";
 import { AddStudentBoardDialog } from "./AddStudentBoardDialog";
 import { AttentionStatusLabel } from "./AttentionStatusLabel";
@@ -34,6 +35,7 @@ interface TutorWorkspaceHomeProps {
 }
 
 export function TutorWorkspaceHome({ onBoardCreated, readOnly = false }: TutorWorkspaceHomeProps) {
+  const navigate = useNavigate();
   const { profile } = useAuth();
   const isDemo = profile?.role === "demo";
   const [boards, setBoards] = useState<WorkspaceBoard[]>([]);
@@ -210,7 +212,7 @@ export function TutorWorkspaceHome({ onBoardCreated, readOnly = false }: TutorWo
             <p className="text-sm text-muted-foreground max-w-md mx-auto">
               {readOnly
                 ? "No student workspaces yet."
-                : "Add a student who has signed in to create their workspace."}
+                : "Add a student and send them a link, even if they do not have an account yet."}
             </p>
             {readOnly || isDemo ? null : (
             <Button onClick={() => setAddOpen(true)}>
@@ -268,7 +270,9 @@ export function TutorWorkspaceHome({ onBoardCreated, readOnly = false }: TutorWo
                           <div className="pointer-events-none relative z-[2] flex w-full items-start gap-2 px-4 py-5">
                             <div className="min-w-0 flex-1">
                               <CardTitle className="truncate text-xl">{board.studentName}</CardTitle>
-                              {board.studentEmail ? (
+                              {isWaitingStudentBoard(board) ? (
+                                <p className="mt-1 truncate text-sm text-muted-foreground">Has not joined</p>
+                              ) : board.studentEmail ? (
                                 <p className="mt-1 truncate text-sm text-muted-foreground">
                                   {board.studentEmail}
                                 </p>
@@ -292,7 +296,31 @@ export function TutorWorkspaceHome({ onBoardCreated, readOnly = false }: TutorWo
                             </div>
                           </div>
                         </div>
-                        {readOnly ? null : (
+                        {readOnly ? null : isWaitingStudentBoard(board) ? (
+                          <div className="border-t border-border/70 bg-background/50 px-3 py-4">
+                            <Button
+                              type="button"
+                              size="sm"
+                              className="relative z-[2]"
+                              disabled={!board.joinToken}
+                              onClick={() => {
+                                if (!board.joinToken) return;
+                                void copyStudentJoinLink(board.joinToken)
+                                  .then(() => {
+                                    toast({ title: "Link copied. Send it to the student." });
+                                  })
+                                  .catch(() => {
+                                    toast({
+                                      title: "Could not copy the link. Open the board and copy it there.",
+                                      variant: "destructive",
+                                    });
+                                  });
+                              }}
+                            >
+                              Copy join link
+                            </Button>
+                          </div>
+                        ) : (
                           <div className="border-t border-border/70 bg-background/50 px-3 py-4">
                             <StudentQuickActions
                               compact
@@ -383,6 +411,7 @@ export function TutorWorkspaceHome({ onBoardCreated, readOnly = false }: TutorWo
         onCreated={(boardId) => {
           void loadBoards();
           onBoardCreated?.(boardId);
+          navigate(`/workspace/${boardId}`);
         }}
       />
       <EditBoardDetailsDialog

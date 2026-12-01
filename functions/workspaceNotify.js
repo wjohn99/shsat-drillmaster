@@ -11,8 +11,12 @@ function isDemoWorkspaceBoard(board) {
  * Students only receive mail for activity on their own board, and never for
  * their own posts. Assigned tutors only receive mail when that board's student posts.
  */
+function boardIsWaitingForStudent(board) {
+  return board && (board.joinStatus === "waiting" || board.joinStatus === "claiming");
+}
+
 function workspaceNotifyAudience(board, actorUid) {
-  if (!board || isDemoWorkspaceBoard(board)) return null;
+  if (!board || isDemoWorkspaceBoard(board) || boardIsWaitingForStudent(board)) return null;
   const studentUid = String(board.studentUid || "").trim();
   const actor = String(actorUid || "").trim();
   if (!studentUid || !actor) return null;
@@ -25,7 +29,7 @@ function workspaceNotifyAudience(board, actorUid) {
  * The student's own comments, uploads, and submissions stay with the tutor.
  */
 function parentNotifyAudience(board, actorUid) {
-  if (!board || isDemoWorkspaceBoard(board)) return null;
+  if (!board || isDemoWorkspaceBoard(board) || boardIsWaitingForStudent(board)) return null;
   const studentUid = String(board.studentUid || "").trim();
   const actor = String(actorUid || "").trim();
   if (!studentUid || !actor || actor === studentUid) return null;
