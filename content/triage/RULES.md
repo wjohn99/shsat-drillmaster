@@ -1,0 +1,48 @@
+# Content rules from Jed's triage decisions
+
+Decided by Jed on December 12, 2026, after the triage of the first 50 bank questions. These apply to every rewrite and every new question, on top of `content/AUTHORING.md` and `content/REVIEW.md`.
+
+## Workflow
+
+1. Claude Code writes the rewrite or new question and runs it through independent review.
+2. Jed reviews every rewrite before anything goes to John.
+3. John puts the approved version into the app.
+4. Jed gives final approval in the app (removes the provisional tag).
+
+Nothing goes to John until Jed has reviewed it.
+
+## Pearson reference (no exceptions)
+
+- Every question records an actual Pearson source: the form (A, B, C or D) and the item number, from the NYC SHSAT Fall 2026 Grade 8 Practice Tests.
+- Every question's topic must be verified on Forms A to D, with the form and item recorded. A topic that does not appear on any form is not written. See `PEARSON-COVERAGE.md`.
+- Every question is labeled close or loose. Close: stays near the Pearson item's structure, with new numbers and a new setting. Loose: same skill, different structure. Jed spot checks loose matches hardest.
+- Every rewrite must be different enough from its Pearson item to count as original, and still test the same skill.
+- No Pearson text goes into this repository. Refer to Pearson items by form and number only.
+
+## Quality
+
+- The explanation, the trap answers and the "what to study next" pointer must be tight.
+- Every trap answer is tied to a named student error.
+- Multi step math questions carry every skill they use in `tags` (up to three), primary skill first.
+
+## The five batch rules
+
+1. Never copy a Pearson stem. Change the wording, the setting, and at least one step or the question target.
+2. Keep Pearson's twist. Module 2 questions need more than one step.
+3. ELA sentences run 18 to 30 words. In Module 2, the correct sentences contain look alike constructions, so the error can't be found by scanning.
+4. Precise language questions mark one phrase, and every option is concrete.
+5. Cap any one skill or format per batch, and fill the gaps Pearson tests that the bank lacks: pair of revisions, comma conventions, agreement, dropdowns.
+
+## Batches and spot checks
+
+- Batches of 25. Jed spot checks about 5 of each, including the hardest and strangest.
+- If a batch fails his check, the whole batch goes back, not just the questions he saw.
+- Anything he rejects becomes a rule applied to the rest of the batch.
+
+## Mix for new questions (about 670)
+
+- Half ELA, half math: about 340 new ELA and 330 new math.
+- ELA is mostly reading comprehension.
+- Half Module 1, half Module 2.
+- Two labels only, close and loose. The mix leans mostly loose, with wide ranges and no exact percentages. About 70 percent loose is a guide, not a quota.
+- Math uses the term TEIs (technology enhanced items), not grid ins. The TEI split is proposed in `PEARSON-COVERAGE.md` for Jed to review.

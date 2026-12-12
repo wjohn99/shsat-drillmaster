@@ -1,0 +1,870 @@
+{
+  "batch": "first 50 bank questions",
+  "triagedOn": "2026-12-09",
+  "decisionsOn": "2026-12-12",
+  "benchmark": "NYC SHSAT Fall 2026 Grade 8 Practice Tests, Forms A to D",
+  "note": "Pearson items are identified by form and item number only. No Pearson text is stored in this repository.",
+  "records": [
+    {
+      "id": "MATH-ALG-002",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 3",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-004",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 18",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "MATH-ALG-005",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 45",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 2,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-006",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 23",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "MATH-ALG-007",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 26",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "MATH-ALG-008",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 40",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 3,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-009",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 14",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "MATH-ALG-010",
+      "verdict": "rewrite",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 6",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 5,
+      "jedSpotCheck": "failed (Dec 9)",
+      "note": "Triage said ready; failed Jed spot check Dec 9 as too close to its Pearson item. Jed approved a rewrite Dec 9 and sent it to John."
+    },
+    {
+      "id": "MATH-ALG-011",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 18",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "MATH-ALG-012",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 20",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-013",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-014",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 47",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "MATH-ALG-015",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 48",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "jedSpotCheck": "passed (Dec 9)"
+    },
+    {
+      "id": "MATH-ALG-016",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 18",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "MATH-ALG-017",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 24",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-018",
+      "verdict": "rewrite",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 18",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 5,
+      "jedSpotCheck": "agreed: rewrite (Dec 12)"
+    },
+    {
+      "id": "MATH-ALG-019",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 34",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "MATH-ALG-020",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 26",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "MATH-ALG-021",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 15",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "MATH-ALG-022",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 14",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "MATH-ALG-023",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 44",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "MATH-ALG-024",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 8",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 2,
+        "finalStep": 1,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "MATH-ALG-025",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 41",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "jedSpotCheck": "passed (Dec 9)"
+    },
+    {
+      "id": "MATH-ALG-026",
+      "verdict": "rewrite",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 5",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 5,
+      "jedSpotCheck": "agreed: rewrite (Dec 12)"
+    },
+    {
+      "id": "MATH-ALG-027",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 35",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-001",
+      "verdict": "retire",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "ELA-REB-002",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-003",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-004",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 4",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 1,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 4,
+      "jedSpotCheck": "agreed: rewrite (Dec 12)"
+    },
+    {
+      "id": "ELA-REB-005",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 2",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 4,
+      "jedSpotCheck": "agreed: rewrite (Dec 12)"
+    },
+    {
+      "id": "ELA-REB-006",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-007",
+      "verdict": "retire",
+      "pearsonForm": "A",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 1,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "jedSpotCheck": "agreed: retire (Dec 12)"
+    },
+    {
+      "id": "ELA-REB-008",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Standalone Item 3",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "ELA-REB-009",
+      "verdict": "retire",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 2",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 1,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "ELA-REB-010",
+      "verdict": "rewrite",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 2",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 1,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 4,
+      "jedSpotCheck": "agreed: rewrite (Dec 12)"
+    },
+    {
+      "id": "ELA-REB-011",
+      "verdict": "rewrite",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 2",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 1,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "ELA-REB-101",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-102",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 2",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "ELA-REB-103",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-104",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 2",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-105",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-106",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 3
+    },
+    {
+      "id": "ELA-REB-107",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 3",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-108",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-109",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 4",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-110",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 4",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-111",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 4",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "jedSpotCheck": "passed (Dec 9)"
+    },
+    {
+      "id": "ELA-REB-112",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 1
+    },
+    {
+      "id": "ELA-REB-113",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 2
+    },
+    {
+      "id": "ELA-REB-114",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Standalone Item 1",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1
+    }
+  ]
+}
