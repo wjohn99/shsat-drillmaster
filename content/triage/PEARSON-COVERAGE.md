@@ -47,11 +47,16 @@ The remaining 250 are multiple choice, including word problems (`INDY-WP`) and t
 |---|---|---|---|
 | Functions (function notation, input/output, f(x)) | No | No item uses function notation. The nearest are proportional relationships shown in graphs and tables (A 37; C 26, 27, 48; D 28) and writing a linear equation from a context (B 46; D 26, 44). | Drop functions as a topic. Graph and table questions go under ratios, proportional relationships, and linear equations, citing those items. |
 | Systems of equations | No | No item asks students to solve two equations together. Word problems with two related unknowns are written as one equation (A 8; C 5). | Drop formal systems. Two-unknown word problems are fine when they are solved as one equation, citing A 8 or C 5. |
-| Coordinate geometry | Yes, narrow | Area of a region on a coordinate grid (A 16); reading points and lines on a graph (A 37; C 26, 27; D 28); coordinates on a number line (B 37). | Keep, limited to these uses. No distance formula, midpoint formula or slope formula questions. |
+| Coordinate geometry | Yes, narrow | Area of a region on a coordinate grid (A 16); reading points and lines on a graph (A 37; C 26, 27; D 28); coordinates and midpoints on a number line (B 35, 37; C 17). | Keep, limited to these uses. No distance formula, slope formula, or coordinate plane midpoint questions. |
+| Sequences | Only repeating patterns | The nth digit of a repeating decimal (A 42). No arithmetic or geometric sequence items. | Don't write arithmetic or geometric sequence questions. Repeating pattern questions are fine, citing A 42. |
 | Plane geometry | Yes, often | Parallelograms (A 9; B 6; C 6, 23), circles (B 15, 28, 36; C 20, 50; D 8, 12), triangles and angles (B 41; D 13), squares and rectangles (A 12; B 29; D 48), scale drawings (D 11), surface area and volume (A 11; B 33), cross sections (D 47). | Keep. |
 | Percents | Yes, often | Percent of a total (A 22; C 30, 31), sales tax (B 20; D 19, 33), percent change (B 24; C 45; D 50), percent tolerance (C 44), percent as probability (B 49; D 7). | Keep. |
 
-The bank currently tags 2 questions ALG-FUN and has an ALG-SYS skill code. Those questions need a recheck against this table at triage.
+Bank questions this affects (recheck at triage):
+- MATH-ALG-107 (arithmetic sequence, tagged ALG-FUN) and MATH-ALG-108 (geometric sequence, tagged ALG-FUN): topic not on Forms A to D.
+- MATH-GEO-003 (midpoint in the coordinate plane): only number line midpoints appear on Forms A to D (B 35; C 17).
+- MATH-GEO-109 (trapezoid area from coordinates): fits A 16 (area on a coordinate grid).
+No bank question is tagged ALG-SYS.
 
 ## Form B Math 4 (for pilot MATH-APP-117)
 
