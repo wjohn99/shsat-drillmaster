@@ -1,0 +1,341 @@
+[
+  {
+    "id": "ELA-REB-003",
+    "action": "small-fix",
+    "subject": "ELA",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Which sentence of the paragraph should be revised to correct a vague pronoun?\n\n(1) Before the championship game, Coach Rivera and the team captain met in the locker room to discuss their strategy for the first half. (2) Halfway through the meeting, the captain told the coach that he was worried the opposing team had studied their plays closely. (3) Both of them agreed that the team needed to stay focused, communicate on defense, and execute the game plan that the players had practiced all week. (4) By halftime, the players had settled into a steady rhythm and were passing the ball with confidence in front of a loud home crowd.",
+    "choices": [
+      {
+        "id": "ELA-REB-003-a",
+        "label": "A",
+        "text": "sentence 1",
+        "isCorrect": false,
+        "explanation": "Sentence 1 is correct. \"Their\" refers to Coach Rivera and the team captain together, the two people discussing their shared strategy."
+      },
+      {
+        "id": "ELA-REB-003-b",
+        "label": "B",
+        "text": "sentence 2",
+        "isCorrect": true,
+        "explanation": "Correct. Two people are named before \"he\": the captain and the coach. \"He\" could refer to either one, so the reader cannot tell who was worried. Revised: \"Halfway through the meeting, the captain told the coach, 'I am worried that the opposing team has studied our plays closely.'\""
+      },
+      {
+        "id": "ELA-REB-003-c",
+        "label": "C",
+        "text": "sentence 3",
+        "isCorrect": false,
+        "explanation": "Sentence 3 is correct. \"Both of them\" clearly means the coach and the captain, the two people in the conversation."
+      },
+      {
+        "id": "ELA-REB-003-d",
+        "label": "D",
+        "text": "sentence 4",
+        "isCorrect": false,
+        "explanation": "Sentence 4 is correct. It names \"the players\" directly and has no pronoun whose meaning is unclear."
+      }
+    ],
+    "solutionExplanation": "A pronoun is vague when the reader cannot tell which noun it refers to. Sentence 2 names two people, the captain and the coach, and then uses \"he.\" Either person could be the one who was worried. Rewriting the sentence so the speaker is clear fixes the problem: \"Halfway through the meeting, the captain told the coach, 'I am worried that the opposing team has studied our plays closely.'\"\n\nSkill(s): Pronoun reference (RE-PRO). Have the student find every pronoun and name the noun it replaces, flagging any \"he,\" \"she\" or \"they\" that could point to more than one person named before it.",
+    "commonTrap": "Students may choose sentence 3 because \"Both of them\" contains a pronoun. But it clearly points to the two people just named, so it is not vague. Here, \"he\" is vague because it could point to either the captain or the coach, and nothing in the sentence tells the reader which one is meant.",
+    "tags": [
+      "RE-PRO"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Standalone Item 1",
+      "skill": "Pick the sentence in a short paragraph whose pronoun has no clear antecedent."
+    },
+    "matchType": "close",
+    "originalityNote": "Different setting (a coach and a team captain before a game). Here both possible antecedents are named in the same sentence as the pronoun; in the Pearson item the ambiguous pronoun points back to two people named earlier in the paragraph.",
+    "changeSummary": "Replaced the last sentence of commonTrap, which said a pronoun is vague only when it could point to more than one noun (too broad: a pronoun with no clear antecedent at all is also vague), with a statement about this sentence only. Lengthened the four sentences to 21 to 26 words to meet rule 3, without adding any pronoun; the keyed revision in choice B and the solution explanation now match the longer sentence 2. Removed the format code INDY-MCQ from tags and added studyNext. Key unchanged.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Replaced the last sentence of commonTrap, which said a pronoun is vague only when it could point to more than one noun (too broad: a pronoun with no clear antecedent at all is also vague), with a statement about this sentence only. Lengthened the four sentences to 21 to 26 words to meet rule 3, without adding any pronoun; the keyed revision in choice B and the solution explanation now match the longer sentence 2. Removed the format code INDY-MCQ from tags and added studyNext. Key unchanged.",
+    "reviewStatus": "provisional",
+    "timeToSolve": 120,
+    "createdAt": "2026-06-26T12:02:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 3,
+      "issuesFound": 4,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "ELA-REB-004",
+    "action": "rewrite",
+    "subject": "ELA",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "How should the paragraph be revised?\n\n(1) Last summer, Diego traveled to Costa Rica with his parents and spent two weeks at a small research station on the edge of a rainforest. (2) Every morning he wakes up before sunrise to follow the station's guide along a muddy trail and to record, the calls of howler monkeys in a notebook. (3) In the afternoons he helped a scientist measure young trees and photographed dozens of rare birds that nested in the branches above the station. (4) By the end of the trip, Diego had filled an entire notebook with notes and sketches, and he had decided to study environmental science in college.",
+    "choices": [
+      {
+        "id": "ELA-REB-004-a",
+        "label": "A",
+        "text": "Sentence 1: Change traveled to had traveled, AND insert a comma after parents.",
+        "isCorrect": false,
+        "explanation": "The comma change adds an error, and the verb change is not needed. Sentence 1 opens the story, and no earlier past event is being compared, so the simple past \"traveled\" is correct; \"had traveled\" would mark the trip as happening before some other past event that the paragraph never names. In this sentence \"and\" joins two verbs that share one subject, \"traveled\" and \"spent,\" not two complete sentences, so a comma after \"parents\" does not belong."
+      },
+      {
+        "id": "ELA-REB-004-b",
+        "label": "B",
+        "text": "Sentence 2: Change wakes to woke, AND delete the comma after record.",
+        "isCorrect": true,
+        "explanation": "Correct. The paragraph tells about last summer, and every other main verb is a past form (\"traveled,\" \"helped,\" \"had decided\"). \"Wakes\" is present tense, so it shifts the time frame. The morning hikes also happened last summer, so the verb should be \"woke.\" The comma after \"record\" separates the verb from its object, \"the calls of howler monkeys,\" so it should be deleted."
+      },
+      {
+        "id": "ELA-REB-004-c",
+        "label": "C",
+        "text": "Sentence 3: Change photographed to photographs, AND insert a comma after birds.",
+        "isCorrect": false,
+        "explanation": "Both changes would add errors. \"Photographs\" is present tense, which shifts out of the past tense the paragraph uses for last summer and clashes with \"helped\" in the same sentence. The clause \"that nested in the branches above the station\" tells which birds are meant, so it should not be set off with a comma after \"birds.\""
+      },
+      {
+        "id": "ELA-REB-004-d",
+        "label": "D",
+        "text": "Sentence 4: Change had decided to decides, AND delete the comma after sketches.",
+        "isCorrect": false,
+        "explanation": "The verb change adds an error, and the comma change removes a correct comma. \"Decides\" is present tense, but the decision was made by the end of a trip in the past; \"had decided\" correctly shows it was complete by then. The comma after \"sketches\" comes before \"and,\" which joins two complete sentences, each with its own subject and verb (\"Diego had filled\" and \"he had decided\"), so the comma should stay."
+      }
+    ],
+    "solutionExplanation": "Check both changes in each choice. The paragraph describes a trip that happened \"last summer,\" so its verbs should stay in the past. In sentence 2, \"wakes\" is the only present tense verb in the paragraph. The hikes were a daily habit, but a habit from last summer, so the verb should be \"woke.\" Sentence 2 also has a comma between the verb \"record\" and its object, \"the calls of howler monkeys,\" which should be deleted. Choice B makes both corrections. Each other choice changes a verb that is already correct and either adds a comma that does not belong or removes one that does.\n\nSkill(s): Verb tense consistency (RE-TEN) and comma use (RE-COM). Have the student check every verb against the paragraph's past time frame and test both changes in each choice; review when a comma does not belong (between a verb and its object, before a \"that\" clause, between two verbs with one subject) and when it does (before \"and\" joining two sentences).",
+    "commonTrap": "Choice D is tempting because \"had decided\" looks different from the simple past verbs around it, so changing it seems to make the tenses match. But \"had decided\" is a past form that shows the decision was complete by the end of the trip; \"decides\" would create the shift. Students also skim past \"wakes\" because \"Every morning\" describes a habit, which they are used to hearing in the present tense.",
+    "tags": [
+      "RE-TEN",
+      "RE-COM"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Standalone Item 4",
+      "skill": "Choose the one pair of revisions (a verb tense change plus a comma change) that fixes a short narrative paragraph."
+    },
+    "matchType": "close",
+    "originalityNote": "New setting (a family trip to a rainforest research station, not audition practice), new sentences and verbs, and a different comma error in the key (a comma between a verb and its object rather than a comma inside a two-item list); wrong pairs use a restrictive-clause comma and a compound-sentence comma instead of Pearson's.",
+    "changeSummary": "Rebuilt in Pearson's pair-of-revisions format (\"How should the paragraph be revised?\" with \"Change X to Y, AND insert/delete the comma\" choices), as the triage required. The tense error now has to be found against the paragraph's time frame (the clashing \"became\" is gone), the keyed sentence also carries a comma between a verb and its object, and every wrong pair contains a change that would add an error. Sentences are 24 to 27 words. Removed INDY-MCQ from tags; added RE-COM. Kept in Module 1: two judgments per choice, but each is a core one-step check.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Rebuilt in Pearson's pair-of-revisions format (\"How should the paragraph be revised?\" with \"Change X to Y, AND insert/delete the comma\" choices), as the triage required. The tense error now has to be found against the paragraph's time frame (the clashing \"became\" is gone), the keyed sentence also carries a comma between a verb and its object, and every wrong pair contains a change that would add an error. Sentences are 24 to 27 words. Removed INDY-MCQ from tags; added RE-COM. Kept in Module 1: two judgments per choice, but each is a core one-step check.",
+    "reviewStatus": "provisional",
+    "timeToSolve": 120,
+    "createdAt": "2026-06-26T12:03:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 3,
+      "issuesFound": 3,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "ELA-REB-005",
+    "action": "rewrite",
+    "subject": "ELA",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "Read these sentences.\n\n(1) A late frost damaged the apple blossoms on the Ortiz farm.\n(2) The trees produced very few apples that autumn.\n(3) The farm's pumpkin patch had its best harvest ever.\n\nWhich choice best combines the three sentences to show how the ideas are related?",
+    "choices": [
+      {
+        "id": "ELA-REB-005-a",
+        "label": "A",
+        "text": "Because a late frost damaged the apple blossoms on the Ortiz farm, the trees produced very few apples that autumn, so the farm's pumpkin patch had its best harvest ever.",
+        "isCorrect": false,
+        "explanation": "\"Because\" correctly shows that the frost caused the small apple crop, but \"so\" says the small apple crop caused the big pumpkin harvest. Nothing in the sentences links the apples to the pumpkins as cause and effect; the pumpkin harvest is a contrast with the poor apple crop."
+      },
+      {
+        "id": "ELA-REB-005-b",
+        "label": "B",
+        "text": "Although a late frost damaged the apple blossoms on the Ortiz farm, the trees produced very few apples that autumn, and the farm's pumpkin patch had its best harvest ever.",
+        "isCorrect": false,
+        "explanation": "\"Although\" signals that the small apple crop happened in spite of the frost, but the frost is what caused it. \"And\" then only adds the pumpkin harvest without showing that it contrasts with the apple crop."
+      },
+      {
+        "id": "ELA-REB-005-c",
+        "label": "C",
+        "text": "Because a late frost damaged the apple blossoms on the Ortiz farm, the trees produced very few apples that autumn, but the farm's pumpkin patch had its best harvest ever.",
+        "isCorrect": true,
+        "explanation": "Correct. \"Because\" shows that the frost caused the small apple crop, and \"but\" shows that the pumpkin harvest went the opposite way from the apple harvest."
+      },
+      {
+        "id": "ELA-REB-005-d",
+        "label": "D",
+        "text": "A late frost damaged the apple blossoms on the Ortiz farm, and the trees produced very few apples that autumn, and the farm's pumpkin patch had its best harvest ever.",
+        "isCorrect": false,
+        "explanation": "This sentence is grammatically correct, but \"and\" only adds one fact to the next. It shows neither that the frost caused the small apple crop nor that the pumpkin harvest is a contrast."
+      }
+    ],
+    "solutionExplanation": "First decide how sentences 1 and 2 are related. The frost damaged the blossoms, and that is why the trees produced very few apples, so the relationship is cause and effect, which \"because\" expresses. Next decide how sentence 3 is related to sentence 2. The pumpkin patch had its best harvest ever while the apple crop was very small, so the relationship is contrast, which \"but\" expresses. Only choice C uses both \"because\" and \"but.\" Choice A gets the first relationship right and the second wrong, choice B gets the first wrong, and choice D shows neither the cause nor the contrast.\n\nSkill(s): Combining sentences with connecting words (RE-SEN). Have the student label each relationship (cause, contrast, addition) before choosing a connector, and check both connectors in each choice.",
+    "commonTrap": "Choice A is tempting because its first half is exactly right, and \"so\" seems to continue the chain of cause and effect. Students who check only the first connector stop there. But the pumpkin harvest was not caused by the small apple crop; it is a surprising contrast with the poor apple crop, which calls for \"but.\"",
+    "tags": [
+      "RE-SEN"
+    ],
+    "pearsonSource": {
+      "form": "C",
+      "item": "Standalone Item 2",
+      "skill": "Combine three short sentences into one, choosing two connectors that both match the relationships between the ideas."
+    },
+    "matchType": "close",
+    "originalityNote": "New topic (a frost and a farm harvest, not a stage performance), and a different relationship chain: cause, result, then contrast, so the key needs \"but\" in the second slot where Pearson's chain needed a second result.",
+    "changeSummary": "Rebuilt on the three-sentence model the triage required: a cause, a result and a contrast, with each choice varying two connectors at once, so one distractor gets the first relationship right and the second wrong. Kept a grammatical but relation-neutral \"and\" distractor. New topic (an orchard frost). Moved to Module 2 since each choice needs two separate judgments. Removed INDY-MCQ from tags. Source sentences are 8 to 11 words by the format (as in C SA2); the combined sentences are 30 words each.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Rebuilt on the three-sentence model the triage required: a cause, a result and a contrast, with each choice varying two connectors at once, so one distractor gets the first relationship right and the second wrong. Kept a grammatical but relation-neutral \"and\" distractor. New topic (an orchard frost). Moved to Module 2 since each choice needs two separate judgments. Removed INDY-MCQ from tags. Source sentences are 8 to 11 words by the format (as in C SA2); the combined sentences are 30 words each.",
+    "reviewStatus": "provisional",
+    "timeToSolve": 120,
+    "createdAt": "2026-06-26T12:04:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 3,
+      "issuesFound": 5,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "ELA-REB-010",
+    "action": "rewrite",
+    "subject": "ELA",
+    "module": "2",
+    "subtype": "INDY-IC",
+    "stem": "Read this sentence.\n\nThe burrows that desert tortoises dig keep them away from the heat, allowing the animals to survive summer afternoons when the ground is too hot to touch.\n\nWhich revision to the words \"keep them away from the heat\" uses the most precise language?",
+    "ic": {
+      "instruction": "Choose the phrase that best completes the revised sentence.",
+      "segments": [
+        {
+          "type": "text",
+          "value": "The burrows that desert tortoises dig "
+        },
+        {
+          "type": "slot",
+          "slotId": "s1"
+        },
+        {
+          "type": "text",
+          "value": ", allowing the animals to survive summer afternoons when the ground is too hot to touch."
+        }
+      ],
+      "slots": [
+        {
+          "slotId": "s1",
+          "options": [
+            {
+              "id": "s1-a",
+              "text": "protect them from the heat in various different ways",
+              "explanation": "This choice is about the heat, but \"in various different ways\" never says what the burrows do, and \"various\" and \"different\" say the same thing twice."
+            },
+            {
+              "id": "s1-b",
+              "text": "stay cool beneath the scorching surface",
+              "explanation": "Correct. This phrase says exactly how the burrows help: they stay cool below a surface that is scorching. That detail connects directly to the ground that is \"too hot to touch\" later in the sentence."
+            },
+            {
+              "id": "s1-c",
+              "text": "lead them to a specific spot deep underground",
+              "explanation": "\"Deep underground\" sounds exact, but \"a specific spot\" never names the spot, and the phrase does not say what about being underground protects the tortoises from the heat."
+            },
+            {
+              "id": "s1-d",
+              "text": "shelter them from the harsh conditions of the desert",
+              "explanation": "\"The harsh conditions of the desert\" could mean heat, wind, dryness, or anything else, so it is even less exact than the original words, \"the heat.\""
+            }
+          ]
+        }
+      ],
+      "correctMapping": {
+        "s1": "s1-b"
+      },
+      "solutionExplanation": "Start with the context. The sentence says the burrows let tortoises survive afternoons \"when the ground is too hot to touch,\" so the marked words should say exactly how the burrows protect the animals from that heat. Every choice is about the heat or the desert, so the decision is about precision. \"Stay cool beneath the scorching surface\" names what the burrows do (stay cool) and where (below the hot surface). \"Protect them from the heat in various different ways\" never says how, \"lead them to a specific spot deep underground\" never names the spot or how it helps, and \"shelter them from the harsh conditions of the desert\" is broader than the original \"the heat.\"\n\nSkill(s): Precise word choice (RE-WC). Have the student underline the context that the marked words must fit, then reject options that are padded, empty or broader than the original."
+    },
+    "solutionExplanation": "Start with the context. The sentence says the burrows let tortoises survive afternoons \"when the ground is too hot to touch,\" so the marked words should say exactly how the burrows protect the animals from that heat. Every choice is about the heat or the desert, so the decision is about precision. \"Stay cool beneath the scorching surface\" names what the burrows do (stay cool) and where (below the hot surface). \"Protect them from the heat in various different ways\" never says how, \"lead them to a specific spot deep underground\" never names the spot or how it helps, and \"shelter them from the harsh conditions of the desert\" is broader than the original \"the heat.\"\n\nSkill(s): Precise word choice (RE-WC). Have the student underline the context that the marked words must fit, then reject options that are padded, empty or broader than the original.",
+    "commonTrap": "\"Lead them to a specific spot deep underground\" is tempting because \"specific\" and \"deep underground\" sound exact. But the phrase never says how being underground protects the tortoises from the heat, which is what the rest of the sentence is about.",
+    "tags": [
+      "RE-WC"
+    ],
+    "pearsonSource": {
+      "form": "D",
+      "item": "Standalone Item 2",
+      "skill": "Replace one marked vague phrase in a long sentence with the option whose specifics fit the sentence's context."
+    },
+    "matchType": "close",
+    "originalityNote": "New subject (desert tortoise burrows and heat), and the context that decides the key comes after the marked phrase rather than before it. As in Pearson, every option stays on the key's topic, but the wrong options use different traps (padded and vague, exact-sounding but empty, broader category).",
+    "changeSummary": "Rewritten on the D SA2 model the triage required: one marked phrase inside a 27-word sentence, four options on the key's topic, and a key that is the only one whose details fit the context set by the rest of the sentence. Converted to an inline dropdown (INDY-IC), the closest format the app has to Pearson's drag-into-box. Sentence kept at 30 words or fewer per rule 3, so it is shorter than the triage's suggested 30 to 40. New topic. Removed INDY-MCQ from tags. After independent review, replaced the off-topic predator option with a vague heat option so that every option is about the heat and the choice turns on precision alone, as in D SA2.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Rewritten on the D SA2 model the triage required: one marked phrase inside a 27-word sentence, four options on the key's topic, and a key that is the only one whose details fit the context set by the rest of the sentence. Converted to an inline dropdown (INDY-IC), the closest format the app has to Pearson's drag-into-box. Sentence kept at 30 words or fewer per rule 3, so it is shorter than the triage's suggested 30 to 40. New topic. Removed INDY-MCQ from tags. After independent review, replaced the off-topic predator option with a vague heat option so that every option is about the heat and the choice turns on precision alone, as in D SA2.",
+    "reviewStatus": "provisional",
+    "timeToSolve": 120,
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 3,
+      "issuesFound": 5,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "ELA-REB-011",
+    "action": "rewrite",
+    "subject": "ELA",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Read this sentence.\n\nBuilt to get teenagers moving after a long day of sitting in class, the new community center offers them many chances to do fun things.\n\nWhich revision to the words \"many chances to do fun things\" uses the most precise language?",
+    "choices": [
+      {
+        "id": "ELA-REB-011-a",
+        "label": "A",
+        "text": "numerous athletic activities in several large spaces",
+        "isCorrect": false,
+        "explanation": "This choice fits the goal of getting teenagers moving, but it never names an activity or a space. Formal words are not the same as precise ones."
+      },
+      {
+        "id": "ELA-REB-011-b",
+        "label": "B",
+        "text": "quiet study rooms and free tutoring in math and reading",
+        "isCorrect": false,
+        "explanation": "This choice is specific, but it does not fit the sentence. The center was built to get teenagers moving after a day of sitting in class, and study rooms and tutoring would keep them sitting."
+      },
+      {
+        "id": "ELA-REB-011-c",
+        "label": "C",
+        "text": "a climbing wall, a basketball court, and weekly dance classes",
+        "isCorrect": true,
+        "explanation": "Correct. It names three specific things the center offers, and all three get teenagers moving, which matches the reason the center was built."
+      },
+      {
+        "id": "ELA-REB-011-d",
+        "label": "D",
+        "text": "picture-book story hours and a play area for toddlers",
+        "isCorrect": false,
+        "explanation": "This choice is specific, but \"them\" in the sentence refers to teenagers, and these activities are for young children."
+      }
+    ],
+    "solutionExplanation": "The marked words, \"many chances to do fun things,\" do not say what the center offers. The opening phrase gives the context: the center was built \"to get teenagers moving after a long day of sitting in class.\" The most precise revision names specific activities that fit that purpose. Choice C names three, and all of them get teenagers moving. Choice A fits the purpose but names nothing, and choices B and D are specific but do not fit the teenagers or the purpose the sentence describes.\n\nSkill(s): Precise word choice (RE-WC). Have the student check that a specific revision also fits the sentence's purpose and audience (B, D), and that formal wording is not mistaken for precise wording (A).",
+    "commonTrap": "Choice A is tempting because \"numerous athletic activities\" matches the idea of getting teenagers moving and sounds polished. But it is just as vague as \"fun things\": it never says which activities. Formal vocabulary is not the same as precise language.",
+    "tags": [
+      "RE-WC"
+    ],
+    "pearsonSource": {
+      "form": "D",
+      "item": "Standalone Item 2",
+      "skill": "Replace one marked vague phrase with the option whose specifics fit the sentence's context."
+    },
+    "matchType": "close",
+    "originalityNote": "Same marked-phrase structure as D SA2 in four-choice form. New setting (a community center for teenagers); distractors are specific but mismatched to the sentence's purpose or audience rather than vague restatements.",
+    "changeSummary": "Rewritten as a Module 1 phrase-level item on the D SA2 model, as the triage required: \"many chances to do fun things\" is now marked inside a 25-word sentence (26 to 29 words with an option in place) whose opening phrase sets the purpose. Two distractors are concrete but mismatched to that context (wrong purpose, wrong age group), so precision has to be judged against the sentence. Kept the formal-is-not-precise trap. Removed INDY-MCQ from tags. Relabeled close after independent review.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Rewritten as a Module 1 phrase-level item on the D SA2 model, as the triage required: \"many chances to do fun things\" is now marked inside a 25-word sentence (26 to 29 words with an option in place) whose opening phrase sets the purpose. Two distractors are concrete but mismatched to that context (wrong purpose, wrong age group), so precision has to be judged against the sentence. Kept the formal-is-not-precise trap. Removed INDY-MCQ from tags. Relabeled close after independent review.",
+    "reviewStatus": "provisional",
+    "timeToSolve": 120,
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 3,
+      "issuesFound": 4,
+      "verdict": "pass"
+    }
+  }
+]

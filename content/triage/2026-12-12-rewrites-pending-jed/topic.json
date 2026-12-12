@@ -1,0 +1,192 @@
+[
+  {
+    "id": "MATH-ALG-107",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Maya is laying a row of tiles. The first 3 tiles are white. Starting with the 4th tile, the colors follow the pattern red, orange, yellow, green, blue, and then the pattern repeats in the same order. What color is the 200th tile?",
+    "choices": [
+      {
+        "id": "MATH-ALG-107-a",
+        "label": "A",
+        "text": "red",
+        "isCorrect": false,
+        "explanation": "This subtracts 4 because the pattern starts at the 4th tile: 200 − 4 = 196, and 196 ÷ 5 = 39 remainder 1, which gives red. Only 3 tiles come before the pattern, so the 200th tile is the 197th tile of the pattern."
+      },
+      {
+        "id": "MATH-ALG-107-b",
+        "label": "B",
+        "text": "orange",
+        "isCorrect": true,
+        "explanation": "Correct. Tiles 1 to 3 are white, so the 200th tile is the 197th tile of the pattern (200 − 3 = 197). 197 ÷ 5 = 39 remainder 2, so it is the 2nd color, orange."
+      },
+      {
+        "id": "MATH-ALG-107-c",
+        "label": "C",
+        "text": "yellow",
+        "isCorrect": false,
+        "explanation": "This adds the 3 white tiles instead of subtracting them: 200 + 3 = 203, and 203 ÷ 5 = 40 remainder 3, which gives yellow. The white tiles come before the pattern, so they are taken away from 200, not added."
+      },
+      {
+        "id": "MATH-ALG-107-d",
+        "label": "D",
+        "text": "blue",
+        "isCorrect": false,
+        "explanation": "This ignores the 3 white tiles: 200 ÷ 5 = 40 remainder 0, which gives the 5th color, blue. The pattern does not start until the 4th tile, so only 197 of the 200 tiles are in the pattern."
+      }
+    ],
+    "solutionExplanation": "The first 3 tiles are white, so the pattern starts at the 4th tile. The 200th tile is the 197th tile of the pattern, because 200 − 3 = 197. The pattern has 5 colors. Divide: 197 ÷ 5 = 39 remainder 2. After 39 full groups (195 pattern tiles), the next tile is red and the one after it is orange. The 200th tile is orange.\n\nSkill(s): Repeating patterns using division with a remainder (NUM-FAC). If the student chose D, have them take away the 3 white tiles before dividing; if A or C, have them list tiles 1 to 10 to see that tile 4 is the 1st pattern tile, so they subtract 3.",
+    "commonTrap": "Students divide 200 by 5 right away and answer blue, forgetting that the first 3 tiles are not part of the pattern. Subtract the 3 white tiles first, then divide.",
+    "tags": [
+      "NUM-FAC"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 42",
+      "skill": "Find the color, digit or item in a given position of a repeating pattern by dividing the position by the length of the pattern and using the remainder."
+    },
+    "matchType": "close",
+    "originalityNote": "Pearson asks for a digit at a far position in a repeating decimal. This item uses a 5-color tile pattern that begins after 3 plain tiles, so the student must first convert the tile number to a position in the pattern before dividing. The setting, numbers, pattern length and that extra step are new.",
+    "changeSummary": "The old item asked for the 20th term of an arithmetic sequence, a topic not on Forms A to D. Per Jed (Dec 12), rewritten as a repeating pattern question citing Form A Math Item 42. After independent review, the first draft (position of a tile in a plain 6-color cycle) was replaced because it copied A42's single step with a new setting; the pattern now starts after 3 white tiles, which adds a step and keeps the old item's fencepost idea (choice A). Retagged from ALG-FUN to NUM-FAC. The id keeps its ALG prefix because ids are never changed.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "revisionNotes": "The old item asked for the 20th term of an arithmetic sequence, a topic not on Forms A to D. Per Jed (Dec 12), rewritten as a repeating pattern question citing Form A Math Item 42. After independent review, the first draft (position of a tile in a plain 6-color cycle) was replaced because it copied A42's single step with a new setting; the pattern now starts after 3 white tiles, which adds a step and keeps the old item's fencepost idea (choice A). Retagged from ALG-FUN to NUM-FAC. The id keeps its ALG prefix because ids are never changed.",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 2,
+      "issuesFound": 5,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-108",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "INDY-EE",
+    "stem": "The fraction 4/7 written as a decimal is 0.571428571428..., where the six digits 571428 repeat without end. What is the sum of the first 40 digits after the decimal point?",
+    "ee": {
+      "instruction": "Enter your answer as a number.",
+      "acceptableAnswers": [
+        "179",
+        "179.0"
+      ]
+    },
+    "commonWrongAnswers": [
+      {
+        "answer": "162",
+        "explanation": "This counts only the 6 full groups of 571428: 6 × 27 = 162. Six groups cover 36 digits, so 4 more digits, 5, 7, 1 and 4, still have to be added."
+      },
+      {
+        "answer": "189",
+        "explanation": "This rounds 40 ÷ 6 up to 7 full groups: 7 × 27 = 189. Seven groups would be 42 digits, 2 more than the 40 the question asks for."
+      },
+      {
+        "answer": "177",
+        "explanation": "This adds the 4 leftover digits from the end of the group, 1 + 4 + 2 + 8 = 15, so 162 + 15 = 177. After 36 digits a new group starts, so the next 4 digits are the first 4 of the group: 5, 7, 1 and 4."
+      },
+      {
+        "answer": "175",
+        "explanation": "This counts only 3 leftover digits, 5 + 7 + 1 = 13, so 162 + 13 = 175. The digits after the 36th are the 37th, 38th, 39th and 40th, which is 4 digits, not 3."
+      },
+      {
+        "answer": "180",
+        "explanation": "This multiplies the group sum by 40 ÷ 6 as if it were a whole number of groups: (40/6) × 27 = 180. That treats every digit as the average digit, 4.5. The 4 leftover digits are 5, 7, 1 and 4, which add to 17, not 4 × 4.5 = 18."
+      }
+    ],
+    "solutionExplanation": "One group of the repeating digits, 571428, has a sum of 5 + 7 + 1 + 4 + 2 + 8 = 27. Divide 40 by 6: 40 ÷ 6 = 6 remainder 4. So the first 40 digits are 6 full groups (36 digits) plus the first 4 digits of the next group, 5, 7, 1 and 4. The sum is 6 × 27 + (5 + 7 + 1 + 4) = 162 + 17 = 179.\n\nSkill(s): Repeating decimals and division with a remainder (NUM-FAC, NUM-FR). Have the student split 40 digits into full groups plus a partial group, and check that the partial group starts at the first repeating digit (162, 177, 175) and is not averaged in (180).",
+    "commonTrap": "Students stop at the 6 full groups and answer 162, forgetting the 37th to 40th digits. After 36 digits the pattern starts over, so those 4 digits are 5, 7, 1 and 4, which add 17.",
+    "tags": [
+      "NUM-FAC",
+      "NUM-FR"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 42",
+      "skill": "Use the length of a repeating decimal pattern and division with a remainder to work with digits far out in the decimal."
+    },
+    "matchType": "loose",
+    "originalityNote": "Pearson asks for one digit at a given position. This item gives a different fraction and decimal and asks for the sum of the first 40 digits, which adds a second step (summing full groups, then the partial group) and uses numeric entry instead of multiple choice.",
+    "changeSummary": "The old item worked backward through a geometric sequence with ratio −2, a topic not on Forms A to D. Per Jed (Dec 12), rewritten as a repeating pattern question citing Form A Math Item 42. Module 2 because it takes two steps (full groups and a partial group) and the leftover digits are a fencepost trap. Kept numeric entry. Retagged from ALG-FUN, NUM-INT to NUM-FAC, NUM-FR. The id keeps its ALG prefix because ids are never changed. After independent review, added 180 (averaging the group sum over 40 ÷ 6) as a wrong answer and accepted 179.0.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "revisionNotes": "The old item worked backward through a geometric sequence with ratio −2, a topic not on Forms A to D. Per Jed (Dec 12), rewritten as a repeating pattern question citing Form A Math Item 42. Module 2 because it takes two steps (full groups and a partial group) and the leftover digits are a fencepost trap. Kept numeric entry. Retagged from ALG-FUN, NUM-INT to NUM-FAC, NUM-FR. The id keeps its ALG prefix because ids are never changed. After independent review, added 180 (averaging the group sum over 40 ÷ 6) as a wrong answer and accepted 179.0.",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 2,
+      "issuesFound": 4,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-GEO-003",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "On a number line, point M is the midpoint of segment JK. Point J is at −9, and point M is at −2. At what number is point K?",
+    "choices": [
+      {
+        "id": "MATH-GEO-003-a",
+        "label": "A",
+        "text": "−13",
+        "isCorrect": false,
+        "explanation": "This finds the distance from J to M as −2 − 9 = −11 instead of −2 − (−9) = 7, then moves that amount from M: −2 + (−11) = −13. Subtracting a negative number is the same as adding its opposite, so the distance is 7 and K is at −2 + 7 = 5."
+      },
+      {
+        "id": "MATH-GEO-003-b",
+        "label": "B",
+        "text": "−5.5",
+        "isCorrect": false,
+        "explanation": "This averages J and M: (−9 + (−2)) ÷ 2 = −5.5. That is the midpoint of JM, not the location of K. M is the midpoint, so K is the same distance past M as J is before it."
+      },
+      {
+        "id": "MATH-GEO-003-c",
+        "label": "C",
+        "text": "5",
+        "isCorrect": true,
+        "explanation": "Correct. From J at −9 to M at −2 is 7 units to the right. K is another 7 units to the right of M: −2 + 7 = 5."
+      },
+      {
+        "id": "MATH-GEO-003-d",
+        "label": "D",
+        "text": "7",
+        "isCorrect": false,
+        "explanation": "This is the distance from J to M, −2 − (−9) = 7. It tells how far K is from M, not where K is. Add it to M: −2 + 7 = 5."
+      }
+    ],
+    "solutionExplanation": "A midpoint is the same distance from both endpoints. From J at −9 to M at −2 is −2 − (−9) = 7 units. So K is 7 units to the right of M: −2 + 7 = 5. Check: the midpoint of −9 and 5 is (−9 + 5) ÷ 2 = −2, which is M.\n\nSkill(s): Midpoints on a number line (GEO-COO) with negative numbers (NUM-INT). Have the student sketch the number line and mark equal distances on both sides of the midpoint.",
+    "commonTrap": "Students treat the distance from J to M, 7, as the answer, or average the two numbers they are given and get −5.5. M is already the midpoint, so K is found by moving the same distance again past M.",
+    "tags": [
+      "GEO-COO",
+      "NUM-INT"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 35",
+      "skill": "Work with midpoints of segments on a number line, including negative coordinates."
+    },
+    "matchType": "loose",
+    "originalityNote": "Pearson gives four points and asks for the distance between two midpoints. This item gives one endpoint and the midpoint and asks for the other endpoint, so the student works backward from the midpoint; the numbers and the question target are new.",
+    "changeSummary": "The old item asked for a midpoint in the coordinate plane, which is not on Forms A to D; only number line midpoints appear (Form B Math Item 35; Form C Math Item 17). Per Jed (Dec 12), rewritten as a number line midpoint question citing B35. Retagged GEO-COO, NUM-INT. Note: the diagnostic uses a separate copy of MATH-GEO-003 (coordinate plane), which this rewrite does not change.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-12T12:00:00Z",
+    "revisionNotes": "The old item asked for a midpoint in the coordinate plane, which is not on Forms A to D; only number line midpoints appear (Form B Math Item 35; Form C Math Item 17). Per Jed (Dec 12), rewritten as a number line midpoint question citing B35. Retagged GEO-COO, NUM-INT. Note: the diagnostic uses a separate copy of MATH-GEO-003 (coordinate plane), which this rewrite does not change.",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 2,
+      "issuesFound": 1,
+      "verdict": "pass"
+    }
+  }
+]

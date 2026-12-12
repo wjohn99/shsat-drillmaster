@@ -1,0 +1,594 @@
+[
+  {
+    "id": "MATH-ALG-002",
+    "action": "small-fix",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Which of the following equations has the same solution as the equation 8x − 4 = 52?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "4x − 2 = 52",
+        "isCorrect": false,
+        "explanation": "This divides only the left side by 2 and leaves the 52 unchanged. Solving it gives 4x = 54, so x = 13.5, not 7. Both sides of an equation must be divided by the same number."
+      },
+      {
+        "label": "B",
+        "text": "2x − 1 = 13",
+        "isCorrect": true,
+        "explanation": "Correct. Dividing every term of 8x − 4 = 52 by 4 gives 2x − 1 = 13. Solving it gives 2x = 14, so x = 7, the same as the original equation."
+      },
+      {
+        "label": "C",
+        "text": "8x = 48",
+        "isCorrect": false,
+        "explanation": "This subtracts 4 from 52 instead of adding 4 to both sides. Solving it gives x = 48 ÷ 8 = 6, not 7."
+      },
+      {
+        "label": "D",
+        "text": "2x − 4 = 13",
+        "isCorrect": false,
+        "explanation": "This divides 8x and 52 by 4 but leaves the −4 unchanged. Solving it gives 2x = 17, so x = 8.5, not 7. Every term on both sides must be divided by 4."
+      }
+    ],
+    "solutionExplanation": "First solve the given equation. Add 4 to both sides: 8x = 56. Divide both sides by 8: x = 7. Then find the choice whose solution is also 7. Dividing every term of 8x − 4 = 52 by 4 gives 2x − 1 = 13, which is choice B. Check: 2 × 7 − 1 = 14 − 1 = 13.\n\nSkill(s): Two-step linear equations (ALG-LIN). If the student chose A or D, have them apply each operation to every term on both sides; if C, review undoing subtraction by adding.",
+    "commonTrap": "Students divide 8x and 52 by 4 but forget to divide the −4 as well, which gives 2x − 4 = 13 (choice D). Dividing an equation by a number means dividing every term on both sides.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 3",
+      "skill": "Solve a linear equation in one variable by undoing operations on both sides."
+    },
+    "matchType": "loose",
+    "originalityNote": "Pearson asks for the solution of an equation with variables on both sides; this item asks which of four equations is equivalent to a given two-step equation, so the frame, numbers and question target all differ.",
+    "changeSummary": "Applied the triage fix: replaced A (8x + 4 = 56, an unrealistic step) with 4x − 2 = 52 (divides only the left side by 2) and C (x/2 = 3, not produced by any step) with 8x = 48 (subtracts 4 instead of adding it). Key, stem and D unchanged; retagged ALG-EXP to ALG-LIN because the item is about solving an equation, and added studyNext.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Applied the triage fix: replaced A (8x + 4 = 56, an unrealistic step) with 4x − 2 = 52 (divides only the left side by 2) and C (x/2 = 3, not produced by any step) with 8x = 48 (subtracts 4 instead of adding it). Key, stem and D unchanged; retagged ALG-EXP to ALG-LIN because the item is about solving an equation, and added studyNext.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-06-26T12:06:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 2,
+      "issuesFound": 1,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-024",
+    "action": "small-fix",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Emma has m stickers, and Noah has n stickers. If Emma gives 6 of her stickers to Noah, Emma will then have three times as many stickers as Noah. Which equation shows the relationship between m and n?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "m − 6 = 3(n + 6)",
+        "isCorrect": true,
+        "explanation": "Correct. After the trade, Emma has m − 6 and Noah has n + 6. Emma's amount equals three times Noah's amount."
+      },
+      {
+        "label": "B",
+        "text": "m − 6 = 3n + 6",
+        "isCorrect": false,
+        "explanation": "This multiplies only n by 3. Noah's whole new total, n + 6, must be tripled, so it needs parentheses."
+      },
+      {
+        "label": "C",
+        "text": "3(m − 6) = n + 6",
+        "isCorrect": false,
+        "explanation": "This puts the 3 on the wrong side. It says Noah has three times as many stickers as Emma."
+      },
+      {
+        "label": "D",
+        "text": "m + 6 = 3(n − 6)",
+        "isCorrect": false,
+        "explanation": "This moves the stickers in the wrong direction, as if Noah gave 6 stickers to Emma."
+      }
+    ],
+    "solutionExplanation": "After Emma gives away 6 stickers, she has m − 6. Noah receives those 6 stickers, so he has n + 6. Emma then has three times as many as Noah, so m − 6 = 3(n + 6).\n\nSkill(s): Writing equations from word problems (ALG-LIN). If the student chose B, have them put parentheses around a changed amount before multiplying; if C, review which quantity is the multiple; if D, review which way the stickers move.",
+    "commonTrap": "Students multiply only n by 3 and write m − 6 = 3n + 6. The 6 stickers become part of Noah's total before it is tripled, so the whole total n + 6 goes in parentheses.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 8",
+      "skill": "Write an equation for two quantities after one person gives some items to another."
+    },
+    "matchType": "loose",
+    "originalityNote": "Pearson combines a starting relation with the transfer and asks for a starting count; this item asks only for the equation after the transfer, with a different multiple, transfer amount and setting.",
+    "changeSummary": "Applied the triage fix: moved from Module 2 to Module 1 (one translation step, no solving) and changed the transfer from 8 to 6 everywhere so it no longer echoes the Pearson item's number. Retagged without the INDY format code and added studyNext.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Applied the triage fix: moved from Module 2 to Module 1 (one translation step, no solving) and changed the transfer from 8 to 6 everywhere so it no longer echoes the Pearson item's number. Retagged without the INDY format code and added studyNext.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-007",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Which expression is equivalent to 2(4x − 3) − (7 − 2x)?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "6x − 13",
+        "isCorrect": false,
+        "explanation": "This subtracts the 7 but leaves −2x with its sign unchanged: 8x − 6 − 7 − 2x = 6x − 13. Subtracting (7 − 2x) changes the sign of both terms, so −(−2x) = +2x."
+      },
+      {
+        "label": "B",
+        "text": "10x − 13",
+        "isCorrect": true,
+        "explanation": "Correct. 2(4x − 3) = 8x − 6, and −(7 − 2x) = −7 + 2x. Then 8x + 2x = 10x and −6 − 7 = −13, so the expression is 10x − 13."
+      },
+      {
+        "label": "C",
+        "text": "10x − 10",
+        "isCorrect": false,
+        "explanation": "This multiplies only the 4x by 2 and leaves the −3 alone: 8x − 3 − 7 + 2x = 10x − 10. The 2 must multiply both terms in the first parentheses."
+      },
+      {
+        "label": "D",
+        "text": "12x − 20",
+        "isCorrect": false,
+        "explanation": "This multiplies the second group by 2 as well: 8x − 6 − 14 + 4x = 12x − 20. The 2 applies only to (4x − 3). The second group is only subtracted."
+      }
+    ],
+    "solutionExplanation": "Distribute the 2 to both terms in the first parentheses: 2(4x) − 2(3) = 8x − 6. Subtracting the group (7 − 2x) means subtracting each term: −7 and −(−2x) = +2x. The expression becomes 8x − 6 − 7 + 2x. Combine like terms: 8x + 2x = 10x and −6 − 7 = −13. The expression is 10x − 13.\n\nSkill(s): Distributive property and combining like terms (ALG-EXP). Have the student multiply the 2 into both terms of (4x − 3) and nothing else (C, D), and change the sign of both terms of the subtracted group (A), before combining like terms.",
+    "commonTrap": "Students subtract the 7 but forget that subtracting −2x is the same as adding 2x, so they write 8x − 6 − 7 − 2x = 6x − 13. The minus sign in front of the parentheses changes the sign of every term inside.",
+    "tags": [
+      "ALG-EXP"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 26",
+      "skill": "Simplify an expression that multiplies one group by a number and subtracts a second group."
+    },
+    "matchType": "close",
+    "originalityNote": "Same skill as the Pearson item (a multiplied group minus a second group) with new numbers, the variable term first in the multiplied group, a 2x term in the subtracted group, and a different set of distractor errors.",
+    "changeSummary": "The old item, 5(2x − 3) + 4x, had only one positive distribution and was easier than B26. The rewrite adds a subtracted group so the minus sign must be distributed, with distractors from not changing the sign of −2x, distributing the 2 to only one term, and carrying the 2 into the second group.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old item, 5(2x − 3) + 4x, had only one positive distribution and was easier than B26. The rewrite adds a subtracted group so the minus sign must be distributed, with distractors from not changing the sign of −2x, distributing the 2 to only one term, and carrying the 2 into the second group.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-011",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "When y = 2, the equation 90/(y + 1) = 3x + 6 is true. What is the value of x?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "8",
+        "isCorrect": true,
+        "explanation": "Correct. 90/(2 + 1) = 90/3 = 30, so 30 = 3x + 6. Subtract 6: 3x = 24. Divide by 3: x = 8."
+      },
+      {
+        "label": "B",
+        "text": "10",
+        "isCorrect": false,
+        "explanation": "This divides 30 by 3 without first subtracting 6: 30 ÷ 3 = 10. The 6 must be subtracted from both sides before dividing by 3."
+      },
+      {
+        "label": "C",
+        "text": "13",
+        "isCorrect": false,
+        "explanation": "This divides 90 by y instead of by y + 1: 90 ÷ 2 = 45, so 3x + 6 = 45, 3x = 39, and x = 13."
+      },
+      {
+        "label": "D",
+        "text": "30",
+        "isCorrect": false,
+        "explanation": "This is the value of 90/(y + 1) when y = 2. Students who stop at 30 = 3x + 6 have not solved for x."
+      }
+    ],
+    "solutionExplanation": "Substitute 2 for y: 90/(2 + 1) = 3x + 6. Simplify the left side: 90/3 = 30, so 30 = 3x + 6. Subtract 6 from both sides: 24 = 3x. Divide both sides by 3: x = 8.\n\nSkill(s): Substitution and two-step equations (ALG-LIN). If the student chose B, have them undo the + 6 before dividing by 3; if C, have them substitute into the whole denominator, y + 1; if D, have them finish solving for x.",
+    "commonTrap": "Students divide 30 by 3 right away and get 10, skipping the + 6. Undo the addition first, then the multiplication.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 18",
+      "skill": "Substitute a given value for one variable, then solve the resulting equation for the other variable."
+    },
+    "matchType": "close",
+    "originalityNote": "The stem frame is new (the given value comes first), y sits inside a sum in the denominator, and the right side is a two-step expression, so students must evaluate y + 1 and then subtract before dividing; the Pearson item needs one division and one more division.",
+    "changeSummary": "The old stem was the Pearson frame with three numbers swapped. The rewrite keeps the skill (substitute, then solve) but changes the frame and adds a step on each side, with distractors from skipping the subtraction, dividing by y instead of y + 1, and stopping at the left side's value.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old stem was the Pearson frame with three numbers swapped. The rewrite keeps the skill (substitute, then solve) but changes the frame and adds a step on each side, with distractors from skipping the subtraction, dividing by y instead of y + 1, and stopping at the left side's value.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-013",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "The fraction 9/x is equal to the decimal 0.36. What is the value of x?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "2.5",
+        "isCorrect": false,
+        "explanation": "This reads 0.36 as 3.6. Then 9/x = 3.6, and x = 9 ÷ 3.6 = 2.5."
+      },
+      {
+        "label": "B",
+        "text": "4",
+        "isCorrect": false,
+        "explanation": "This is the number that 36 is divided by to get 9 (36 ÷ 9 = 4). That factor must also be used on the denominator, 100, to find x."
+      },
+      {
+        "label": "C",
+        "text": "25",
+        "isCorrect": true,
+        "explanation": "Correct. 0.36 = 36/100. Dividing the numerator and denominator by 4 gives 9/25, so x = 25."
+      },
+      {
+        "label": "D",
+        "text": "400",
+        "isCorrect": false,
+        "explanation": "This divides the numerator by 4 but multiplies the denominator by 4: 100 × 4 = 400. To keep the fraction equal to 0.36, both parts must be divided by 4."
+      }
+    ],
+    "solutionExplanation": "Write the decimal as a fraction: 0.36 = 36/100. The numerator must become 9, and 36 ÷ 4 = 9. Divide the denominator by 4 as well: 100 ÷ 4 = 25. So 0.36 = 9/25, and x = 25. Check: 9 ÷ 25 = 0.36.\n\nSkill(s): Decimals as fractions and equivalent fractions (NUM-FR). Have the student write the decimal over 100 first, then scale numerator and denominator by the same factor.",
+    "commonTrap": "Students see that 36 must be divided by 4 to get 9 and then multiply 100 by 4, getting 400. Whatever is done to the numerator must also be done to the denominator.",
+    "tags": [
+      "NUM-FR"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 1",
+      "skill": "Write a decimal as an equivalent fraction with a given denominator."
+    },
+    "matchType": "close",
+    "originalityNote": "The unknown moves from the numerator to the denominator and the fraction is given first, so students must find the scale factor from the numerators and apply it to 100; the wording, numbers and target differ from the Pearson item.",
+    "changeSummary": "The old stem copied the Pearson sentence with new numbers. The rewrite reverses the task (the numerator is given and the denominator is unknown) and keeps the scale factor, misread place value and wrong-direction scaling distractors.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old stem copied the Pearson sentence with new numbers. The rewrite reverses the task (the numerator is given and the denominator is unknown) and keeps the scale factor, misread place value and wrong-direction scaling distractors.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-014",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "A theater sold tickets for an afternoon show and an evening show. The number of tickets sold for the evening show was at least 15 more than twice the number sold for the afternoon show. Which inequality shows the relationship between the number of evening tickets, e, and the number of afternoon tickets, a?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "e ≤ 2a + 15",
+        "isCorrect": false,
+        "explanation": "This reads \"at least\" as \"at most.\" This inequality says the evening show sold no more than 15 more than twice the afternoon number."
+      },
+      {
+        "label": "B",
+        "text": "e ≥ 2(a + 15)",
+        "isCorrect": false,
+        "explanation": "This adds 15 to the afternoon number before doubling it, which works out to e ≥ 2a + 30. The afternoon number is doubled first, and then 15 is added."
+      },
+      {
+        "label": "C",
+        "text": "e ≥ 2a + 15",
+        "isCorrect": true,
+        "explanation": "Correct. Twice the afternoon number is 2a, and 15 more than that is 2a + 15. \"At least\" means the evening number is greater than or equal to that amount."
+      },
+      {
+        "label": "D",
+        "text": "a ≥ 2e + 15",
+        "isCorrect": false,
+        "explanation": "This switches the two shows. It says the afternoon show sold at least 15 more than twice the number sold for the evening show."
+      }
+    ],
+    "solutionExplanation": "Start with the afternoon number, a. Twice that number is 2a. Fifteen more than twice that number is 2a + 15. The evening number, e, is at least this amount, so e is greater than or equal to it: e ≥ 2a + 15. Check with numbers: if a = 100, the evening show sold at least 2(100) + 15 = 215 tickets, so 220 tickets fits and 210 does not.\n\nSkill(s): Translating words into inequalities (ALG-LIN). Drill \"at least\" as ≥ (A) and \"15 more than twice a\" as 2a + 15, not 2(a + 15) (B); have the student test one value to catch switched variables (D).",
+    "commonTrap": "Students see \"at least\" and choose ≤, because \"least\" sounds like \"less.\" \"At least 2a + 15\" means 2a + 15 or more, so the symbol is ≥.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 47",
+      "skill": "Translate an \"at least\" comparison between two quantities into an inequality."
+    },
+    "matchType": "loose",
+    "originalityNote": "Ticket sales replace ages, and the comparison is \"at least 15 more than twice\" instead of a plain difference, so the inequality needs a multiple and a constant; the distractors test the order of doubling and adding as well as the inequality direction.",
+    "changeSummary": "The old item repeated the Pearson sentence frame about ages. The rewrite moves to a new setting and adds a doubling step, with distractors from reading \"at least\" as \"at most,\" adding before doubling, and switching the two quantities. The diagnostic copy of this id (content/revisions/diagnostic/math.json) still needs the same treatment.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old item repeated the Pearson sentence frame about ages. The rewrite moves to a new setting and adds a doubling step, with distractors from reading \"at least\" as \"at most,\" adding before doubling, and switching the two quantities. The diagnostic copy of this id (content/revisions/diagnostic/math.json) still needs the same treatment.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-018",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "In the expressions below, a is a positive integer and b is a negative integer.\n\na − b\na²b\na + b\nb² ÷ a\nb ÷ (−a)\n\nWhich of the five expressions must be positive?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "a − b and b² ÷ a only",
+        "isCorrect": false,
+        "explanation": "This reads the written minus sign in b ÷ (−a) as making the whole expression negative. But b is negative and −a is negative, and a negative number divided by a negative number is positive, so b ÷ (−a) must be positive too."
+      },
+      {
+        "label": "B",
+        "text": "a − b, b² ÷ a, and b ÷ (−a)",
+        "isCorrect": true,
+        "explanation": "Correct. a − b is a positive number plus a positive number, since a − b = a + (−b) and −b is positive, b² ÷ a is a positive number divided by a positive number, and b ÷ (−a) is a negative number divided by a negative number. All three must be positive. a²b is always negative, and a + b can be positive, negative or zero."
+      },
+      {
+        "label": "C",
+        "text": "a − b, a + b, b² ÷ a, and b ÷ (−a)",
+        "isCorrect": false,
+        "explanation": "This adds a + b, assuming a sum that includes a positive number is positive. If b is farther from 0 than a, the sum is negative: 2 + (−5) = −3. So a + b does not have to be positive."
+      },
+      {
+        "label": "D",
+        "text": "a − b, a²b, b² ÷ a, and b ÷ (−a)",
+        "isCorrect": false,
+        "explanation": "This adds a²b, as if the square made the whole product positive. Only a is squared, so a² is positive, but it is multiplied by b, which is negative. A positive number times a negative number is negative, so a²b is always negative."
+      }
+    ],
+    "solutionExplanation": "Check each expression using the signs of a and b. a − b: subtracting a negative number is the same as adding a positive number, so a − b is always positive. a²b: a² is positive, and a positive number times the negative number b is negative. a + b: the sign depends on which number is farther from 0. For example, 5 + (−2) = 3, but 2 + (−5) = −3, so a + b does not have to be positive. b² ÷ a: b² is positive (a negative number times itself), and a positive number divided by a positive number is positive. b ÷ (−a): −a is negative, and a negative number divided by a negative number is positive. So a − b, b² ÷ a and b ÷ (−a) must be positive, which is choice B.\n\nSkill(s): Integer sign rules (NUM-INT) and evaluating expressions (ALG-EXP). If the student chose C, show a counterexample such as 2 + (−5); if D, show that squaring one factor does not change the sign of the product; if A, review dividing two negatives.",
+    "commonTrap": "Students add a + b because a is positive, which leads to choice C. A sum of a positive number and a negative number has the sign of the number farther from 0, so a + b is negative whenever b is farther from 0 than a.",
+    "tags": [
+      "NUM-INT",
+      "ALG-EXP"
+    ],
+    "pearsonSource": {
+      "form": "C",
+      "item": "Math Item 18",
+      "skill": "Decide which set of expressions in a positive variable and a negative variable must be positive."
+    },
+    "matchType": "close",
+    "originalityNote": "Same set-choice structure as C18 with five different expressions: a difference, a squared factor times a negative, a sum whose sign is not fixed, a square divided by a positive, and a quotient by a negated variable. The expressions were chosen to avoid the ones on Form D Math Item 9.",
+    "changeSummary": "The old version made a and b both positive, so most expressions were immediate. The rewrite mixes signs as C18 does. After independent review, the answer changed from a count (\"how many\") to explicit sets, because with a count two opposite errors (counting a + b and dropping one of the others) landed on the key; with sets, each wrong choice is one named error. Three expressions were replaced because they matched Form D Math Item 9. Module 2 because five expressions and a \"must\" condition need more reasoning than Module 1.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old version made a and b both positive, so most expressions were immediate. The rewrite mixes signs as C18 does. After independent review, the answer changed from a count (\"how many\") to explicit sets, because with a count two opposite errors (counting a + b and dropping one of the others) landed on the key; with sets, each wrong choice is one named error. Three expressions were replaced because they matched Form D Math Item 9. Module 2 because five expressions and a \"must\" condition need more reasoning than Module 1.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 2,
+      "issuesFound": 3,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-026",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "A bike shop repaired b bikes in June. In July, it repaired 5 fewer than twice the number of bikes it repaired in June. In August, it repaired 3 times as many bikes as it did in July. Which expression represents the number of bikes the shop repaired in August?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "6b − 30",
+        "isCorrect": false,
+        "explanation": "This subtracts 5 before doubling, writing July as 2(b − 5) = 2b − 10. Then August is 3(2b − 10) = 6b − 30. \"5 fewer than twice b\" means double b first, then subtract 5."
+      },
+      {
+        "label": "B",
+        "text": "6b − 15",
+        "isCorrect": true,
+        "explanation": "Correct. July is 2b − 5. August is 3 times that: 3(2b − 5) = 6b − 15."
+      },
+      {
+        "label": "C",
+        "text": "6b − 5",
+        "isCorrect": false,
+        "explanation": "This multiplies only the 2b by 3: 3 × 2b − 5 = 6b − 5. The whole July amount, 2b − 5, must be tripled, including the 5."
+      },
+      {
+        "label": "D",
+        "text": "15 − 6b",
+        "isCorrect": false,
+        "explanation": "This reverses the subtraction, writing July as 5 − 2b. Then August is 3(5 − 2b) = 15 − 6b. \"5 fewer than twice b\" means start with 2b and take away 5."
+      }
+    ],
+    "solutionExplanation": "June: b bikes. July: twice the June number is 2b, and 5 fewer than that is 2b − 5. August: 3 times the July number is 3(2b − 5). Distribute the 3 to both terms: 3(2b) − 3(5) = 6b − 15.\n\nSkill(s): Writing expressions from words (ALG-EXP). Have the student translate \"5 fewer than twice b\" as 2b − 5, doubling first and then subtracting (A, D), and distribute the 3 to both terms (C).",
+    "commonTrap": "Students triple only the 2b and write 6b − 5. The 3 multiplies July's whole amount, so the 5 is tripled too.",
+    "tags": [
+      "ALG-EXP"
+    ],
+    "pearsonSource": {
+      "form": "C",
+      "item": "Math Item 5",
+      "skill": "Write an expression in one variable for a quantity built from other quantities in a word problem."
+    },
+    "matchType": "loose",
+    "originalityNote": "Pearson adds two people's amounts and then compares with a third; this item chains the quantities instead (a \"fewer than twice\" step, then a multiple of that result), so it needs distribution rather than combining like terms, in a new setting.",
+    "changeSummary": "The old item reused the Pearson three-sentence frame (\"Together, X and Y ... 12 fewer than Z\"). The rewrite uses a chained month-to-month relation with a subtraction before a multiplication, and distractors from subtracting before doubling, tripling only one term, and reversing the subtraction.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old item reused the Pearson three-sentence frame (\"Together, X and Y ... 12 fewer than Z\"). The rewrite uses a chained month-to-month relation with a subtraction before a multiplication, and distractors from subtracting before doubling, tripling only one term, and reversing the subtraction.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-NUM-002",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "The sum of three consecutive odd integers is −33. If p is the greatest of the three integers and q is the least, what is the value of p − 2q?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "−35",
+        "isCorrect": false,
+        "explanation": "This finds the correct integers but treats subtracting −26 as subtracting 26: −9 − 2(−13) becomes −9 − 26 = −35. Subtracting −26 is the same as adding 26."
+      },
+      {
+        "label": "B",
+        "text": "5",
+        "isCorrect": false,
+        "explanation": "This takes −9 as the least integer and −13 as the greatest: −13 − 2(−9) = −13 + 18 = 5. Among negative numbers, the one farther from 0 is less, so −13 is the least."
+      },
+      {
+        "label": "C",
+        "text": "14",
+        "isCorrect": false,
+        "explanation": "This uses consecutive integers instead of consecutive odd integers. The integers would be −12, −11 and −10, and −10 − 2(−12) = −10 + 24 = 14."
+      },
+      {
+        "label": "D",
+        "text": "17",
+        "isCorrect": true,
+        "explanation": "Correct. The integers are −13, −11 and −9. Then p − 2q = −9 − 2(−13) = −9 + 26 = 17."
+      }
+    ],
+    "solutionExplanation": "Let the least integer be n. Consecutive odd integers are 2 apart, so the three integers are n, n + 2 and n + 4. Their sum is 3n + 6 = −33, so 3n = −39 and n = −13. The integers are −13, −11 and −9. The greatest is p = −9, and the least is q = −13. Then p − 2q = −9 − 2(−13) = −9 + 26 = 17.\n\nSkill(s): Ordering negative integers (NUM-INT) and consecutive odd integers (ALG-LIN). Have the student set up n, n + 2, n + 4 and check which value is least when all three are negative; if A, review subtracting a negative.",
+    "commonTrap": "Students choose −9 as the least integer because 9 is less than 13, which gives −13 − 2(−9) = 5. On a number line, −13 is to the left of −9, so −13 is the least.",
+    "tags": [
+      "NUM-INT",
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 14",
+      "skill": "Find consecutive integers from a negative sum, then combine them in a way that depends on which is smaller."
+    },
+    "matchType": "loose",
+    "originalityNote": "Pearson uses two consecutive integers, adjusts each one and multiplies; this item uses three consecutive odd integers and asks for p − 2q, so the setup, the integers and the final operation all differ while the negative-number ordering twist stays.",
+    "changeSummary": "The old item copied the Pearson frame (two consecutive integers with a negative sum, adjust each, multiply) with new numbers. The rewrite uses three consecutive odd integers and a different final expression, with distractors from swapping least and greatest, using consecutive instead of odd integers, and a sign error when subtracting a negative.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "The old item copied the Pearson frame (two consecutive integers with a negative sum, adjust each, multiply) with new numbers. The rewrite uses three consecutive odd integers and a different final expression, with distractors from swapping least and greatest, using consecutive instead of odd integers, and a sign error when subtracting a negative.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-APP-117",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "INDY-EE",
+    "stem": "At a summer camp, campers trade craft beads. A camper can trade 5 red beads for 1 gold bead. Each gold bead is worth 3/4 of a blue bead, and campers can trade at that rate. Priya trades all 40 of her red beads and all 18 of her blue beads for gold beads. How many gold beads does Priya get?",
+    "ee": {
+      "instruction": "Enter your answer as a number.",
+      "acceptableAnswers": [
+        "32",
+        "32.0"
+      ]
+    },
+    "commonWrongAnswers": [
+      {
+        "answer": "21.5",
+        "explanation": "This multiplies the blue beads by 3/4 instead of dividing by 3/4: 18 × 3/4 = 13.5, and 8 + 13.5 = 21.5. A gold bead is worth less than a blue bead, so 18 blue beads trade for more than 18 gold beads."
+      },
+      {
+        "answer": "213.5",
+        "explanation": "This multiplies each amount by the number in its rate: 40 × 5 = 200 and 18 × 3/4 = 13.5, so 200 + 13.5 = 213.5. It takes 5 red beads to get 1 gold bead, so divide 40 by 5, and since 1 gold bead is worth 3/4 of a blue bead, divide 18 by 3/4."
+      },
+      {
+        "answer": "80",
+        "explanation": "This uses only the denominator of 3/4, as if 1 gold bead were worth 1/4 of a blue bead: 18 × 4 = 72, and 8 + 72 = 80. Since 1 gold bead is worth 3/4 of a blue bead, 1 blue bead is worth 4/3 gold beads, not 4."
+      },
+      {
+        "answer": "26",
+        "explanation": "This converts the red beads but adds the 18 blue beads as if they were already gold beads: 8 + 18 = 26. The blue beads must be converted to gold beads too."
+      }
+    ],
+    "solutionExplanation": "Step 1: Convert the red beads to gold beads. Since 5 red beads trade for 1 gold bead, divide by 5: 40 ÷ 5 = 8. So 40 red beads = 8 gold beads. Step 2: Convert the blue beads to gold beads. Since 1 gold bead = 3/4 blue bead, 1 blue bead = 4/3 gold beads. Multiply: 18 × 4/3 = 24. So 18 blue beads = 24 gold beads. Step 3: Add the results: 8 + 24 = 32. Priya gets 32 gold beads.\n\nSkill(s): Rates and unit conversion (NUM-RAT) with fraction rates (NUM-FR). If the student entered 21.5 or 80, have them flip the fraction rate: 1 gold bead is worth 3/4 of a blue bead, so 1 blue bead is worth 4/3 gold beads.",
+    "commonTrap": "Students multiply 18 by 3/4 because that is the number shown in the rate, which gives 13.5 and a total of 21.5. The rate tells how many blue beads one gold bead is worth, so to find how many gold beads 18 blue beads are worth, divide by 3/4, which is the same as multiplying by 4/3.",
+    "tags": [
+      "NUM-RAT",
+      "NUM-FR"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 4",
+      "skill": "Convert two amounts into a third unit using two exchange rates, one given as a fraction that must be flipped, then add."
+    },
+    "matchType": "close",
+    "originalityNote": "New setting (camp craft beads instead of invented game points), rates written in sentences with the first one given as a trade (5 for 1), and a non-unit fraction rate, so the flip step is multiplying by 4/3 rather than by a whole number; all numbers are new.",
+    "changeSummary": "Tightened the pilot to the B4 skill: the old draft added an \"amount still owed\" step and converted back to vells, which made it harder than the benchmark. The new item converts two held amounts into one unit with two rates (one a fraction) and adds, nothing more. Module 2 because it takes three operations (divide, flip a fraction rate and multiply, add) and the flip is the twist; Module 1 is one or two steps. After independent review, replaced the wrong answer 224 (an inconsistent mix of errors) with 213.5, which multiplies by both rates, and made the blue-bead trade explicit in the stem.",
+    "contentVersion": 1,
+    "revisedBy": "Claude Code (Dec 12 rewrite)",
+    "revisionNotes": "Tightened the pilot to the B4 skill: the old draft added an \"amount still owed\" step and converted back to vells, which made it harder than the benchmark. The new item converts two held amounts into one unit with two rates (one a fraction) and adds, nothing more. Module 2 because it takes three operations (divide, flip a fraction rate and multiply, add) and the flip is the twist; Module 1 is one or two steps. After independent review, replaced the wrong answer 224 (an inconsistent mix of errors) with 213.5, which multiplies by both rates, and made the blue-bead trade explicit in the stem.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-12-12T00:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-12",
+      "rounds": 2,
+      "issuesFound": 3,
+      "verdict": "pass"
+    }
+  }
+]
