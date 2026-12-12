@@ -4,6 +4,8 @@ These are the rules for every item in `content/batches/`. `scripts/export-questi
 
 **Every new batch goes through the pipeline in `content/PIPELINE.md`:** write, validate, independent review against `content/REVIEW.md`, fix, Jed's spot check, log. Nothing reaches the app as provisional without passing an independent review.
 
+**Jed's rules from December 12, 2026 apply on top of this standard:** see `content/triage/RULES.md`. In short: every question records a real Pearson form and item number, is labeled close or loose, carries every skill it uses in `tags`, and Jed reviews every rewrite before it goes to John.
+
 ## The bar
 
 - Write in the style of the official Pearson SHSAT: its tone, sentence length, diction, difficulty, and distractor design. Never copy a real Pearson passage or item. Every passage and question must be original.
@@ -71,7 +73,7 @@ ELA reading items also need a `passageId` that matches a passage in the batch's 
 
 - **ELA reading:** RC-MI, RC-INF, RC-EV, RC-VOC, RC-TXT, RC-THE, RC-SEQ, RC-ANL, RC-THM
 - **ELA revising:** RE-WC, RE-SEN, RE-MOD, RE-TEN, RE-RUN, RE-SVA, RE-PRO, RE-COM, RE-COLN, RE-SEM, RE-APP, RE-ORG, RE-CL
-- **Math:** NUM-INT, NUM-FR, NUM-EXP, NUM-RAT, NUM-FAC, ALG-LIN, ALG-EXP, ALG-SYS, ALG-FUN, APP-PCT, APP-RTD, APP-PLG, APP-FIN, GEO-ANG, GEO-TRI, GEO-QUAD, GEO-CRC, GEO-ARV, GEO-COO, GEO-3D, GEO-MSC, DAT-GR, DAT-STA, DAT-PROB
+- **Math** (ALG-SYS and ALG-FUN are not on Forms A to D, so don't write new items for them; see `content/triage/PEARSON-COVERAGE.md`): NUM-INT, NUM-FR, NUM-EXP, NUM-RAT, NUM-FAC, ALG-LIN, ALG-EXP, ALG-SYS, ALG-FUN, APP-PCT, APP-RTD, APP-PLG, APP-FIN, GEO-ANG, GEO-TRI, GEO-QUAD, GEO-CRC, GEO-ARV, GEO-COO, GEO-3D, GEO-MSC, DAT-GR, DAT-STA, DAT-PROB
 
 ## Formats
 
@@ -85,11 +87,11 @@ The app renders all of these today. Specs follow `src/types/index.ts`.
 | `INDY-MS` | "Select **two**/**three** answers" (exact count, not "all that apply") | `choices` A–E or A–F, `ms.selectCount` equal to the number correct, each choice with an `explanation` |
 | `INDY-IC` | Inline dropdown inside a sentence (revising and editing) | `ic.segments`, `ic.slots` (each option has `id`, `text`, `explanation`), `ic.correctMapping` |
 | `INDY-DND` | Drag answers into boxes (matching, ordering, placing a sentence) | `dnd.pool` (each item has `id`, `text`, `explanation`), `dnd.zones`, `dnd.correctMapping`. Set `singlePlacement: true` for "where does this sentence belong." |
-| `INDY-EE` | Grid-in / numeric entry (the SHSAT's 5 grid-ins) | `ee.acceptableAnswers` (every equivalent form: `"0.75"`, `".75"`, `"3/4"`), plus a top-level `commonWrongAnswers: [{ "answer", "explanation" }]` with at least 2 entries |
+| `INDY-EE` | Numeric or equation entry (about 7 or 8 per form on Forms A to D) | `ee.acceptableAnswers` (every equivalent form: `"0.75"`, `".75"`, `"3/4"`), plus a top-level `commonWrongAnswers: [{ "answer", "explanation" }]` with at least 2 entries |
 
 Hot spot (`INDY-HS`) and graphing (`INDY-GIF`) need images or plotted figures, so they wait until diagram production is set up. Geometry items have to be fully describable in words until then.
 
-**TEI share:** about 15–20% of items in each batch, matching the digital SHSAT. Every TEI item still needs a `solutionExplanation`, a `commonTrap`, and an explanation for every option, pool item, or common wrong answer.
+**TEI share:** in math, about 24% of items, matching Forms A to D (about 12 of 50 per form; see `content/triage/PEARSON-COVERAGE.md` for the split by format). Each form has 50 questions per subject. Every TEI item still needs a `solutionExplanation`, a `commonTrap`, and an explanation for every option, pool item, or common wrong answer.
 
 ## Passages
 
