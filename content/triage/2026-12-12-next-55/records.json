@@ -1,0 +1,1343 @@
+{
+  "batch": "next 55 bank questions (25 math, 30 ELA reading)",
+  "triagedOn": "2026-12-12",
+  "benchmark": "NYC SHSAT Fall 2026 Grade 8 Practice Tests, Forms A to D",
+  "note": "Pearson items are identified by form and item number only. No Pearson text is stored in this repository. Verdicts are triage recommendations awaiting Jed review.",
+  "records": [
+    {
+      "id": "MATH-ALG-028",
+      "verdict": "rewrite",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 14",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 5,
+      "recommendedTags": [
+        "ALG-EXP",
+        "NUM-EXP",
+        "NUM-INT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Math Item 14; also D Math Item 20 (powers of negatives)"
+      }
+    },
+    {
+      "id": "MATH-ALG-029",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 7",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "ALG-EXP"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Math Item 7"
+      }
+    },
+    {
+      "id": "MATH-ALG-030",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 23",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Math Item 23"
+      }
+    },
+    {
+      "id": "MATH-ALG-031",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 50",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "ALG-EXP",
+        "NUM-FR"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 50; B Math Item 50"
+      }
+    },
+    {
+      "id": "MATH-ALG-032",
+      "verdict": "rewrite",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 7",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Math Item 7; D Math Item 10"
+      }
+    },
+    {
+      "id": "MATH-ALG-101",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 3",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 3; A Math Item 27"
+      }
+    },
+    {
+      "id": "MATH-ALG-102",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 10",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Math Item 10; C Math Item 7"
+      }
+    },
+    {
+      "id": "MATH-ALG-103",
+      "verdict": "retire",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 26",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "recommendedTags": [
+        "ALG-EXP"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Math Item 26; A Math Item 6"
+      }
+    },
+    {
+      "id": "MATH-ALG-104",
+      "verdict": "small-fix",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 35",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "ALG-EXP"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Math Item 35; A Math Item 10"
+      }
+    },
+    {
+      "id": "MATH-ALG-106",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 8",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "ALG-LIN",
+        "APP-FIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 8; C Math Item 40"
+      }
+    },
+    {
+      "id": "MATH-ALG-107",
+      "verdict": "rewrite",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 6",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "ALG-LIN",
+        "APP-FIN"
+      ],
+      "topicOnPearson": {
+        "value": false,
+        "where": "Arithmetic sequences are not on A–D; nearest D Math Item 6, D Math Item 46, B Math Item 10"
+      }
+    },
+    {
+      "id": "MATH-ALG-108",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 24",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "recommendedTags": [
+        "APP-PCT",
+        "NUM-EXP"
+      ],
+      "topicOnPearson": {
+        "value": false,
+        "where": "Geometric sequences are not on A–D; nearest B Math Item 24 (repeated percent change)"
+      }
+    },
+    {
+      "id": "MATH-ALG-109",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 27",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 1,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 27"
+      }
+    },
+    {
+      "id": "MATH-ALG-110",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 10",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "ALG-EXP"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 10; B Math Item 26"
+      }
+    },
+    {
+      "id": "MATH-ALG-111",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 26",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 3,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "ALG-LIN",
+        "APP-FIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Math Item 26; B Math Item 9; C Math Item 41"
+      }
+    },
+    {
+      "id": "MATH-ALG-113",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 27",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 27; A Math Item 3"
+      }
+    },
+    {
+      "id": "MATH-ALG-114",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 18",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 3,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Math Item 18; D Math Item 44"
+      }
+    },
+    {
+      "id": "MATH-ALG-115",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 5",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 3,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Math Item 5; A Math Item 14"
+      }
+    },
+    {
+      "id": "MATH-ALG-116",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 43",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 43; B Math Item 17; D Math Item 10"
+      }
+    },
+    {
+      "id": "MATH-APP-001",
+      "verdict": "rewrite",
+      "pearsonForm": "A",
+      "pearsonItem": "Math Item 30",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 5,
+      "recommendedTags": [
+        "APP-RTD",
+        "NUM-RAT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Math Item 30"
+      }
+    },
+    {
+      "id": "MATH-APP-005",
+      "verdict": "small-fix",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 8",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "NUM-RAT",
+        "NUM-FR"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Math Item 8; D Math Item 30"
+      }
+    },
+    {
+      "id": "MATH-APP-006",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 5",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "ALG-LIN"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Math Item 5; A Math Item 8"
+      }
+    },
+    {
+      "id": "MATH-APP-007",
+      "verdict": "rewrite",
+      "pearsonForm": "B",
+      "pearsonItem": "Math Item 38",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 3,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 3,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "recommendedTags": [
+        "ALG-LIN",
+        "APP-FIN"
+      ],
+      "topicOnPearson": {
+        "value": false,
+        "where": "Simple interest is not on A–D; nearest B Math Item 38, B Math Item 9, D Math Item 45"
+      }
+    },
+    {
+      "id": "MATH-APP-008",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Math Item 19",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "APP-PCT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Math Item 19; B Math Item 24"
+      }
+    },
+    {
+      "id": "MATH-APP-009",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Math Item 9",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 3,
+        "twist": 3,
+        "finalStep": 3,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "APP-RTD"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Math Item 9; B Math Item 34; D Math Item 25"
+      }
+    },
+    {
+      "id": "ELA-RC-001",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 6",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-INF",
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 6; A Passage Set 2 Item 6 (inference about process/cause)"
+      }
+    },
+    {
+      "id": "ELA-RC-002",
+      "verdict": "rewrite",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 5",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 5,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 5; A Passage Set 4 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-173",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 1 Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 1 Item 1; C Passage Set 1 Item 1"
+      }
+    },
+    {
+      "id": "ELA-RC-174",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 2 Item 4",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 1
+      },
+      "spotCheckPriority": 4,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 2 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-175",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 2 Item 6",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-INF"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 2 Item 6; D Passage Set 3 Item 6"
+      }
+    },
+    {
+      "id": "ELA-RC-176",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 2 Item 7",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-TXT",
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 2 Item 7; C Passage Set 6 Item 5 (select-two format)"
+      }
+    },
+    {
+      "id": "ELA-RC-101",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 1 Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Passage Set 1 Item 1; D Passage Set 1 Item 1"
+      }
+    },
+    {
+      "id": "ELA-RC-102",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 2 Item 4",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 2 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-103",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 4 Item 4",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 4 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-104",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 1 Item 2",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 1 Item 2; B Passage Set 2 Item 2 (read-these-sentences format)"
+      }
+    },
+    {
+      "id": "ELA-RC-105",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Passage Set 5 Item 6",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "recommendedTags": [
+        "RC-INF"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Passage Set 5 Item 6; A Passage Set 2 Item 6"
+      }
+    },
+    {
+      "id": "ELA-RC-106",
+      "verdict": "small-fix",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 6 Item 5",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 1,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Passage Set 6 Item 5"
+      }
+    },
+    {
+      "id": "ELA-RC-107",
+      "verdict": "small-fix",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 1 Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Passage Set 1 Item 1"
+      }
+    },
+    {
+      "id": "ELA-RC-108",
+      "verdict": "rewrite",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 1 Item 2",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 2,
+        "finalStep": 1,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 1
+      },
+      "spotCheckPriority": 5,
+      "recommendedTags": [
+        "RC-SEQ",
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Passage Set 1 Item 2; A Passage Set 4 Item 7 (summary of steps)"
+      }
+    },
+    {
+      "id": "ELA-RC-109",
+      "verdict": "small-fix",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 2",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 2"
+      }
+    },
+    {
+      "id": "ELA-RC-110",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 6 Item 3",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 6 Item 3"
+      }
+    },
+    {
+      "id": "ELA-RC-111",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Passage Set 5 Item 3",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "RC-INF"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Passage Set 5 Item 3; D Passage Set 1 Item 3 (read-this-sentence format)"
+      }
+    },
+    {
+      "id": "ELA-RC-112",
+      "verdict": "small-fix",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 1 Item 6",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-INF"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Passage Set 1 Item 6; B Passage Set 5 Item 6"
+      }
+    },
+    {
+      "id": "ELA-RC-113",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 4 Item 5",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 4 Item 5; D Passage Set 3 Item 1"
+      }
+    },
+    {
+      "id": "ELA-RC-114",
+      "verdict": "small-fix",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 2 Item 4",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 2 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-115",
+      "verdict": "ready",
+      "pearsonForm": "A",
+      "pearsonItem": "Passage Set 4 Item 4",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 4 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-116",
+      "verdict": "ready",
+      "pearsonForm": "B",
+      "pearsonItem": "Passage Set 1 Item 2",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-TXT",
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "B Passage Set 1 Item 2; A Passage Set 6 Item 2"
+      }
+    },
+    {
+      "id": "ELA-RC-117",
+      "verdict": "small-fix",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 3,
+      "recommendedTags": [
+        "RC-INF"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 1; C Passage Set 3 Item 6 (a person's point of view)"
+      }
+    },
+    {
+      "id": "ELA-RC-118",
+      "verdict": "ready",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 6 Item 5",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "C Passage Set 6 Item 5"
+      }
+    },
+    {
+      "id": "ELA-RC-119",
+      "verdict": "small-fix",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 1 Item 1",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-MI"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 1 Item 1"
+      }
+    },
+    {
+      "id": "ELA-RC-120",
+      "verdict": "small-fix",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 1 Item 3",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 1 Item 3; A Passage Set 2 Item 4"
+      }
+    },
+    {
+      "id": "ELA-RC-121",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 5",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "RC-EV"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 5"
+      }
+    },
+    {
+      "id": "ELA-RC-122",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 4",
+      "matchType": "close",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 1,
+      "recommendedTags": [
+        "RC-TXT",
+        "RC-VOC"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 4; B Passage Set 1 Item 5"
+      }
+    },
+    {
+      "id": "ELA-RC-123",
+      "verdict": "ready",
+      "pearsonForm": "D",
+      "pearsonItem": "Passage Set 3 Item 6",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 2,
+        "twist": 2,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 2,
+        "wording": 2
+      },
+      "spotCheckPriority": 2,
+      "recommendedTags": [
+        "RC-INF"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "D Passage Set 3 Item 6"
+      }
+    },
+    {
+      "id": "ELA-RC-124",
+      "verdict": "small-fix",
+      "pearsonForm": "C",
+      "pearsonItem": "Passage Set 6 Item 7",
+      "matchType": "loose",
+      "keyCorrect": true,
+      "scores": {
+        "steps": 1,
+        "twist": 1,
+        "finalStep": 2,
+        "numbersFormat": 2,
+        "distractors": 1,
+        "wording": 2
+      },
+      "spotCheckPriority": 4,
+      "recommendedTags": [
+        "RC-TXT"
+      ],
+      "topicOnPearson": {
+        "value": true,
+        "where": "A Passage Set 2 Item 4 (skill); C Passage Set 6 Item 7 (drag-and-drop format)"
+      }
+    }
+  ]
+}
