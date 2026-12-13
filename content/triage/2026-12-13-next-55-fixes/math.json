@@ -1,0 +1,636 @@
+[
+  {
+    "id": "MATH-ALG-028",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "If x = −1/2, what is the value of |4x³ + x| − |x² − 2x|?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "−9/4",
+        "isCorrect": false,
+        "explanation": "This leaves off both absolute value bars and subtracts the values inside them: −1 − 5/4 = −9/4. Take each absolute value first: |−1| = 1 and |5/4| = 5/4."
+      },
+      {
+        "label": "B",
+        "text": "−5/4",
+        "isCorrect": false,
+        "explanation": "This treats (−1/2)³ as positive 1/8. Then 4x³ = 1/2, the first expression is |1/2 + (−1/2)| = |0| = 0, and 0 − 5/4 = −5/4. A negative number raised to an odd power is negative, so (−1/2)³ = −1/8."
+      },
+      {
+        "label": "C",
+        "text": "−1/4",
+        "isCorrect": true,
+        "explanation": "Correct. |4x³ + x| = |−1/2 + (−1/2)| = |−1| = 1 and |x² − 2x| = |1/4 + 1| = 5/4, so the value is 1 − 5/4 = −1/4."
+      },
+      {
+        "label": "D",
+        "text": "1/4",
+        "isCorrect": false,
+        "explanation": "This treats (−1/2)² as −1/4. Then x² − 2x = −1/4 + 1 = 3/4, and 1 − 3/4 = 1/4. A negative number squared is positive: (−1/2)² = 1/4."
+      }
+    ],
+    "solutionExplanation": "Substitute x = −1/2 into each expression before taking absolute values. In the first expression, x³ = (−1/2) × (−1/2) × (−1/2) = −1/8, so 4x³ = −1/2 and 4x³ + x = −1/2 + (−1/2) = −1. Then |−1| = 1. In the second expression, x² = (−1/2) × (−1/2) = 1/4 and −2x = −2 × (−1/2) = 1, so x² − 2x = 1/4 + 1 = 5/4. Then |5/4| = 5/4. The value is 1 − 5/4 = −1/4. Each absolute value is positive, but the second one is larger, so the difference is negative.\n\nTutor tip: If the student chose A, have them take each absolute value before subtracting; if B, have them write (−1/2)³ as three factors and count the negative signs; if D, have them do the same for (−1/2)², and remind them that a difference of two absolute values can be negative.",
+    "commonTrap": "Students compute (−1/2)² as −1/4, which makes the second expression 3/4 instead of 5/4 and gives 1 − 3/4 = 1/4 (choice D). Squaring a negative number gives a positive result, so x² = 1/4 and the second absolute value is 5/4. Because the second absolute value is larger than the first, the correct answer is negative even though both absolute values are positive.",
+    "tags": [
+      "ALG-EXP",
+      "NUM-EXP",
+      "NUM-INT"
+    ],
+    "pearsonSource": {
+      "form": "C",
+      "item": "Math Item 14",
+      "skill": "Evaluate a difference of two absolute value expressions at a negative value of the variable, where powers of a negative number decide the signs and the result is negative."
+    },
+    "matchType": "close",
+    "originalityNote": "C 14 substitutes a negative integer into two three-term sums, the second made of like terms. This item uses a negative fraction, two-term expressions with coefficients (4x³ + x and x² − 2x) and a fraction answer, so the structure, value and numbers all differ. It keeps the Pearson twist that the second absolute value is larger, so the answer is negative.",
+    "changeSummary": "Rewrote the template clone of C 14 (same x = −2 and the same three-term sums). The new item substitutes x = −1/2, uses two-term expressions, and restores Pearson's negative-result twist (key −1/4). Distractors come from dropping the bars (−9/4), treating (−1/2)³ as positive (−5/4) and treating (−1/2)² as negative (1/4). commonTrap now names one exact path. Tags kept as ALG-EXP, NUM-EXP, NUM-INT.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Rewrote the template clone of C 14 (same x = −2 and the same three-term sums). The new item substitutes x = −1/2, uses two-term expressions, and restores Pearson's negative-result twist (key −1/4). Distractors come from dropping the bars (−9/4), treating (−1/2)³ as positive (−5/4) and treating (−1/2)² as negative (1/4). commonTrap now names one exact path. Tags kept as ALG-EXP, NUM-EXP, NUM-INT.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-029",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "If w = x/2 = 3y = z − 4 and w > 0, which of the following must be true?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "w < x < y",
+        "isCorrect": false,
+        "explanation": "This rewrites 3y = w as y = 3w, multiplying by 3 instead of dividing. Then y = 3w would be greater than x = 2w, and w < x < y would always hold. Dividing both sides of 3y = w by 3 gives y = w/3, so y is less than w."
+      },
+      {
+        "label": "B",
+        "text": "z < w < x",
+        "isCorrect": false,
+        "explanation": "This rewrites z − 4 = w as z = w − 4, subtracting 4 instead of adding it. Then z would always be less than w. Adding 4 to both sides of z − 4 = w gives z = w + 4, so z is greater than w."
+      },
+      {
+        "label": "C",
+        "text": "y < z < x",
+        "isCorrect": false,
+        "explanation": "This drops the 4 and treats z as equal to w. Then z = w would always be less than x = 2w. With the 4, z = w + 4, so z < x only when w is greater than 4. It is true when w = 6 (z = 10, x = 12) but false when w = 2 (z = 6, x = 4), so it does not have to be true."
+      },
+      {
+        "label": "D",
+        "text": "y < w < z",
+        "isCorrect": true,
+        "explanation": "Correct. Since 3y = w, y = w/3, which is less than w for every positive w. Since z − 4 = w, z = w + 4, which is always 4 more than w. So y < w < z for every positive value of w."
+      }
+    ],
+    "solutionExplanation": "Write every variable in terms of w. From x/2 = w, x = 2w. From 3y = w, y = w/3. From z − 4 = w, z = w + 4. Because w > 0, y = w/3 is less than w, and z = w + 4 is greater than w, so y < w < z is always true (choice D). Not every order is fixed: x = 2w and z = w + 4 are equal when w = 4, so which of x and z is greater depends on w. Testing two values shows this: if w = 6, then x = 12 and z = 10; if w = 2, then x = 4 and z = 6. That is why choice C, which works when w = 6, does not have to be true.\n\nTutor tip: If the student chose A or B, have them undo each operation with its inverse (divide to undo 3y, add to undo the − 4) and check by substituting a value; if C, have them keep the added 4 and test both a small and a large positive value before deciding a statement must be true.",
+    "commonTrap": "Students drop the 4 and treat z as equal to w, so z = w is always less than x = 2w and choice C (y < z < x) looks certain. Trying w = 6 seems to confirm it (y = 2, z = 10, x = 12). But z = w + 4, and when w = 2, z = 6 is greater than x = 4. A statement that must be true has to hold for every positive value of w.",
+    "tags": [
+      "ALG-EXP"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 7",
+      "skill": "Compare variables linked by a chain of equal expressions, one of them with a subtracted constant, given that the common value is positive."
+    },
+    "matchType": "close",
+    "originalityNote": "Same chain setup as Form B Math Item 7 (a chain of equal expressions with one added constant and > 0), with new coefficients and a new target: which ordering must be true.",
+    "changeSummary": "Rewrote the near copy of B 7 (same chain-of-equalities setup and the same 'greatest value' question, with only multiplying links). The new item asks which ordering must be true, and the added constant in z − 4 decides the answer, which keeps Pearson's twist. Each wrong ordering is the only one that must hold under a named error: y = 3w (A), z = w − 4 (B), dropping the 4 (C). Followed the triage idea but changed the four statements, because in the suggested set the z = w − 4 error made two choices always true.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Rewrote the near copy of B 7 (same chain-of-equalities setup and the same 'greatest value' question, with only multiplying links). The new item asks which ordering must be true, and the added constant in z − 4 decides the answer, which keeps Pearson's twist. Each wrong ordering is the only one that must hold under a named error: y = 3w (A), z = w − 4 (B), dropping the 4 (C). Followed the triage idea but changed the four statements, because in the suggested set the z = w − 4 error made two choices always true.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 2,
+      "issuesFound": 2,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-030",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "Right now, the town library is 5 times as old as the community garden. Two years ago, the garden was 4 years old. In how many years will the library be exactly twice as old as the garden?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "9 years",
+        "isCorrect": false,
+        "explanation": "This adds the n years to the garden's age only: 30 = 2(6 + n), so 30 = 12 + 2n, 2n = 18 and n = 9. The library gets older too, so its age in n years is 30 + n."
+      },
+      {
+        "label": "B",
+        "text": "12 years",
+        "isCorrect": false,
+        "explanation": "This uses 4 as the garden's age now. Then the library is 5 × 4 = 20, and 20 + n = 2(4 + n) gives 20 + n = 8 + 2n, so n = 12. The garden was 4 two years ago, so it is 6 now."
+      },
+      {
+        "label": "C",
+        "text": "18 years",
+        "isCorrect": true,
+        "explanation": "Correct. The garden is 6 and the library is 30. Solving 30 + n = 2(6 + n) gives n = 18. In 18 years, the library will be 48 and the garden will be 24."
+      },
+      {
+        "label": "D",
+        "text": "24 years",
+        "isCorrect": false,
+        "explanation": "This is how old the garden will be when the library is twice its age, not the number of years from now. The garden is 6 now, so it reaches 24 in 24 − 6 = 18 years."
+      }
+    ],
+    "solutionExplanation": "The garden was 4 years old two years ago, so it is 4 + 2 = 6 years old now. The library is 5 × 6 = 30 years old now. Let n be the number of years from now. Both ages grow by n, so the library will be 30 + n and the garden will be 6 + n. Set the library's age equal to twice the garden's age: 30 + n = 2(6 + n). Distribute: 30 + n = 12 + 2n. Subtract n and 12 from both sides: 18 = n. Check: in 18 years, the library will be 48 and the garden will be 24, and 48 = 2 × 24.\n\nTutor tip: If the student chose B, have them find each current age first (the 4 was two years ago); if A, have them add the same number of years to both ages; if D, have them reread what the question asks for and subtract the garden's current age.",
+    "commonTrap": "Students use 4 as the garden's current age, which makes the library 20 and gives 20 + n = 2(4 + n), so n = 12 (choice B). The 4 was the garden's age two years ago, so the garden is 6 now and the library is 30.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 23",
+      "skill": "Use a multiple relationship between two ages and an age given at another time to find current ages, then find a later time from them."
+    },
+    "matchType": "loose",
+    "originalityNote": "B 23 gives a person's future age and asks for another person's past age. This item moves to the ages of two places in a town, gives a past age instead of a future one, and asks for the number of years until one age is exactly twice the other, which needs an equation with the unknown on both sides. No wording is shared with B 23.",
+    "changeSummary": "Rewrote the number swap of B 23 (same multiple-of-age setup, future age given, past age asked). The new item uses a new setting (a library and a garden), gives a past age, and asks when one age will be twice the other, which adds an equation step. Moved from Module 1 to Module 2 because of the added step, as the triage note expected. Distractors: 9 (adds the years to the garden only), 12 (uses the past age as the current age), 24 (the garden's age at that time).",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Rewrote the number swap of B 23 (same multiple-of-age setup, future age given, past age asked). The new item uses a new setting (a library and a garden), gives a past age, and asks when one age will be twice the other, which adds an equation step. Moved from Module 1 to Module 2 because of the added step, as the triage note expected. Distractors: 9 (adds the years to the garden only), 12 (uses the past age as the current age), 24 (the garden's age at that time).",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-032",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "Which inequality represents all the solutions of −11 > 3x + 4?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "x > −5",
+        "isCorrect": false,
+        "explanation": "This reverses the inequality symbol when dividing by 3, or reads −5 > x as x > −5. The symbol reverses only when both sides are multiplied or divided by a negative number. Here the divisor, 3, is positive, so −15 > 3x becomes −5 > x, which means x < −5."
+      },
+      {
+        "label": "B",
+        "text": "x < −5",
+        "isCorrect": true,
+        "explanation": "Correct. Subtract 4: −15 > 3x. Divide by 3, which is positive, so the symbol stays the same: −5 > x, which means x < −5."
+      },
+      {
+        "label": "C",
+        "text": "x < −7/3",
+        "isCorrect": false,
+        "explanation": "This adds 4 to −11 instead of subtracting it: −7 > 3x, so −7/3 > x, which means x < −7/3. To undo + 4, subtract 4 from both sides: −11 − 4 = −15."
+      },
+      {
+        "label": "D",
+        "text": "x < 5",
+        "isCorrect": false,
+        "explanation": "This drops the negative sign when subtracting, writing −11 − 4 as 15 instead of −15. Then 15 > 3x, so x < 5. Subtracting 4 from −11 moves further below zero, to −15."
+      }
+    ],
+    "solutionExplanation": "Get the x term alone. Subtract 4 from both sides: −11 − 4 > 3x, so −15 > 3x. Divide both sides by 3. Because 3 is positive, the inequality symbol does not change: −5 > x. Read from the side of x, this says x < −5. Check: x = −6 gives 3 × (−6) + 4 = −14, and −11 > −14 is true; x = 0 gives 3 × 0 + 4 = 4, and −11 > 4 is false.\n\nTutor tip: If the student chose A, have them flip the symbol only when multiplying or dividing by a negative number, even when the numbers are negative, and rewrite −5 > x as x < −5; if C or D, have them redo −11 − 4 on a number line.",
+    "commonTrap": "Students see negative numbers and reverse the inequality symbol when dividing by 3, which gives x > −5 (choice A). The symbol reverses only when dividing by a negative number. Since 3 is positive, −15 > 3x becomes −5 > x, which means x < −5.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "C",
+      "item": "Math Item 7",
+      "skill": "Solve a linear inequality with a positive coefficient and negative numbers, where the inequality symbol does not reverse."
+    },
+    "matchType": "close",
+    "originalityNote": "Same skill as C 7 (positive coefficient, negative constant, variable on the right, no reversal) with new numbers and an added constant on the variable side, so it takes two steps instead of one. Its skill and key (x < −5) differ from MATH-ALG-102 and MATH-ALG-116, which test reversing the symbol and key to x < −4.",
+    "changeSummary": "Rewrote to stop duplicating MATH-ALG-102 (same reversal skill and the same key, x < −4, also shared with MATH-ALG-116). The new item tests the C 7 twist the bank lacks: a positive coefficient with negative numbers, where reversing the symbol is the mistake. Distractors: x > −5 (reverses anyway), x < −7/3 (adds 4 instead of subtracting), x < 5 (drops the negative sign on −15). Stays Module 1. MATH-ALG-102 stays the reversal item.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Rewrote to stop duplicating MATH-ALG-102 (same reversal skill and the same key, x < −4, also shared with MATH-ALG-116). The new item tests the C 7 twist the bank lacks: a positive coefficient with negative numbers, where reversing the symbol is the mistake. Distractors: x > −5 (reverses anyway), x < −7/3 (adds 4 instead of subtracting), x < 5 (drops the negative sign on −15). Stays Module 1. MATH-ALG-102 stays the reversal item.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-APP-001",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "INDY-WP",
+    "stem": "A bakery has two machines that shape pretzels, and each machine works at a constant rate. The older machine shapes 15 pretzels every 4 minutes. The newer machine shapes 300 pretzels per hour. If the two machines start at the same time and work together, how many minutes will it take them to shape 420 pretzels?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "21",
+        "isCorrect": false,
+        "explanation": "This treats 15 pretzels every 4 minutes as 15 pretzels per minute: 15 + 5 = 20 pretzels per minute, and 420 ÷ 20 = 21. The older machine needs 4 minutes for 15 pretzels, so it shapes only 15 ÷ 4 = 3.75 pretzels per minute."
+      },
+      {
+        "label": "B",
+        "text": "48",
+        "isCorrect": true,
+        "explanation": "Correct. The machines shape 15 ÷ 4 = 3.75 and 300 ÷ 60 = 5 pretzels per minute, or 8.75 pretzels per minute together, and 420 ÷ 8.75 = 48 minutes."
+      },
+      {
+        "label": "C",
+        "text": "80",
+        "isCorrect": false,
+        "explanation": "This adds 15 and 300 as if both were hourly rates: 315 pretzels per hour, and 420/315 = 4/3 of an hour, which is 80 minutes. The older machine shapes 15 pretzels in only 4 minutes, so it shapes 15 × 15 = 225 pretzels per hour."
+      },
+      {
+        "label": "D",
+        "text": "112",
+        "isCorrect": false,
+        "explanation": "This uses only the older machine: 420 ÷ 3.75 = 112 minutes. The two machines work together, so the newer machine's 5 pretzels per minute must be added before dividing."
+      }
+    ],
+    "solutionExplanation": "Put both rates in the same unit before combining them. The older machine shapes 15 pretzels in 4 minutes, so it shapes 15 ÷ 4 = 3.75 pretzels per minute. The newer machine shapes 300 pretzels in 60 minutes, so it shapes 300 ÷ 60 = 5 pretzels per minute. Together they shape 3.75 + 5 = 8.75 pretzels per minute. The time for 420 pretzels is 420 ÷ 8.75 = 48 minutes. Check by working in hours: an hour has 60 ÷ 4 = 15 four-minute periods, so the older machine shapes 15 × 15 = 225 pretzels per hour. Together the machines shape 225 + 300 = 525 pretzels per hour, and 420/525 = 4/5 of an hour, which is 48 minutes.\n\nTutor tip: If the student chose A or C, have them write each machine's rate per minute (or per hour) before adding the rates; if D, have them reread the stem and include both machines.",
+    "commonTrap": "Students add 15 and 300 as if both were pretzels per hour, get 315 pretzels per hour, and find that 420 pretzels take 420/315 = 4/3 of an hour, or 80 minutes (choice C). The two rates use different time units, so convert each one to the same unit, per minute or per hour, before adding.",
+    "tags": [
+      "APP-RTD",
+      "NUM-RAT"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 30",
+      "skill": "Combine two constant work rates given over different time units by converting each to a common unit before adding."
+    },
+    "matchType": "loose",
+    "originalityNote": "A 30 gives two rates over different numbers of minutes and asks for the total made in one hour. This item uses a new setting (bakery machines), gives one rate per 4 minutes and the other per hour, and reverses the target: the total is given and the student finds the time, which adds a division step. No wording is shared with A 30.",
+    "changeSummary": "Full rewrite of the near-verbatim copy of A 30 (same slides setting and the same wording with new names and numbers). New setting, rates in different units (per 4 minutes and per hour), and a reversed target (time to reach a total). Keeps the convert-each-rate-before-combining trap: 80 adds 15 and 300 as hourly rates, 21 treats 15 every 4 minutes as 15 per minute, 112 uses one machine. Moved from Module 1 to Module 2 because the item now takes three steps (convert both rates, add, divide). The diagnostic copy of MATH-APP-001 needs the same replacement.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Full rewrite of the near-verbatim copy of A 30 (same slides setting and the same wording with new names and numbers). New setting, rates in different units (per 4 minutes and per hour), and a reversed target (time to reach a total). Keeps the convert-each-rate-before-combining trap: 80 adds 15 and 300 as hourly rates, 21 treats 15 every 4 minutes as 15 per minute, 112 uses one machine. Moved from Module 1 to Module 2 because the item now takes three steps (convert both rates, add, divide). The diagnostic copy of MATH-APP-001 needs the same replacement.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-06-26T12:07:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-APP-007",
+    "action": "rewrite",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "MC4_A-D",
+    "stem": "The seventh-grade class has $500 saved for a field trip and adds $15 to its savings each week. The eighth-grade class has $400 saved and adds $32 each week. Neither class takes any money out. After how many complete weeks will the eighth-grade class first have more money saved than the seventh-grade class?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "4 weeks",
+        "isCorrect": false,
+        "explanation": "This divides the seventh grade's $100 head start by the eighth grade's $32 a week and rounds up: 100 ÷ 32 ≈ 3.1, so 4. It ignores the $15 the seventh grade also adds each week. After 4 weeks, the seventh grade has $560 and the eighth grade has $528."
+      },
+      {
+        "label": "B",
+        "text": "5 weeks",
+        "isCorrect": false,
+        "explanation": "This solves 17w > 100 correctly but rounds 100/17 ≈ 5.88 down to 5. After 5 weeks, the eighth grade has $560 and the seventh grade has $575, so the eighth grade is still behind."
+      },
+      {
+        "label": "C",
+        "text": "6 weeks",
+        "isCorrect": true,
+        "explanation": "Correct. 17w > 100 means w > 100/17 ≈ 5.88, so the first complete week that works is week 6. After 6 weeks, the eighth grade has $592 and the seventh grade has $590."
+      },
+      {
+        "label": "D",
+        "text": "7 weeks",
+        "isCorrect": false,
+        "explanation": "This divides the $100 head start by the seventh grade's $15 a week and rounds up: 100 ÷ 15 ≈ 6.7, so 7. The gap closes by $32 − $15 = $17 a week, not $15. After 7 weeks the eighth grade is ahead, $624 to $605, but it was already ahead after week 6."
+      }
+    ],
+    "solutionExplanation": "After w weeks, the seventh-grade class has 500 + 15w dollars and the eighth-grade class has 400 + 32w dollars. The eighth-grade class has more when 400 + 32w > 500 + 15w. Subtract 15w and 400 from both sides: 17w > 100, so w > 100/17, which is about 5.88. The number of weeks must be a whole number greater than 5.88, so the answer is 6. Check: after 5 weeks, the seventh grade has $575 and the eighth grade has $560, so the eighth grade is still behind; after 6 weeks, the seventh grade has $590 and the eighth grade has $592, so the eighth grade is ahead.\n\nTutor tip: If the student chose A or D, have them write a total for each class that includes the starting amount and the weekly amount, and compare the two totals; if B, have them substitute the whole numbers on each side of 100/17 to see which one works.",
+    "commonTrap": "Students solve 17w > 100, get w > 5.88, and round down to 5 (choice B). The eighth grade needs more than 5.88 weeks, so the first complete week that works is 6. Checking week 5 shows the eighth grade still behind, $560 to $575.",
+    "tags": [
+      "ALG-LIN",
+      "APP-FIN"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 38",
+      "skill": "Compare two totals that each start at a fixed amount and grow by a constant amount per period, and find when one passes the other."
+    },
+    "matchType": "loose",
+    "originalityNote": "B 38 compares two monthly service plans and asks when the charges are equal. This item uses weekly class savings (the weekly saving context of D 45), asks when one total first passes the other rather than when they are equal, and needs the answer rounded up to a whole week. It replaces the old simple interest setting, which is not on Forms A to D.",
+    "changeSummary": "Moved the item off simple interest, which is not on Forms A to D, to weekly class savings (B 38 for two growing totals, D 45 for the weekly saving context). Kept the numbers, the inequality 400 + 32w > 500 + 15w, the 'first complete period' rounding, the key (6) and the distractors 4, 5 and 7 with the same errors. Tags reordered to ALG-LIN, APP-FIN because writing and solving the inequality is the main step.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Moved the item off simple interest, which is not on Forms A to D, to weekly class savings (B 38 for two growing totals, D 45 for the weekly saving context). Kept the numbers, the inequality 400 + 32w > 500 + 15w, the 'first complete period' rounding, the key (6) and the distractors 4, 5 and 7 with the same errors. Tags reordered to ALG-LIN, APP-FIN because writing and solving the inequality is the main step.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-104",
+    "action": "small-fix",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "INDY-EE",
+    "stem": "If 3a − 2b = 7, what is the value of 9a − 6b + 4?",
+    "ee": {
+      "instruction": "Enter your answer as a number.",
+      "acceptableAnswers": [
+        "25",
+        "25.0"
+      ]
+    },
+    "commonWrongAnswers": [
+      {
+        "answer": "21",
+        "explanation": "This is the value of 9a − 6b, which is 3 × 7. The + 4 was left off."
+      },
+      {
+        "answer": "11",
+        "explanation": "This comes from adding 4 to 7 without noticing that 9a − 6b is 3 times 3a − 2b."
+      },
+      {
+        "answer": "33",
+        "explanation": "This comes from multiplying 3 by (7 + 4). Only 9a − 6b equals 3 times 7. The 4 is added after multiplying."
+      }
+    ],
+    "solutionExplanation": "Notice that 9a − 6b = 3(3a − 2b). Since 3a − 2b = 7, it follows that 9a − 6b = 3 × 7 = 21. Then 9a − 6b + 4 = 21 + 4 = 25.\n\nTutor tip: If the student entered 11, have them compare 9a − 6b with 3a − 2b term by term to see that it is 3 times as large; if 21, have them finish with the + 4; if 33, have them multiply only 3a − 2b by 3 and add the 4 afterward.",
+    "commonTrap": "Students add 4 to 7 and enter 11, treating 9a − 6b as if it were 3a − 2b. Since 9a − 6b = 3(3a − 2b) = 3 × 7 = 21, the value is 21 + 4 = 25.",
+    "tags": [
+      "ALG-EXP"
+    ],
+    "pearsonSource": {
+      "form": "C",
+      "item": "Math Item 35",
+      "skill": "Use the structure of a two-variable linear expression (one expression as a multiple of another) instead of solving for each variable."
+    },
+    "matchType": "loose",
+    "originalityNote": "C 35 asks for one variable in terms of the other. This item asks for the value of an expression that is a multiple of the given expression plus a constant, so no structure or wording is shared.",
+    "changeSummary": "Applied the triage fix: replaced the commonTrap, which named no wrong answer, with the 11 path. Stem, key and commonWrongAnswers unchanged (carried from the 2026-10-11-math-alg-app-geo batch because the served export drops them). Added the Tutor tip line to match house style.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Applied the triage fix: replaced the commonTrap, which named no wrong answer, with the 11 path. Stem, key and commonWrongAnswers unchanged (carried from the 2026-10-11-math-alg-app-geo batch because the served export drops them). Added the Tutor tip line to match house style.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-106",
+    "action": "small-fix",
+    "subject": "MATH",
+    "module": "2",
+    "subtype": "INDY-WP",
+    "stem": "A museum sold 120 tickets on Saturday. Adult tickets cost $9 each and student tickets cost $5 each. The museum collected $760 from ticket sales. How many student tickets were sold?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "40",
+        "isCorrect": false,
+        "explanation": "This is the number of adult tickets. It answers for the wrong type of ticket."
+      },
+      {
+        "label": "B",
+        "text": "64",
+        "isCorrect": false,
+        "explanation": "This assumes all 120 tickets were adult tickets ($1,080), finds the $320 difference from $760, and divides by the $5 student price instead of by the $4 difference in price: 320 ÷ 5 = 64."
+      },
+      {
+        "label": "C",
+        "text": "80",
+        "isCorrect": true,
+        "explanation": "Correct. 9a + 5(120 − a) = 760 gives a = 40 adult tickets, so 120 − 40 = 80 student tickets."
+      },
+      {
+        "label": "D",
+        "text": "100",
+        "isCorrect": false,
+        "explanation": "This comes from multiplying only the 120 by 5: 9a + 600 − a = 760, so a = 20 and 120 − 20 = 100. The 5 must also multiply the a."
+      }
+    ],
+    "solutionExplanation": "Let a be the number of adult tickets. Then 120 − a tickets were student tickets. The money collected gives 9a + 5(120 − a) = 760. Distribute: 9a + 600 − 5a = 760, so 4a = 160 and a = 40. The number of student tickets is 120 − 40 = 80. Check: 40($9) + 80($5) = $360 + $400 = $760.\n\nTutor tip: If the student chose A, have them reread which type of ticket the question asks about; if B, have them see that each switch from an adult ticket to a student ticket lowers the total by $4, not $5; if D, have them multiply the 5 by both terms in 5(120 − a).",
+    "commonTrap": "Students solve correctly for the adult tickets and choose 40. The question asks for student tickets, so subtract from 120.",
+    "tags": [
+      "ALG-LIN",
+      "APP-FIN"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 8",
+      "skill": "Write and solve one equation in one variable for a story with two related unknowns, then use the result to find the quantity asked for."
+    },
+    "matchType": "loose",
+    "originalityNote": "A 8 is a stamp-trading story answered with drop-downs. This item is a ticket-sales story with two prices and a total, solved as one equation in one variable, so the setting, structure and format differ.",
+    "changeSummary": "Applied the triage fix: replaced choice B (60, a guess that the tickets were split evenly) with 64, which comes from the all-adult method divided by the $5 student price instead of the $4 price difference. Stem, key, other choices and commonTrap unchanged. Added the Tutor tip line to match house style.",
+    "contentVersion": 3,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Applied the triage fix: replaced choice B (60, a guess that the tickets were split evenly) with 64, which comes from the all-adult method divided by the $5 student price instead of the $4 price difference. Stem, key, other choices and commonTrap unchanged. Added the Tutor tip line to match house style.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-ALG-109",
+    "action": "small-fix",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "INDY-DND",
+    "stem": "Drag the solution of each equation into the box next to it.",
+    "dnd": {
+      "instruction": "Move the correct answer into each box. Not all answers will be used.",
+      "pool": [
+        {
+          "id": "p3",
+          "text": "−15",
+          "explanation": "Wrong for −2(x − 3) = 24. It comes from writing −2 × −3 as −6: −2x − 6 = 24, −2x = 30, x = −15. A negative times a negative is positive."
+        },
+        {
+          "id": "p6",
+          "text": "−9",
+          "explanation": "Correct for −2(x − 3) = 24. Distribute: −2x + 6 = 24, so −2x = 18 and x = −9."
+        },
+        {
+          "id": "p1",
+          "text": "1",
+          "explanation": "Wrong for x/3 + 2 = 5. It comes from dividing 3 by 3 after subtracting 2. To undo x/3, multiply by 3: x = 9."
+        },
+        {
+          "id": "p2",
+          "text": "2",
+          "explanation": "Wrong for 5x − 3 = 2x + 9. It comes from subtracting 3 from 9 instead of adding: 3x = 6. The correct step is 3x = 12."
+        },
+        {
+          "id": "p4",
+          "text": "4",
+          "explanation": "Correct for 5x − 3 = 2x + 9. Subtract 2x and add 3: 3x = 12, so x = 4."
+        },
+        {
+          "id": "p5",
+          "text": "6",
+          "explanation": "Correct for 2x + 5 = 17. Subtract 5: 2x = 12, so x = 6."
+        },
+        {
+          "id": "p7",
+          "text": "9",
+          "explanation": "Correct for x/3 + 2 = 5. Subtract 2: x/3 = 3, so x = 9. If placed with −2(x − 3) = 24, it comes from dividing −2x = 18 by 2 instead of −2."
+        },
+        {
+          "id": "p8",
+          "text": "11",
+          "explanation": "Wrong for 2x + 5 = 17. It comes from adding 5 to 17 instead of subtracting: 2x = 22."
+        }
+      ],
+      "zones": [
+        {
+          "id": "z1",
+          "prompt": "2x + 5 = 17"
+        },
+        {
+          "id": "z2",
+          "prompt": "5x − 3 = 2x + 9"
+        },
+        {
+          "id": "z3",
+          "prompt": "x/3 + 2 = 5"
+        },
+        {
+          "id": "z4",
+          "prompt": "−2(x − 3) = 24"
+        }
+      ],
+      "correctMapping": {
+        "z1": "p5",
+        "z2": "p4",
+        "z3": "p7",
+        "z4": "p6"
+      }
+    },
+    "solutionExplanation": "2x + 5 = 17: subtract 5 to get 2x = 12, so x = 6. 5x − 3 = 2x + 9: subtract 2x and add 3 to get 3x = 12, so x = 4. x/3 + 2 = 5: subtract 2 to get x/3 = 3, then multiply by 3, so x = 9. −2(x − 3) = 24: distribute to get −2x + 6 = 24, subtract 6 to get −2x = 18, then divide by −2, so x = −9.\n\nTutor tip: If the student placed 11 or 2, have them undo each constant with the opposite operation on both sides; if 1, have them multiply by 3 to undo dividing by 3; if −15, have them redo −2 × (−3) and check the sign before moving the constant; if 9 for −2(x − 3) = 24, have them divide by −2, keeping the sign.",
+    "commonTrap": "When a constant is subtracted on one side, students subtract it from the other side too instead of adding it. That error produces 2 here; a sign error with the −2 produces −15. Check each answer by substituting it back into its equation.",
+    "tags": [
+      "ALG-LIN"
+    ],
+    "pearsonSource": {
+      "form": "A",
+      "item": "Math Item 27",
+      "skill": "Solve linear equations in one variable, including one with a negative factor multiplying a binomial."
+    },
+    "matchType": "loose",
+    "originalityNote": "A 27 has students complete the steps for solving one equation with a negative decimal factor. This item asks for the solutions of four different equations, one of them with a negative whole-number factor on a binomial, so the structure and numbers differ.",
+    "changeSummary": "Applied the triage fix: replaced zone 4, 3(x − 2) = 15, with −2(x − 3) = 24 (key −9) to add A 27's negative-factor twist. In the pool, replaced 7 (p6) with −9 and 3 (p3) with −15 (writes −2 × −3 as −6), updated the zone 4 solution and the commonTrap sentence, and listed the pool in order from least to greatest. Pool ids and the other three zones are unchanged. Added the Tutor tip line to match house style.",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Applied the triage fix: replaced zone 4, 3(x − 2) = 15, with −2(x − 3) = 24 (key −9) to add A 27's negative-factor twist. In the pool, replaced 7 (p6) with −9 and 3 (p3) with −15 (writes −2 × −3 as −6), updated the zone 4 solution and the commonTrap sentence, and listed the pool in order from least to greatest. Pool ids and the other three zones are unchanged. Added the Tutor tip line to match house style.",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 2,
+      "issuesFound": 2,
+      "verdict": "pass"
+    }
+  },
+  {
+    "id": "MATH-APP-005",
+    "action": "small-fix",
+    "subject": "MATH",
+    "module": "1",
+    "subtype": "MC4_A-D",
+    "stem": "A recipe uses 1½ cups of flour to make 24 cookies. A baker wants to make exactly 60 cookies using the same recipe. How many cups of flour does the baker need?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "2¼",
+        "isCorrect": false,
+        "explanation": "This multiplies the whole numbers and the fractions separately: 1 × 2 + ½ × ½ = 2¼. A mixed number has to be multiplied as one number: 3/2 × 5/2 = 15/4."
+      },
+      {
+        "label": "B",
+        "text": "2½",
+        "isCorrect": false,
+        "explanation": "This is the scale factor, 60 ÷ 24, not the amount of flour. The 1½ cups still have to be multiplied by 2½."
+      },
+      {
+        "label": "C",
+        "text": "3¾",
+        "isCorrect": true,
+        "explanation": "Correct. The scale factor is 60 ÷ 24 = 2½, and 1½ × 2½ = 3¾ cups."
+      },
+      {
+        "label": "D",
+        "text": "4",
+        "isCorrect": false,
+        "explanation": "This adds the scale factor to the flour instead of multiplying: 1½ + 2½ = 4."
+      }
+    ],
+    "solutionExplanation": "The baker is making 60 ÷ 24 = 2.5 times as many cookies, so the baker needs 2.5 times as much flour: 1.5 × 2.5 = 3.75, or 3¾ cups. With fractions, 1½ × 2½ = 3/2 × 5/2 = 15/4 = 3¾.\n\nTutor tip: If the student chose A, have them rewrite each mixed number as an improper fraction before multiplying; if B, have them reread what the question asks for; if D, have them see that making 2½ times as many cookies means multiplying the flour by 2½, not adding 2½.",
+    "commonTrap": "Students multiply the whole-number parts and the fraction parts separately: 1 × 2 = 2 and ½ × ½ = ¼, so they get 2¼ cups (choice A). A mixed number must be multiplied as one number: 1½ × 2½ = 3/2 × 5/2 = 15/4 = 3¾.",
+    "tags": [
+      "NUM-RAT",
+      "NUM-FR"
+    ],
+    "pearsonSource": {
+      "form": "B",
+      "item": "Math Item 8",
+      "skill": "Scale a quantity to a new amount using a rate, with fractions in the computation."
+    },
+    "matchType": "loose",
+    "originalityNote": "B 8 scales a roofing rate to a larger area and rounds up to whole bundles. This item scales a recipe with a mixed-number amount and no rounding, so the setting, numbers and final step differ.",
+    "changeSummary": "Applied the triage fix: replaced B (3, a rounding guess) with 2¼ (multiplies whole parts and fraction parts separately) and D (4½, a rounding guess) with 4 (adds the scale factor instead of multiplying). Choices stay in order of value (2¼, 2½, 3¾, 4), so the old 2½ moves from A to B and 2¼ takes A; the key stays C. Rewrote commonTrap around the 2¼ error, added one fraction line to the solution, and added the Tutor tip line. Tags NUM-RAT, NUM-FR (already fixed today).",
+    "contentVersion": 2,
+    "revisedBy": "Claude Code (Dec 13 rewrite)",
+    "revisionNotes": "Applied the triage fix: replaced B (3, a rounding guess) with 2¼ (multiplies whole parts and fraction parts separately) and D (4½, a rounding guess) with 4 (adds the scale factor instead of multiplying). Choices stay in order of value (2¼, 2½, 3¾, 4), so the old 2½ moves from A to B and 2¼ takes A; the key stays C. Rewrote commonTrap around the 2¼ error, added one fraction line to the solution, and added the Tutor tip line. Tags NUM-RAT, NUM-FR (already fixed today).",
+    "reviewStatus": "provisional",
+    "createdAt": "2026-10-11T12:00:00Z",
+    "independentReview": {
+      "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
+      "date": "2026-12-13",
+      "rounds": 1,
+      "issuesFound": 0,
+      "verdict": "pass"
+    }
+  }
+]
