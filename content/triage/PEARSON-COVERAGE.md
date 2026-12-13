@@ -63,3 +63,22 @@ No bank question is tagged ALG-SYS.
 ## Form B Math 4 (for pilot MATH-APP-117)
 
 Skill: converting two amounts into a third unit using exchange rates, one of them a fraction, then adding. Numeric entry. Tags: NUM-RAT (primary), NUM-FR.
+
+## Content mix targets (counted December 13, 2026)
+
+Counted from Forms A to D by form and item number only. Use these shares to steer new questions. The NYCDOE–Pearson contract's proposed blueprint (Appendix E2, p. 48–49) agrees closely: revising 22.5% of ELA, geometry 12.5% of math.
+
+| Area | Forms A–D | Bank on Dec 13 | Direction for new questions |
+|---|---|---|---|
+| ELA standalone revising/editing | 7% (3 to 4 per form) | 36% | Write almost none |
+| ELA revising passage sets | 13% (passages about 360–430 words) | 13% | Keep share; lengthen passages |
+| ELA informational reading | 41.5% | 27% | Add |
+| ELA literary prose | 18.5% (passages about 900–1,100 words) | 19.5% | Keep share; lengthen passages |
+| ELA poems | 20% (1 to 2 per form) | 4% (1 poem) | Add the most |
+| Math ratios and proportional relationships | 26.5% | 23% | Add |
+| Math number system | 20.5% | 17% | Add |
+| Math expressions and equations | 23% | 25.5% | Hold |
+| Math geometry | 11% | 21% | Write almost none |
+| Math statistics and probability | 19% | 14% | Add (counting, Venn and survey counts, box plots, sample predictions) |
+
+Reading sets on the forms have 4 to 10 questions (6 to 7 is typical). Bank sets all have 6. About 12% of the math domain calls were judgment calls, so treat these shares as plus or minus 3 points.
