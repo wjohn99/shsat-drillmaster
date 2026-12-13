@@ -34,6 +34,7 @@ import { getSelectedChoiceIds, showsSkillToImprove } from "@/lib/questionExplana
 import { MathText } from "@/lib/mathText";
 import { useQuestionBookmarks } from "@/contexts/QuestionBookmarksContext";
 import { useAuth } from "@/contexts/AuthContext";
+import { canReviewQuestions } from "@/lib/questionReviewService";
 import { useViewAsStudent } from "@/contexts/ViewAsStudentContext";
 import { toast } from "@/hooks/use-toast";
 import { isAtaAnswerCorrect, isIndyCheckboxMultiSubtype, serializeAtaAnswer } from "@/lib/indyAta";
@@ -362,6 +363,11 @@ export default function Question() {
                     <ModuleBadge module={question.module} />
                     <ProvisionalBadge question={question} />
                     <Badge variant="outline">{question.subtype}</Badge>
+                    {canReviewQuestions(profile?.role) ? (
+                      <span className="font-mono text-xs text-muted-foreground" data-testid="question-id">
+                        {question.id}
+                      </span>
+                    ) : null}
                   </div>
                   
                   <div className="flex items-center gap-1">
