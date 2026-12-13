@@ -19,9 +19,9 @@ import type { UserRole } from "@/types/auth";
 const heldBankIds = GRADE8_SCOPE_HOLDS.filter((h) => h.track === "bank").map((h) => h.id);
 
 describe("scope hold list", () => {
-  it("covers the 19 audited versions (16 unique IDs)", () => {
-    expect(GRADE8_SCOPE_HOLDS).toHaveLength(19);
-    expect(new Set(GRADE8_SCOPE_HOLDS.map((h) => h.id)).size).toBe(16);
+  it("covers the 21 held versions (18 unique IDs)", () => {
+    expect(GRADE8_SCOPE_HOLDS).toHaveLength(21);
+    expect(new Set(GRADE8_SCOPE_HOLDS.map((h) => h.id)).size).toBe(18);
   });
 
   it("names records that exist in their track", () => {
@@ -80,7 +80,7 @@ describe("current pools exclude held versions", () => {
 
   it("keeps every held original in the archive with its hold attached", () => {
     const archive = loadHeldAdvancedArchive();
-    expect(archive).toHaveLength(19);
+    expect(archive).toHaveLength(21);
     for (const { question } of archive) {
       expect(question.scopeHold?.audience).toBe("grade8");
       expect(question.contentVersion ?? 1).toBe(1);
