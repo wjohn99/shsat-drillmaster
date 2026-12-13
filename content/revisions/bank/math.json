@@ -39,7 +39,7 @@
         }
       ],
       "tags": [
-        "ALG-EXP"
+        "ALG-LIN"
       ],
       "timeToSolve": 120,
       "createdAt": "2026-06-26T12:06:00Z",
@@ -307,7 +307,8 @@
         }
       ],
       "tags": [
-        "APP-RTD"
+        "APP-RTD",
+        "NUM-RAT"
       ],
       "timeToSolve": 150,
       "createdAt": "2026-06-26T12:07:00Z",

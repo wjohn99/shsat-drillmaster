@@ -707,8 +707,7 @@
       "module": "1",
       "subtype": "MC4_A-D",
       "tags": [
-        "RC-EV",
-        "RC-THM"
+        "RC-EV"
       ],
       "passageId": "RC-P-001",
       "stem": "Which sentence from the passage best supports the idea that the swarm's decision does not depend on the knowledge of any one bee?",
@@ -915,6 +914,7 @@
       "subtype": "MC4_A-D",
       "tags": [
         "ALG-EXP",
+        "NUM-EXP",
         "NUM-INT"
       ],
       "stem": "If x = −2, what is the value of |2x + x² + 2x³| − |x + 4 + 2x|?",

@@ -342,7 +342,7 @@
       "subject": "MATH",
       "module": "1",
       "subtype": "MC4_A-D",
-      "tags": ["NUM-RAT"],
+      "tags": ["NUM-RAT", "NUM-FR"],
       "stem": "A recipe uses 1½ cups of flour to make 24 cookies. A baker wants to make exactly 60 cookies using the same recipe. How many cups of flour does the baker need?",
       "choices": [
         { "id": "MATH-APP-005-a", "label": "A", "text": "2½", "isCorrect": false, "explanation": "This is the scale factor, 60 ÷ 24, not the amount of flour." },

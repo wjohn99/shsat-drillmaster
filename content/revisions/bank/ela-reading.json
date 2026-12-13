@@ -529,7 +529,8 @@
       "module": "1",
       "subtype": "MC4_A-D",
       "tags": [
-        "RC-INF"
+        "RC-INF",
+        "RC-MI"
       ],
       "passageId": "RC-P-001",
       "stem": "In paragraph 6, the author says that \"the group as a whole reaches a sound decision\" even though \"none compares all the choices.\" Based on the passage, which statement best explains how the swarm can choose well when no single scout knows about every site?",

@@ -1113,8 +1113,8 @@
       "module": "1",
       "subtype": "INDY-DND",
       "tags": [
-        "APP-FIN",
-        "ALG-LIN"
+        "ALG-EXP",
+        "APP-FIN"
       ],
       "stem": "Drag the expression that represents each situation into its box. In each expression, h is a number of hours or weeks.",
       "dnd": {
@@ -1534,7 +1534,8 @@
       "subtype": "MC4_A-D",
       "tags": [
         "GEO-QUAD",
-        "GEO-ANG"
+        "GEO-ANG",
+        "ALG-LIN"
       ],
       "stem": "In parallelogram ABCD, angle A measures (3x + 10)° and angle B measures (5x − 6)°. What is the measure of angle C?",
       "choices": [

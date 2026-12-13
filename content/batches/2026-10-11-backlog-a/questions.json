@@ -1528,8 +1528,7 @@
       "module": "1",
       "subtype": "MC4_A-D",
       "tags": [
-        "NUM-RAT",
-        "APP-RTD"
+        "NUM-RAT"
       ],
       "stem": "A painter uses 4 gallons of paint for every 140 square feet of wall. At this rate, how many gallons of paint are needed to cover a wall with an area of 490 square feet?",
       "choices": [

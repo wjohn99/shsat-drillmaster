@@ -608,7 +608,8 @@
       "module": "2",
       "subtype": "MC4_A-D",
       "tags": [
-        "NUM-RAT"
+        "NUM-RAT",
+        "ALG-LIN"
       ],
       "stem": "In a robotics club, the ratio of boys to girls is 3 : 5. After 6 more boys join the club and no one leaves, the number of boys is equal to the number of girls. How many students were in the club before the new boys joined?",
       "choices": [
