@@ -84,6 +84,7 @@ export const TAG_CATEGORIES: TagCategory[] = [
     subject: 'MATH',
     tags: [
       { code: 'ALG-LIN', label: 'Linear Equations & Inequalities' },
+      { code: 'ALG-LIT', label: 'Solving for a Variable' },
       { code: 'ALG-EXP', label: 'Expressions & Manipulations' },
       { code: 'ALG-SYS', label: 'Systems of Equations' },
       { code: 'ALG-FUN', label: 'Functions & Graphs' },

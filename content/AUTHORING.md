@@ -73,7 +73,7 @@ ELA reading items also need a `passageId` that matches a passage in the batch's 
 
 - **ELA reading:** RC-MI, RC-INF, RC-EV, RC-VOC, RC-TXT, RC-THE, RC-SEQ, RC-ANL, RC-THM
 - **ELA revising:** RE-WC, RE-SEN, RE-MOD, RE-TEN, RE-RUN, RE-SVA, RE-PRO, RE-COM, RE-COLN, RE-SEM, RE-APP, RE-ORG, RE-CL
-- **Math** (ALG-SYS and ALG-FUN are not on Forms A to D, so don't write new items for them; see `content/triage/PEARSON-COVERAGE.md`): NUM-INT, NUM-FR, NUM-EXP, NUM-RAT, NUM-FAC, ALG-LIN, ALG-EXP, ALG-SYS, ALG-FUN, APP-PCT, APP-RTD, APP-PLG, APP-FIN, GEO-ANG, GEO-TRI, GEO-QUAD, GEO-CRC, GEO-ARV, GEO-COO, GEO-3D, GEO-MSC, DAT-GR, DAT-STA, DAT-PROB
+- **Math** (ALG-SYS and ALG-FUN are not on Forms A to D, so don't write new items for them; see `content/triage/PEARSON-COVERAGE.md`): NUM-INT, NUM-FR, NUM-EXP, NUM-RAT, NUM-FAC, ALG-LIN, ALG-LIT (solving an equation for one letter in terms of others, e.g. "x in terms of y"; use it instead of ALG-LIN for these), ALG-EXP, ALG-SYS, ALG-FUN, APP-PCT, APP-RTD, APP-PLG, APP-FIN, GEO-ANG, GEO-TRI, GEO-QUAD, GEO-CRC, GEO-ARV, GEO-COO, GEO-3D, GEO-MSC, DAT-GR, DAT-STA, DAT-PROB
 
 ## Formats
 

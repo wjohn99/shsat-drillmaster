@@ -810,7 +810,7 @@
       "module": "1",
       "subtype": "MC4_A-D",
       "tags": [
-        "ALG-LIN"
+        "ALG-LIT"
       ],
       "stem": "If 6(x − 5y) = 54y, what is x in terms of y?",
       "choices": [
