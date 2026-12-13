@@ -36,7 +36,7 @@
         "explanation": "This ignores the 3 white tiles: 200 ÷ 5 = 40 remainder 0, which gives the 5th color, blue. The pattern does not start until the 4th tile, so only 197 of the 200 tiles are in the pattern."
       }
     ],
-    "solutionExplanation": "The first 3 tiles are white, so the pattern starts at the 4th tile. The 200th tile is the 197th tile of the pattern, because 200 − 3 = 197. The pattern has 5 colors. Divide: 197 ÷ 5 = 39 remainder 2. After 39 full groups (195 pattern tiles), the next tile is red and the one after it is orange. The 200th tile is orange.\n\nSkill(s): Repeating patterns using division with a remainder (NUM-FAC). If the student chose D, have them take away the 3 white tiles before dividing; if A or C, have them list tiles 1 to 10 to see that tile 4 is the 1st pattern tile, so they subtract 3.",
+    "solutionExplanation": "The first 3 tiles are white, so the pattern starts at the 4th tile. The 200th tile is the 197th tile of the pattern, because 200 − 3 = 197. The pattern has 5 colors. Divide: 197 ÷ 5 = 39 remainder 2. After 39 full groups (195 pattern tiles), the next tile is red and the one after it is orange. The 200th tile is orange.\n\nTutor tip: If the student chose D, have them take away the 3 white tiles before dividing; if A or C, have them list tiles 1 to 10 to see that tile 4 is the 1st pattern tile, so they subtract 3.",
     "commonTrap": "Students divide 200 by 5 right away and answer blue, forgetting that the first 3 tiles are not part of the pattern. Subtract the 3 white tiles first, then divide.",
     "tags": [
       "NUM-FAC"
@@ -98,7 +98,7 @@
         "explanation": "This multiplies the group sum by 40 ÷ 6 as if it were a whole number of groups: (40/6) × 27 = 180. That treats every digit as the average digit, 4.5. The 4 leftover digits are 5, 7, 1 and 4, which add to 17, not 4 × 4.5 = 18."
       }
     ],
-    "solutionExplanation": "One group of the repeating digits, 571428, has a sum of 5 + 7 + 1 + 4 + 2 + 8 = 27. Divide 40 by 6: 40 ÷ 6 = 6 remainder 4. So the first 40 digits are 6 full groups (36 digits) plus the first 4 digits of the next group, 5, 7, 1 and 4. The sum is 6 × 27 + (5 + 7 + 1 + 4) = 162 + 17 = 179.\n\nSkill(s): Repeating decimals and division with a remainder (NUM-FAC, NUM-FR). Have the student split 40 digits into full groups plus a partial group, and check that the partial group starts at the first repeating digit (162, 177, 175) and is not averaged in (180).",
+    "solutionExplanation": "One group of the repeating digits, 571428, has a sum of 5 + 7 + 1 + 4 + 2 + 8 = 27. Divide 40 by 6: 40 ÷ 6 = 6 remainder 4. So the first 40 digits are 6 full groups (36 digits) plus the first 4 digits of the next group, 5, 7, 1 and 4. The sum is 6 × 27 + (5 + 7 + 1 + 4) = 162 + 17 = 179.\n\nTutor tip: Have the student split 40 digits into full groups plus a partial group, and check that the partial group starts at the first repeating digit (162, 177, 175) and is not averaged in (180).",
     "commonTrap": "Students stop at the 6 full groups and answer 162, forgetting the 37th to 40th digits. After 36 digits the pattern starts over, so those 4 digits are 5, 7, 1 and 4, which add 17.",
     "tags": [
       "NUM-FAC",
@@ -162,7 +162,7 @@
         "explanation": "This is the distance from J to M, −2 − (−9) = 7. It tells how far K is from M, not where K is. Add it to M: −2 + 7 = 5."
       }
     ],
-    "solutionExplanation": "A midpoint is the same distance from both endpoints. From J at −9 to M at −2 is −2 − (−9) = 7 units. So K is 7 units to the right of M: −2 + 7 = 5. Check: the midpoint of −9 and 5 is (−9 + 5) ÷ 2 = −2, which is M.\n\nSkill(s): Midpoints on a number line (GEO-COO) with negative numbers (NUM-INT). Have the student sketch the number line and mark equal distances on both sides of the midpoint.",
+    "solutionExplanation": "A midpoint is the same distance from both endpoints. From J at −9 to M at −2 is −2 − (−9) = 7 units. So K is 7 units to the right of M: −2 + 7 = 5. Check: the midpoint of −9 and 5 is (−9 + 5) ÷ 2 = −2, which is M.\n\nTutor tip: Have the student sketch the number line and mark equal distances on both sides of the midpoint.",
     "commonTrap": "Students treat the distance from J to M, 7, as the answer, or average the two numbers they are given and get −5.5. M is already the midpoint, so K is found by moving the same distance again past M.",
     "tags": [
       "GEO-COO",
