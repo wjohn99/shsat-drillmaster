@@ -4,9 +4,9 @@ Decided by Jed on December 12, 2026, after the triage of the first 50 bank quest
 
 ## Workflow
 
-1. Claude Code writes the rewrite or new question and runs it through independent review.
-2. Jed reviews every rewrite before anything goes to John.
-3. John puts the approved version into the app.
+1. Claude Code writes the rewrite or new question and runs it through independent review and the originality check against the official forms.
+2. Rewrites of existing questions: Jed reviews every one. New question batches: Jed spot checks 3 to 5 per batch (decided December 13, 2026); see "Batches and spot checks".
+3. Claude Code puts approved items and passed batches into the app, still Provisional. Nothing goes live before Jed's review or spot check.
 4. Jed gives final approval in the app (removes the provisional tag).
 
 Nothing goes to John until Jed has reviewed it.
@@ -35,14 +35,14 @@ Nothing goes to John until Jed has reviewed it.
 
 ## Batches and spot checks
 
-- Batches of 25. Jed spot checks about 5 of each, including the hardest and strangest.
+- Batches of 25. Jed spot checks 3 to 5 of each, including the hardest and strangest. A batch goes live only after it passes.
 - If a batch fails his check, the whole batch goes back, not just the questions he saw.
 - Anything he rejects becomes a rule applied to the rest of the batch.
 
-## Mix for new questions (about 670)
+## Mix for new questions (about 670; launch goal about 650 to 750 total solid questions, then 75 to 100 a week toward 1,000 by end of January)
 
 - Half ELA, half math: about 340 new ELA and 330 new math.
-- ELA is mostly reading comprehension.
+- ELA is mostly reading comprehension. Follow the content mix targets in `PEARSON-COVERAGE.md` (poems 15%, literary prose 22%, almost no new standalone revising or geometry).
 - Half Module 1, half Module 2.
 - Two labels only, close and loose. The mix leans mostly loose, with wide ranges and no exact percentages. About 70 percent loose is a guide, not a quota.
 - Math uses the term TEIs (technology enhanced items), not grid ins. The TEI split is proposed in `PEARSON-COVERAGE.md` for Jed to review.
