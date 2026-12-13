@@ -5,6 +5,26 @@ const MIXED_FRACTION_RE =
   /(^|[^A-Za-z0-9./])(-|−)?(\d+)\s+(\d+)\s*\/\s*(\d+)(?![A-Za-z0-9/])/g;
 const SIMPLE_FRACTION_RE =
   /(^|[^A-Za-z0-9./])(-|−)?(\d+)\s*\/\s*(\d+)(?![A-Za-z0-9/])/g;
+/**
+ * Algebra fraction such as (y + 5)/3, 90/(y + 1), 3x/4 or a/b. One side must hold a letter
+ * or parentheses (plain number fractions are left to the rules above). Terms are a number
+ * with at most one lowercase letter, so words like and/or, his/her and URLs stay plain.
+ */
+const ALGEBRA_OPERAND = String.raw`(?:\([^()/\n]+\)|\d+(?:\.\d+)?[a-z]?[²³]?|[a-z][²³]?)`;
+const ALGEBRA_FRACTION_RE = new RegExp(
+  String.raw`(^|[^A-Za-z0-9./)])(-|−)?(${ALGEBRA_OPERAND})\s*\/\s*(${ALGEBRA_OPERAND})(?![A-Za-z0-9/(])`,
+  "g",
+);
+const UNIT_BEFORE_RE = /\d\s$/;
+
+function isPlainNumber(operand: string): boolean {
+  return /^\d+(?:\.\d+)?$/.test(operand);
+}
+
+function unwrap(operand: string): string {
+  return operand.startsWith("(") && operand.endsWith(")") ? operand.slice(1, -1).trim() : operand;
+}
+
 /** *feel* / *understood*. Skips 3*4 and unmatched stars. */
 const EMPHASIS_RE = /\*([A-Za-z](?:[^*]*[A-Za-z])?)\*/g;
 
@@ -67,8 +87,44 @@ function renderSimpleFractions(text: string, keyPrefix: string): ReactNode[] {
   )).map((node, i) => <span key={`${keyPrefix}-s-${i}`}>{node}</span>);
 }
 
+function renderAlgebraFractions(text: string, keyPrefix: string): ReactNode[] {
+  const nodes: ReactNode[] = [];
+  let pending = "";
+  let last = 0;
+  let index = 0;
+  ALGEBRA_FRACTION_RE.lastIndex = 0;
+  let match = ALGEBRA_FRACTION_RE.exec(text);
+  while (match) {
+    const [whole, lead, sign, numerator, denominator] = match;
+    const bothBareLetters = /^[a-z]$/.test(numerator) && /^[a-z]$/.test(denominator);
+    const isUnit = bothBareLetters && UNIT_BEFORE_RE.test(text.slice(0, match.index + lead.length));
+    const skip = (isPlainNumber(numerator) && isPlainNumber(denominator)) || isUnit;
+    if (!skip) {
+      pending += text.slice(last, match.index) + lead;
+      if (pending) nodes.push(renderNumericFractions(pending, `${keyPrefix}-a-${index}`));
+      pending = "";
+      nodes.push(
+        <span key={`${keyPrefix}-af-${index}`}>
+          <StackedFraction sign={sign} numerator={unwrap(numerator)} denominator={unwrap(denominator)} />
+        </span>,
+      );
+      last = match.index + whole.length;
+      index += 1;
+    }
+    match = ALGEBRA_FRACTION_RE.exec(text);
+  }
+  const rest = text.slice(last);
+  if (rest) nodes.push(renderNumericFractions(rest, `${keyPrefix}-a-${index}`));
+  return nodes;
+}
+
 function renderFractions(text: string, keyPrefix: string): ReactNode {
   if (!text.includes("/")) return text;
+  return <>{renderAlgebraFractions(text, keyPrefix)}</>;
+}
+
+function renderNumericFractions(text: string, keyPrefix: string): ReactNode {
+  if (!text.includes("/")) return <span key={keyPrefix}>{text}</span>;
 
   const mixed = replaceFractions(text, MIXED_FRACTION_RE, (match) => (
     <>
@@ -82,12 +138,16 @@ function renderFractions(text: string, keyPrefix: string): ReactNode {
     </>
   ));
 
-  return mixed.map((part, i) =>
-    typeof part === "string" ? (
-      <span key={`${keyPrefix}-m-${i}`}>{renderSimpleFractions(part, `${keyPrefix}-m-${i}`)}</span>
-    ) : (
-      <span key={`${keyPrefix}-m-${i}`}>{part}</span>
-    ),
+  return (
+    <span key={keyPrefix}>
+      {mixed.map((part, i) =>
+        typeof part === "string" ? (
+          <span key={`${keyPrefix}-m-${i}`}>{renderSimpleFractions(part, `${keyPrefix}-m-${i}`)}</span>
+        ) : (
+          <span key={`${keyPrefix}-m-${i}`}>{part}</span>
+        ),
+      )}
+    </span>
   );
 }
 
