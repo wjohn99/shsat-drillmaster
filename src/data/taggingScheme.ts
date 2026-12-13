@@ -74,7 +74,7 @@ export const TAG_CATEGORIES: TagCategory[] = [
       { code: 'NUM-FR', label: 'Fractions, Decimals, Percents' },
       { code: 'NUM-EXP', label: 'Exponents & Roots' },
       { code: 'NUM-RAT', label: 'Ratios, Rates, Proportions' },
-      { code: 'NUM-FAC', label: 'Factors' },
+      { code: 'NUM-FAC', label: 'Factors & Multiples' },
     ],
   },
   {
