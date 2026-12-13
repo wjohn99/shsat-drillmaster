@@ -1,7 +1,18 @@
 import type { EeSpec } from "@/types";
 
+/**
+ * Normalizes a typed answer before comparison: drops $ and commas, all spaces
+ * ("2x + 1" equals "2x+1"), and treats <=, >= and the Unicode minus sign as the
+ * same as their keyboard or symbol forms.
+ */
 export function normalizeEeInput(raw: string): string {
-  return raw.replace(/\$/g, "").replace(/,/g, "").trim();
+  return raw
+    .replace(/\$/g, "")
+    .replace(/,/g, "")
+    .replace(/\s+/g, "")
+    .replace(/<=/g, "≤")
+    .replace(/>=/g, "≥")
+    .replace(/\u2212/g, "-");
 }
 
 function tryParseNum(s: string): number | null {
