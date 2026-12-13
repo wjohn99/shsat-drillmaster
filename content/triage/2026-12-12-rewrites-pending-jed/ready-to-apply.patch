@@ -1,0 +1,1633 @@
+diff --git a/content/audit/2026-12-09-triage/findings-index.json b/content/audit/2026-12-09-triage/findings-index.json
+new file mode 100644
+index 0000000..b6e244b
+--- /dev/null
++++ b/content/audit/2026-12-09-triage/findings-index.json
+@@ -0,0 +1,209 @@
++{
++  "description": "Findings from the December 2026 Pearson benchmark triage of the practice bank (bank track only). Sources: content/triage/2026-12-09-first-50/records.json, content/triage/2026-12-12-next-55/records.json, the content owner's Dec 12 second-round answer Q3 (topic rewrites), and the Dec 12 rewrite list. The triage records hold verdicts and scores, not severities: severity here is assigned by this index (small-fix = low, rewrite = medium). Pearson items are cited by form and item number only.",
++  "findings": [
++    {
++      "key": "TRIAGE:bank:MATH-ALG-002:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-002"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form A Math Item 3; key correct: yes; scored 1 on distractors). Two distractors came from no realistic solving step: A (8x + 4 = 56) and C (x/2 = 3)."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-024:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-024"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form A Math Item 8; key correct: yes; scored 1 on steps, finalStep). One translation step with no solving, so it is a Module 1 item, and the transfer of 8 echoed the Pearson item's number."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-007:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-007"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Math Item 26; key correct: yes; scored 1 on steps, twist). One positive distribution only, easier than the Pearson item it matches."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-011:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-011"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Math Item 18; key correct: yes). The stem was the Pearson item's frame with three numbers swapped."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-013:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-013"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Math Item 1; key correct: yes; scored 1 on twist). The stem copied the Pearson item's sentence with new numbers."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-014:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-014"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Math Item 47; key correct: yes; scored 1 on twist). The stem repeated the Pearson item's sentence frame about ages."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-018:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-018"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form C Math Item 18; key correct: yes; scored 1 on twist); Jed agreed: rewrite (Dec 12). With a and b both positive, most expressions were immediate; the Pearson item's mixed-sign twist was missing."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-026:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-026"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form C Math Item 5; key correct: yes); Jed agreed: rewrite (Dec 12). The stem reused the Pearson item's three-sentence frame."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-NUM-002:1",
++      "source": "Dec 12 rewrite list (content/triage/2026-12-12-rewrites-pending-jed); no triage record in either records.json",
++      "track": "bank",
++      "ids": [
++        "MATH-NUM-002"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "No triage record; problem as stated in the reviewed draft. The stem copied the Pearson item's frame (two consecutive integers with a negative sum, adjust each, multiply) with new numbers."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-REB-003:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "ELA-REB-003"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (close match to Pearson Form A Standalone Item 1; key correct: yes; scored 1 on twist, wording). The common trap stated the vague-pronoun rule too broadly, and the sentences were shorter than the 18 to 30 word rule."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-REB-004:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "ELA-REB-004"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form B Standalone Item 4; key correct: yes; scored 1 on steps, twist, finalStep, distractors, wording); Jed agreed: rewrite (Dec 12). Not in the Pearson pair-of-revisions format, and the tense error could be found by scanning for a clashing verb."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-REB-005:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "ELA-REB-005"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Standalone Item 2; key correct: yes; scored 1 on steps, twist, distractors, wording); Jed agreed: rewrite (Dec 12). A two-sentence combine with one relationship; the triage asked for a three-sentence cause, result and contrast model."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-REB-010:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "ELA-REB-010"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form D Standalone Item 2; key correct: yes; scored 1 on steps, twist, numbersFormat, distractors, wording); Jed agreed: rewrite (Dec 12). Whole-sentence revisions with vague options; the triage asked for the one-marked-phrase precise-language model."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-REB-011:1",
++      "source": "content/triage/2026-12-09-first-50/records.json (2026-12-09 triage)",
++      "track": "bank",
++      "ids": [
++        "ELA-REB-011"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form D Standalone Item 2; key correct: yes; scored 1 on steps, twist, numbersFormat, distractors, wording). Whole-sentence revisions; the triage asked for a Module 1 one-marked-phrase precise-language item whose context decides the key."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-107:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage); content owner's Dec 12 second-round answer, Q3",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-107"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form D Math Item 6; key correct: yes; scored 1 on wording). Arithmetic sequence (20th term), a topic not on Forms A to D. Content owner's Dec 12 answer (Q3): rewrite as a repeating-pattern question citing Form A Math Item 42."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-108:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage); content owner's Dec 12 second-round answer, Q3",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-108"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form B Math Item 24; key correct: yes). Geometric sequence worked backward, a topic not on Forms A to D. Content owner's Dec 12 answer (Q3): rewrite as a repeating-pattern question citing Form A Math Item 42."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-GEO-003:1",
++      "source": "Content owner's Dec 12 second-round answer, Q3 (topic check in content/triage/PEARSON-COVERAGE.md)",
++      "track": "bank",
++      "ids": [
++        "MATH-GEO-003"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Midpoint in the coordinate plane; only number line midpoints appear on Forms A to D (Form B Math Item 35, Form C Math Item 17). Content owner's Dec 12 answer (Q3): rewrite as a number line midpoint question."
++    }
++  ]
++}
+diff --git a/content/audit/2026-12-09-triage/ledger/ela-bank-revising.json b/content/audit/2026-12-09-triage/ledger/ela-bank-revising.json
+new file mode 100644
+index 0000000..ace600b
+--- /dev/null
++++ b/content/audit/2026-12-09-triage/ledger/ela-bank-revising.json
+@@ -0,0 +1,32 @@
++[
++  {
++    "key": "TRIAGE:bank:ELA-REB-003:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-REB-003@3",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Lengthened the four sentences to 21 to 26 words without adding any pronoun; the keyed revision and solution now match the longer sentence 2. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-REB-004:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-REB-004@3",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rebuilt in the pair-of-revisions format (\"How should the paragraph be revised?\", each choice a tense change AND a comma change). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-REB-005:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-REB-005@3",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rebuilt on a three-sentence model (cause, result, contrast; new topic, an orchard frost), with each choice varying two connectors so one distractor gets the first relationship right and the second wrong; keeps a grammatical but relation-neutral \"and\" distractor. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-REB-010:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-REB-010@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten on the Form D Standalone Item 2 model: one marked phrase inside a 27-word sentence (desert tortoise burrows), four options on the heat topic, and a key that is the only option whose details fit the rest of the sentence. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-REB-011:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-REB-011@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as a Module 1 phrase-level item: \"many chances to do fun things\" is marked inside a 25-word sentence whose opening phrase sets the purpose (getting teenagers moving). Provisional; pending Jed's review."
++  }
++]
+diff --git a/content/audit/2026-12-09-triage/ledger/math-bank.json b/content/audit/2026-12-09-triage/ledger/math-bank.json
+new file mode 100644
+index 0000000..b193026
+--- /dev/null
++++ b/content/audit/2026-12-09-triage/ledger/math-bank.json
+@@ -0,0 +1,74 @@
++[
++  {
++    "key": "TRIAGE:bank:MATH-ALG-002:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-002@3",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Replaced A (8x + 4 = 56) with 4x − 2 = 52, which divides only the left side by 2 (x = 13.5), and C (x/2 = 3) with 8x = 48, which subtracts 4 instead of adding it (x = 6). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-024:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-024@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Moved from Module 2 to Module 1 (one translation step, no solving) and changed the transfer from 8 to 6 everywhere, so all four choice texts change and get -v2 IDs. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-007:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-007@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as 2(4x − 3) − (7 − 2x), which adds a subtracted group so the minus sign must be distributed. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-011:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-011@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten with a new frame and a step on each side: 90/(y + 1) = 3x + 6 at y = 2. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-013:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-013@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Reversed the task: the numerator is given and the denominator is unknown (9/x = 0.36). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-014:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-014@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten in a new setting (theater tickets) with a doubling step: e ≥ 2a + 15. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-018:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-018@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten with mixed signs (a positive, b negative), five new expressions and a \"must be positive\" condition; the answer is now an explicit set instead of a count, because with a count two opposite errors landed on the key. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-026:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-026@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as a chained month-to-month relation with a subtraction before a multiplication (bike repairs). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-NUM-002:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-NUM-002@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten with three consecutive odd integers summing to −33 and a different final expression, p − 2q. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-107:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-107@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as a repeating-pattern question: the tile row starts with 3 white tiles and then repeats a color cycle, which adds a step and keeps the old item's fencepost idea (choice A). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-108:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-108@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as a repeating-pattern question: the sum of the first 40 digits of 4/7 = 0.571428... Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-GEO-003:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-GEO-003@2",
++    "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as a number line midpoint question: J at −9, midpoint M at −2, find K. Provisional; pending Jed's review."
++  }
++]
+diff --git a/content/batches/2026-12-13-pilots/questions.csv b/content/batches/2026-12-13-pilots/questions.csv
+new file mode 100644
+index 0000000..2cb3b73
+--- /dev/null
++++ b/content/batches/2026-12-13-pilots/questions.csv
+@@ -0,0 +1,4 @@
++Question ID,Passage ID,Author,Type,Module,Skill Tag,Format,Passage,Question,Choice A,Choice B,Choice C,Choice D,Correct Answer,Explanation,Common Trap,Reviewer,Status,Error,Suggested Change,Published Date,Choice A Explanation,Choice B Explanation,Choice C Explanation,Choice D Explanation,Choice E,Choice E Explanation,Choice F,Choice F Explanation,TEI Spec (JSON),Revised By,Revision Notes
++MATH-APP-117,,Claude Code,APP,Module 2,NUM-RAT; NUM-FR,Equation Editor,,"At a summer camp, campers trade craft beads. A camper can trade 5 red beads for 1 gold bead. Each gold bead is worth 3/4 of a blue bead, and campers can trade at that rate. Priya trades all 40 of her red beads and all 18 of her blue beads for gold beads. How many gold beads does Priya get?",,,,,32,"Step 1: Convert the red beads to gold beads. Since 5 red beads trade for 1 gold bead, divide by 5: 40 ÷ 5 = 8. So 40 red beads = 8 gold beads. Step 2: Convert the blue beads to gold beads. Since 1 gold bead = 3/4 blue bead, 1 blue bead = 4/3 gold beads. Multiply: 18 × 4/3 = 24. So 18 blue beads = 24 gold beads. Step 3: Add the results: 8 + 24 = 32. Priya gets 32 gold beads.
++
++Tutor tip: If the student entered 21.5 or 80, have them flip the fraction rate: 1 gold bead is worth 3/4 of a blue bead, so 1 blue bead is worth 4/3 gold beads.","Students multiply 18 by 3/4 because that is the number shown in the rate, which gives 13.5 and a total of 21.5. The rate tells how many blue beads one gold bead is worth, so to find how many gold beads 18 blue beads are worth, divide by 3/4, which is the same as multiplying by 4/3.",,Provisional,,,,,,,,,,,,"{""ee"": {""instruction"": ""Enter your answer as a number."", ""acceptableAnswers"": [""32"", ""32.0""]}, ""commonWrongAnswers"": [{""answer"": ""21.5"", ""explanation"": ""This multiplies the blue beads by 3/4 instead of dividing by 3/4: 18 × 3/4 = 13.5, and 8 + 13.5 = 21.5. A gold bead is worth less than a blue bead, so 18 blue beads trade for more than 18 gold beads.""}, {""answer"": ""213.5"", ""explanation"": ""This multiplies each amount by the number in its rate: 40 × 5 = 200 and 18 × 3/4 = 13.5, so 200 + 13.5 = 213.5. It takes 5 red beads to get 1 gold bead, so divide 40 by 5, and since 1 gold bead is worth 3/4 of a blue bead, divide 18 by 3/4.""}, {""answer"": ""80"", ""explanation"": ""This uses only the denominator of 3/4, as if 1 gold bead were worth 1/4 of a blue bead: 18 × 4 = 72, and 8 + 72 = 80. Since 1 gold bead is worth 3/4 of a blue bead, 1 blue bead is worth 4/3 gold beads, not 4.""}, {""answer"": ""26"", ""explanation"": ""This converts the red beads but adds the 18 blue beads as if they were already gold beads: 8 + 18 = 26. The blue beads must be converted to gold beads too.""}]}",Claude Code (Dec 12 rewrite),"New item (pilot). Pearson reference: Form B Math Item 4 (close match). Converts two held amounts into one unit with two rates (one a fraction that must be flipped) and adds. Module 2: three operations, and the flip is the twist."
+diff --git a/content/batches/2026-12-13-pilots/questions.json b/content/batches/2026-12-13-pilots/questions.json
+new file mode 100644
+index 0000000..048868a
+--- /dev/null
++++ b/content/batches/2026-12-13-pilots/questions.json
+@@ -0,0 +1,58 @@
++{
++  "batch": "2026-12-13-pilots",
++  "description": "Pilot items from the December 2026 Pearson benchmark work. MATH-APP-117 is a new numeric-entry item on the Form B Math Item 4 skill (two exchange rates, one a fraction, then add). Written by Claude Code, independently reviewed, Provisional until Jed reviews it and a second team member marks it Final.",
++  "questions": [
++    {
++      "id": "MATH-APP-117",
++      "subject": "MATH",
++      "module": "2",
++      "subtype": "INDY-EE",
++      "tags": [
++        "NUM-RAT",
++        "NUM-FR"
++      ],
++      "stem": "At a summer camp, campers trade craft beads. A camper can trade 5 red beads for 1 gold bead. Each gold bead is worth 3/4 of a blue bead, and campers can trade at that rate. Priya trades all 40 of her red beads and all 18 of her blue beads for gold beads. How many gold beads does Priya get?",
++      "ee": {
++        "instruction": "Enter your answer as a number.",
++        "acceptableAnswers": [
++          "32",
++          "32.0"
++        ]
++      },
++      "commonWrongAnswers": [
++        {
++          "answer": "21.5",
++          "explanation": "This multiplies the blue beads by 3/4 instead of dividing by 3/4: 18 × 3/4 = 13.5, and 8 + 13.5 = 21.5. A gold bead is worth less than a blue bead, so 18 blue beads trade for more than 18 gold beads."
++        },
++        {
++          "answer": "213.5",
++          "explanation": "This multiplies each amount by the number in its rate: 40 × 5 = 200 and 18 × 3/4 = 13.5, so 200 + 13.5 = 213.5. It takes 5 red beads to get 1 gold bead, so divide 40 by 5, and since 1 gold bead is worth 3/4 of a blue bead, divide 18 by 3/4."
++        },
++        {
++          "answer": "80",
++          "explanation": "This uses only the denominator of 3/4, as if 1 gold bead were worth 1/4 of a blue bead: 18 × 4 = 72, and 8 + 72 = 80. Since 1 gold bead is worth 3/4 of a blue bead, 1 blue bead is worth 4/3 gold beads, not 4."
++        },
++        {
++          "answer": "26",
++          "explanation": "This converts the red beads but adds the 18 blue beads as if they were already gold beads: 8 + 18 = 26. The blue beads must be converted to gold beads too."
++        }
++      ],
++      "solutionExplanation": "Step 1: Convert the red beads to gold beads. Since 5 red beads trade for 1 gold bead, divide by 5: 40 ÷ 5 = 8. So 40 red beads = 8 gold beads. Step 2: Convert the blue beads to gold beads. Since 1 gold bead = 3/4 blue bead, 1 blue bead = 4/3 gold beads. Multiply: 18 × 4/3 = 24. So 18 blue beads = 24 gold beads. Step 3: Add the results: 8 + 24 = 32. Priya gets 32 gold beads.\n\nTutor tip: If the student entered 21.5 or 80, have them flip the fraction rate: 1 gold bead is worth 3/4 of a blue bead, so 1 blue bead is worth 4/3 gold beads.",
++      "commonTrap": "Students multiply 18 by 3/4 because that is the number shown in the rate, which gives 13.5 and a total of 21.5. The rate tells how many blue beads one gold bead is worth, so to find how many gold beads 18 blue beads are worth, divide by 3/4, which is the same as multiplying by 4/3.",
++      "reviewStatus": "provisional",
++      "originalAuthor": "Claude Code",
++      "revisedBy": [
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "revisionNotes": "New item (pilot). Pearson reference: Form B Math Item 4 (close match). Converts two held amounts into one unit with two rates (one a fraction that must be flipped) and adds. Module 2: three operations, and the flip is the twist.",
++      "createdAt": "2026-12-12T00:00:00Z",
++      "independentReview": {
++        "reviewer": "Independent reviewer agent (Claude Code, separate from writer)",
++        "reviewedAt": "2026-12-12",
++        "verdict": "pass",
++        "issuesFound": 3,
++        "notes": "2 rounds. Replaced wrong answer 224 (an inconsistent mix of errors) with 213.5 and made the blue-bead trade explicit in the stem."
++      }
++    }
++  ]
++}
+diff --git a/content/batches/QUALITY-LOG.md b/content/batches/QUALITY-LOG.md
+index 026871e..adece7c 100644
+--- a/content/batches/QUALITY-LOG.md
++++ b/content/batches/QUALITY-LOG.md
+@@ -8,3 +8,4 @@ is a falling escape rate.
+ |---|---|---|---|---|---|---|
+ | 2026-10-11 (all ten batches) | 320 | No (self-review only) | n/a | No | ~76 audit findings on items written or revised that day (no wrong math keys; 5 ELA scoring defects; ~30 scope/style calls; the rest explanation wording) | Fixed 2026-10-17. See `content/audit/2026-10-17/IMPLEMENTATION-REPORT.md`. Led to `PIPELINE.md` and `REVIEW.md`. |
+ | 2026-10-12-published-unapproved | 14 | No | n/a | No | Counted in the audit totals | Fixed 2026-10-17. |
++| 2026-12-13-pilots | 1 | Yes (independent reviewer agent, 2 rounds, verdict pass) | 3 | Not yet (waiting on Jed) | n/a | Pilot MATH-APP-117 (numeric entry). Provisional; not yet reviewed by Jed. |
+diff --git a/content/batches/README.md b/content/batches/README.md
+index a02c455..21b4c3c 100644
+--- a/content/batches/README.md
++++ b/content/batches/README.md
+@@ -43,6 +43,7 @@ All items are `provisional`. Items carried over from the tracker keep their trac
+ | `2026-10-11-math-alg-app-geo` | 36 | Algebra, word problems, geometry described in words (MATH-ALG/APP/GEO-101+) |
+ | `2026-10-11-top-up` | 20 | 4 more questions on the bee-swarm passage (RC-P-001, which also appears in `backlog-b`; import it once) and 16 math, mostly Module 2, so practice gets a full 300 |
+ | `2026-10-12-published-unapproved` | 14 | The 14 July-published items that never got Jed's final sign-off, revised. 13 of them are also diagnostic items (all but MATH-GEO-007), so they replace the diagnostic versions too. |
++| `2026-12-13-pilots` | 1 | MATH-APP-117, a new numeric-entry pilot from the December 2026 Pearson benchmark work. First batch through the `PIPELINE.md` gate (independent review recorded on the item). |
+ 
+ ## Notes for the app
+ 
+diff --git a/content/revisions/README.md b/content/revisions/README.md
+index 4864f76..e3de053 100644
+--- a/content/revisions/README.md
++++ b/content/revisions/README.md
+@@ -38,7 +38,8 @@ Rules for every revised record:
+    - `scope-rewrite`: a substantive rewrite that brings a Grade 8 scope-held item into scope. Its hold
+      in `content/scope/grade8-holds.json` names the clearing version.
+    - `metadata`: tags or module only.
+-4. **`auditFindings`**: the finding keys from `content/audit/2026-10-17/findings-index.json` that this
++4. **`auditFindings`**: the finding keys from `content/audit/2026-10-17/findings-index.json` (or a later
++   audit set's `content/audit/<set>/findings-index.json`, such as `2026-12-09-triage`) that this
+    revision addresses. Every revision cites at least one.
+ 5. **`revisionNotes`**: what changed and why, concretely.
+ 6. **`reviewStatus`** stays `"provisional"`. A revision is never human approval.
+@@ -54,7 +55,8 @@ Rules for every revised record:
+ 
+ ## Ledger
+ 
+-Each area also writes `content/audit/2026-10-17/ledger/<area>.json`: one entry per finding key it owns,
++Each area also writes `content/audit/<set>/ledger/<area>.json` (for example `2026-10-17`): one entry
++per finding key it owns,
+ 
+ ```json
+ { "key": "MATH:bank:MATH-GEO-012:1", "disposition": "fixed", "revision": "bank:MATH-GEO-012@2", "note": "..." }
+diff --git a/content/revisions/bank/ela-revising.json b/content/revisions/bank/ela-revising.json
+index 45ca626..1f43748 100644
+--- a/content/revisions/bank/ela-revising.json
++++ b/content/revisions/bank/ela-revising.json
+@@ -1460,6 +1460,301 @@
+       "auditFindings": [
+         "HANDOFF:RE-P102-honey-sourcing"
+       ]
++    },
++    {
++      "id": "ELA-REB-003",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Which sentence of the paragraph should be revised to correct a vague pronoun?\n\n(1) Before the championship game, Coach Rivera and the team captain met in the locker room to discuss their strategy for the first half. (2) Halfway through the meeting, the captain told the coach that he was worried the opposing team had studied their plays closely. (3) Both of them agreed that the team needed to stay focused, communicate on defense, and execute the game plan that the players had practiced all week. (4) By halftime, the players had settled into a steady rhythm and were passing the ball with confidence in front of a loud home crowd.",
++      "choices": [
++        {
++          "id": "ELA-REB-003-a",
++          "label": "A",
++          "text": "sentence 1",
++          "isCorrect": false,
++          "explanation": "Sentence 1 is correct. \"Their\" refers to Coach Rivera and the team captain together, the two people discussing their shared strategy."
++        },
++        {
++          "id": "ELA-REB-003-b",
++          "label": "B",
++          "text": "sentence 2",
++          "isCorrect": true,
++          "explanation": "Correct. Two people are named before \"he\": the captain and the coach. \"He\" could refer to either one, so the reader cannot tell who was worried. Revised: \"Halfway through the meeting, the captain told the coach, 'I am worried that the opposing team has studied our plays closely.'\""
++        },
++        {
++          "id": "ELA-REB-003-c",
++          "label": "C",
++          "text": "sentence 3",
++          "isCorrect": false,
++          "explanation": "Sentence 3 is correct. \"Both of them\" clearly means the coach and the captain, the two people in the conversation."
++        },
++        {
++          "id": "ELA-REB-003-d",
++          "label": "D",
++          "text": "sentence 4",
++          "isCorrect": false,
++          "explanation": "Sentence 4 is correct. It names \"the players\" directly and has no pronoun whose meaning is unclear."
++        }
++      ],
++      "solutionExplanation": "A pronoun is vague when the reader cannot tell which noun it refers to. Sentence 2 names two people, the captain and the coach, and then uses \"he.\" Either person could be the one who was worried. Rewriting the sentence so the speaker is clear fixes the problem: \"Halfway through the meeting, the captain told the coach, 'I am worried that the opposing team has studied our plays closely.'\"\n\nTutor tip: Have the student find every pronoun and name the noun it replaces, flagging any \"he,\" \"she\" or \"they\" that could point to more than one person named before it.",
++      "commonTrap": "Students may choose sentence 3 because \"Both of them\" contains a pronoun. But it clearly points to the two people just named, so it is not vague. Here, \"he\" is vague because it could point to either the captain or the coach, and nothing in the sentence tells the reader which one is meant.",
++      "tags": [
++        "RE-PRO"
++      ],
++      "reviewStatus": "provisional",
++      "revisedBy": [
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "timeToSolve": 120,
++      "createdAt": "2026-06-26T12:02:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-REB-003:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision (version 3, on top of the 2026-10-17 audit version 2). Lengthened the four sentences to 21 to 26 words without adding any pronoun; the keyed revision and solution now match the longer sentence 2. Replaced the trap's last sentence (it said a pronoun is vague only when it could point to more than one noun) with a statement about this sentence only. Key B unchanged; choice texts unchanged, so original choice IDs are kept. MC4 item; changeType is substantive because the stem changed. The 2026-10-17 finding fixed in version 2 (missing feedback) stays fixed. Pearson reference: Form A Standalone Item 1 (close match). Passed independent review (2026-12-12, 3 rounds, 4 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-REB-004",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "How should the paragraph be revised?\n\n(1) Last summer, Diego traveled to Costa Rica with his parents and spent two weeks at a small research station on the edge of a rainforest. (2) Every morning he wakes up before sunrise to follow the station's guide along a muddy trail and to record, the calls of howler monkeys in a notebook. (3) In the afternoons he helped a scientist measure young trees and photographed dozens of rare birds that nested in the branches above the station. (4) By the end of the trip, Diego had filled an entire notebook with notes and sketches, and he had decided to study environmental science in college.",
++      "choices": [
++        {
++          "id": "ELA-REB-004-v3-a",
++          "label": "A",
++          "text": "Sentence 1: Change traveled to had traveled, AND insert a comma after parents.",
++          "isCorrect": false,
++          "explanation": "The comma change adds an error, and the verb change is not needed. Sentence 1 opens the story, and no earlier past event is being compared, so the simple past \"traveled\" is correct; \"had traveled\" would mark the trip as happening before some other past event that the paragraph never names. In this sentence \"and\" joins two verbs that share one subject, \"traveled\" and \"spent,\" not two complete sentences, so a comma after \"parents\" does not belong."
++        },
++        {
++          "id": "ELA-REB-004-v3-b",
++          "label": "B",
++          "text": "Sentence 2: Change wakes to woke, AND delete the comma after record.",
++          "isCorrect": true,
++          "explanation": "Correct. The paragraph tells about last summer, and every other main verb is a past form (\"traveled,\" \"helped,\" \"had decided\"). \"Wakes\" is present tense, so it shifts the time frame. The morning hikes also happened last summer, so the verb should be \"woke.\" The comma after \"record\" separates the verb from its object, \"the calls of howler monkeys,\" so it should be deleted."
++        },
++        {
++          "id": "ELA-REB-004-v3-c",
++          "label": "C",
++          "text": "Sentence 3: Change photographed to photographs, AND insert a comma after birds.",
++          "isCorrect": false,
++          "explanation": "Both changes would add errors. \"Photographs\" is present tense, which shifts out of the past tense the paragraph uses for last summer and clashes with \"helped\" in the same sentence. The clause \"that nested in the branches above the station\" tells which birds are meant, so it should not be set off with a comma after \"birds.\""
++        },
++        {
++          "id": "ELA-REB-004-v3-d",
++          "label": "D",
++          "text": "Sentence 4: Change had decided to decides, AND delete the comma after sketches.",
++          "isCorrect": false,
++          "explanation": "The verb change adds an error, and the comma change removes a correct comma. \"Decides\" is present tense, but the decision was made by the end of a trip in the past; \"had decided\" correctly shows it was complete by then. The comma after \"sketches\" comes before \"and,\" which joins two complete sentences, each with its own subject and verb (\"Diego had filled\" and \"he had decided\"), so the comma should stay."
++        }
++      ],
++      "solutionExplanation": "Check both changes in each choice. The paragraph describes a trip that happened \"last summer,\" so its verbs should stay in the past. In sentence 2, \"wakes\" is the only present tense verb in the paragraph. The hikes were a daily habit, but a habit from last summer, so the verb should be \"woke.\" Sentence 2 also has a comma between the verb \"record\" and its object, \"the calls of howler monkeys,\" which should be deleted. Choice B makes both corrections. Each other choice changes a verb that is already correct and either adds a comma that does not belong or removes one that does.\n\nTutor tip: Have the student check every verb against the paragraph's past time frame and test both changes in each choice; review when a comma does not belong (between a verb and its object, before a \"that\" clause, between two verbs with one subject) and when it does (before \"and\" joining two sentences).",
++      "commonTrap": "Choice D is tempting because \"had decided\" looks different from the simple past verbs around it, so changing it seems to make the tenses match. But \"had decided\" is a past form that shows the decision was complete by the end of the trip; \"decides\" would create the shift. Students also skim past \"wakes\" because \"Every morning\" describes a habit, which they are used to hearing in the present tense.",
++      "tags": [
++        "RE-TEN",
++        "RE-COM"
++      ],
++      "reviewStatus": "provisional",
++      "revisedBy": [
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "timeToSolve": 120,
++      "createdAt": "2026-06-26T12:03:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-REB-004:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision (version 3, on top of the 2026-10-17 audit version 2). Rebuilt in the pair-of-revisions format (\"How should the paragraph be revised?\", each choice a tense change AND a comma change). The tense error has to be found against the paragraph's time frame, the keyed sentence also has a comma between a verb and its object, and every wrong pair contains a change that would add an error. Sentences are 24 to 27 words. Added RE-COM. Kept in Module 1. All four choices are new and get -v3 IDs (the earlier version 2 kept the original IDs for \"sentence 1\" to \"sentence 4\"). Key B. The 2026-10-17 findings fixed in version 2 (feedback; a real tense shift for the key) stay fixed. Pearson reference: Form B Standalone Item 4 (close match). Passed independent review (2026-12-12, 3 rounds, 3 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-REB-005",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "Read these sentences.\n\n(1) A late frost damaged the apple blossoms on the Ortiz farm.\n(2) The trees produced very few apples that autumn.\n(3) The farm's pumpkin patch had its best harvest ever.\n\nWhich choice best combines the three sentences to show how the ideas are related?",
++      "choices": [
++        {
++          "id": "ELA-REB-005-v3-a",
++          "label": "A",
++          "text": "Because a late frost damaged the apple blossoms on the Ortiz farm, the trees produced very few apples that autumn, so the farm's pumpkin patch had its best harvest ever.",
++          "isCorrect": false,
++          "explanation": "\"Because\" correctly shows that the frost caused the small apple crop, but \"so\" says the small apple crop caused the big pumpkin harvest. Nothing in the sentences links the apples to the pumpkins as cause and effect; the pumpkin harvest is a contrast with the poor apple crop."
++        },
++        {
++          "id": "ELA-REB-005-v3-b",
++          "label": "B",
++          "text": "Although a late frost damaged the apple blossoms on the Ortiz farm, the trees produced very few apples that autumn, and the farm's pumpkin patch had its best harvest ever.",
++          "isCorrect": false,
++          "explanation": "\"Although\" signals that the small apple crop happened in spite of the frost, but the frost is what caused it. \"And\" then only adds the pumpkin harvest without showing that it contrasts with the apple crop."
++        },
++        {
++          "id": "ELA-REB-005-v3-c",
++          "label": "C",
++          "text": "Because a late frost damaged the apple blossoms on the Ortiz farm, the trees produced very few apples that autumn, but the farm's pumpkin patch had its best harvest ever.",
++          "isCorrect": true,
++          "explanation": "Correct. \"Because\" shows that the frost caused the small apple crop, and \"but\" shows that the pumpkin harvest went the opposite way from the apple harvest."
++        },
++        {
++          "id": "ELA-REB-005-v3-d",
++          "label": "D",
++          "text": "A late frost damaged the apple blossoms on the Ortiz farm, and the trees produced very few apples that autumn, and the farm's pumpkin patch had its best harvest ever.",
++          "isCorrect": false,
++          "explanation": "This sentence is grammatically correct, but \"and\" only adds one fact to the next. It shows neither that the frost caused the small apple crop nor that the pumpkin harvest is a contrast."
++        }
++      ],
++      "solutionExplanation": "First decide how sentences 1 and 2 are related. The frost damaged the blossoms, and that is why the trees produced very few apples, so the relationship is cause and effect, which \"because\" expresses. Next decide how sentence 3 is related to sentence 2. The pumpkin patch had its best harvest ever while the apple crop was very small, so the relationship is contrast, which \"but\" expresses. Only choice C uses both \"because\" and \"but.\" Choice A gets the first relationship right and the second wrong, choice B gets the first wrong, and choice D shows neither the cause nor the contrast.\n\nTutor tip: Have the student label each relationship (cause, contrast, addition) before choosing a connector, and check both connectors in each choice.",
++      "commonTrap": "Choice A is tempting because its first half is exactly right, and \"so\" seems to continue the chain of cause and effect. Students who check only the first connector stop there. But the pumpkin harvest was not caused by the small apple crop; it is a surprising contrast with the poor apple crop, which calls for \"but.\"",
++      "tags": [
++        "RE-SEN"
++      ],
++      "reviewStatus": "provisional",
++      "revisedBy": [
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "timeToSolve": 120,
++      "createdAt": "2026-06-26T12:04:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-REB-005:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision (version 3, on top of the 2026-10-17 audit version 2). Rebuilt on a three-sentence model (cause, result, contrast; new topic, an orchard frost), with each choice varying two connectors so one distractor gets the first relationship right and the second wrong; keeps a grammatical but relation-neutral \"and\" distractor. Source sentences are 8 to 11 words; combined sentences are 30 words each. Moved to Module 2 (two judgments per choice). All four choices are new and get -v3 IDs. Key C. The 2026-10-17 finding fixed in version 2 (missing feedback) stays fixed. Pearson reference: Form C Standalone Item 2 (close match). Passed independent review (2026-12-12, 3 rounds, 5 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-REB-010",
++      "subject": "ELA",
++      "subtype": "INDY-IC",
++      "module": "2",
++      "stem": "Read this sentence.\n\nThe burrows that desert tortoises dig keep them away from the heat, allowing the animals to survive summer afternoons when the ground is too hot to touch.\n\nWhich revision to the words \"keep them away from the heat\" uses the most precise language?",
++      "ic": {
++        "instruction": "Choose the phrase that best completes the revised sentence.",
++        "segments": [
++          {
++            "type": "text",
++            "value": "The burrows that desert tortoises dig "
++          },
++          {
++            "type": "slot",
++            "slotId": "s1"
++          },
++          {
++            "type": "text",
++            "value": ", allowing the animals to survive summer afternoons when the ground is too hot to touch."
++          }
++        ],
++        "slots": [
++          {
++            "slotId": "s1",
++            "options": [
++              {
++                "id": "ELA-REB-010-v2-s1-a",
++                "text": "protect them from the heat in various different ways",
++                "explanation": "This choice is about the heat, but \"in various different ways\" never says what the burrows do, and \"various\" and \"different\" say the same thing twice."
++              },
++              {
++                "id": "ELA-REB-010-v2-s1-b",
++                "text": "stay cool beneath the scorching surface",
++                "explanation": "Correct. This phrase says exactly how the burrows help: they stay cool below a surface that is scorching. That detail connects directly to the ground that is \"too hot to touch\" later in the sentence."
++              },
++              {
++                "id": "ELA-REB-010-v2-s1-c",
++                "text": "lead them to a specific spot deep underground",
++                "explanation": "\"Deep underground\" sounds exact, but \"a specific spot\" never names the spot, and the phrase does not say what about being underground protects the tortoises from the heat."
++              },
++              {
++                "id": "ELA-REB-010-v2-s1-d",
++                "text": "shelter them from the harsh conditions of the desert",
++                "explanation": "\"The harsh conditions of the desert\" could mean heat, wind, dryness, or anything else, so it is even less exact than the original words, \"the heat.\""
++              }
++            ]
++          }
++        ],
++        "correctMapping": {
++          "s1": "ELA-REB-010-v2-s1-b"
++        },
++        "solutionExplanation": "Start with the context. The sentence says the burrows let tortoises survive afternoons \"when the ground is too hot to touch,\" so the marked words should say exactly how the burrows protect the animals from that heat. Every choice is about the heat or the desert, so the decision is about precision. \"Stay cool beneath the scorching surface\" names what the burrows do (stay cool) and where (below the hot surface). \"Protect them from the heat in various different ways\" never says how, \"lead them to a specific spot deep underground\" never names the spot or how it helps, and \"shelter them from the harsh conditions of the desert\" is broader than the original \"the heat.\"\n\nTutor tip: Have the student underline the context that the marked words must fit, then reject options that are padded, empty or broader than the original."
++      },
++      "solutionExplanation": "Start with the context. The sentence says the burrows let tortoises survive afternoons \"when the ground is too hot to touch,\" so the marked words should say exactly how the burrows protect the animals from that heat. Every choice is about the heat or the desert, so the decision is about precision. \"Stay cool beneath the scorching surface\" names what the burrows do (stay cool) and where (below the hot surface). \"Protect them from the heat in various different ways\" never says how, \"lead them to a specific spot deep underground\" never names the spot or how it helps, and \"shelter them from the harsh conditions of the desert\" is broader than the original \"the heat.\"\n\nTutor tip: Have the student underline the context that the marked words must fit, then reject options that are padded, empty or broader than the original.",
++      "commonTrap": "\"Lead them to a specific spot deep underground\" is tempting because \"specific\" and \"deep underground\" sound exact. But the phrase never says how being underground protects the tortoises from the heat, which is what the rest of the sentence is about.",
++      "tags": [
++        "RE-WC"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "trackerReviewer": "AS",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-REB-010:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten on the Form D Standalone Item 2 model: one marked phrase inside a 27-word sentence (desert tortoise burrows), four options on the heat topic, and a key that is the only option whose details fit the rest of the sentence. Subtype changed from MC4_A-D to INDY-IC (inline dropdown, the closest format the app has to the drag-into-box item); the choices array is removed and the four options carry new IDs ELA-REB-010-v2-s1-a to -d. Key s1-b. Sentence kept at 30 words or fewer (rule 3). Pearson reference: Form D Standalone Item 2 (close match). Passed independent review (2026-12-12, 3 rounds, 5 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-REB-011",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Read this sentence.\n\nBuilt to get teenagers moving after a long day of sitting in class, the new community center offers them many chances to do fun things.\n\nWhich revision to the words \"many chances to do fun things\" uses the most precise language?",
++      "choices": [
++        {
++          "id": "ELA-REB-011-v2-a",
++          "label": "A",
++          "text": "numerous athletic activities in several large spaces",
++          "isCorrect": false,
++          "explanation": "This choice fits the goal of getting teenagers moving, but it never names an activity or a space. Formal words are not the same as precise ones."
++        },
++        {
++          "id": "ELA-REB-011-v2-b",
++          "label": "B",
++          "text": "quiet study rooms and free tutoring in math and reading",
++          "isCorrect": false,
++          "explanation": "This choice is specific, but it does not fit the sentence. The center was built to get teenagers moving after a day of sitting in class, and study rooms and tutoring would keep them sitting."
++        },
++        {
++          "id": "ELA-REB-011-v2-c",
++          "label": "C",
++          "text": "a climbing wall, a basketball court, and weekly dance classes",
++          "isCorrect": true,
++          "explanation": "Correct. It names three specific things the center offers, and all three get teenagers moving, which matches the reason the center was built."
++        },
++        {
++          "id": "ELA-REB-011-v2-d",
++          "label": "D",
++          "text": "picture-book story hours and a play area for toddlers",
++          "isCorrect": false,
++          "explanation": "This choice is specific, but \"them\" in the sentence refers to teenagers, and these activities are for young children."
++        }
++      ],
++      "solutionExplanation": "The marked words, \"many chances to do fun things,\" do not say what the center offers. The opening phrase gives the context: the center was built \"to get teenagers moving after a long day of sitting in class.\" The most precise revision names specific activities that fit that purpose. Choice C names three, and all of them get teenagers moving. Choice A fits the purpose but names nothing, and choices B and D are specific but do not fit the teenagers or the purpose the sentence describes.\n\nTutor tip: Have the student check that a specific revision also fits the sentence's purpose and audience (B, D), and that formal wording is not mistaken for precise wording (A).",
++      "commonTrap": "Choice A is tempting because \"numerous athletic activities\" matches the idea of getting teenagers moving and sounds polished. But it is just as vague as \"fun things\": it never says which activities. Formal vocabulary is not the same as precise language.",
++      "tags": [
++        "RE-WC"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "trackerReviewer": "AS",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-REB-011:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten as a Module 1 phrase-level item: \"many chances to do fun things\" is marked inside a 25-word sentence whose opening phrase sets the purpose (getting teenagers moving). Two distractors are concrete but mismatched to that context (wrong purpose, wrong age group); keeps the formal-is-not-precise trap. All choices are new (-v2 IDs). Key C. Pearson reference: Form D Standalone Item 2 (close match). Passed independent review (2026-12-12, 3 rounds, 4 issues fixed). Provisional until Jed reviews it."
+     }
+   ],
+   "passages": [
+diff --git a/content/revisions/bank/math.json b/content/revisions/bank/math.json
+index f24714d..a710036 100644
+--- a/content/revisions/bank/math.json
++++ b/content/revisions/bank/math.json
+@@ -1063,6 +1063,688 @@
+         "MATH:bank:MATH-ALG-114:1",
+         "SCOPE:bank:MATH-ALG-114"
+       ]
++    },
++    {
++      "id": "MATH-ALG-002",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Which of the following equations has the same solution as the equation 8x − 4 = 52?",
++      "choices": [
++        {
++          "id": "MATH-ALG-002-v3-a",
++          "label": "A",
++          "text": "4x − 2 = 52",
++          "isCorrect": false,
++          "explanation": "This divides only the left side by 2 and leaves the 52 unchanged. Solving it gives 4x = 54, so x = 13.5, not 7. Both sides of an equation must be divided by the same number."
++        },
++        {
++          "id": "MATH-ALG-002-v2-b",
++          "label": "B",
++          "text": "2x − 1 = 13",
++          "isCorrect": true,
++          "explanation": "Correct. Dividing every term of 8x − 4 = 52 by 4 gives 2x − 1 = 13. Solving it gives 2x = 14, so x = 7, the same as the original equation."
++        },
++        {
++          "id": "MATH-ALG-002-v3-c",
++          "label": "C",
++          "text": "8x = 48",
++          "isCorrect": false,
++          "explanation": "This subtracts 4 from 52 instead of adding 4 to both sides. Solving it gives x = 48 ÷ 8 = 6, not 7."
++        },
++        {
++          "id": "MATH-ALG-002-v2-d",
++          "label": "D",
++          "text": "2x − 4 = 13",
++          "isCorrect": false,
++          "explanation": "This divides 8x and 52 by 4 but leaves the −4 unchanged. Solving it gives 2x = 17, so x = 8.5, not 7. Every term on both sides must be divided by 4."
++        }
++      ],
++      "solutionExplanation": "First solve the given equation. Add 4 to both sides: 8x = 56. Divide both sides by 8: x = 7. Then find the choice whose solution is also 7. Dividing every term of 8x − 4 = 52 by 4 gives 2x − 1 = 13, which is choice B. Check: 2 × 7 − 1 = 14 − 1 = 13.\n\nTutor tip: If the student chose A or D, have them apply each operation to every term on both sides; if C, review undoing subtraction by adding.",
++      "commonTrap": "Students divide 8x and 52 by 4 but forget to divide the −4 as well, which gives 2x − 4 = 13 (choice D). Dividing an equation by a number means dividing every term on both sides.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "revisedBy": [
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "timeToSolve": 120,
++      "createdAt": "2026-06-26T12:06:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-002:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision (version 3, on top of the 2026-10-17 audit version 2). Replaced A (8x + 4 = 56) with 4x − 2 = 52, which divides only the left side by 2 (x = 13.5), and C (x/2 = 3) with 8x = 48, which subtracts 4 instead of adding it (x = 6). Stem, key B (2x − 1 = 13, x = 7) and D (2x − 4 = 13, x = 8.5) are the same as the earlier version 2, so B and D keep their version 2 IDs (-v2-b, -v2-d) and A and C get -v3 IDs. Explanations, trap and tutor tip rewritten. Keeps ALG-LIN (set in the earlier version 2). Choice solutions are 13.5, 7, 6 and 8.5, all distinct, so the 2026-10-17 findings fixed in version 2 stay fixed. Pearson reference: Form A Math Item 3 (loose match). Passed independent review (2026-12-12, 2 rounds, 1 issue fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-024",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Emma has m stickers, and Noah has n stickers. If Emma gives 6 of her stickers to Noah, Emma will then have three times as many stickers as Noah. Which equation shows the relationship between m and n?",
++      "choices": [
++        {
++          "id": "MATH-ALG-024-v2-a",
++          "label": "A",
++          "text": "m − 6 = 3(n + 6)",
++          "isCorrect": true,
++          "explanation": "Correct. After the trade, Emma has m − 6 and Noah has n + 6. Emma's amount equals three times Noah's amount."
++        },
++        {
++          "id": "MATH-ALG-024-v2-b",
++          "label": "B",
++          "text": "m − 6 = 3n + 6",
++          "isCorrect": false,
++          "explanation": "This multiplies only n by 3. Noah's whole new total, n + 6, must be tripled, so it needs parentheses."
++        },
++        {
++          "id": "MATH-ALG-024-v2-c",
++          "label": "C",
++          "text": "3(m − 6) = n + 6",
++          "isCorrect": false,
++          "explanation": "This puts the 3 on the wrong side. It says Noah has three times as many stickers as Emma."
++        },
++        {
++          "id": "MATH-ALG-024-v2-d",
++          "label": "D",
++          "text": "m + 6 = 3(n − 6)",
++          "isCorrect": false,
++          "explanation": "This moves the stickers in the wrong direction, as if Noah gave 6 stickers to Emma."
++        }
++      ],
++      "solutionExplanation": "After Emma gives away 6 stickers, she has m − 6. Noah receives those 6 stickers, so he has n + 6. Emma then has three times as many as Noah, so m − 6 = 3(n + 6).\n\nTutor tip: If the student chose B, have them put parentheses around a changed amount before multiplying; if C, review which quantity is the multiple; if D, review which way the stickers move.",
++      "commonTrap": "Students multiply only n by 3 and write m − 6 = 3n + 6. The 6 stickers become part of Noah's total before it is tripled, so the whole total n + 6 goes in parentheses.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-024:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Moved from Module 2 to Module 1 (one translation step, no solving) and changed the transfer from 8 to 6 everywhere, so all four choice texts change and get -v2 IDs. Key A, m − 6 = 3(n + 6). Explanations and trap updated to match. Pearson reference: Form A Math Item 8 (loose match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-007",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Which expression is equivalent to 2(4x − 3) − (7 − 2x)?",
++      "choices": [
++        {
++          "id": "MATH-ALG-007-v2-a",
++          "label": "A",
++          "text": "6x − 13",
++          "isCorrect": false,
++          "explanation": "This subtracts the 7 but leaves −2x with its sign unchanged: 8x − 6 − 7 − 2x = 6x − 13. Subtracting (7 − 2x) changes the sign of both terms, so −(−2x) = +2x."
++        },
++        {
++          "id": "MATH-ALG-007-v2-b",
++          "label": "B",
++          "text": "10x − 13",
++          "isCorrect": true,
++          "explanation": "Correct. 2(4x − 3) = 8x − 6, and −(7 − 2x) = −7 + 2x. Then 8x + 2x = 10x and −6 − 7 = −13, so the expression is 10x − 13."
++        },
++        {
++          "id": "MATH-ALG-007-v2-c",
++          "label": "C",
++          "text": "10x − 10",
++          "isCorrect": false,
++          "explanation": "This multiplies only the 4x by 2 and leaves the −3 alone: 8x − 3 − 7 + 2x = 10x − 10. The 2 must multiply both terms in the first parentheses."
++        },
++        {
++          "id": "MATH-ALG-007-v2-d",
++          "label": "D",
++          "text": "12x − 20",
++          "isCorrect": false,
++          "explanation": "This multiplies the second group by 2 as well: 8x − 6 − 14 + 4x = 12x − 20. The 2 applies only to (4x − 3). The second group is only subtracted."
++        }
++      ],
++      "solutionExplanation": "Distribute the 2 to both terms in the first parentheses: 2(4x) − 2(3) = 8x − 6. Subtracting the group (7 − 2x) means subtracting each term: −7 and −(−2x) = +2x. The expression becomes 8x − 6 − 7 + 2x. Combine like terms: 8x + 2x = 10x and −6 − 7 = −13. The expression is 10x − 13.\n\nTutor tip: Have the student multiply the 2 into both terms of (4x − 3) and nothing else (C, D), and change the sign of both terms of the subtracted group (A), before combining like terms.",
++      "commonTrap": "Students subtract the 7 but forget that subtracting −2x is the same as adding 2x, so they write 8x − 6 − 7 − 2x = 6x − 13. The minus sign in front of the parentheses changes the sign of every term inside.",
++      "tags": [
++        "ALG-EXP"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "trackerReviewer": "BA",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-007:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten as 2(4x − 3) − (7 − 2x), which adds a subtracted group so the minus sign must be distributed. Key B, 10x − 13. Distractors come from not changing the sign of −2x (6x − 13), distributing the 2 to only one term (10x − 10) and carrying the 2 into the second group (12x − 20). All choices are new (-v2 IDs). Pearson reference: Form B Math Item 26 (close match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-011",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "When y = 2, the equation 90/(y + 1) = 3x + 6 is true. What is the value of x?",
++      "choices": [
++        {
++          "id": "MATH-ALG-011-v2-a",
++          "label": "A",
++          "text": "8",
++          "isCorrect": true,
++          "explanation": "Correct. 90/(2 + 1) = 90/3 = 30, so 30 = 3x + 6. Subtract 6: 3x = 24. Divide by 3: x = 8."
++        },
++        {
++          "id": "MATH-ALG-011-v2-b",
++          "label": "B",
++          "text": "10",
++          "isCorrect": false,
++          "explanation": "This divides 30 by 3 without first subtracting 6: 30 ÷ 3 = 10. The 6 must be subtracted from both sides before dividing by 3."
++        },
++        {
++          "id": "MATH-ALG-011-v2-c",
++          "label": "C",
++          "text": "13",
++          "isCorrect": false,
++          "explanation": "This divides 90 by y instead of by y + 1: 90 ÷ 2 = 45, so 3x + 6 = 45, 3x = 39, and x = 13."
++        },
++        {
++          "id": "MATH-ALG-011-v2-d",
++          "label": "D",
++          "text": "30",
++          "isCorrect": false,
++          "explanation": "This is the value of 90/(y + 1) when y = 2. Students who stop at 30 = 3x + 6 have not solved for x."
++        }
++      ],
++      "solutionExplanation": "Substitute 2 for y: 90/(2 + 1) = 3x + 6. Simplify the left side: 90/3 = 30, so 30 = 3x + 6. Subtract 6 from both sides: 24 = 3x. Divide both sides by 3: x = 8.\n\nTutor tip: If the student chose B, have them undo the + 6 before dividing by 3; if C, have them substitute into the whole denominator, y + 1; if D, have them finish solving for x.",
++      "commonTrap": "Students divide 30 by 3 right away and get 10, skipping the + 6. Undo the addition first, then the multiplication.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-011:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten with a new frame and a step on each side: 90/(y + 1) = 3x + 6 at y = 2. Key A, 8. Distractors come from skipping the subtraction (10), dividing by y instead of y + 1 (13) and stopping at the left side's value (30). All choices are new (-v2 IDs). Pearson reference: Form B Math Item 18 (close match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-013",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "The fraction 9/x is equal to the decimal 0.36. What is the value of x?",
++      "choices": [
++        {
++          "id": "MATH-ALG-013-v2-a",
++          "label": "A",
++          "text": "2.5",
++          "isCorrect": false,
++          "explanation": "This reads 0.36 as 3.6. Then 9/x = 3.6, and x = 9 ÷ 3.6 = 2.5."
++        },
++        {
++          "id": "MATH-ALG-013-v2-b",
++          "label": "B",
++          "text": "4",
++          "isCorrect": false,
++          "explanation": "This is the number that 36 is divided by to get 9 (36 ÷ 9 = 4). That factor must also be used on the denominator, 100, to find x."
++        },
++        {
++          "id": "MATH-ALG-013-v2-c",
++          "label": "C",
++          "text": "25",
++          "isCorrect": true,
++          "explanation": "Correct. 0.36 = 36/100. Dividing the numerator and denominator by 4 gives 9/25, so x = 25."
++        },
++        {
++          "id": "MATH-ALG-013-v2-d",
++          "label": "D",
++          "text": "400",
++          "isCorrect": false,
++          "explanation": "This divides the numerator by 4 but multiplies the denominator by 4: 100 × 4 = 400. To keep the fraction equal to 0.36, both parts must be divided by 4."
++        }
++      ],
++      "solutionExplanation": "Write the decimal as a fraction: 0.36 = 36/100. The numerator must become 9, and 36 ÷ 4 = 9. Divide the denominator by 4 as well: 100 ÷ 4 = 25. So 0.36 = 9/25, and x = 25. Check: 9 ÷ 25 = 0.36.\n\nTutor tip: Have the student write the decimal over 100 first, then scale numerator and denominator by the same factor.",
++      "commonTrap": "Students see that 36 must be divided by 4 to get 9 and then multiply 100 by 4, getting 400. Whatever is done to the numerator must also be done to the denominator.",
++      "tags": [
++        "NUM-FR"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-013:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Reversed the task: the numerator is given and the denominator is unknown (9/x = 0.36). Key C, 25. Keeps the scale-factor, misread place value and wrong-direction scaling distractors. All choices get -v2 IDs; B keeps the text 4 but is a choice in a different question, so it is not treated as unchanged. Pearson reference: Form B Math Item 1 (close match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-014",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "A theater sold tickets for an afternoon show and an evening show. The number of tickets sold for the evening show was at least 15 more than twice the number sold for the afternoon show. Which inequality shows the relationship between the number of evening tickets, e, and the number of afternoon tickets, a?",
++      "choices": [
++        {
++          "id": "MATH-ALG-014-v2-a",
++          "label": "A",
++          "text": "e ≤ 2a + 15",
++          "isCorrect": false,
++          "explanation": "This reads \"at least\" as \"at most.\" This inequality says the evening show sold no more than 15 more than twice the afternoon number."
++        },
++        {
++          "id": "MATH-ALG-014-v2-b",
++          "label": "B",
++          "text": "e ≥ 2(a + 15)",
++          "isCorrect": false,
++          "explanation": "This adds 15 to the afternoon number before doubling it, which works out to e ≥ 2a + 30. The afternoon number is doubled first, and then 15 is added."
++        },
++        {
++          "id": "MATH-ALG-014-v2-c",
++          "label": "C",
++          "text": "e ≥ 2a + 15",
++          "isCorrect": true,
++          "explanation": "Correct. Twice the afternoon number is 2a, and 15 more than that is 2a + 15. \"At least\" means the evening number is greater than or equal to that amount."
++        },
++        {
++          "id": "MATH-ALG-014-v2-d",
++          "label": "D",
++          "text": "a ≥ 2e + 15",
++          "isCorrect": false,
++          "explanation": "This switches the two shows. It says the afternoon show sold at least 15 more than twice the number sold for the evening show."
++        }
++      ],
++      "solutionExplanation": "Start with the afternoon number, a. Twice that number is 2a. Fifteen more than twice that number is 2a + 15. The evening number, e, is at least this amount, so e is greater than or equal to it: e ≥ 2a + 15. Check with numbers: if a = 100, the evening show sold at least 2(100) + 15 = 215 tickets, so 220 tickets fits and 210 does not.\n\nTutor tip: Drill \"at least\" as ≥ (A) and \"15 more than twice a\" as 2a + 15, not 2(a + 15) (B); have the student test one value to catch switched variables (D).",
++      "commonTrap": "Students see \"at least\" and choose ≤, because \"least\" sounds like \"less.\" \"At least 2a + 15\" means 2a + 15 or more, so the symbol is ≥.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-014:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten in a new setting (theater tickets) with a doubling step: e ≥ 2a + 15. Key C. Distractors come from reading \"at least\" as \"at most\", adding before doubling and switching the two quantities. All choices are new (-v2 IDs). The diagnostic copy of this ID (content/revisions/diagnostic/math.json) is separate content and still needs the same treatment. Pearson reference: Form B Math Item 47 (loose match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-018",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "In the expressions below, a is a positive integer and b is a negative integer.\n\na − b\na²b\na + b\nb² ÷ a\nb ÷ (−a)\n\nWhich of the five expressions must be positive?",
++      "choices": [
++        {
++          "id": "MATH-ALG-018-v2-a",
++          "label": "A",
++          "text": "a − b and b² ÷ a only",
++          "isCorrect": false,
++          "explanation": "This reads the written minus sign in b ÷ (−a) as making the whole expression negative. But b is negative and −a is negative, and a negative number divided by a negative number is positive, so b ÷ (−a) must be positive too."
++        },
++        {
++          "id": "MATH-ALG-018-v2-b",
++          "label": "B",
++          "text": "a − b, b² ÷ a, and b ÷ (−a)",
++          "isCorrect": true,
++          "explanation": "Correct. a − b is a positive number plus a positive number, since a − b = a + (−b) and −b is positive, b² ÷ a is a positive number divided by a positive number, and b ÷ (−a) is a negative number divided by a negative number. All three must be positive. a²b is always negative, and a + b can be positive, negative or zero."
++        },
++        {
++          "id": "MATH-ALG-018-v2-c",
++          "label": "C",
++          "text": "a − b, a + b, b² ÷ a, and b ÷ (−a)",
++          "isCorrect": false,
++          "explanation": "This adds a + b, assuming a sum that includes a positive number is positive. If b is farther from 0 than a, the sum is negative: 2 + (−5) = −3. So a + b does not have to be positive."
++        },
++        {
++          "id": "MATH-ALG-018-v2-d",
++          "label": "D",
++          "text": "a − b, a²b, b² ÷ a, and b ÷ (−a)",
++          "isCorrect": false,
++          "explanation": "This adds a²b, as if the square made the whole product positive. Only a is squared, so a² is positive, but it is multiplied by b, which is negative. A positive number times a negative number is negative, so a²b is always negative."
++        }
++      ],
++      "solutionExplanation": "Check each expression using the signs of a and b. a − b: subtracting a negative number is the same as adding a positive number, so a − b is always positive. a²b: a² is positive, and a positive number times the negative number b is negative. a + b: the sign depends on which number is farther from 0. For example, 5 + (−2) = 3, but 2 + (−5) = −3, so a + b does not have to be positive. b² ÷ a: b² is positive (a negative number times itself), and a positive number divided by a positive number is positive. b ÷ (−a): −a is negative, and a negative number divided by a negative number is positive. So a − b, b² ÷ a and b ÷ (−a) must be positive, which is choice B.\n\nTutor tip: If the student chose C, show a counterexample such as 2 + (−5); if D, show that squaring one factor does not change the sign of the product; if A, review dividing two negatives.",
++      "commonTrap": "Students add a + b because a is positive, which leads to choice C. A sum of a positive number and a negative number has the sign of the number farther from 0, so a + b is negative whenever b is farther from 0 than a.",
++      "tags": [
++        "NUM-INT",
++        "ALG-EXP"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-018:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten with mixed signs (a positive, b negative), five new expressions and a \"must be positive\" condition; the answer is now an explicit set instead of a count, because with a count two opposite errors landed on the key. Three expressions were replaced because they matched Form D Math Item 9. Key B. Moved to Module 2 (five expressions and a \"must\" condition). All choices are new (-v2 IDs). Pearson reference: Form C Math Item 18 (close match). Passed independent review (2026-12-12, 2 rounds, 3 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-026",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "A bike shop repaired b bikes in June. In July, it repaired 5 fewer than twice the number of bikes it repaired in June. In August, it repaired 3 times as many bikes as it did in July. Which expression represents the number of bikes the shop repaired in August?",
++      "choices": [
++        {
++          "id": "MATH-ALG-026-v2-a",
++          "label": "A",
++          "text": "6b − 30",
++          "isCorrect": false,
++          "explanation": "This subtracts 5 before doubling, writing July as 2(b − 5) = 2b − 10. Then August is 3(2b − 10) = 6b − 30. \"5 fewer than twice b\" means double b first, then subtract 5."
++        },
++        {
++          "id": "MATH-ALG-026-v2-b",
++          "label": "B",
++          "text": "6b − 15",
++          "isCorrect": true,
++          "explanation": "Correct. July is 2b − 5. August is 3 times that: 3(2b − 5) = 6b − 15."
++        },
++        {
++          "id": "MATH-ALG-026-v2-c",
++          "label": "C",
++          "text": "6b − 5",
++          "isCorrect": false,
++          "explanation": "This multiplies only the 2b by 3: 3 × 2b − 5 = 6b − 5. The whole July amount, 2b − 5, must be tripled, including the 5."
++        },
++        {
++          "id": "MATH-ALG-026-v2-d",
++          "label": "D",
++          "text": "15 − 6b",
++          "isCorrect": false,
++          "explanation": "This reverses the subtraction, writing July as 5 − 2b. Then August is 3(5 − 2b) = 15 − 6b. \"5 fewer than twice b\" means start with 2b and take away 5."
++        }
++      ],
++      "solutionExplanation": "June: b bikes. July: twice the June number is 2b, and 5 fewer than that is 2b − 5. August: 3 times the July number is 3(2b − 5). Distribute the 3 to both terms: 3(2b) − 3(5) = 6b − 15.\n\nTutor tip: Have the student translate \"5 fewer than twice b\" as 2b − 5, doubling first and then subtracting (A, D), and distribute the 3 to both terms (C).",
++      "commonTrap": "Students triple only the 2b and write 6b − 5. The 3 multiplies July's whole amount, so the 5 is tripled too.",
++      "tags": [
++        "ALG-EXP"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-026:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten as a chained month-to-month relation with a subtraction before a multiplication (bike repairs). Key B, 6b − 15. Distractors come from subtracting before doubling, tripling only one term and reversing the subtraction. All choices are new (-v2 IDs). Pearson reference: Form C Math Item 5 (loose match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-NUM-002",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "The sum of three consecutive odd integers is −33. If p is the greatest of the three integers and q is the least, what is the value of p − 2q?",
++      "choices": [
++        {
++          "id": "MATH-NUM-002-v2-a",
++          "label": "A",
++          "text": "−35",
++          "isCorrect": false,
++          "explanation": "This finds the correct integers but treats subtracting −26 as subtracting 26: −9 − 2(−13) becomes −9 − 26 = −35. Subtracting −26 is the same as adding 26."
++        },
++        {
++          "id": "MATH-NUM-002-v2-b",
++          "label": "B",
++          "text": "5",
++          "isCorrect": false,
++          "explanation": "This takes −9 as the least integer and −13 as the greatest: −13 − 2(−9) = −13 + 18 = 5. Among negative numbers, the one farther from 0 is less, so −13 is the least."
++        },
++        {
++          "id": "MATH-NUM-002-v2-c",
++          "label": "C",
++          "text": "14",
++          "isCorrect": false,
++          "explanation": "This uses consecutive integers instead of consecutive odd integers. The integers would be −12, −11 and −10, and −10 − 2(−12) = −10 + 24 = 14."
++        },
++        {
++          "id": "MATH-NUM-002-v2-d",
++          "label": "D",
++          "text": "17",
++          "isCorrect": true,
++          "explanation": "Correct. The integers are −13, −11 and −9. Then p − 2q = −9 − 2(−13) = −9 + 26 = 17."
++        }
++      ],
++      "solutionExplanation": "Let the least integer be n. Consecutive odd integers are 2 apart, so the three integers are n, n + 2 and n + 4. Their sum is 3n + 6 = −33, so 3n = −39 and n = −13. The integers are −13, −11 and −9. The greatest is p = −9, and the least is q = −13. Then p − 2q = −9 − 2(−13) = −9 + 26 = 17.\n\nTutor tip: Have the student set up n, n + 2, n + 4 and check which value is least when all three are negative; if A, review subtracting a negative.",
++      "commonTrap": "Students choose −9 as the least integer because 9 is less than 13, which gives −13 − 2(−9) = 5. On a number line, −13 is to the left of −9, so −13 is the least.",
++      "tags": [
++        "NUM-INT",
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "AC",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-NUM-002:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten with three consecutive odd integers summing to −33 and a different final expression, p − 2q. Key D, 17. Distractors come from swapping least and greatest, using consecutive instead of odd integers and a sign error when subtracting a negative. Added ALG-LIN as a second tag. All choices are new (-v2 IDs). Pearson reference: Form A Math Item 14 (loose match). Passed independent review (2026-12-12, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-107",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Maya is laying a row of tiles. The first 3 tiles are white. Starting with the 4th tile, the colors follow the pattern red, orange, yellow, green, blue, and then the pattern repeats in the same order. What color is the 200th tile?",
++      "choices": [
++        {
++          "id": "MATH-ALG-107-v2-a",
++          "label": "A",
++          "text": "red",
++          "isCorrect": false,
++          "explanation": "This subtracts 4 because the pattern starts at the 4th tile: 200 − 4 = 196, and 196 ÷ 5 = 39 remainder 1, which gives red. Only 3 tiles come before the pattern, so the 200th tile is the 197th tile of the pattern."
++        },
++        {
++          "id": "MATH-ALG-107-v2-b",
++          "label": "B",
++          "text": "orange",
++          "isCorrect": true,
++          "explanation": "Correct. Tiles 1 to 3 are white, so the 200th tile is the 197th tile of the pattern (200 − 3 = 197). 197 ÷ 5 = 39 remainder 2, so it is the 2nd color, orange."
++        },
++        {
++          "id": "MATH-ALG-107-v2-c",
++          "label": "C",
++          "text": "yellow",
++          "isCorrect": false,
++          "explanation": "This adds the 3 white tiles instead of subtracting them: 200 + 3 = 203, and 203 ÷ 5 = 40 remainder 3, which gives yellow. The white tiles come before the pattern, so they are taken away from 200, not added."
++        },
++        {
++          "id": "MATH-ALG-107-v2-d",
++          "label": "D",
++          "text": "blue",
++          "isCorrect": false,
++          "explanation": "This ignores the 3 white tiles: 200 ÷ 5 = 40 remainder 0, which gives the 5th color, blue. The pattern does not start until the 4th tile, so only 197 of the 200 tiles are in the pattern."
++        }
++      ],
++      "solutionExplanation": "The first 3 tiles are white, so the pattern starts at the 4th tile. The 200th tile is the 197th tile of the pattern, because 200 − 3 = 197. The pattern has 5 colors. Divide: 197 ÷ 5 = 39 remainder 2. After 39 full groups (195 pattern tiles), the next tile is red and the one after it is orange. The 200th tile is orange.\n\nTutor tip: If the student chose D, have them take away the 3 white tiles before dividing; if A or C, have them list tiles 1 to 10 to see that tile 4 is the 1st pattern tile, so they subtract 3.",
++      "commonTrap": "Students divide 200 by 5 right away and answer blue, forgetting that the first 3 tiles are not part of the pattern. Subtract the 3 white tiles first, then divide.",
++      "tags": [
++        "NUM-FAC"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-107:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten as a repeating-pattern question: the tile row starts with 3 white tiles and then repeats a color cycle, which adds a step and keeps the old item's fencepost idea (choice A). Key B, orange. Retagged ALG-FUN to NUM-FAC. The ID keeps its ALG prefix because IDs never change. All choices are new (-v2 IDs). Pearson reference: Form A Math Item 42 (close match). Passed independent review (2026-12-12, 2 rounds, 5 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-108",
++      "subject": "MATH",
++      "subtype": "INDY-EE",
++      "module": "2",
++      "stem": "The fraction 4/7 written as a decimal is 0.571428571428..., where the six digits 571428 repeat without end. What is the sum of the first 40 digits after the decimal point?",
++      "ee": {
++        "instruction": "Enter your answer as a number.",
++        "acceptableAnswers": [
++          "179",
++          "179.0"
++        ]
++      },
++      "commonWrongAnswers": [
++        {
++          "answer": "162",
++          "explanation": "This counts only the 6 full groups of 571428: 6 × 27 = 162. Six groups cover 36 digits, so 4 more digits, 5, 7, 1 and 4, still have to be added."
++        },
++        {
++          "answer": "189",
++          "explanation": "This rounds 40 ÷ 6 up to 7 full groups: 7 × 27 = 189. Seven groups would be 42 digits, 2 more than the 40 the question asks for."
++        },
++        {
++          "answer": "177",
++          "explanation": "This adds the 4 leftover digits from the end of the group, 1 + 4 + 2 + 8 = 15, so 162 + 15 = 177. After 36 digits a new group starts, so the next 4 digits are the first 4 of the group: 5, 7, 1 and 4."
++        },
++        {
++          "answer": "175",
++          "explanation": "This counts only 3 leftover digits, 5 + 7 + 1 = 13, so 162 + 13 = 175. The digits after the 36th are the 37th, 38th, 39th and 40th, which is 4 digits, not 3."
++        },
++        {
++          "answer": "180",
++          "explanation": "This multiplies the group sum by 40 ÷ 6 as if it were a whole number of groups: (40/6) × 27 = 180. That treats every digit as the average digit, 4.5. The 4 leftover digits are 5, 7, 1 and 4, which add to 17, not 4 × 4.5 = 18."
++        }
++      ],
++      "solutionExplanation": "One group of the repeating digits, 571428, has a sum of 5 + 7 + 1 + 4 + 2 + 8 = 27. Divide 40 by 6: 40 ÷ 6 = 6 remainder 4. So the first 40 digits are 6 full groups (36 digits) plus the first 4 digits of the next group, 5, 7, 1 and 4. The sum is 6 × 27 + (5 + 7 + 1 + 4) = 162 + 17 = 179.\n\nTutor tip: Have the student split 40 digits into full groups plus a partial group, and check that the partial group starts at the first repeating digit (162, 177, 175) and is not averaged in (180).",
++      "commonTrap": "Students stop at the 6 full groups and answer 162, forgetting the 37th to 40th digits. After 36 digits the pattern starts over, so those 4 digits are 5, 7, 1 and 4, which add 17.",
++      "tags": [
++        "NUM-FAC",
++        "NUM-FR"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-108:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten as a repeating-pattern question: the sum of the first 40 digits of 4/7 = 0.571428... (6 full groups plus 5, 7, 1, 4 = 179). Kept numeric entry (INDY-EE); accepted 179 and 179.0. Five common wrong answers (162, 189, 177, 175, 180) each tied to a named error. Retagged ALG-FUN, NUM-INT to NUM-FAC, NUM-FR. The ID keeps its ALG prefix. Module 2 (full groups plus a partial group). Pearson reference: Form A Math Item 42 (loose match). Passed independent review (2026-12-12, 2 rounds, 4 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-GEO-003",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "On a number line, point M is the midpoint of segment JK. Point J is at −9, and point M is at −2. At what number is point K?",
++      "choices": [
++        {
++          "id": "MATH-GEO-003-v2-a",
++          "label": "A",
++          "text": "−13",
++          "isCorrect": false,
++          "explanation": "This finds the distance from J to M as −2 − 9 = −11 instead of −2 − (−9) = 7, then moves that amount from M: −2 + (−11) = −13. Subtracting a negative number is the same as adding its opposite, so the distance is 7 and K is at −2 + 7 = 5."
++        },
++        {
++          "id": "MATH-GEO-003-v2-b",
++          "label": "B",
++          "text": "−5.5",
++          "isCorrect": false,
++          "explanation": "This averages J and M: (−9 + (−2)) ÷ 2 = −5.5. That is the midpoint of JM, not the location of K. M is the midpoint, so K is the same distance past M as J is before it."
++        },
++        {
++          "id": "MATH-GEO-003-v2-c",
++          "label": "C",
++          "text": "5",
++          "isCorrect": true,
++          "explanation": "Correct. From J at −9 to M at −2 is 7 units to the right. K is another 7 units to the right of M: −2 + 7 = 5."
++        },
++        {
++          "id": "MATH-GEO-003-v2-d",
++          "label": "D",
++          "text": "7",
++          "isCorrect": false,
++          "explanation": "This is the distance from J to M, −2 − (−9) = 7. It tells how far K is from M, not where K is. Add it to M: −2 + 7 = 5."
++        }
++      ],
++      "solutionExplanation": "A midpoint is the same distance from both endpoints. From J at −9 to M at −2 is −2 − (−9) = 7 units. So K is 7 units to the right of M: −2 + 7 = 5. Check: the midpoint of −9 and 5 is (−9 + 5) ÷ 2 = −2, which is M.\n\nTutor tip: Have the student sketch the number line and mark equal distances on both sides of the midpoint.",
++      "commonTrap": "Students treat the distance from J to M, 7, as the answer, or average the two numbers they are given and get −5.5. M is already the midpoint, so K is found by moving the same distance again past M.",
++      "tags": [
++        "GEO-COO",
++        "NUM-INT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "trackerReviewer": "AC",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 12 rewrite)"
++      ],
++      "createdAt": "2026-10-12T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-GEO-003:1"
++      ],
++      "revisionNotes": "Dec 2026 triage revision. Rewritten as a number line midpoint question: J at −9, midpoint M at −2, find K. Key C, 5. Added NUM-INT as a second tag. All choices are new (-v2 IDs). The diagnostic copy of MATH-GEO-003 (coordinate plane) is separate content and is not changed. Pearson reference: Form B Math Item 35 (loose match). Passed independent review (2026-12-12, 2 rounds, 1 issue fixed). Provisional until Jed reviews it."
+     }
+   ]
+ }
+diff --git a/src/test/auditCoverage.test.ts b/src/test/auditCoverage.test.ts
+index 5877b51..3b6eca6 100644
+--- a/src/test/auditCoverage.test.ts
++++ b/src/test/auditCoverage.test.ts
+@@ -1,8 +1,9 @@
+ /**
+- * Audit reconciliation (content/audit/2026-10-17): every audited version still exists, every
+- * finding has exactly one ledger disposition, and every "fixed" finding points at a revision
+- * that cites it. Plus linked-item and near-duplicate safety.
++ * Audit reconciliation (content/audit/2026-10-17, plus later sets such as the Dec 2026 triage):
++ * every audited version still exists, every finding has exactly one ledger disposition, and every
++ * "fixed" finding points at a revision that cites it. Plus linked-item and near-duplicate safety.
+  */
++import { readdirSync } from "node:fs";
+ import path from "node:path";
+ import { describe, expect, it } from "vitest";
+ import { rawRevisionFiles } from "@/data/contentRevisions";
+@@ -10,11 +11,25 @@ import { loadContentBatches } from "@/data/contentBatches";
+ import { diagnosticQuestions } from "@/data/diagnosticQuestions";
+ import { trackerQuestions } from "@/data/trackerQuestions";
+ import { loadFullPracticeCatalog, loadRevisedBank } from "@/data/questionCatalog";
+-import { AUDIT_DIR, readCsv, readFindingsIndex, readLedger } from "./contentFixtures";
++import { AUDIT_DIR, ROOT, readCsv, readFindingsIndex, readJson, readLedger } from "./contentFixtures";
+ 
+ const index = readFindingsIndex();
+ const ledger = readLedger();
+ 
++/** Same cutoff as the pipeline gate (contentPipeline.test.ts): later batches are gated there, not by the audit. */
++const AUDIT_SNAPSHOT = "2026-10-17";
++
++/** Bank IDs first added by a batch dated after the audit snapshot (independent review is enforced on these). */
++function postAuditBatchIds(): Set<string> {
++  const dir = path.join(ROOT, "content/batches");
++  return new Set(
++    readdirSync(dir, { withFileTypes: true })
++      .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}/.test(d.name) && d.name.slice(0, 10) > AUDIT_SNAPSHOT)
++      .flatMap((d) => readJson<{ questions: { id: string }[] }>(path.join(dir, d.name, "questions.json")).questions)
++      .map((q) => q.id),
++  );
++}
++
+ describe("coverage of the 442 audited versions", () => {
+   const rows = readCsv(path.join(AUDIT_DIR, "all-reviewed-versions.csv"));
+   const bankIds = new Set([...trackerQuestions, ...loadContentBatches().questions].map((q) => q.id));
+@@ -33,9 +48,11 @@ describe("coverage of the 442 audited versions", () => {
+   });
+ 
+   it("source has no IDs the audit never saw (drift since the audited commit)", () => {
++    // New items from post-audit batches are exempt: the pipeline gate requires their independent review.
+     const audited = new Set(rows.map((r) => `${r.version}:${r.id}`));
++    const postAudit = postAuditBatchIds();
+     const unseen = [
+-      ...[...bankIds].map((id) => `bank:${id}`),
++      ...[...bankIds].filter((id) => !postAudit.has(id)).map((id) => `bank:${id}`),
+       ...[...diagnosticIds].map((id) => `diagnostic:${id}`),
+     ].filter((key) => !audited.has(key));
+     expect(unseen).toEqual([]);
+diff --git a/src/test/contentFixtures.ts b/src/test/contentFixtures.ts
+index 9a98195..00dd5e9 100644
+--- a/src/test/contentFixtures.ts
++++ b/src/test/contentFixtures.ts
+@@ -4,7 +4,17 @@ import { loadDiagnosticQuestionCatalog, loadRevisedBank } from "@/data/questionC
+ import type { ContentTrack, Passage, Question } from "@/types";
+ 
+ export const ROOT = path.resolve(__dirname, "../..");
++/** The 2026-10-17 audit: the 442 audited versions (CSV) and its findings. */
+ export const AUDIT_DIR = path.join(ROOT, "content/audit/2026-10-17");
++/** Every audit set (content/audit/<set>/): the Oct-17 audit plus later triage sets. */
++export const AUDIT_ROOT = path.join(ROOT, "content/audit");
++
++function auditSets(): string[] {
++  return readdirSync(AUDIT_ROOT, { withFileTypes: true })
++    .filter((d) => d.isDirectory())
++    .map((d) => d.name)
++    .sort();
++}
+ 
+ export interface TrackContent {
+   track: ContentTrack;
+@@ -74,13 +84,16 @@ export interface LedgerEntry {
+   note: string;
+ }
+ 
++/** Ledger entries from every audit set; `file` is `<set>/<area>.json`. */
+ export function readLedger(): { file: string; entry: LedgerEntry }[] {
+-  const dir = path.join(AUDIT_DIR, "ledger");
+-  if (!existsSync(dir)) return [];
+-  return readdirSync(dir)
+-    .filter((f) => f.endsWith(".json"))
+-    .sort()
+-    .flatMap((f) => readJson<LedgerEntry[]>(path.join(dir, f)).map((entry) => ({ file: f, entry })));
++  return auditSets().flatMap((set) => {
++    const dir = path.join(AUDIT_ROOT, set, "ledger");
++    if (!existsSync(dir)) return [];
++    return readdirSync(dir)
++      .filter((f) => f.endsWith(".json"))
++      .sort()
++      .flatMap((f) => readJson<LedgerEntry[]>(path.join(dir, f)).map((entry) => ({ file: `${set}/${f}`, entry })));
++  });
+ }
+ 
+ export interface FindingIndexEntry {
+@@ -94,6 +107,10 @@ export interface FindingIndexEntry {
+   summary: string;
+ }
+ 
++/** Findings from every audit set's findings-index.json (union; keys must be unique across sets). */
+ export function readFindingsIndex(): FindingIndexEntry[] {
+-  return readJson<{ findings: FindingIndexEntry[] }>(path.join(AUDIT_DIR, "findings-index.json")).findings;
++  return auditSets()
++    .map((set) => path.join(AUDIT_ROOT, set, "findings-index.json"))
++    .filter((file) => existsSync(file))
++    .flatMap((file) => readJson<{ findings: FindingIndexEntry[] }>(file).findings);
+ }
+diff --git a/src/test/contentIntegrity.test.ts b/src/test/contentIntegrity.test.ts
+index 6787371..5ee359a 100644
+--- a/src/test/contentIntegrity.test.ts
++++ b/src/test/contentIntegrity.test.ts
+@@ -28,7 +28,8 @@ function correctRaw(q: Question): string | undefined {
+ 
+ describe.each(tracks)("$track content", ({ track, questions, passages }) => {
+   it("has the expected record count", () => {
+-    expect(questions.length).toBe(track === "bank" ? 342 : 100);
++    // 342 audited bank records plus 1 post-audit pilot (content/batches/2026-12-13-pilots).
++    expect(questions.length).toBe(track === "bank" ? 343 : 100);
+   });
+ 
+   it("has unique IDs", () => {
+diff --git a/src/test/contentRevisions.test.ts b/src/test/contentRevisions.test.ts
+index 2f9eca7..8049f30 100644
+--- a/src/test/contentRevisions.test.ts
++++ b/src/test/contentRevisions.test.ts
+@@ -71,6 +71,13 @@ describe("revision files", () => {
+     (file.questions ?? []).map((rev) => ({ path, track: file.track, rev })),
+   );
+ 
++  /** Revisions of each ID in each track, lowest version first. */
++  const revisionChain = new Map<string, RawQuestionRevision[]>();
++  for (const { track, rev } of questionRevisions) {
++    const key = `${track}:${rev.id}`;
++    revisionChain.set(key, [...(revisionChain.get(key) ?? []), rev].sort((a, b) => a.contentVersion - b.contentVersion));
++  }
++
+   it("revise each ID at most once per version within a track", () => {
+     const seen = new Set<string>();
+     for (const { track, rev } of questionRevisions) {
+@@ -86,24 +93,31 @@ describe("revision files", () => {
+       const original = originals[track].get(rev.id);
+       expect(original, "revision targets an ID that does not exist in this track").toBeDefined();
+       expect(rev.subject).toBe(original!.subject);
+-      expect(rev.contentVersion).toBe((original!.contentVersion ?? 1) + 1);
++      // Versions per ID form original + 1, + 2, ...: each revision is one above the version it replaces.
++      const chain = revisionChain.get(`${track}:${rev.id}`)!;
++      const position = chain.indexOf(rev);
++      const previous: Question =
++        position === 0 ? original! : (chain[position - 1] as unknown as Question);
++      expect(rev.contentVersion).toBe((original!.contentVersion ?? 1) + 1 + position);
+       expect(["feedback", "substantive", "scope-rewrite", "metadata"]).toContain(rev.changeType);
+       expect(rev.auditFindings.length).toBeGreaterThan(0);
+       for (const key of rev.auditFindings) expect(findingKeys.has(key), `unknown finding ${key}`).toBe(true);
+       expect(rev.revisionNotes.trim().length).toBeGreaterThan(10);
+       expect(rev.reviewStatus, "a revision is never human approval").not.toBe("final");
+       expect(JSON.stringify(rev)).not.toBe(JSON.stringify(original));
++      expect(JSON.stringify(rev)).not.toBe(JSON.stringify(previous));
+ 
+-      const before = answerUnits(original!);
++      // Compare with the version this revision replaces (the original for v2, the v2 record for v3).
++      const before = answerUnits(previous);
+       const after = answerUnits(rev as unknown as Question);
+       if (rev.changeType === "feedback" || rev.changeType === "metadata") {
+         expect(taskSignature(rev as unknown as Question), "feedback revisions keep the task and key").toBe(
+-          taskSignature(original!),
++          taskSignature(previous),
+         );
+       } else {
+         for (const [id, signature] of after) {
+           if (before.has(id)) {
+-            expect(signature, `changed content reuses ID ${id}; give it a new -v2 ID`).toBe(before.get(id));
++            expect(signature, `changed content reuses ID ${id}; give it a new -v2/-v3 ID`).toBe(before.get(id));
+           }
+         }
+       }
