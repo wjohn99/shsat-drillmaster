@@ -7,3 +7,7 @@ Drafts of the rewrites and small fixes the Dec 12 triage of the next 55 bank que
 - `ela-passage-RC-P102.json`: one-sentence fix to paragraph 2 (removes the unsupported claim that 1835 New York was built largely of wood). No question quotes the sentence.
 
 Each explanation ends with a "Tutor tip:" line for the tutor. Pearson items are cited by form and item number only.
+
+## Ready to apply
+
+`ready-to-apply.patch` turns these 25 drafts and the RC-P102 fix into app records. It stacks on `../2026-12-12-rewrites-pending-jed/ready-to-apply.patch` (apply that one first). Both apply cleanly to main as of a22399c, and all 2,040 tests pass with both. Apply only after Jed OKs the items, dropping any he has not OKed, then run the tests and publish. Moving ELA-RC-124 to second place in its set would need the batch file reordered (there is no order field), so it is left for a separate decision.

@@ -1,0 +1,2051 @@
+diff --git a/content/audit/2026-12-09-triage/findings-index.json b/content/audit/2026-12-09-triage/findings-index.json
+index b6e244b..0142137 100644
+--- a/content/audit/2026-12-09-triage/findings-index.json
++++ b/content/audit/2026-12-09-triage/findings-index.json
+@@ -1,5 +1,5 @@
+ {
+-  "description": "Findings from the December 2026 Pearson benchmark triage of the practice bank (bank track only). Sources: content/triage/2026-12-09-first-50/records.json, content/triage/2026-12-12-next-55/records.json, the content owner's Dec 12 second-round answer Q3 (topic rewrites), and the Dec 12 rewrite list. The triage records hold verdicts and scores, not severities: severity here is assigned by this index (small-fix = low, rewrite = medium). Pearson items are cited by form and item number only.",
++  "description": "Findings from the December 2026 Pearson benchmark triage of the practice bank (bank track only). Sources: content/triage/2026-12-09-first-50/records.json, content/triage/2026-12-12-next-55/records.json, the content owner's Dec 12 second-round answer Q3 (topic rewrites), the Dec 12 rewrite list, and the Dec 13 next-55 fixes (content/triage/2026-12-13-next-55-fixes), including one passage fact check. The triage records hold verdicts and scores, not severities: severity here is assigned by this index (small-fix = low, rewrite = medium). Pearson items are cited by form and item number only.",
+   "findings": [
+     {
+       "key": "TRIAGE:bank:MATH-ALG-002:1",
+@@ -204,6 +204,318 @@
+       "required": true,
+       "severity": "medium",
+       "summary": "Midpoint in the coordinate plane; only number line midpoints appear on Forms A to D (Form B Math Item 35, Form C Math Item 17). Content owner's Dec 12 answer (Q3): rewrite as a number line midpoint question."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-028:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-028"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form C Math Item 14; key correct: yes; scored 1 on twist). A template clone of the Pearson item: same value of x, same expression structure and question, only coefficients changed; the Pearson item's negative-result twist was lost."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-029:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-029"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Math Item 7; key correct: yes; scored 1 on steps, twist). A near copy of the Pearson item's chain-of-equalities setup and question, with only multiplying links, so it was easier than the item it matched."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-030:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-030"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form B Math Item 23; key correct: yes). A number swap of the Pearson item: same multiple-of-age setup and the same steps."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-032:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-032"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form C Math Item 7; key correct: yes; scored 1 on twist, distractors). Duplicated MATH-ALG-102 (same reversal skill, same key x < −4, also shared with MATH-ALG-116); the bank lacks the positive-coefficient, no-reversal twist."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-APP-001:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-APP-001"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form A Math Item 30; key correct: yes). Near-verbatim copy of the Pearson item's wording and setting with new names and numbers."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-APP-007:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-APP-007"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form B Math Item 38; key correct: yes). Simple interest does not appear on Forms A to D (Dec 12 rule: off-form topic is rewritten or retired)."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-104:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-104"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form C Math Item 35; key correct: yes). The common trap named no wrong answer (it described getting stuck), against the Dec 12 rule that every trap is tied to a named error."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-106:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-106"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form A Math Item 8; key correct: yes; scored 1 on distractors). Choice B (60, tickets split evenly) was a guess, not a computation error."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-ALG-109:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-ALG-109"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form A Math Item 27; key correct: yes; scored 1 on steps, twist, numbersFormat). Four one- or two-step equations with positive whole numbers; below the Pearson item's negative-factor level (scored 1 on steps, twist and numbers format)."
++    },
++    {
++      "key": "TRIAGE:bank:MATH-APP-005:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "MATH-APP-005"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form B Math Item 8; key correct: yes; scored 1 on twist, distractors). Choices B (3) and D (4½) were rounding guesses, not computation errors."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-002:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-002"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (close match to Pearson Form D Passage Set 3 Item 5; key correct: yes; scored 1 on twist). Cross-item giveaway: ELA-RC-001's stem printed this item's keyed sentence, and the set tested the same \"no single bee decides\" claim three times."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-001:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes; sibling giveaway found during the Dec 13 fixes (content/triage/2026-12-13-next-55-fixes)",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-001"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict ready (loose match to Pearson Form D Passage Set 3 Item 6; key correct: yes). Marked ready in the Dec 12 triage. During the Dec 13 fixes a sibling giveaway was found: choice A paraphrased the new key of ELA-RC-002 (the oldest foragers know the countryside), and its explanation and the trap quoted that key sentence."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-174:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-174"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (close match to Pearson Form A Passage Set 2 Item 4; key correct: yes; scored 1 on twist, distractors, wording). The stem nearly copied the Pearson stem, and two distractors only described other paragraphs, so they could be rejected by paragraph number."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-106:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-106"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (close match to Pearson Form C Passage Set 6 Item 5; key correct: yes; scored 1 on twist, numbersFormat, distractors). Choices were paraphrased details, not quoted sentences, and two distractors were obviously off-claim for a Module 2 item."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-107:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-107"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form C Passage Set 1 Item 1; key correct: yes; scored 1 on twist, distractors). Generic central-idea stem; choice C was a cartoon extreme, and B repeated the vote-before-fire trap that ELA-RC-109 also tests."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-108:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-108"
++      ],
++      "recommendation": "rewrite",
++      "required": true,
++      "severity": "medium",
++      "summary": "Triage verdict rewrite (loose match to Pearson Form C Passage Set 1 Item 2; key correct: yes; scored 1 on steps, finalStep, wording). Date-ordering drag and drop: Forms A to D never test sequence this way, it was a date lookup, it repeated the vote-before-fire trap, and one inference did not earn Module 2."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-109:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-109"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (close match to Pearson Form D Passage Set 3 Item 2; key correct: yes; scored 1 on distractors). Choice D (introducing the engineer) was a wrong-paragraph throwaway; Module 2 needs three live distractors."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-112:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-112"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form C Passage Set 1 Item 6; key correct: yes; scored 1 on distractors). Choice D was a joke distractor and B was easy to reject; Module 2 needs subtler wrong answers."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-113:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-113"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form A Passage Set 4 Item 5; key correct: yes; scored 1 on twist, distractors). Generic central-idea stem; choice A was a cartoon extreme."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-114:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-114"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (close match to Pearson Form A Passage Set 2 Item 4; key correct: yes; scored 1 on twist, distractors). Choices C and D could be rejected by checking paragraph numbers, not by reading paragraph 3's function."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-116:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes; sibling giveaway found during the Dec 13 fixes (content/triage/2026-12-13-next-55-fixes)",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-116"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict ready (close match to Pearson Form B Passage Set 1 Item 2; key correct: yes). Marked ready in the Dec 12 triage. During the Dec 13 fixes a sibling giveaway was found: choice D described paragraph 5 and restated the second half of ELA-RC-113's key."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-117:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-117"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form D Passage Set 3 Item 1; key correct: yes; scored 1 on twist, distractors). Choice A was a throwaway extreme, and the key was a close synonym swap of paragraph 7's last sentence, so the inference was shallow."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-119:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-119"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form D Passage Set 1 Item 1; key correct: yes; scored 1 on twist, distractors). Generic central-idea stem; choice C was a cartoon extreme."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-120:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-120"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form D Passage Set 1 Item 3; key correct: yes; scored 1 on distractors). Choice D (describes ring vaccination) was a wrong-paragraph throwaway."
++    },
++    {
++      "key": "TRIAGE:bank:ELA-RC-124:1",
++      "source": "content/triage/2026-12-12-next-55/records.json (2026-12-12 triage), with the triage issue notes",
++      "track": "bank",
++      "ids": [
++        "ELA-RC-124"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Triage verdict small-fix (loose match to Pearson Form C Passage Set 6 Item 7; key correct: yes; scored 1 on steps, twist, distractors). Each description paraphrased its paragraph's opening sentence, so the item was keyword matching, and the one decoy fit no paragraph; not Module 2 as written. The whole-passage structure item also sits last in its set."
++    },
++    {
++      "key": "TRIAGE:bank:RC-P102:1",
++      "source": "Dec 13 fact check during the next-55 fixes (content/triage/2026-12-13-next-55-fixes/ela-passage-RC-P102.json)",
++      "track": "bank",
++      "ids": [
++        "RC-P102"
++      ],
++      "recommendation": "small-fix",
++      "required": true,
++      "severity": "low",
++      "summary": "Paragraph 2 said 1835 New York was \"a city built largely of wood\"; sources do not support that claim as stated (the district the fire burned was largely commercial, with masonry buildings, and sources disagree on how much was wood)."
+     }
+   ]
+ }
+diff --git a/content/audit/2026-12-09-triage/ledger/ela-bank-reading.json b/content/audit/2026-12-09-triage/ledger/ela-bank-reading.json
+new file mode 100644
+index 0000000..7fbce8a
+--- /dev/null
++++ b/content/audit/2026-12-09-triage/ledger/ela-bank-reading.json
+@@ -0,0 +1,98 @@
++[
++  {
++    "key": "TRIAGE:bank:ELA-RC-002:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-002@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Rewrote the evidence item onto a claim no other item in the set tests: the swarm relies on its experienced oldest foragers (paragraph 2). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-001:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-001@3",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Small fix so no item in the set prints another's answer: choice A paraphrased ELA-RC-002's new key (the oldest foragers know the countryside), and its explanation and the trap quoted that key sentence. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-174:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-174@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Reworded the stem, which nearly copied the Pearson stem. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-106:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-106@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Each choice is now a quoted passage sentence with its paragraph number. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-107:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-107@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Anchored the generic stem to the passage's opening sentence. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-108:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-108@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Rewrote the date-ordering drag and drop, a format Pearson does not use for sequence, as a four-choice summary item on the model of C Passage Set 1 Item 2 and A Passage Set 4 Item 7. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-109:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-109@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Replaced D (introducing the engineer, a wrong-paragraph throwaway) with a plausible misreading of the fire's purpose: that it shows the firefighters lacked skill, when the paragraph blames frozen hydrants and wells. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-112:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-112@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Replaced D (reservoirs removed because people disliked the Egyptian walls, a joke distractor) with an overstated cause: the aqueduct as the main reason New York grew (paragraph 7 says only that it allowed growth). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-113:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-113@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Anchored the generic stem to the last sentence of paragraph 1, which also makes the new A a live trap. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-114:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-114@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Replaced C (instruments not in the paragraph) and D (Vassar, a wrong-paragraph choice), which students could reject by checking paragraph numbers, with misread functions of paragraph 3: reading at the Atheneum replacing her father's teaching (paragraph 2 says he taught her; paragraph 3 adds reading), and the hometown comparison read as a preference rather than as a measure of how well she knew the sky. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-116:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-116@3",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Small fix so no item in the set prints another's answer: choice D (Mitchell used her fame to create opportunities for other women) described paragraph 5 and restated the second half of ELA-RC-113's key. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-117:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-117@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Replaced A (women naturally better at astronomy, a throwaway extreme) with a plausible misreading that mixes up where Mitchell taught (Vassar, paragraph 5) with what she argued (a fair chance, paragraph 7). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-119:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-119@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Anchored the generic stem to the last sentence of paragraph 1. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-120:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-120@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Replaced D (describes ring vaccination, a wrong-paragraph throwaway) with a misread relationship: more reasons for doubt, which ignores the word however that opens paragraph 4. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:ELA-RC-124:1",
++    "disposition": "fixed",
++    "revision": "bank:ELA-RC-124@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Each keyed description now states what its paragraph does instead of restating its first sentence, and three decoys fit paragraphs that have no box (1, 6 and 7), each tempting for a nearby box, so students must read for function; the instruction now says three descriptions will not be used. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:RC-P102:1",
++    "disposition": "fixed",
++    "revision": "bank:RC-P102@2",
++    "note": "Paragraph 2 sentence reworded to make no claim about building materials; no question quotes it. Provisional; pending Jed's review."
++  }
++]
+diff --git a/content/audit/2026-12-09-triage/ledger/math-bank.json b/content/audit/2026-12-09-triage/ledger/math-bank.json
+index b193026..c0fd507 100644
+--- a/content/audit/2026-12-09-triage/ledger/math-bank.json
++++ b/content/audit/2026-12-09-triage/ledger/math-bank.json
+@@ -70,5 +70,65 @@
+     "disposition": "fixed",
+     "revision": "bank:MATH-GEO-003@2",
+     "note": "Dec 12 rewrite draft moved into the overlay unchanged in wording. Rewritten as a number line midpoint question: J at −9, midpoint M at −2, find K. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-028:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-028@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Rewrote the template clone of C 14 (same x = −2 and the same three-term sums). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-029:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-029@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Rewrote the near copy of B 7 (same chain-of-equalities setup and the same 'greatest value' question, with only multiplying links). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-030:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-030@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Rewrote the number swap of B 23 (same multiple-of-age setup, future age given, past age asked). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-032:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-032@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Rewrote to stop duplicating MATH-ALG-102 (same reversal skill and the same key, x < −4, also shared with MATH-ALG-116). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-APP-001:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-APP-001@3",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Full rewrite of the near-verbatim copy of A 30 (same slides setting and the same wording with new names and numbers). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-APP-007:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-APP-007@3",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Moved the item off simple interest, which is not on Forms A to D, to weekly class savings (B 38 for two growing totals, D 45 for the weekly saving context). Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-104:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-104@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Applied the triage fix: replaced the commonTrap, which named no wrong answer, with the 11 path. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-106:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-106@3",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Applied the triage fix: replaced choice B (60, a guess that the tickets were split evenly) with 64, which comes from the all-adult method divided by the $5 student price instead of the $4 price difference. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-ALG-109:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-ALG-109@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Applied the triage fix: replaced zone 4, 3(x − 2) = 15, with −2(x − 3) = 24 (key −9) to add A 27's negative-factor twist. Provisional; pending Jed's review."
++  },
++  {
++    "key": "TRIAGE:bank:MATH-APP-005:1",
++    "disposition": "fixed",
++    "revision": "bank:MATH-APP-005@2",
++    "note": "Dec 13 fix draft moved into the overlay unchanged in wording. Applied the triage fix: replaced B (3, a rounding guess) with 2¼ (multiplies whole parts and fraction parts separately) and D (4½, a rounding guess) with 4 (adds the scale factor instead of multiplying). Provisional; pending Jed's review."
+   }
+ ]
+diff --git a/content/revisions/bank/ela-reading.json b/content/revisions/bank/ela-reading.json
+index 645d3b1..9f241d4 100644
+--- a/content/revisions/bank/ela-reading.json
++++ b/content/revisions/bank/ela-reading.json
+@@ -924,6 +924,910 @@
+         "VOCAB:bank:ELA-RC-134",
+         "ELA-RC-P02"
+       ]
++    },
++    {
++      "id": "ELA-RC-002",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P-001",
++      "stem": "Which sentence from the passage best supports the idea that the swarm relies on experienced bees to find its new home?",
++      "choices": [
++        {
++          "id": "ELA-RC-002-v2-a",
++          "label": "A",
++          "text": "\"The old queen and about two-thirds of the workers, often more than ten thousand bees, leave the hive all at once.\" (paragraph 1)",
++          "isCorrect": false,
++          "explanation": "Incorrect. This sentence calls the queen \"old,\" but it only tells which bees leave the hive. It says nothing about which bees search for the new home or what they know, and the passage later explains that the queen only waits while others search."
++        },
++        {
++          "id": "ELA-RC-002-v2-b",
++          "label": "B",
++          "text": "\"Instead, the decision belongs to a few hundred of the colony's oldest foragers, bees that have spent weeks gathering food and know the surrounding countryside.\" (paragraph 2)",
++          "isCorrect": true,
++          "explanation": "Correct. This sentence names the bees who make the choice, \"the colony's oldest foragers,\" and shows why they are experienced: they \"have spent weeks gathering food and know the surrounding countryside.\""
++        },
++        {
++          "id": "ELA-RC-002-v2-c",
++          "label": "C",
++          "text": "\"These scouts fly out in every direction, searching for hollow trees, gaps in walls, and other sheltered spaces.\" (paragraph 2)",
++          "isCorrect": false,
++          "explanation": "Incorrect. This sentence describes what the scouts do, not what experience they bring to the job. It matches the topic of the search but not the claim about experience."
++        },
++        {
++          "id": "ELA-RC-002-v2-d",
++          "label": "D",
++          "text": "\"A scout that has found an excellent cavity may dance more than a hundred circuits.\" (paragraph 3)",
++          "isCorrect": false,
++          "explanation": "Incorrect. This sentence shows how strongly a scout reports a site she likes. It shows her enthusiasm for one site, not that she has the experience to know where to look."
++        }
++      ],
++      "solutionExplanation": "The claim is about who searches for the new home and what they bring to the job. Paragraph 2 explains that the queen does not lead. \"Instead, the decision belongs to a few hundred of the colony's oldest foragers, bees that have spent weeks gathering food and know the surrounding countryside.\" Weeks of gathering food and knowing the countryside are signs of experience, so this sentence supports the claim directly. The other sentences tell which bees leave the hive, what the scouts do, or how strongly a scout reports a site, but none of them shows that the searchers are experienced. Choice B is correct.\n\nTutor tip: Choice A comes from matching the word \"old\" without asking what the sentence is about, choice C from picking a sentence about the search instead of the searchers, and choice D from mistaking a scout's enthusiasm for experience; have the student restate the claim in their own words and test each quoted sentence against every part of it.",
++      "commonTrap": "Choice A is tempting because it uses the word \"old,\" which sounds like experience. But that sentence only tells which bees leave the hive, and the queen takes no part in the search. The experienced bees are the oldest foragers named in paragraph 2.",
++      "tags": [
++        "RC-EV"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "John Wei",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-002:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Rewrote the evidence item onto a claim no other item in the set tests: the swarm relies on its experienced oldest foragers (paragraph 2). Its key is no longer printed in ELA-RC-001's stem, and it no longer repeats the idea that no single bee decides, which ELA-RC-001 and ELA-RC-175 already test. New distractors are quoted sentences from paragraphs 1 to 3, each from a named misreading, and none uses the queen sentence that ELA-RC-001 and ELA-RC-174 rely on. Key moved from D to B. Tags RC-EV only; wrong-choice explanations lead with Incorrect. Choice IDs: A, B, C, D changed and get -v2 IDs. Pearson reference: Form D Passage Set 3 Item 5 (close match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-001",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P-001",
++      "stem": "In paragraph 6, the author says that \"the group as a whole reaches a sound decision\" even though \"none compares all the choices.\" Based on the passage, which statement best explains how the swarm can choose well when no single scout knows about every site?",
++      "choices": [
++        {
++          "id": "ELA-RC-001-v3-a",
++          "label": "A",
++          "text": "Each scout inspects sites so carefully that any one of them could pick the best site without help from the others.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This misreads paragraph 2. A scout does inspect a cavity \"carefully,\" but paragraph 6 says \"Each scout knows only about the site she has visited.\" A careful look at one site cannot tell a scout which of all the sites is best, so no single scout could make the choice alone."
++        },
++        {
++          "id": "ELA-RC-001-v2-b",
++          "label": "B",
++          "text": "The queen gathers the reports from all of the scouts and then chooses the site that the most dancers have advertised.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This assumes a leader makes the decision. Paragraph 2 says \"The queen does not lead the search; she simply waits in the middle of the cluster.\""
++        },
++        {
++          "id": "ELA-RC-001-v2-c",
++          "label": "C",
++          "text": "Scouts check advertised sites for themselves and dance longer for better ones, so strong sites gain support while weak ones lose it.",
++          "isCorrect": true,
++          "explanation": "Correct. Paragraph 3 says \"the number of times a scout repeats her dance reflects how good she judges the site to be,\" and paragraph 4 says watchers \"fly out to inspect the advertised site for themselves.\" As a result, \"A strong site therefore attracts more and more supporters, while a weak site's backers gradually fall silent.\" Many separate judgments add up to a good group choice."
++        },
++        {
++          "id": "ELA-RC-001-v2-d",
++          "label": "D",
++          "text": "Each scout keeps dancing for the first site she finds until every bee in the swarm has agreed to move there.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This contradicts paragraph 4: \"Each scout's dancing also grows weaker with each trip she makes, so no bee can keep promoting a site forever.\" Paragraph 5 also says the signal is that \"much of the search team,\" not every bee, favors a spot."
++        }
++      ],
++      "solutionExplanation": "Paragraph 6 explains that the swarm chooses well even though \"Each scout knows only about the site she has visited, and none compares all the choices.\" The earlier paragraphs show how this works. A scout's dance is longer for a better site: \"the number of times a scout repeats her dance reflects how good she judges the site to be\" (paragraph 3). Other bees \"fly out to inspect the advertised site for themselves\" and dance for it only \"If they also find it suitable\" (paragraph 4). So \"A strong site therefore attracts more and more supporters, while a weak site's backers gradually fall silent.\" The decision is sound because it combines many independent checks, not because any one bee knows best. Choice C is correct.\n\nTutor tip: Choice A comes from treating one scout's careful inspection as knowledge of every site, choice B from assuming a leader makes the decision, and choice D from missing that each scout's dancing fades with every trip; have the student trace, paragraph by paragraph, how one scout's report turns into the whole swarm's choice.",
++      "commonTrap": "Choice A is tempting because paragraph 2 says a scout inspects a cavity \"carefully,\" which sounds like enough to judge alone. But paragraph 6 says each scout knows only her own site. The swarm's good judgment comes from combining many scouts' reports, not from one careful inspector.",
++      "tags": [
++        "RC-INF",
++        "RC-MI"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "John Wei",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-001:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 3, on top of version 2). Small fix so no item in the set prints another's answer: choice A paraphrased ELA-RC-002's new key (the oldest foragers know the countryside), and its explanation and the trap quoted that key sentence. A now misreads a different detail of paragraph 2 (a scout inspects a cavity carefully), with its explanation and the trap rewritten to match. Added a Tutor tip line. Stem, key C and choices B to D unchanged. Choice IDs: A changed and get -v3 IDs; B, C, D unchanged from the version replaced, IDs kept. Pearson reference: Form D Passage Set 3 Item 6 (loose match). Passed independent review (2026-12-13, 2 rounds, 1 issue fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-174",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P-001",
++      "stem": "What does paragraph 5 add to the passage's explanation of how a swarm chooses its new home?",
++      "choices": [
++        {
++          "id": "ELA-RC-174-a",
++          "label": "A",
++          "text": "It shows that the scouts count the dances in the cluster to decide which site has won.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This is the opposite of what the paragraph says. Paragraph 5 begins, \"The scouts do not need to count votes in the cluster to know when the debate is over.\""
++        },
++        {
++          "id": "ELA-RC-174-v2-b",
++          "label": "B",
++          "text": "It explains that the scout who danced the most circuits for a site leads the swarm there by herself.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This confuses the dancing in paragraph 3 with paragraph 5. In paragraph 5, a scout starts piping only after she notices a crowd of other scouts at the site, and then \"the scouts guide it to its new home.\" No single dancer leads the swarm by herself."
++        },
++        {
++          "id": "ELA-RC-174-v2-c",
++          "label": "C",
++          "text": "It shows that the resting bees fly out to inspect the chosen site before the whole swarm moves there.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This mixes up two groups of bees. Paragraph 5 says the piping signals the resting bees \"to warm up their flight muscles,\" and then the scouts \"guide it to its new home.\" The resting bees do not inspect the site first."
++        },
++        {
++          "id": "ELA-RC-174-d",
++          "label": "D",
++          "text": "It explains how the scouts recognize that the search is over and how the swarm then travels to the chosen site.",
++          "isCorrect": true,
++          "explanation": "Correct. The scouts notice a crowd of other scouts at one site, return to pipe, and then guide the swarm \"to its new home.\" This completes the process that paragraphs 2 through 4 begin."
++        }
++      ],
++      "solutionExplanation": "Paragraph 4 ends with the competing sites dropping out \"until a single location remains.\" Paragraph 5 answers the next question: how do the scouts know the debate is over? They notice \"roughly fifteen or twenty other scouts\" at one site, then fly back and begin piping. The paragraph ends with the swarm lifting into the air and the scouts guiding it to its new home. So paragraph 5 explains how the search ends and how the swarm moves.\n\nTutor tip: Choice A comes from skimming past \"do not need to count votes,\" choice B from carrying the dancing in paragraph 3 into paragraph 5 and missing that many scouts guide the swarm, and choice C from mixing up the resting bees with the scouts; have the student say in one sentence what each paragraph adds to the process before reading the choices.",
++      "commonTrap": "Choice A is tempting because paragraph 5 is about knowing when one site has won, and counting votes sounds like a reasonable way to do that. But the paragraph begins by saying the scouts \"do not need to count votes in the cluster.\" They judge the crowd at the site instead.",
++      "tags": [
++        "RC-TXT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-174:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Reworded the stem, which nearly copied the Pearson stem. Replaced B and C, which only described paragraphs 2 and 6, with misread functions of paragraph 5 itself: the swarm leaving on one scout's report (paragraph 5 says she waits for a crowd of other scouts) and the resting bees inspecting the site (paragraph 5 says they warm up while the scouts guide them). Added Incorrect leads. Key D unchanged. After review: B is now the most enthusiastic dancer leading the swarm alone, which confuses paragraph 3 with paragraph 5 (no queen distractor, since ELA-RC-001 B already uses the queen). Choice IDs: B, C changed and get -v2 IDs; A, D unchanged from the version replaced, IDs kept. Pearson reference: Form A Passage Set 2 Item 4 (close match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-106",
++      "subject": "ELA",
++      "subtype": "INDY-MS",
++      "module": "2",
++      "passageId": "RC-P101",
++      "stem": "Which two sentences from the passage best support the idea that losing a predator can harm many other living things in its community? Select two answers.",
++      "choices": [
++        {
++          "id": "ELA-RC-106-v2-a",
++          "label": "A",
++          "text": "\"Otters eat urchins; urchins eat kelp.\" (paragraph 6)",
++          "isCorrect": false,
++          "explanation": "Incorrect. This sentence states the food chain that links otters, urchins and kelp, but it reports no predator being lost and no harm that followed."
++        },
++        {
++          "id": "ELA-RC-106-v2-b",
++          "label": "B",
++          "text": "\"Around islands without otters, sea urchins carpeted the bottom, and the kelp had been chewed down to bare rock.\" (paragraph 4)",
++          "isCorrect": true,
++          "explanation": "Correct. Where the predator was missing, urchins took over and the kelp forest was gone. That forest shelters \"fish, crabs, snails, and seals\" (paragraph 1), so its loss harms many living things."
++        },
++        {
++          "id": "ELA-RC-106-v2-c",
++          "label": "C",
++          "text": "\"Paine had removed a predatory sea star from patches of shoreline in Washington State and watched the variety of life there collapse as mussels took over.\" (paragraph 5)",
++          "isCorrect": true,
++          "explanation": "Correct. Removing one predator made \"the variety of life there collapse.\" The number of kinds of living things on the shore dropped, which is harm to many members of the community."
++        },
++        {
++          "id": "ELA-RC-106-v2-d",
++          "label": "D",
++          "text": "\"By the early 1900s, only a few small, scattered groups survived.\" (paragraph 3)",
++          "isCorrect": false,
++          "explanation": "Incorrect. This sentence shows the otters nearly disappearing, but it reports nothing about what happened to the other living things along the coast. It gives the loss of a predator without any harm that followed."
++        },
++        {
++          "id": "ELA-RC-106-v2-e",
++          "label": "E",
++          "text": "\"Estes and his colleagues gathered evidence that killer whales, which had not been known to hunt otters regularly, had begun eating them, possibly because the whales' usual prey had become scarce.\" (paragraph 7)",
++          "isCorrect": false,
++          "explanation": "Incorrect. This sentence gives a possible cause of the otters' decline, not its effect. The harm to the kelp comes in the next sentence, which is not part of this choice."
++        }
++      ],
++      "ms": {
++        "selectCount": 2,
++        "instruction": "Select two answers."
++      },
++      "solutionExplanation": "The claim is about what happens to a community after a predator is gone, so the evidence must show both the loss and the harm that follows. Paragraph 4 reports that around islands without otters, \"sea urchins carpeted the bottom, and the kelp had been chewed down to bare rock.\" Paragraph 5 reports that after Paine removed a sea star, he \"watched the variety of life there collapse as mussels took over.\" Both sentences show a predator missing and many other living things suffering as a result. The correct answers are B and C.\n\nTutor tip: Choice A comes from accepting a statement of how the animals are linked in place of a case where a predator was lost, choice D from picking a sentence that shows a predator's numbers falling but no effect on anything else, and choice E from stopping at the cause of a predator's loss before reaching its effect; have the student check that each chosen sentence shows both the predator missing and the harm that followed.",
++      "commonTrap": "Choice E is tempting because it comes from paragraph 7, which does describe a chain reaction. But this sentence only explains why otters may have disappeared. Evidence for this claim must show the result of losing a predator, not the reason the predator was lost.",
++      "tags": [
++        "RC-EV"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-106:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Each choice is now a quoted passage sentence with its paragraph number. Replaced the off-claim blubber and 1911 treaty choices with near misses: a sentence showing the predator present rather than lost (paragraph 4) and the keystone definition, which states the general idea but reports no actual loss (paragraph 5). E now quotes the full killer whale sentence. The keys are the same two sentences, now lettered B and C because the choices follow passage order. After review: A is now the food chain sentence (paragraph 6), and D, the keystone definition, became the near-extinction sentence (paragraph 3), because ELA-RC-102's key explanation quotes the definition. Both still lack the harm half of the claim. Keys unchanged (B and C). Choice IDs: A, B, C, D, E changed and get -v2 IDs. Pearson reference: Form C Passage Set 6 Item 5 (close match). Passed independent review (2026-12-13, 2 rounds, 3 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-107",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P102",
++      "stem": "Paragraph 1 says that New York City \"had a water problem that grew worse every year.\" Which statement best expresses the central idea the passage develops from this starting point?",
++      "choices": [
++        {
++          "id": "ELA-RC-107-a",
++          "label": "A",
++          "text": "The Croton Aqueduct solved New York City's dangerous shortage of clean water and helped the city become healthier, safer, and larger.",
++          "isCorrect": true,
++          "explanation": "Correct. Paragraphs 1 and 2 describe the problem, paragraphs 3 through 6 describe the plan and how the aqueduct was built and opened, and paragraph 7 describes the results: \"Clean water allowed the city to fight fires more effectively and made indoor plumbing and public baths possible for more people.\" The same paragraph adds that the aqueduct let the city keep growing."
++        },
++        {
++          "id": "ELA-RC-107-v2-b",
++          "label": "B",
++          "text": "After learning that cholera spread through polluted water, New York City built an aqueduct to bring clean water from the Croton River.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This invents a cause that the passage contradicts. Paragraph 2 says that at the time of the 1832 outbreak, \"no one understood that the disease spread through contaminated water.\" New Yorkers only \"sensed\" a connection; they had not learned how cholera spread."
++        },
++        {
++          "id": "ELA-RC-107-v2-c",
++          "label": "C",
++          "text": "The aqueduct's builders cut through hills and laid millions of bricks by hand, and they built stone bridges and embankments where the route crossed valleys and streams.",
++          "isCorrect": false,
++          "explanation": "Incorrect. True but too narrow. Paragraph 5 describes this work, but the statement covers only one part of the solution described in paragraphs 3 through 6. It leaves out the problem in paragraphs 1 and 2 and the results in paragraphs 7 and 8."
++        },
++        {
++          "id": "ELA-RC-107-d",
++          "label": "D",
++          "text": "Immigrant workers built many of New York City's most important public works.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Too broad. Paragraph 5 says many of the aqueduct's workers were \"recent immigrants from Ireland,\" but the passage is about one project and does not discuss the city's other public works."
++        }
++      ],
++      "solutionExplanation": "The passage follows a problem-and-solution structure. Paragraphs 1 and 2 describe polluted wells, a deadly cholera outbreak, and the danger of fire. Paragraphs 3 through 6 describe the plan, the Great Fire, Jervis's design, the workers, and the 1842 celebration. Paragraphs 7 and 8 describe the lasting effects, including better firefighting, indoor plumbing, and growth. Choice A is the only statement broad enough to cover all of this.\n\nTutor tip: Choice B comes from bringing in outside knowledge that the passage says New Yorkers did not yet have, choice C from choosing accurate construction details that cover only one part of the story, and choice D from stretching one detail about the workers to the whole city; have the student note what the beginning, middle and end of the passage each cover and pick the statement that includes all three.",
++      "commonTrap": "Choice C is tempting because every detail in it is accurate and the construction is described in vivid detail. But it tells only how the aqueduct was built. A statement of the central idea also has to account for the water problem that opens the passage and the effects described in paragraph 7.",
++      "tags": [
++        "RC-MI"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-107:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Anchored the generic stem to the passage's opening sentence. Replaced the cartoon-extreme C (Jervis the most talented engineer) with a true but partial statement about the construction (paragraphs 4 and 5). Replaced B, the vote-before-fire trap that ELA-RC-109 keeps, with a different misreading: the city acting after learning how cholera spread, which paragraph 2 contradicts. Rewrote the trap to match. Key A unchanged. After review: explanations A and C now divide the passage as the solution does (paragraphs 1 and 2 the problem, 3 through 6 the solution, 7 and 8 the effects). C was reworded around paragraph 5's details so it no longer paraphrases ELA-RC-108's key; A's explanation no longer quotes the growth sentence that ELA-RC-112 tests. Choice IDs: B, C changed and get -v2 IDs; A, D unchanged from the version replaced, IDs kept. Pearson reference: Form C Passage Set 1 Item 1 (loose match). Passed independent review (2026-12-13, 3 rounds, 3 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-108",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "passageId": "RC-P102",
++      "stem": "Which choice is the most accurate summary of how New York City carried out its plan for a new water supply?",
++      "choices": [
++        {
++          "id": "ELA-RC-108-v2-a",
++          "label": "A",
++          "text": "After voters approved a plan to pump water from rivers near Manhattan, workers spent years building tunnels and bridges, and the water reached the city in 1842.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This confuses a rejected idea with the approved plan. Paragraph 3 says pumping water from nearby rivers was proposed, but those sources \"were either too small or too salty.\" The plan voters approved called for \"bringing fresh water from the Croton River, about forty miles to the north.\""
++        },
++        {
++          "id": "ELA-RC-108-v2-b",
++          "label": "B",
++          "text": "On October 14, 1842, the city celebrated the arrival of Croton water with a parade, and the water flowed into a receiving reservoir and then a distributing reservoir with walls like an Egyptian temple.",
++          "isCorrect": false,
++          "explanation": "Incorrect. These details from paragraph 6 are accurate, but they describe only the opening day. A summary of how the plan was carried out must include the main steps that came before it: the approval, the dam and tunnel, and the years of construction."
++        },
++        {
++          "id": "ELA-RC-108-v2-c",
++          "label": "C",
++          "text": "After voters approved bringing water from the Croton River, workers spent years building a dam and a long covered tunnel, and water reached the city in 1842, before the bridge across the Harlem River was even finished.",
++          "isCorrect": true,
++          "explanation": "Correct. This summary keeps the main steps in order. Voters approved the project in 1835 (paragraph 3), workers built a dam and \"a covered masonry tunnel\" over \"years of labor\" (paragraphs 4 and 5), and the city celebrated the water's arrival on October 14, 1842 (paragraph 6). High Bridge \"was not completed until several years after the aqueduct opened\" (paragraph 5), so the water arrived before the bridge was done."
++        },
++        {
++          "id": "ELA-RC-108-v2-d",
++          "label": "D",
++          "text": "After voters approved bringing water from the Croton River, workers built a dam, a long covered tunnel, and High Bridge across the Harlem River, and then the water began flowing to the city in 1842.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This puts High Bridge in the wrong place in the order. Paragraph 5 says \"A temporary pipe carried the water across at first\" and that High Bridge \"was not completed until several years after the aqueduct opened.\" The water was flowing before the bridge was finished."
++        }
++      ],
++      "solutionExplanation": "A good summary gives the main steps in the order they happened and leaves out minor details. Paragraph 3 reports that voters approved a plan to bring water from the Croton River. Paragraphs 4 and 5 describe the work: a dam, \"a covered masonry tunnel,\" and \"years of labor from thousands of workers.\" Paragraph 6 dates the water's arrival to October 14, 1842. One step is easy to misplace. Paragraph 5 describes High Bridge before paragraph 6 describes the celebration, but the bridge \"was not completed until several years after the aqueduct opened.\" Choice C is the only summary with the right plan, the main steps, and the right order.\n\nTutor tip: Choice A comes from mixing up an idea the city rejected with the plan voters approved, choice B from choosing vivid opening-day details instead of the main steps, and choice D from following the order of the paragraphs instead of the order of events; have the student mark every time word in the passage and build a short timeline before judging summaries.",
++      "commonTrap": "Choice D is tempting because paragraph 5 describes High Bridge before paragraph 6 describes the 1842 celebration, so students who follow the order of the paragraphs assume the bridge came first. But paragraph 5 says the bridge \"was not completed until several years after the aqueduct opened.\"",
++      "tags": [
++        "RC-SEQ",
++        "RC-MI"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-108:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Rewrote the date-ordering drag and drop, a format Pearson does not use for sequence, as a four-choice summary item on the model of C Passage Set 1 Item 2 and A Passage Set 4 Item 7. The vote-before-fire trap is gone (ELA-RC-109 keeps it), and no choice turns on the no-machines sentence that ELA-RC-110 tests. Kept in Module 2 because the key needs two judgments across paragraphs: High Bridge came after the opening although the passage describes it first, and the nearby rivers were only a rejected proposal. Subtype changes from INDY-DND to MC4_A-D; tags RC-SEQ and RC-MI. Choice IDs: A, B, C, D changed and get -v2 IDs. Subtype INDY-DND -> MC4_A-D; no dnd object is kept. Pearson reference: Form C Passage Set 1 Item 2 (close match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-109",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "passageId": "RC-P102",
++      "stem": "Why does the author most likely include the description of the Great Fire in paragraph 3?",
++      "choices": [
++        {
++          "id": "ELA-RC-109-a",
++          "label": "A",
++          "text": "to explain why voters chose the Croton River instead of sources closer to the city",
++          "isCorrect": false,
++          "explanation": "Incorrect. Wrong cause. Paragraph 3 says closer sources were rejected because they \"were either too small or too salty.\" Also, the vote came before the fire, so the fire could not explain the voters' choice."
++        },
++        {
++          "id": "ELA-RC-109-b",
++          "label": "B",
++          "text": "to show that a lack of water caused the fire to start",
++          "isCorrect": false,
++          "explanation": "Incorrect. Reverses cause and effect. The frozen water supply made the fire hard to fight: \"firefighters could do little to stop the flames.\" The passage never says the lack of water started the fire."
++        },
++        {
++          "id": "ELA-RC-109-c",
++          "label": "C",
++          "text": "to emphasize how urgently the city needed the water supply that voters had already approved",
++          "isCorrect": true,
++          "explanation": "Correct. The fire happened \"Months later\" than the vote, and it \"made the need for a reliable water supply impossible to ignore.\" The author uses it to show that the approved project was badly needed."
++        },
++        {
++          "id": "ELA-RC-109-v2-d",
++          "label": "D",
++          "text": "to suggest that the city's firefighters lacked the skill to handle a large fire",
++          "isCorrect": false,
++          "explanation": "Incorrect. This blames the wrong thing. The paragraph says \"With hydrants and wells frozen, firefighters could do little to stop the flames.\" The problem was the frozen water supply, not the firefighters' skill."
++        }
++      ],
++      "solutionExplanation": "Paragraph 3 first reports that \"In the spring of 1835, voters approved the project.\" The fire comes \"Months later,\" when, \"With hydrants and wells frozen, firefighters could do little to stop the flames.\" The paragraph ends by saying the fire \"made the need for a reliable water supply impossible to ignore.\" The fire is included to stress how urgent the already approved project was.\n\nTutor tip: Choice A comes from assuming the fire came before the vote, choice B from reversing what the frozen water did, and choice D from blaming the firefighters instead of the frozen hydrants and wells; have the student check the time words in paragraph 3 and ask what the paragraph's last sentence says the fire showed.",
++      "commonTrap": "Choice A is tempting because students often assume the fire came first and pushed the city into action. The paragraph makes the order clear: the vote came \"In the spring of 1835,\" and the fire came \"Months later.\" An event cannot explain a choice that was made before it happened.",
++      "tags": [
++        "RC-TXT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-109:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Replaced D (introducing the engineer, a wrong-paragraph throwaway) with a plausible misreading of the fire's purpose: that it shows the firefighters lacked skill, when the paragraph blames frozen hydrants and wells. This stays the only item in the set built on the vote-before-fire trap. Key C unchanged. Choice IDs: D changed and get -v2 IDs; A, B, C unchanged from the version replaced, IDs kept. Pearson reference: Form D Passage Set 3 Item 2 (close match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-112",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "passageId": "RC-P102",
++      "stem": "Based on paragraphs 7 and 8, which statement about the Croton Aqueduct can most reasonably be inferred?",
++      "choices": [
++        {
++          "id": "ELA-RC-112-a",
++          "label": "A",
++          "text": "Its success helped the city grow so much that the original aqueduct eventually could not meet the city's needs.",
++          "isCorrect": true,
++          "explanation": "Correct. Paragraph 7 says the aqueduct \"allowed New York to keep growing\" and that \"Within a few decades, demand had risen so much that the city had to build a larger aqueduct.\" The growth the aqueduct made possible eventually outpaced it."
++        },
++        {
++          "id": "ELA-RC-112-v2-b",
++          "label": "B",
++          "text": "The larger aqueduct was needed because the original tunnel was too small to carry enough water even when it first opened.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This invents a cause. Paragraph 7 says the city needed a larger aqueduct because, \"Within a few decades, demand had risen so much.\" The need came from rising demand, not from a tunnel that was too small at the start."
++        },
++        {
++          "id": "ELA-RC-112-c",
++          "label": "C",
++          "text": "Once it became too small, the city stopped relying on distant sources of water.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Contradicted by paragraph 8, which says \"New York still gets much of its water from distant reservoirs upstate.\""
++        },
++        {
++          "id": "ELA-RC-112-v2-d",
++          "label": "D",
++          "text": "The aqueduct was the main reason New York grew in the decades after 1842.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This overstates the cause. Paragraph 7 says the aqueduct \"allowed New York to keep growing,\" which means it made growth possible. The passage never says it was the main reason the city grew or compares it with other causes."
++        }
++      ],
++      "solutionExplanation": "Paragraph 7 links two ideas. The aqueduct \"allowed New York to keep growing,\" and \"Within a few decades, demand had risen so much that the city had to build a larger aqueduct.\" Putting these together, a reader can infer that the aqueduct's own success led to growth that it could not keep up with. Paragraph 8 confirms that the approach continued: the city \"still gets much of its water from distant reservoirs upstate.\"\n\nTutor tip: Choice B comes from inventing a design flaw when the passage gives rising demand as the reason, choice C from reading the loss of the old reservoirs as the end of distant water sources, and choice D from turning \"allowed\" into a claim about the chief cause of growth; have the student compare how strong each choice's wording is with the exact verbs in the passage.",
++      "commonTrap": "Choice C is tempting because paragraph 8 says the original reservoirs are gone, so students may assume the whole approach was dropped. But paragraph 8 also says the city \"still gets much of its water from distant reservoirs upstate,\" a system that \"began with Jervis's tunnel.\"",
++      "tags": [
++        "RC-INF"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-112:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Replaced D (reservoirs removed because people disliked the Egyptian walls, a joke distractor) with an overstated cause: the aqueduct as the main reason New York grew (paragraph 7 says only that it allowed growth). Replaced B (abandoned soon after opening, easy to reject) with an invented cause: the tunnel was too small from the start (paragraph 7 gives rising demand decades later). Key A unchanged. Choice IDs: B, D changed and get -v2 IDs; A, C unchanged from the version replaced, IDs kept. Pearson reference: Form C Passage Set 1 Item 6 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-113",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P103",
++      "stem": "Paragraph 1 ends, \"Maria Mitchell had discovered a comet, and her life would never be the same.\" Which statement best expresses the central idea that the rest of the passage develops?",
++      "choices": [
++        {
++          "id": "ELA-RC-113-v2-a",
++          "label": "A",
++          "text": "Maria Mitchell's discovery of a comet won her a gold medal from the king of Denmark and election to the American Academy of Arts and Sciences.",
++          "isCorrect": false,
++          "explanation": "Incorrect. True but incomplete. Paragraph 4 describes the medal and the academy, but this statement covers only the honors that followed the discovery. It leaves out how she \"used it to open doors for others\" in paragraphs 5 through 8."
++        },
++        {
++          "id": "ELA-RC-113-b",
++          "label": "B",
++          "text": "Nantucket's whaling industry made the island a leading center of scientific research.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Distorts a detail. Paragraph 2 says \"ship captains depended on astronomy to find their position at sea,\" which explains Mitchell's early training. The passage does not call Nantucket a center of research, and the detail is too narrow to be the central idea."
++        },
++        {
++          "id": "ELA-RC-113-v2-c",
++          "label": "C",
++          "text": "After her comet discovery made her famous, Maria Mitchell used her success to expand opportunities for women in science.",
++          "isCorrect": true,
++          "explanation": "Correct. Paragraphs 1 through 4 tell how her comet discovery brought her a medal and other honors. Paragraphs 5 through 8 show how \"she used it to open doors for others\" by teaching women at Vassar and speaking out about \"the unequal treatment of women.\""
++        },
++        {
++          "id": "ELA-RC-113-d",
++          "label": "D",
++          "text": "Maria Mitchell discovered a comet mainly because she happened to be on the roof on the right night.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Contradicted by the text. Paragraph 1 says she carried a telescope \"as she did on most clear nights,\" and she noticed the spot because it was \"where she knew no star belonged.\" The discovery came from regular watching and knowledge of the sky, not mainly from luck."
++        }
++      ],
++      "solutionExplanation": "The passage has two halves. The first half (paragraphs 1 through 4) tells how Mitchell found her comet in 1847 and the honors that followed. The second half (paragraphs 5 through 8) begins with a turn: \"Mitchell could have enjoyed her fame quietly. Instead, she used it to open doors for others.\" She taught women at Vassar, protested unequal pay, and helped found an organization devoted to women's opportunities. Paragraph 8 ends with \"the path she opened for women in astronomy.\" Choice C is the only statement that covers both halves.\n\nTutor tip: Choice A comes from stopping at the honors in the first half of the passage, choice B from inflating a background detail about Nantucket, and choice D from treating the night of the discovery as luck; have the student sum up each half of the passage in a few words and choose the statement that joins both halves.",
++      "commonTrap": "Choice D is tempting because paragraph 1 makes the discovery sound sudden: on one night, she \"noticed a faint, fuzzy spot of light.\" But the same paragraph says she observed \"on most clear nights\" and recognized the spot because she \"knew no star belonged\" there.",
++      "tags": [
++        "RC-MI"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-113:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Anchored the generic stem to the last sentence of paragraph 1, which also makes the new A a live trap. Replaced the cartoon-extreme A (most important event in American science) with a true but half statement: the medal and the academy election (paragraph 4), which leaves out her work for other women in paragraphs 5 to 8. Key C unchanged. After review: reworded key C; rewrote explanation C, the solution, explanation D and the trap so none of them turns on paragraph 3's familiarity sentence, which is ELA-RC-114's key evidence (D is now refuted from paragraph 1). Choice IDs: A, C changed and get -v2 IDs; B, D unchanged from the version replaced, IDs kept. Pearson reference: Form A Passage Set 4 Item 5 (loose match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-114",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P103",
++      "stem": "How does paragraph 3 contribute to the development of ideas in the passage?",
++      "choices": [
++        {
++          "id": "ELA-RC-114-a",
++          "label": "A",
++          "text": "It explains that Mitchell's discovery grew out of years of careful, familiar study of the sky.",
++          "isCorrect": true,
++          "explanation": "Correct. The paragraph says she \"came to know its patterns the way other people know the streets of their hometown,\" and \"That familiarity is what allowed her to recognize, in 1847, that a small, fuzzy spot of light did not belong.\""
++        },
++        {
++          "id": "ELA-RC-114-b",
++          "label": "B",
++          "text": "It shows that Mitchell's job as a librarian kept her from pursuing astronomy.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Reverses the relationship. Paragraph 3 says the job \"left her time to read widely in mathematics and science, and her evenings were free for observing.\" The job supported her astronomy."
++        },
++        {
++          "id": "ELA-RC-114-v2-c",
++          "label": "C",
++          "text": "It shows that Mitchell learned astronomy mainly from the books at the Atheneum rather than from her father.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This turns an addition into a replacement. Paragraph 2 says her father \"taught his daughter to use his instruments.\" Paragraph 3 adds that her library job \"left her time to read widely in mathematics and science,\" but it never says reading replaced what her father taught her."
++        },
++        {
++          "id": "ELA-RC-114-v2-d",
++          "label": "D",
++          "text": "It compares the sky to the streets of a hometown to show that Mitchell cared more about astronomy than about life on Nantucket.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This misreads the comparison. The paragraph says she knew the sky's patterns \"the way other people know the streets of their hometown.\" The comparison shows how well she knew the sky, not that she preferred it to her town."
++        }
++      ],
++      "solutionExplanation": "Paragraph 1 describes the night of the discovery. Paragraph 3 goes back to explain how it was possible: Mitchell studied the sky \"Night after night\" until she knew \"its patterns the way other people know the streets of their hometown.\" The paragraph ends by tying this back to the discovery: \"That familiarity is what allowed her to recognize, in 1847, that a small, fuzzy spot of light did not belong.\"\n\nTutor tip: Choice B comes from assuming a library job pulled her away from science, choice C from reading an added source of learning as a replacement for her father's teaching, and choice D from treating a comparison about familiarity as a statement of preference; have the student ask what each paragraph explains about the night in paragraph 1 and reread any comparison to see which two things it links.",
++      "commonTrap": "Choice B is tempting because a full-time library job sounds like a detour from science. But the paragraph says the opposite: the job \"left her time to read widely in mathematics and science, and her evenings were free for observing.\"",
++      "tags": [
++        "RC-TXT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-114:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Replaced C (instruments not in the paragraph) and D (Vassar, a wrong-paragraph choice), which students could reject by checking paragraph numbers, with misread functions of paragraph 3: reading at the Atheneum replacing her father's teaching (paragraph 2 says he taught her; paragraph 3 adds reading), and the hometown comparison read as a preference rather than as a measure of how well she knew the sky. Key A unchanged. Choice IDs: C, D changed and get -v2 IDs; A, B unchanged from the version replaced, IDs kept. Pearson reference: Form A Passage Set 2 Item 4 (close match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-116",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "passageId": "RC-P103",
++      "stem": "Paragraph 4 begins, \"Her discovery brought international recognition.\" How does the rest of the paragraph develop this claim?",
++      "choices": [
++        {
++          "id": "ELA-RC-116-v2-a",
++          "label": "A",
++          "text": "It suggests that Mitchell was honored mainly because she was the first woman to discover a comet.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This mixes up two different achievements. The medal was promised to \"the first person to discover a comet with a telescope.\" Being \"the first woman elected\" refers to the academy, not to the reason for the medal."
++        },
++        {
++          "id": "ELA-RC-116-v2-b",
++          "label": "B",
++          "text": "It describes honors from both Europe and America, including a king's medal, news coverage, and election to an academy.",
++          "isCorrect": true,
++          "explanation": "Correct. The medal came from \"the king of Denmark,\" the news was reported by \"Newspapers on both sides of the Atlantic,\" and she was elected to \"the American Academy of Arts and Sciences.\" Honors from more than one country show that the recognition was international."
++        },
++        {
++          "id": "ELA-RC-116-v2-c",
++          "label": "C",
++          "text": "It shows that European astronomers doubted Mitchell's observations until she could prove them accurate.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This distorts the \"confusion\" in the paragraph. The question was who saw the comet first, because \"an astronomer in Rome had reported the same comet.\" No one is said to doubt that her observations were accurate."
++        },
++        {
++          "id": "ELA-RC-116-v3-d",
++          "label": "D",
++          "text": "It shows that the discovery impressed the king of Denmark so much that he created a new medal to honor it.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This misreads when the medal was created. The paragraph says that \"Years earlier, the king of Denmark had promised a gold medal\" to whoever first found a comet with a telescope. The medal already existed before Mitchell's discovery; she earned a prize that had been offered to anyone."
++        }
++      ],
++      "solutionExplanation": "Paragraph 4 opens with a claim: \"Her discovery brought international recognition.\" The rest of the paragraph supports it with examples from different places. A gold medal promised by \"the king of Denmark\" was awarded to Mitchell once it was clear \"that she had seen it first.\" \"Newspapers on both sides of the Atlantic\" reported the news. And in 1848 she became \"the first woman elected to the American Academy of Arts and Sciences.\" These honors from Europe and America show that her achievement was noticed beyond her own country. Choice B is correct.\n\nTutor tip: Choice A comes from mixing up the reason for the medal with the academy honor, choice C from reading confusion over who saw the comet first as doubt about Mitchell's work, and choice D from missing \"Years earlier,\" which shows the medal was promised before her discovery; have the student reread each detail in the paragraph and say exactly what it shows before matching it to a choice.",
++      "commonTrap": "Choice C is tempting because the paragraph mentions \"some confusion at first\" involving an astronomer in Rome, which can sound like doubt about Mitchell's work. But the confusion was only about who reported the comet first, and it ended with the medal being \"awarded to Mitchell.\"",
++      "tags": [
++        "RC-TXT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-116:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 3, on top of version 2). Small fix so no item in the set prints another's answer: choice D (Mitchell used her fame to create opportunities for other women) described paragraph 5 and restated the second half of ELA-RC-113's key. D is now a misreading of paragraph 4 itself, that the king created the medal to honor her discovery, which \"Years earlier\" contradicts. Added a Tutor tip line. Stem, key B, choices A and C, the solution and the trap unchanged. Choice IDs: D changed and get -v3 IDs; A, B, C unchanged from the version replaced, IDs kept. Pearson reference: Form B Passage Set 1 Item 2 (close match). Passed independent review (2026-12-13, 2 rounds, 1 issue fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-117",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "passageId": "RC-P103",
++      "stem": "Based on paragraph 7, which statement best describes Mitchell's view of women in science?",
++      "choices": [
++        {
++          "id": "ELA-RC-117-v2-a",
++          "label": "A",
++          "text": "She believed women would prove their abilities in science only by working harder than men.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This misreads \"a fair chance to try\" as a call for more effort. Mitchell argued that \"no one could judge what women were capable of in science until women had been given a fair chance to try,\" so she put the problem on the lack of a fair chance, not on how hard women worked."
++        },
++        {
++          "id": "ELA-RC-117-v2-b",
++          "label": "B",
++          "text": "She believed that women's abilities in science could not be judged fairly because women had been held back.",
++          "isCorrect": true,
++          "explanation": "Correct. Mitchell argued that \"no one could judge what women were capable of in science until women had been given a fair chance to try.\" The word \"until\" shows she thought that fair chance had not yet come, so women's true abilities had not been tested. Her protest over unequal pay in the same paragraph shows one way women were held back."
++        },
++        {
++          "id": "ELA-RC-117-c",
++          "label": "C",
++          "text": "She believed equal pay mattered more to women than equal education did.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Unsupported comparison. Paragraph 7 mentions her fight over pay, but the passage never says she ranked pay above education. Her career at Vassar shows that she cared deeply about education."
++        },
++        {
++          "id": "ELA-RC-117-d",
++          "label": "D",
++          "text": "She believed that once she won a raise, women no longer faced unfair treatment in science.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Unsupported. Paragraph 7 also says she \"helped found an organization devoted to advancing women's opportunities,\" which would make little sense if she thought the problem had been solved."
++        }
++      ],
++      "solutionExplanation": "Paragraph 7 gives three pieces of information: she protested unequal pay, she helped found an organization \"devoted to advancing women's opportunities,\" and she argued that \"no one could judge what women were capable of in science until women had been given a fair chance to try.\" Together these suggest she believed women had been held back by a lack of opportunity, not by a lack of ability.\n\nTutor tip: Choice A comes from reading a call for a fair chance as a call for more effort, choice C from inventing a ranking the paragraph never makes, and choice D from treating one raise as the end of the problem; have the student find the word \"until\" in Mitchell's argument and explain what it says about women's situation at the time.",
++      "commonTrap": "Choice D is tempting because the raise is described as a victory: she \"eventually won a raise.\" But one person's raise did not end unfair treatment, and the rest of the paragraph shows Mitchell continuing to work for women's opportunities.",
++      "tags": [
++        "RC-INF"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-117:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Replaced A (women naturally better at astronomy, a throwaway extreme) with a plausible misreading that mixes up where Mitchell taught (Vassar, paragraph 5) with what she argued (a fair chance, paragraph 7). Reworded the key so it is no longer a synonym swap of the paragraph's last sentence; the student now has to infer from \"until\" that women had been held back. Key B unchanged in substance. After review: A is now a misreading of a fair chance as a call for more effort (replaces the Vassar-only choice). Choice IDs: A, B changed and get -v2 IDs; C, D unchanged from the version replaced, IDs kept. Pearson reference: Form D Passage Set 3 Item 1 (loose match). Passed independent review (2026-12-13, 2 rounds, 1 issue fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-119",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "passageId": "RC-P104",
++      "stem": "Paragraph 1 ends, \"The story of how that happened is one of the greatest achievements in the history of public health.\" Which statement best expresses the central idea of the story that the rest of the passage tells?",
++      "choices": [
++        {
++          "id": "ELA-RC-119-a",
++          "label": "A",
++          "text": "Edward Jenner's discovery of vaccination was enough to end smallpox around the world.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Too narrow, and contradicted by the text. Jenner's method drove smallpox out of \"many wealthy countries,\" but paragraph 3 says, \"Yet in much of the world, the disease remained common.\" Ending it took a later worldwide campaign."
++        },
++        {
++          "id": "ELA-RC-119-b",
++          "label": "B",
++          "text": "Smallpox was a greater danger in wealthy countries than in poorer ones.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Reverses the text. Paragraph 2 says vaccination \"drove smallpox out of many wealthy countries,\" while paragraph 3 says the disease \"remained common\" in much of the world."
++        },
++        {
++          "id": "ELA-RC-119-v2-c",
++          "label": "C",
++          "text": "Thousands of local health workers carried bifurcated needles from village to village, often on foot.",
++          "isCorrect": false,
++          "explanation": "Incorrect. True but too narrow. This detail from paragraph 6 covers one tool, not the strategy, the disease's weaknesses, or the result."
++        },
++        {
++          "id": "ELA-RC-119-d",
++          "label": "D",
++          "text": "Smallpox was wiped out through a worldwide campaign that combined a smart strategy, simple tools, and the disease's own weaknesses.",
++          "isCorrect": true,
++          "explanation": "Correct. Paragraph 4 explains the disease's \"weaknesses,\" paragraph 5 describes ring vaccination, paragraph 6 describes the \"New tools,\" and paragraph 7 ends with the world declared \"free of smallpox.\""
++        }
++      ],
++      "solutionExplanation": "Paragraph 1 introduces the eradication of smallpox as \"one of the greatest achievements in the history of public health.\" The rest of the passage explains how it happened: the disease's \"weaknesses\" (paragraph 4), the ring vaccination strategy (paragraph 5), and \"New tools\" such as the bifurcated needle (paragraph 6), leading to the 1980 declaration (paragraph 7). Choice D summarizes these parts.\n\nTutor tip: Choice A comes from treating the first step in the story as the whole story, choice B from reversing where vaccination succeeded first, and choice C from choosing a vivid detail about one tool instead of what the whole account explains; have the student sum up paragraphs 2 through 7 in one sentence and compare it with each choice.",
++      "commonTrap": "Choice A is tempting because Jenner's discovery is the first great step in the passage, and vaccination remains central throughout. But paragraph 3 says the disease \"remained common\" in much of the world long after Jenner. The central idea must include the later campaign.",
++      "tags": [
++        "RC-MI"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-119:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Anchored the generic stem to the last sentence of paragraph 1. Replaced the cartoon-extreme C (ring vaccination the best way to fight every disease) with a true but narrow statement from paragraph 1 (how feared and deadly smallpox was), which is background rather than the passage's focus on how the disease was defeated. Key D unchanged. After review: C is now a true but narrow detail from paragraph 6 (the needles carried village to village), replacing the paragraph 1 background; B's explanation now attributes \"remained common\" to paragraph 3. Choice IDs: C changed and get -v2 IDs; A, B, D unchanged from the version replaced, IDs kept. Pearson reference: Form D Passage Set 1 Item 1 (loose match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-120",
++      "subject": "ELA",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "passageId": "RC-P104",
++      "stem": "How does paragraph 4 relate to paragraph 3?",
++      "choices": [
++        {
++          "id": "ELA-RC-120-a",
++          "label": "A",
++          "text": "It answers the doubts described in paragraph 3 by explaining features of smallpox that made eradication possible.",
++          "isCorrect": true,
++          "explanation": "Correct. Paragraph 3 ends with doubt: \"Many experts doubted the effort could succeed.\" Paragraph 4 begins with \"however\" and explains that smallpox \"had weaknesses that made it a good target.\""
++        },
++        {
++          "id": "ELA-RC-120-v2-b",
++          "label": "B",
++          "text": "It narrows the focus from the many countries in paragraph 3 to the remote villages where cases were hardest to find.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This builds a role out of one phrase. Paragraph 4 mentions remote villages only once, in a sentence about one of the disease's weaknesses. The paragraph is about those weaknesses, not about narrowing the focus to villages, and it never says cases there were hardest to find."
++        },
++        {
++          "id": "ELA-RC-120-c",
++          "label": "C",
++          "text": "It adds details about the symptoms that made smallpox so deadly.",
++          "isCorrect": false,
++          "explanation": "Incorrect. Right words, wrong function. Paragraph 4 mentions the rash, but not to show how deadly the disease was. Like the other details in the paragraph, it is one of the weaknesses that made smallpox \"a good target.\""
++        },
++        {
++          "id": "ELA-RC-120-v2-d",
++          "label": "D",
++          "text": "It gives more reasons, in addition to those in paragraph 3, why experts doubted the campaign could succeed.",
++          "isCorrect": false,
++          "explanation": "Incorrect. This misses the contrast word. Paragraph 4 begins, \"Smallpox, however, had weaknesses that made it a good target.\" The word \"however\" signals a turn away from the doubts in paragraph 3, and the reasons that follow point toward success, not doubt."
++        }
++      ],
++      "solutionExplanation": "Paragraph 3 explains why eradication seemed unlikely: the disease was in \"more than thirty countries,\" \"Many experts doubted the effort could succeed,\" and \"No disease had ever been eliminated from the entire planet.\" Paragraph 4 turns with \"however\" and lists features of the virus, its symptoms, and the vaccine that made smallpox \"a good target.\" Paragraph 4 answers the doubts of paragraph 3.\n\nTutor tip: Choice B comes from building a role out of one phrase about villages, choice C from noticing the rash without asking how paragraph 4 uses it, and choice D from skipping the word \"however\"; have the student circle contrast words at the start of a paragraph and say how the new paragraph answers the one before it.",
++      "commonTrap": "Choice C is tempting because paragraph 4 mentions the rash, which also appears in paragraph 1's description of the disease's symptoms. But in paragraph 4 the rash appears in a list of the disease's weaknesses, not its dangers. A detail's function depends on how it is used.",
++      "tags": [
++        "RC-TXT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-120:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Replaced D (describes ring vaccination, a wrong-paragraph throwaway) with a misread relationship: more reasons for doubt, which ignores the word however that opens paragraph 4. Key A unchanged. After review: B is now a misread relationship built on the phrase about remote villages (replaces the claim that vaccination failed in wealthy countries). Explanation C, the solution and the trap no longer quote the rash sentence that is ELA-RC-121's key. Choice IDs: B, D changed and get -v2 IDs; A, C unchanged from the version replaced, IDs kept. Pearson reference: Form D Passage Set 1 Item 3 (loose match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "ELA-RC-124",
++      "subject": "ELA",
++      "subtype": "INDY-DND",
++      "module": "2",
++      "passageId": "RC-P104",
++      "stem": "Each description below tells the main role of one paragraph in the passage. Drag a description into the box for each paragraph.",
++      "dnd": {
++        "instruction": "Drag one description into each box. Three descriptions will not be used.",
++        "pool": [
++          {
++            "id": "ELA-RC-124-v2-d1",
++            "text": "describes the discovery that first gave people a way to prevent the disease",
++            "explanation": "Paragraph 2. It tells how Jenner tested an idea based on \"country wisdom\" and how his method, vaccination, \"spread around the world.\""
++          },
++          {
++            "id": "ELA-RC-124-v2-d2",
++            "text": "shows how hard the task looked at the moment a worldwide effort began",
++            "explanation": "Paragraph 3. When the campaign began in 1967, the disease was still found in \"more than thirty countries,\" \"Many experts doubted the effort could succeed,\" and \"No disease had ever been eliminated from the entire planet.\""
++          },
++          {
++            "id": "ELA-RC-124-v2-d3",
++            "text": "explains why a first plan proved hard to carry out and what replaced it",
++            "explanation": "Paragraph 5. Vaccinating as many people as possible \"proved difficult,\" so health workers \"adopted a different approach, often called ring vaccination,\" and the paragraph explains how it worked."
++          },
++          {
++            "id": "ELA-RC-124-v2-d4",
++            "text": "draws conclusions that reach beyond the story of this one disease",
++            "explanation": "Paragraph 8. It says the victory \"proved that nations could cooperate across borders\" and taught \"lessons that guide public health workers today.\""
++          },
++          {
++            "id": "ELA-RC-124-v2-d5",
++            "text": "presents the harm the disease caused to show why ending it mattered",
++            "explanation": "Not used. This fits paragraph 1, which describes the fever, the rash, and the \"hundreds of millions\" of deaths. It is tempting for paragraph 3, which also gives large numbers, but paragraph 3 uses its numbers to show how big the job still was, not how harmful the disease was."
++          },
++          {
++            "id": "ELA-RC-124-v2-d6",
++            "text": "describes two inventions and what made each one useful",
++            "explanation": "Not used. This fits paragraph 6, which describes the freeze-dried vaccine and the bifurcated needle. It is tempting for paragraph 5 because both paragraphs explain how workers fought the disease, but paragraph 5 is about a change in plan, not about equipment."
++          },
++          {
++            "id": "ELA-RC-124-v2-d7",
++            "text": "follows the final stages of the campaign up to its official end",
++            "explanation": "Not used. This fits paragraph 7, which ends with the 1980 declaration that the world was \"free of smallpox.\" It is tempting for paragraph 8 because both come at the end of the passage, but paragraph 8 looks back on what the victory meant rather than telling what happened."
++          }
++        ],
++        "zones": [
++          {
++            "id": "p2",
++            "prompt": "Paragraph 2"
++          },
++          {
++            "id": "p3",
++            "prompt": "Paragraph 3"
++          },
++          {
++            "id": "p5",
++            "prompt": "Paragraph 5"
++          },
++          {
++            "id": "p8",
++            "prompt": "Paragraph 8"
++          }
++        ],
++        "correctMapping": {
++          "p2": "ELA-RC-124-v2-d1",
++          "p3": "ELA-RC-124-v2-d2",
++          "p5": "ELA-RC-124-v2-d3",
++          "p8": "ELA-RC-124-v2-d4"
++        }
++      },
++      "solutionExplanation": "Read each paragraph for what it does, not for the words in its first sentence. Paragraph 2 tells how Jenner's test led to vaccination, the first way to prevent the disease. Paragraph 3 shows how hard the job looked in 1967: the disease was still found in \"more than thirty countries,\" and \"Many experts doubted the effort could succeed.\" Paragraph 5 explains that vaccinating everyone \"proved difficult,\" so workers switched to ring vaccination. Paragraph 8 steps back to draw conclusions that reach beyond smallpox, including \"lessons that guide public health workers today.\" The three unused descriptions fit paragraphs 1, 6 and 7, which have no boxes.\n\nTutor tip: The description of the disease's harm is a trap for paragraph 3 because both paragraphs give big numbers, the description of two inventions is a trap for paragraph 5 because both explain how workers fought the disease, and the description of the campaign's final stages is a trap for paragraph 8 because both come at the end; have the student write a few words on what each paragraph does before looking at the descriptions.",
++      "commonTrap": "The description of the disease's harm is the most tempting wrong choice for paragraph 3, because paragraph 3 also gives large numbers: \"an estimated ten million to fifteen million people were infected each year.\" But paragraph 3 uses those numbers to show how big the job still was when the campaign began, which is why it ends with experts' doubts.",
++      "tags": [
++        "RC-TXT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:ELA-RC-124:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Each keyed description now states what its paragraph does instead of restating its first sentence, and three decoys fit paragraphs that have no box (1, 6 and 7), each tempting for a nearby box, so students must read for function; the instruction now says three descriptions will not be used. The boxes moved from paragraphs 2, 4, 6 and 8 to 2, 3, 5 and 8, because describing paragraphs 4 and 6 would print the answers to ELA-RC-120 (paragraph 4 answers paragraph 3's doubts) and ELA-RC-123 (the tools suit places with few supplies); the triage's two suggested decoys became the keyed descriptions for paragraphs 3 and 5. Pool items d1, d2, d3, d4, d5, d6, d7 changed (text or box) and get -v2 IDs; correctMapping updated. Pearson reference: Form C Passage Set 6 Item 7 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
+     }
+   ],
+   "passages": [
+@@ -959,6 +1863,17 @@
+         "ELA-RC-P03"
+       ],
+       "revisionNotes": "Paragraph 3: \"the saw sat in the corner\" -> \"the saw stood nearby\". Paragraph 2 places the table saw \"In the middle of the room\", so the corner location contradicted it with no move described. The forbidden-temptation simile is intact. The pine cabinet that \"had stood in the corner all summer\" (paragraph 11) is a different object and is unchanged. ELA-RC-164 quotes this sentence and is revised to match; ELA-RC-161, 162, 163, 165 and 166 rechecked, no quotation touches the changed words."
++    },
++    {
++      "id": "RC-P102",
++      "title": "Water for a Growing City",
++      "sourceMeta": "Original DrillMaster passage",
++      "body": "1 In the early 1800s, New York City had a water problem that grew worse every year. The city's population was rising rapidly, but most residents still drew their water from wells and public pumps. As more people crowded onto the southern tip of Manhattan, those wells became polluted by waste seeping into the ground. Much of the water tasted bad, and some of it was dangerous to drink. Wealthier families sometimes paid for water hauled in by cart, but most New Yorkers had no choice except the neighborhood pump.\n\n2 The consequences were severe. In 1832, an outbreak of cholera swept through the city and killed thousands of people. At the time, no one understood that the disease spread through contaminated water, but many New Yorkers sensed that the city's filthy streets and foul water were connected to its suffering. Fire posed another constant danger. In a crowded city where flames could spread quickly from one building to the next, firefighters needed plentiful water, and they often did not have it.\n\n3 City leaders debated what to do. Some proposed digging more wells or pumping water from nearby rivers, but those sources were either too small or too salty. A bolder plan called for bringing fresh water from the Croton River, about forty miles to the north in Westchester County. In the spring of 1835, voters approved the project. Months later, in December 1835, a fire broke out in lower Manhattan on a bitterly cold night. With hydrants and wells frozen, firefighters could do little to stop the flames, which destroyed hundreds of buildings. The Great Fire, as it came to be called, made the need for a reliable water supply impossible to ignore.\n\n4 The task of building the aqueduct fell to an engineer named John B. Jervis, who had gained experience building canals and railroads. Jervis faced an enormous challenge: he had to move huge quantities of water across forty miles of hills, valleys, and streams. His solution was elegant in its simplicity. Workers built a dam on the Croton River to create a lake, and from there a covered masonry tunnel carried the water south toward the city. The tunnel sloped downward so gently and steadily that the water flowed on its own the entire way.\n\n5 Building the aqueduct required years of labor from thousands of workers, many of them recent immigrants from Ireland. They cut through hillsides, filled in low ground, and laid millions of bricks by hand. Where the route crossed valleys and streams, they built stone bridges and embankments so that the tunnel's gentle slope would not be broken. The most difficult crossing was the Harlem River, which separates Manhattan from the mainland. A temporary pipe carried the water across at first. High Bridge, a stone bridge that still stands today as the oldest bridge in the city, was not completed until several years after the aqueduct opened.\n\n6 On October 14, 1842, the city celebrated the arrival of Croton water with a parade that stretched for miles. Church bells rang, cannons fired, and fountains shot water high into the air. The water flowed into a large receiving reservoir in what is now Central Park and then to a distributing reservoir at Fifth Avenue and 42nd Street, whose massive walls resembled those of an ancient Egyptian temple. On pleasant afternoons, New Yorkers strolled along the top of those walls to admire the view.\n\n7 The effects of the aqueduct reached far beyond a single celebration. Clean water allowed the city to fight fires more effectively and made indoor plumbing and public baths possible for more people. It also allowed New York to keep growing. Within a few decades, demand had risen so much that the city had to build a larger aqueduct and, eventually, an even larger system of reservoirs and tunnels.\n\n8 Today, the old receiving reservoir has been filled in and replaced by the Great Lawn in Central Park, and the New York Public Library's main building stands where the distributing reservoir once rose. Yet the legacy of the Croton Aqueduct remains. New York still gets much of its water from distant reservoirs upstate, a system that began with Jervis's tunnel.",
++      "contentVersion": 2,
++      "auditFindings": [
++        "TRIAGE:bank:RC-P102:1"
++      ],
++      "revisionNotes": "Paragraph 2, last sentence: \"In a city built largely of wood, firefighters needed plentiful water, and they often did not have it.\" became \"In a crowded city where flames could spread quickly from one building to the next, firefighters needed plentiful water, and they often did not have it.\" The old wording made a claim about building materials that sources do not support as stated: the district the 1835 Great Fire burned was largely commercial (stores, warehouses and offices), including masonry buildings such as the marble Merchants' Exchange, and sources disagree about how much of it was wood. The new wording makes no claim about materials. No question on this passage quotes or cites the changed sentence; ELA-RC-107 to 112 (as revised) were rechecked and every quotation and paragraph reference still matches. Fact check 2026-12-13: City built largely of wood (paragraph 2): removed. Replaced with a claim that needs no materials fact (fire could spread between crowded buildings), which every source below supports. Sources: https://www.history.com/articles/great-fire-new-york-1835; https://blog.oup.com/2022/02/new-york-city-the-great-fire-of-1835/; https://metmuseum.org/art/collection/search/889309; https://www.baruch.cuny.edu/nycdata/disasters/fires-1835.html; https://old.skyscraper.org/EXHIBITIONS/WALL_STREET/fire_1835.php; https://en.wikipedia.org/wiki/Great_Fire_of_New_York. Limits: Read through web search result summaries only; direct page fetches were blocked by this session's network settings (en.wikipedia.org and virtualny.ashp.cuny.edu did not resolve). Other passage claims were not rechecked in this pass. Provisional until Jed reviews it."
+     }
+   ]
+ }
+diff --git a/content/revisions/bank/math.json b/content/revisions/bank/math.json
+index a710036..fc6b825 100644
+--- a/content/revisions/bank/math.json
++++ b/content/revisions/bank/math.json
+@@ -1745,6 +1745,609 @@
+         "TRIAGE:bank:MATH-GEO-003:1"
+       ],
+       "revisionNotes": "Dec 2026 triage revision. Rewritten as a number line midpoint question: J at −9, midpoint M at −2, find K. Key C, 5. Added NUM-INT as a second tag. All choices are new (-v2 IDs). The diagnostic copy of MATH-GEO-003 (coordinate plane) is separate content and is not changed. Pearson reference: Form B Math Item 35 (loose match). Passed independent review (2026-12-12, 2 rounds, 1 issue fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-028",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "If x = −1/2, what is the value of |4x³ + x| − |x² − 2x|?",
++      "choices": [
++        {
++          "id": "MATH-ALG-028-v2-a",
++          "label": "A",
++          "text": "−9/4",
++          "isCorrect": false,
++          "explanation": "This leaves off both absolute value bars and subtracts the values inside them: −1 − 5/4 = −9/4. Take each absolute value first: |−1| = 1 and |5/4| = 5/4."
++        },
++        {
++          "id": "MATH-ALG-028-v2-b",
++          "label": "B",
++          "text": "−5/4",
++          "isCorrect": false,
++          "explanation": "This treats (−1/2)³ as positive 1/8. Then 4x³ = 1/2, the first expression is |1/2 + (−1/2)| = |0| = 0, and 0 − 5/4 = −5/4. A negative number raised to an odd power is negative, so (−1/2)³ = −1/8."
++        },
++        {
++          "id": "MATH-ALG-028-v2-c",
++          "label": "C",
++          "text": "−1/4",
++          "isCorrect": true,
++          "explanation": "Correct. |4x³ + x| = |−1/2 + (−1/2)| = |−1| = 1 and |x² − 2x| = |1/4 + 1| = 5/4, so the value is 1 − 5/4 = −1/4."
++        },
++        {
++          "id": "MATH-ALG-028-v2-d",
++          "label": "D",
++          "text": "1/4",
++          "isCorrect": false,
++          "explanation": "This treats (−1/2)² as −1/4. Then x² − 2x = −1/4 + 1 = 3/4, and 1 − 3/4 = 1/4. A negative number squared is positive: (−1/2)² = 1/4."
++        }
++      ],
++      "solutionExplanation": "Substitute x = −1/2 into each expression before taking absolute values. In the first expression, x³ = (−1/2) × (−1/2) × (−1/2) = −1/8, so 4x³ = −1/2 and 4x³ + x = −1/2 + (−1/2) = −1. Then |−1| = 1. In the second expression, x² = (−1/2) × (−1/2) = 1/4 and −2x = −2 × (−1/2) = 1, so x² − 2x = 1/4 + 1 = 5/4. Then |5/4| = 5/4. The value is 1 − 5/4 = −1/4. Each absolute value is positive, but the second one is larger, so the difference is negative.\n\nTutor tip: If the student chose A, have them take each absolute value before subtracting; if B, have them write (−1/2)³ as three factors and count the negative signs; if D, have them do the same for (−1/2)², and remind them that a difference of two absolute values can be negative.",
++      "commonTrap": "Students compute (−1/2)² as −1/4, which makes the second expression 3/4 instead of 5/4 and gives 1 − 3/4 = 1/4 (choice D). Squaring a negative number gives a positive result, so x² = 1/4 and the second absolute value is 5/4. Because the second absolute value is larger than the first, the correct answer is negative even though both absolute values are positive.",
++      "tags": [
++        "ALG-EXP",
++        "NUM-EXP",
++        "NUM-INT"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-028:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Rewrote the template clone of C 14 (same x = −2 and the same three-term sums). The new item substitutes x = −1/2, uses two-term expressions, and restores Pearson's negative-result twist (key −1/4). Distractors come from dropping the bars (−9/4), treating (−1/2)³ as positive (−5/4) and treating (−1/2)² as negative (1/4). commonTrap now names one exact path. Tags kept as ALG-EXP, NUM-EXP, NUM-INT. Choice IDs: A, B, C, D changed and get -v2 IDs. Pearson reference: Form C Math Item 14 (close match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-029",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "If w = x/2 = 3y = z − 4 and w > 0, which of the following must be true?",
++      "choices": [
++        {
++          "id": "MATH-ALG-029-v2-a",
++          "label": "A",
++          "text": "w < x < y",
++          "isCorrect": false,
++          "explanation": "This rewrites 3y = w as y = 3w, multiplying by 3 instead of dividing. Then y = 3w would be greater than x = 2w, and w < x < y would always hold. Dividing both sides of 3y = w by 3 gives y = w/3, so y is less than w."
++        },
++        {
++          "id": "MATH-ALG-029-v2-b",
++          "label": "B",
++          "text": "z < w < x",
++          "isCorrect": false,
++          "explanation": "This rewrites z − 4 = w as z = w − 4, subtracting 4 instead of adding it. Then z would always be less than w. Adding 4 to both sides of z − 4 = w gives z = w + 4, so z is greater than w."
++        },
++        {
++          "id": "MATH-ALG-029-v2-c",
++          "label": "C",
++          "text": "y < z < x",
++          "isCorrect": false,
++          "explanation": "This drops the 4 and treats z as equal to w. Then z = w would always be less than x = 2w. With the 4, z = w + 4, so z < x only when w is greater than 4. It is true when w = 6 (z = 10, x = 12) but false when w = 2 (z = 6, x = 4), so it does not have to be true."
++        },
++        {
++          "id": "MATH-ALG-029-v2-d",
++          "label": "D",
++          "text": "y < w < z",
++          "isCorrect": true,
++          "explanation": "Correct. Since 3y = w, y = w/3, which is less than w for every positive w. Since z − 4 = w, z = w + 4, which is always 4 more than w. So y < w < z for every positive value of w."
++        }
++      ],
++      "solutionExplanation": "Write every variable in terms of w. From x/2 = w, x = 2w. From 3y = w, y = w/3. From z − 4 = w, z = w + 4. Because w > 0, y = w/3 is less than w, and z = w + 4 is greater than w, so y < w < z is always true (choice D). Not every order is fixed: x = 2w and z = w + 4 are equal when w = 4, so which of x and z is greater depends on w. Testing two values shows this: if w = 6, then x = 12 and z = 10; if w = 2, then x = 4 and z = 6. That is why choice C, which works when w = 6, does not have to be true.\n\nTutor tip: If the student chose A or B, have them undo each operation with its inverse (divide to undo 3y, add to undo the − 4) and check by substituting a value; if C, have them keep the added 4 and test both a small and a large positive value before deciding a statement must be true.",
++      "commonTrap": "Students drop the 4 and treat z as equal to w, so z = w is always less than x = 2w and choice C (y < z < x) looks certain. Trying w = 6 seems to confirm it (y = 2, z = 10, x = 12). But z = w + 4, and when w = 2, z = 6 is greater than x = 4. A statement that must be true has to hold for every positive value of w.",
++      "tags": [
++        "ALG-EXP"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-029:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Rewrote the near copy of B 7 (same chain-of-equalities setup and the same 'greatest value' question, with only multiplying links). The new item asks which ordering must be true, and the added constant in z − 4 decides the answer, which keeps Pearson's twist. Each wrong ordering is the only one that must hold under a named error: y = 3w (A), z = w − 4 (B), dropping the 4 (C). Followed the triage idea but changed the four statements, because in the suggested set the z = w − 4 error made two choices always true. Choice IDs: A, B, C, D changed and get -v2 IDs. Pearson reference: Form B Math Item 7 (close match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-030",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "Right now, the town library is 5 times as old as the community garden. Two years ago, the garden was 4 years old. In how many years will the library be exactly twice as old as the garden?",
++      "choices": [
++        {
++          "id": "MATH-ALG-030-v2-a",
++          "label": "A",
++          "text": "9 years",
++          "isCorrect": false,
++          "explanation": "This adds the n years to the garden's age only: 30 = 2(6 + n), so 30 = 12 + 2n, 2n = 18 and n = 9. The library gets older too, so its age in n years is 30 + n."
++        },
++        {
++          "id": "MATH-ALG-030-v2-b",
++          "label": "B",
++          "text": "12 years",
++          "isCorrect": false,
++          "explanation": "This uses 4 as the garden's age now. Then the library is 5 × 4 = 20, and 20 + n = 2(4 + n) gives 20 + n = 8 + 2n, so n = 12. The garden was 4 two years ago, so it is 6 now."
++        },
++        {
++          "id": "MATH-ALG-030-v2-c",
++          "label": "C",
++          "text": "18 years",
++          "isCorrect": true,
++          "explanation": "Correct. The garden is 6 and the library is 30. Solving 30 + n = 2(6 + n) gives n = 18. In 18 years, the library will be 48 and the garden will be 24."
++        },
++        {
++          "id": "MATH-ALG-030-v2-d",
++          "label": "D",
++          "text": "24 years",
++          "isCorrect": false,
++          "explanation": "This is how old the garden will be when the library is twice its age, not the number of years from now. The garden is 6 now, so it reaches 24 in 24 − 6 = 18 years."
++        }
++      ],
++      "solutionExplanation": "The garden was 4 years old two years ago, so it is 4 + 2 = 6 years old now. The library is 5 × 6 = 30 years old now. Let n be the number of years from now. Both ages grow by n, so the library will be 30 + n and the garden will be 6 + n. Set the library's age equal to twice the garden's age: 30 + n = 2(6 + n). Distribute: 30 + n = 12 + 2n. Subtract n and 12 from both sides: 18 = n. Check: in 18 years, the library will be 48 and the garden will be 24, and 48 = 2 × 24.\n\nTutor tip: If the student chose B, have them find each current age first (the 4 was two years ago); if A, have them add the same number of years to both ages; if D, have them reread what the question asks for and subtract the garden's current age.",
++      "commonTrap": "Students use 4 as the garden's current age, which makes the library 20 and gives 20 + n = 2(4 + n), so n = 12 (choice B). The 4 was the garden's age two years ago, so the garden is 6 now and the library is 30.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-030:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Rewrote the number swap of B 23 (same multiple-of-age setup, future age given, past age asked). The new item uses a new setting (a library and a garden), gives a past age, and asks when one age will be twice the other, which adds an equation step. Moved from Module 1 to Module 2 because of the added step, as the triage note expected. Distractors: 9 (adds the years to the garden only), 12 (uses the past age as the current age), 24 (the garden's age at that time). Choice IDs: A, B, C, D changed and get -v2 IDs. Pearson reference: Form B Math Item 23 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-032",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "Which inequality represents all the solutions of −11 > 3x + 4?",
++      "choices": [
++        {
++          "id": "MATH-ALG-032-v2-a",
++          "label": "A",
++          "text": "x > −5",
++          "isCorrect": false,
++          "explanation": "This reverses the inequality symbol when dividing by 3, or reads −5 > x as x > −5. The symbol reverses only when both sides are multiplied or divided by a negative number. Here the divisor, 3, is positive, so −15 > 3x becomes −5 > x, which means x < −5."
++        },
++        {
++          "id": "MATH-ALG-032-v2-b",
++          "label": "B",
++          "text": "x < −5",
++          "isCorrect": true,
++          "explanation": "Correct. Subtract 4: −15 > 3x. Divide by 3, which is positive, so the symbol stays the same: −5 > x, which means x < −5."
++        },
++        {
++          "id": "MATH-ALG-032-v2-c",
++          "label": "C",
++          "text": "x < −7/3",
++          "isCorrect": false,
++          "explanation": "This adds 4 to −11 instead of subtracting it: −7 > 3x, so −7/3 > x, which means x < −7/3. To undo + 4, subtract 4 from both sides: −11 − 4 = −15."
++        },
++        {
++          "id": "MATH-ALG-032-v2-d",
++          "label": "D",
++          "text": "x < 5",
++          "isCorrect": false,
++          "explanation": "This drops the negative sign when subtracting, writing −11 − 4 as 15 instead of −15. Then 15 > 3x, so x < 5. Subtracting 4 from −11 moves further below zero, to −15."
++        }
++      ],
++      "solutionExplanation": "Get the x term alone. Subtract 4 from both sides: −11 − 4 > 3x, so −15 > 3x. Divide both sides by 3. Because 3 is positive, the inequality symbol does not change: −5 > x. Read from the side of x, this says x < −5. Check: x = −6 gives 3 × (−6) + 4 = −14, and −11 > −14 is true; x = 0 gives 3 × 0 + 4 = 4, and −11 > 4 is false.\n\nTutor tip: If the student chose A, have them flip the symbol only when multiplying or dividing by a negative number, even when the numbers are negative, and rewrite −5 > x as x < −5; if C or D, have them redo −11 − 4 on a number line.",
++      "commonTrap": "Students see negative numbers and reverse the inequality symbol when dividing by 3, which gives x > −5 (choice A). The symbol reverses only when dividing by a negative number. Since 3 is positive, −15 > 3x becomes −5 > x, which means x < −5.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Benjamin",
++      "trackerReviewer": "",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-032:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Rewrote to stop duplicating MATH-ALG-102 (same reversal skill and the same key, x < −4, also shared with MATH-ALG-116). The new item tests the C 7 twist the bank lacks: a positive coefficient with negative numbers, where reversing the symbol is the mistake. Distractors: x > −5 (reverses anyway), x < −7/3 (adds 4 instead of subtracting), x < 5 (drops the negative sign on −15). Stays Module 1. MATH-ALG-102 stays the reversal item. Choice IDs: A, B, C, D changed and get -v2 IDs. Pearson reference: Form C Math Item 7 (close match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-APP-001",
++      "subject": "MATH",
++      "subtype": "INDY-WP",
++      "module": "2",
++      "stem": "A bakery has two machines that shape pretzels, and each machine works at a constant rate. The older machine shapes 15 pretzels every 4 minutes. The newer machine shapes 300 pretzels per hour. If the two machines start at the same time and work together, how many minutes will it take them to shape 420 pretzels?",
++      "choices": [
++        {
++          "id": "MATH-APP-001-v3-a",
++          "label": "A",
++          "text": "21",
++          "isCorrect": false,
++          "explanation": "This treats 15 pretzels every 4 minutes as 15 pretzels per minute: 15 + 5 = 20 pretzels per minute, and 420 ÷ 20 = 21. The older machine needs 4 minutes for 15 pretzels, so it shapes only 15 ÷ 4 = 3.75 pretzels per minute."
++        },
++        {
++          "id": "MATH-APP-001-v3-b",
++          "label": "B",
++          "text": "48",
++          "isCorrect": true,
++          "explanation": "Correct. The machines shape 15 ÷ 4 = 3.75 and 300 ÷ 60 = 5 pretzels per minute, or 8.75 pretzels per minute together, and 420 ÷ 8.75 = 48 minutes."
++        },
++        {
++          "id": "MATH-APP-001-v3-c",
++          "label": "C",
++          "text": "80",
++          "isCorrect": false,
++          "explanation": "This adds 15 and 300 as if both were hourly rates: 315 pretzels per hour, and 420/315 = 4/3 of an hour, which is 80 minutes. The older machine shapes 15 pretzels in only 4 minutes, so it shapes 15 × 15 = 225 pretzels per hour."
++        },
++        {
++          "id": "MATH-APP-001-v3-d",
++          "label": "D",
++          "text": "112",
++          "isCorrect": false,
++          "explanation": "This uses only the older machine: 420 ÷ 3.75 = 112 minutes. The two machines work together, so the newer machine's 5 pretzels per minute must be added before dividing."
++        }
++      ],
++      "wp": {
++        "solutionExplanation": "Put both rates in the same unit before combining them. The older machine shapes 15 pretzels in 4 minutes, so it shapes 15 ÷ 4 = 3.75 pretzels per minute. The newer machine shapes 300 pretzels in 60 minutes, so it shapes 300 ÷ 60 = 5 pretzels per minute. Together they shape 3.75 + 5 = 8.75 pretzels per minute. The time for 420 pretzels is 420 ÷ 8.75 = 48 minutes. Check by working in hours: an hour has 60 ÷ 4 = 15 four-minute periods, so the older machine shapes 15 × 15 = 225 pretzels per hour. Together the machines shape 225 + 300 = 525 pretzels per hour, and 420/525 = 4/5 of an hour, which is 48 minutes.\n\nTutor tip: If the student chose A or C, have them write each machine's rate per minute (or per hour) before adding the rates; if D, have them reread the stem and include both machines."
++      },
++      "solutionExplanation": "Put both rates in the same unit before combining them. The older machine shapes 15 pretzels in 4 minutes, so it shapes 15 ÷ 4 = 3.75 pretzels per minute. The newer machine shapes 300 pretzels in 60 minutes, so it shapes 300 ÷ 60 = 5 pretzels per minute. Together they shape 3.75 + 5 = 8.75 pretzels per minute. The time for 420 pretzels is 420 ÷ 8.75 = 48 minutes. Check by working in hours: an hour has 60 ÷ 4 = 15 four-minute periods, so the older machine shapes 15 × 15 = 225 pretzels per hour. Together the machines shape 225 + 300 = 525 pretzels per hour, and 420/525 = 4/5 of an hour, which is 48 minutes.\n\nTutor tip: If the student chose A or C, have them write each machine's rate per minute (or per hour) before adding the rates; if D, have them reread the stem and include both machines.",
++      "commonTrap": "Students add 15 and 300 as if both were pretzels per hour, get 315 pretzels per hour, and find that 420 pretzels take 420/315 = 4/3 of an hour, or 80 minutes (choice C). The two rates use different time units, so convert each one to the same unit, per minute or per hour, before adding.",
++      "tags": [
++        "APP-RTD",
++        "NUM-RAT"
++      ],
++      "reviewStatus": "provisional",
++      "revisedBy": [
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "timeToSolve": 150,
++      "createdAt": "2026-06-26T12:07:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-APP-001:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 3, on top of version 2). Full rewrite of the near-verbatim copy of A 30 (same slides setting and the same wording with new names and numbers). New setting, rates in different units (per 4 minutes and per hour), and a reversed target (time to reach a total). Keeps the convert-each-rate-before-combining trap: 80 adds 15 and 300 as hourly rates, 21 treats 15 every 4 minutes as 15 per minute, 112 uses one machine. Moved from Module 1 to Module 2 because the item now takes three steps (convert both rates, add, divide). The diagnostic copy of MATH-APP-001 needs the same replacement. Choice IDs: A, B, C, D changed and get -v3 IDs. Pearson reference: Form A Math Item 30 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-APP-007",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "2",
++      "stem": "The seventh-grade class has $500 saved for a field trip and adds $15 to its savings each week. The eighth-grade class has $400 saved and adds $32 each week. Neither class takes any money out. After how many complete weeks will the eighth-grade class first have more money saved than the seventh-grade class?",
++      "choices": [
++        {
++          "id": "MATH-APP-007-v3-a",
++          "label": "A",
++          "text": "4 weeks",
++          "isCorrect": false,
++          "explanation": "This divides the seventh grade's $100 head start by the eighth grade's $32 a week and rounds up: 100 ÷ 32 ≈ 3.1, so 4. It ignores the $15 the seventh grade also adds each week. After 4 weeks, the seventh grade has $560 and the eighth grade has $528."
++        },
++        {
++          "id": "MATH-APP-007-v3-b",
++          "label": "B",
++          "text": "5 weeks",
++          "isCorrect": false,
++          "explanation": "This solves 17w > 100 correctly but rounds 100/17 ≈ 5.88 down to 5. After 5 weeks, the eighth grade has $560 and the seventh grade has $575, so the eighth grade is still behind."
++        },
++        {
++          "id": "MATH-APP-007-v3-c",
++          "label": "C",
++          "text": "6 weeks",
++          "isCorrect": true,
++          "explanation": "Correct. 17w > 100 means w > 100/17 ≈ 5.88, so the first complete week that works is week 6. After 6 weeks, the eighth grade has $592 and the seventh grade has $590."
++        },
++        {
++          "id": "MATH-APP-007-v3-d",
++          "label": "D",
++          "text": "7 weeks",
++          "isCorrect": false,
++          "explanation": "This divides the $100 head start by the seventh grade's $15 a week and rounds up: 100 ÷ 15 ≈ 6.7, so 7. The gap closes by $32 − $15 = $17 a week, not $15. After 7 weeks the eighth grade is ahead, $624 to $605, but it was already ahead after week 6."
++        }
++      ],
++      "solutionExplanation": "After w weeks, the seventh-grade class has 500 + 15w dollars and the eighth-grade class has 400 + 32w dollars. The eighth-grade class has more when 400 + 32w > 500 + 15w. Subtract 15w and 400 from both sides: 17w > 100, so w > 100/17, which is about 5.88. The number of weeks must be a whole number greater than 5.88, so the answer is 6. Check: after 5 weeks, the seventh grade has $575 and the eighth grade has $560, so the eighth grade is still behind; after 6 weeks, the seventh grade has $590 and the eighth grade has $592, so the eighth grade is ahead.\n\nTutor tip: If the student chose A or D, have them write a total for each class that includes the starting amount and the weekly amount, and compare the two totals; if B, have them substitute the whole numbers on each side of 100/17 to see which one works.",
++      "commonTrap": "Students solve 17w > 100, get w > 5.88, and round down to 5 (choice B). The eighth grade needs more than 5.88 weeks, so the first complete week that works is 6. Checking week 5 shows the eighth grade still behind, $560 to $575.",
++      "tags": [
++        "ALG-LIN",
++        "APP-FIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "trackerReviewer": "BA",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-APP-007:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 3, on top of version 2). Moved the item off simple interest, which is not on Forms A to D, to weekly class savings (B 38 for two growing totals, D 45 for the weekly saving context). Kept the numbers, the inequality 400 + 32w > 500 + 15w, the 'first complete period' rounding, the key (6) and the distractors 4, 5 and 7 with the same errors. Tags reordered to ALG-LIN, APP-FIN because writing and solving the inequality is the main step. Choice IDs: A, B, C, D changed and get -v3 IDs. Pearson reference: Form B Math Item 38 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-104",
++      "subject": "MATH",
++      "subtype": "INDY-EE",
++      "module": "2",
++      "stem": "If 3a − 2b = 7, what is the value of 9a − 6b + 4?",
++      "ee": {
++        "instruction": "Enter your answer as a number.",
++        "acceptableAnswers": [
++          "25",
++          "25.0"
++        ]
++      },
++      "commonWrongAnswers": [
++        {
++          "answer": "21",
++          "explanation": "This is the value of 9a − 6b, which is 3 × 7. The + 4 was left off."
++        },
++        {
++          "answer": "11",
++          "explanation": "This comes from adding 4 to 7 without noticing that 9a − 6b is 3 times 3a − 2b."
++        },
++        {
++          "answer": "33",
++          "explanation": "This comes from multiplying 3 by (7 + 4). Only 9a − 6b equals 3 times 7. The 4 is added after multiplying."
++        }
++      ],
++      "solutionExplanation": "Notice that 9a − 6b = 3(3a − 2b). Since 3a − 2b = 7, it follows that 9a − 6b = 3 × 7 = 21. Then 9a − 6b + 4 = 21 + 4 = 25.\n\nTutor tip: If the student entered 11, have them compare 9a − 6b with 3a − 2b term by term to see that it is 3 times as large; if 21, have them finish with the + 4; if 33, have them multiply only 3a − 2b by 3 and add the 4 afterward.",
++      "commonTrap": "Students add 4 to 7 and enter 11, treating 9a − 6b as if it were 3a − 2b. Since 9a − 6b = 3(3a − 2b) = 3 × 7 = 21, the value is 21 + 4 = 25.",
++      "tags": [
++        "ALG-EXP"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "feedback",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-104:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Applied the triage fix: replaced the commonTrap, which named no wrong answer, with the 11 path. Stem, key and commonWrongAnswers unchanged (carried from the 2026-10-11-math-alg-app-geo batch because the served export drops them). Added the Tutor tip line to match house style. Pearson reference: Form C Math Item 35 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-106",
++      "subject": "MATH",
++      "subtype": "INDY-WP",
++      "module": "2",
++      "stem": "A museum sold 120 tickets on Saturday. Adult tickets cost $9 each and student tickets cost $5 each. The museum collected $760 from ticket sales. How many student tickets were sold?",
++      "choices": [
++        {
++          "id": "MATH-ALG-106-a",
++          "label": "A",
++          "text": "40",
++          "isCorrect": false,
++          "explanation": "This is the number of adult tickets. It answers for the wrong type of ticket."
++        },
++        {
++          "id": "MATH-ALG-106-v3-b",
++          "label": "B",
++          "text": "64",
++          "isCorrect": false,
++          "explanation": "This assumes all 120 tickets were adult tickets ($1,080), finds the $320 difference from $760, and divides by the $5 student price instead of by the $4 difference in price: 320 ÷ 5 = 64."
++        },
++        {
++          "id": "MATH-ALG-106-c",
++          "label": "C",
++          "text": "80",
++          "isCorrect": true,
++          "explanation": "Correct. 9a + 5(120 − a) = 760 gives a = 40 adult tickets, so 120 − 40 = 80 student tickets."
++        },
++        {
++          "id": "MATH-ALG-106-d",
++          "label": "D",
++          "text": "100",
++          "isCorrect": false,
++          "explanation": "This comes from multiplying only the 120 by 5: 9a + 600 − a = 760, so a = 20 and 120 − 20 = 100. The 5 must also multiply the a."
++        }
++      ],
++      "solutionExplanation": "Let a be the number of adult tickets. Then 120 − a tickets were student tickets. The money collected gives 9a + 5(120 − a) = 760. Distribute: 9a + 600 − 5a = 760, so 4a = 160 and a = 40. The number of student tickets is 120 − 40 = 80. Check: 40($9) + 80($5) = $360 + $400 = $760.\n\nTutor tip: If the student chose A, have them reread which type of ticket the question asks about; if B, have them see that each switch from an adult ticket to a student ticket lowers the total by $4, not $5; if D, have them multiply the 5 by both terms in 5(120 − a).",
++      "commonTrap": "Students solve correctly for the adult tickets and choose 40. The question asks for student tickets, so subtract from 120.",
++      "tags": [
++        "ALG-LIN",
++        "APP-FIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 3,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-106:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 3, on top of version 2). Applied the triage fix: replaced choice B (60, a guess that the tickets were split evenly) with 64, which comes from the all-adult method divided by the $5 student price instead of the $4 price difference. Stem, key, other choices and commonTrap unchanged. Added the Tutor tip line to match house style. Choice IDs: B changed and get -v3 IDs; A, C, D unchanged from the version replaced, IDs kept. Pearson reference: Form A Math Item 8 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-ALG-109",
++      "subject": "MATH",
++      "subtype": "INDY-DND",
++      "module": "1",
++      "stem": "Drag the solution of each equation into the box next to it.",
++      "dnd": {
++        "instruction": "Move the correct answer into each box. Not all answers will be used.",
++        "pool": [
++          {
++            "id": "MATH-ALG-109-v2-p3",
++            "text": "−15",
++            "explanation": "Wrong for −2(x − 3) = 24. It comes from writing −2 × −3 as −6: −2x − 6 = 24, −2x = 30, x = −15. A negative times a negative is positive."
++          },
++          {
++            "id": "MATH-ALG-109-v2-p6",
++            "text": "−9",
++            "explanation": "Correct for −2(x − 3) = 24. Distribute: −2x + 6 = 24, so −2x = 18 and x = −9."
++          },
++          {
++            "id": "p1",
++            "text": "1",
++            "explanation": "Wrong for x/3 + 2 = 5. It comes from dividing 3 by 3 after subtracting 2. To undo x/3, multiply by 3: x = 9."
++          },
++          {
++            "id": "p2",
++            "text": "2",
++            "explanation": "Wrong for 5x − 3 = 2x + 9. It comes from subtracting 3 from 9 instead of adding: 3x = 6. The correct step is 3x = 12."
++          },
++          {
++            "id": "p4",
++            "text": "4",
++            "explanation": "Correct for 5x − 3 = 2x + 9. Subtract 2x and add 3: 3x = 12, so x = 4."
++          },
++          {
++            "id": "p5",
++            "text": "6",
++            "explanation": "Correct for 2x + 5 = 17. Subtract 5: 2x = 12, so x = 6."
++          },
++          {
++            "id": "p7",
++            "text": "9",
++            "explanation": "Correct for x/3 + 2 = 5. Subtract 2: x/3 = 3, so x = 9. If placed with −2(x − 3) = 24, it comes from dividing −2x = 18 by 2 instead of −2."
++          },
++          {
++            "id": "p8",
++            "text": "11",
++            "explanation": "Wrong for 2x + 5 = 17. It comes from adding 5 to 17 instead of subtracting: 2x = 22."
++          }
++        ],
++        "zones": [
++          {
++            "id": "z1",
++            "prompt": "2x + 5 = 17"
++          },
++          {
++            "id": "z2",
++            "prompt": "5x − 3 = 2x + 9"
++          },
++          {
++            "id": "z3",
++            "prompt": "x/3 + 2 = 5"
++          },
++          {
++            "id": "z4",
++            "prompt": "−2(x − 3) = 24"
++          }
++        ],
++        "correctMapping": {
++          "z1": "p5",
++          "z2": "p4",
++          "z3": "p7",
++          "z4": "MATH-ALG-109-v2-p6"
++        }
++      },
++      "solutionExplanation": "2x + 5 = 17: subtract 5 to get 2x = 12, so x = 6. 5x − 3 = 2x + 9: subtract 2x and add 3 to get 3x = 12, so x = 4. x/3 + 2 = 5: subtract 2 to get x/3 = 3, then multiply by 3, so x = 9. −2(x − 3) = 24: distribute to get −2x + 6 = 24, subtract 6 to get −2x = 18, then divide by −2, so x = −9.\n\nTutor tip: If the student placed 11 or 2, have them undo each constant with the opposite operation on both sides; if 1, have them multiply by 3 to undo dividing by 3; if −15, have them redo −2 × (−3) and check the sign before moving the constant; if 9 for −2(x − 3) = 24, have them divide by −2, keeping the sign.",
++      "commonTrap": "When a constant is subtracted on one side, students subtract it from the other side too instead of adding it. That error produces 2 here; a sign error with the −2 produces −15. Check each answer by substituting it back into its equation.",
++      "tags": [
++        "ALG-LIN"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-ALG-109:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Applied the triage fix: replaced zone 4, 3(x − 2) = 15, with −2(x − 3) = 24 (key −9) to add A 27's negative-factor twist. In the pool, replaced 7 (p6) with −9 and 3 (p3) with −15 (writes −2 × −3 as −6), updated the zone 4 solution and the commonTrap sentence, and listed the pool in order from least to greatest. The other three zones are unchanged. Added the Tutor tip line to match house style. Pool items p3, p6 changed (text or box) and get -v2 IDs; correctMapping updated; the other pool items keep their IDs. Pearson reference: Form A Math Item 27 (loose match). Passed independent review (2026-12-13, 2 rounds, 2 issues fixed). Provisional until Jed reviews it."
++    },
++    {
++      "id": "MATH-APP-005",
++      "subject": "MATH",
++      "subtype": "MC4_A-D",
++      "module": "1",
++      "stem": "A recipe uses 1½ cups of flour to make 24 cookies. A baker wants to make exactly 60 cookies using the same recipe. How many cups of flour does the baker need?",
++      "choices": [
++        {
++          "id": "MATH-APP-005-v2-a",
++          "label": "A",
++          "text": "2¼",
++          "isCorrect": false,
++          "explanation": "This multiplies the whole numbers and the fractions separately: 1 × 2 + ½ × ½ = 2¼. A mixed number has to be multiplied as one number: 3/2 × 5/2 = 15/4."
++        },
++        {
++          "id": "MATH-APP-005-v2-b",
++          "label": "B",
++          "text": "2½",
++          "isCorrect": false,
++          "explanation": "This is the scale factor, 60 ÷ 24, not the amount of flour. The 1½ cups still have to be multiplied by 2½."
++        },
++        {
++          "id": "MATH-APP-005-c",
++          "label": "C",
++          "text": "3¾",
++          "isCorrect": true,
++          "explanation": "Correct. The scale factor is 60 ÷ 24 = 2½, and 1½ × 2½ = 3¾ cups."
++        },
++        {
++          "id": "MATH-APP-005-v2-d",
++          "label": "D",
++          "text": "4",
++          "isCorrect": false,
++          "explanation": "This adds the scale factor to the flour instead of multiplying: 1½ + 2½ = 4."
++        }
++      ],
++      "solutionExplanation": "The baker is making 60 ÷ 24 = 2.5 times as many cookies, so the baker needs 2.5 times as much flour: 1.5 × 2.5 = 3.75, or 3¾ cups. With fractions, 1½ × 2½ = 3/2 × 5/2 = 15/4 = 3¾.\n\nTutor tip: If the student chose A, have them rewrite each mixed number as an improper fraction before multiplying; if B, have them reread what the question asks for; if D, have them see that making 2½ times as many cookies means multiplying the flour by 2½, not adding 2½.",
++      "commonTrap": "Students multiply the whole-number parts and the fraction parts separately: 1 × 2 = 2 and ½ × ½ = ¼, so they get 2¼ cups (choice A). A mixed number must be multiplied as one number: 1½ × 2½ = 3/2 × 5/2 = 15/4 = 3¾.",
++      "tags": [
++        "NUM-RAT",
++        "NUM-FR"
++      ],
++      "reviewStatus": "provisional",
++      "originalAuthor": "Jed Levine",
++      "trackerReviewer": "BA",
++      "revisedBy": [
++        "Jed Levine",
++        "Claude",
++        "Claude Code (Dec 13 rewrite)"
++      ],
++      "createdAt": "2026-10-11T12:00:00Z",
++      "contentVersion": 2,
++      "changeType": "substantive",
++      "auditFindings": [
++        "TRIAGE:bank:MATH-APP-005:1"
++      ],
++      "revisionNotes": "Dec 2026 next-55 triage fix (version 2). Applied the triage fix: replaced B (3, a rounding guess) with 2¼ (multiplies whole parts and fraction parts separately) and D (4½, a rounding guess) with 4 (adds the scale factor instead of multiplying). Choices stay in order of value (2¼, 2½, 3¾, 4), so the old 2½ moves from A to B and 2¼ takes A; the key stays C. Rewrote commonTrap around the 2¼ error, added one fraction line to the solution, and added the Tutor tip line. Choice IDs: A, B, D changed and get -v2 IDs; C unchanged from the version replaced, IDs kept. Pearson reference: Form B Math Item 8 (loose match). Passed independent review (2026-12-13, 1 round, 0 issues fixed). Provisional until Jed reviews it."
+     }
+   ]
+ }
