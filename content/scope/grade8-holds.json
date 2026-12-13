@@ -134,6 +134,20 @@
       "reason": "Pythagorean theorem required to find hypotenuse and then altitude. Valid content, outside the current Grade 8 product scope.",
       "evidence": "content/audit/2026-10-17/official-scope-evidence.md; math-full-review row MATH-GEO-001 (diagnostic)",
       "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-107",
+      "track": "bank",
+      "reason": "Arithmetic sequence. Not on Forms A to D, which test only repeating patterns (A 42). Held by Jed, Dec 13, 2026, until the pending repeating-pattern rewrite (version 2) is approved.",
+      "evidence": "content/triage/PEARSON-COVERAGE.md (Sequences row); content/triage/2026-12-12-rewrites-pending-jed/topic.json",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-108",
+      "track": "bank",
+      "reason": "Geometric sequence. Not on Forms A to D, which test only repeating patterns (A 42). Held by Jed, Dec 13, 2026, until the pending repeating-pattern rewrite (version 2) is approved.",
+      "evidence": "content/triage/PEARSON-COVERAGE.md (Sequences row); content/triage/2026-12-12-rewrites-pending-jed/topic.json",
+      "clearedByContentVersion": 2
     }
   ]
 }
