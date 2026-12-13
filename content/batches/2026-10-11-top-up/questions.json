@@ -173,7 +173,8 @@
       "module": "2",
       "subtype": "INDY-MS",
       "tags": [
-        "RC-TXT"
+        "RC-TXT",
+        "RC-MI"
       ],
       "passageId": "RC-P-001",
       "stem": "Which two statements best describe how the author organizes the passage? Select two answers.",
@@ -884,7 +885,8 @@
       "module": "2",
       "subtype": "MC4_A-D",
       "tags": [
-        "DAT-STA"
+        "DAT-STA",
+        "ALG-LIN"
       ],
       "stem": "In a science class, the 18 students in Section 1 had an average (arithmetic mean) score of 72 on a quiz. The students in Section 2 had an average score of 84 on the same quiz. The average score of all the students in both sections was 76. How many students are in Section 2?",
       "choices": [
