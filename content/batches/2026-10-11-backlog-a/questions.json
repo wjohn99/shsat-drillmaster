@@ -723,7 +723,7 @@
       "module": "1",
       "subtype": "INDY-EE",
       "tags": [
-        "ALG-LIN"
+        "APP-PLG"
       ],
       "stem": "In the equation mt = 84, m and t are numbers. What is the sum of the values of m when t = 1, when t = 2, and when t = 4?",
       "ee": {
@@ -868,7 +868,8 @@
       "module": "1",
       "subtype": "MC4_A-D",
       "tags": [
-        "ALG-EXP"
+        "ALG-EXP",
+        "ALG-LIT"
       ],
       "stem": "If xy = 24, which expression is equal to 8 ÷ x?",
       "choices": [
