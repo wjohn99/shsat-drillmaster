@@ -118,6 +118,7 @@ export function filterQuestions(
           ]
         : [];
       const searchableText = [
+        question.id,
         question.stem,
         ...(question.commonTrap ? [question.commonTrap] : []),
         ...(question.solutionExplanation ? [question.solutionExplanation] : []),

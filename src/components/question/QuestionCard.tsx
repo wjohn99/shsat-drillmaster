@@ -76,6 +76,11 @@ export const QuestionCard = ({ question }: QuestionCardProps) => {
             ) : null}
           </div>
         </div>
+        {canReviewQuestions(profile?.role) ? (
+          <p className="-mt-1 mb-2 font-mono text-[11px] text-muted-foreground" data-testid="question-id">
+            {question.id}
+          </p>
+        ) : null}
 
         {/* Question stem preview */}
         <p className="text-sm text-foreground leading-relaxed mb-3 line-clamp-3">
