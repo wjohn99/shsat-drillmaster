@@ -72,9 +72,9 @@ Counted from Forms A to D by form and item number only. Use these shares to stee
 |---|---|---|---|
 | ELA standalone revising/editing | 7% (3 to 4 per form) | 36% | Write almost none |
 | ELA revising passage sets | 13% (passages about 360–430 words) | 13% | Keep share; lengthen passages |
-| ELA informational reading | 41.5% | 27% | Add |
-| ELA literary prose | 18.5% (passages about 900–1,100 words) | 19.5% | Keep share; lengthen passages |
-| ELA poems | 20% (1 to 2 per form) | 4% (1 poem) | Add the most |
+| ELA informational reading | 41.5% (37–43% on the 2024–2026 forms) | 27% | Add |
+| ELA literary prose | 18.5% (about 25% on the 2024–2026 forms with repeats counted once); target 22% (Jed, Dec 13) | 19.5% | Add a little; lengthen passages (about 900–1,100 words) |
+| ELA poems | 20% (13–14% on the 2024–2026 forms with repeats counted once); target 15% (Jed, Dec 13) | 4% (1 poem) | Add the most |
 | Math ratios and proportional relationships | 26.5% | 23% | Add |
 | Math number system | 20.5% | 17% | Add |
 | Math expressions and equations | 23% | 25.5% | Hold |
@@ -82,3 +82,5 @@ Counted from Forms A to D by form and item number only. Use these shares to stee
 | Math statistics and probability | 19% | 14% | Add (counting, Venn and survey counts, box plots, sample predictions) |
 
 Reading sets on the forms have 4 to 10 questions (6 to 7 is typical). Bank sets all have 6. About 12% of the math domain calls were judgment calls, so treat these shares as plus or minus 3 points.
+
+Cross-check on December 13, 2026 against the 2024–25 and 2025–26 official Forms A and B (114 items each): math shares fall within about 1 point of Forms A to D. Revising is 18–21%, always 4 standalone items per form. Forms are heavily recycled: Fall 2026 Forms A and B are the 2025–26 Forms A and B minus 7 or 8 items each, and about half of Forms C and D reading reuses 2024–25 passages. Each form has 1 to 5 items slightly beyond Grade 7 (compound or absolute-value inequalities, simple systems, cube roots).
