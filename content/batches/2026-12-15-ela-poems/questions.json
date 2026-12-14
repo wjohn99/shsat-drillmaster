@@ -79,9 +79,9 @@
         {
           "id": "ELA-RC-301-b",
           "label": "B",
-          "text": "Walls are needed to protect farms from hunters and wandering animals.",
+          "text": "Walls are needed to protect farms from hunters, their dogs, and wandering animals.",
           "isCorrect": false,
-          "explanation": "Incorrect. This is the kind of reason the speaker imagines behind the neighbor's saying (\"Isn't it / Where there are cows?\"), not the poem's idea. The speaker points out that \"here there are no cows\" (line 31) and that the apple trees \"will never get across\" to the pines (line 25). The hunters are mentioned only as one cause of gaps, and the speaker repairs after them without asking for a wall to stop them."
+          "explanation": "Incorrect. This is the kind of reason the speaker imagines behind the neighbor's saying (\"Isn't it / Where there are cows?\"), not the poem's idea. The speaker points out that \"here there are no cows\" (line 31) and that the apple trees \"will never get across\" to the pines (line 25). The hunters and their \"yelping dogs\" (line 9) are mentioned only as one cause of gaps, and the speaker repairs after them without asking for a wall to stop them."
         },
         {
           "id": "ELA-RC-301-c",
@@ -151,7 +151,7 @@
         {
           "id": "ELA-RC-302-d",
           "label": "D",
-          "text": "They express the speaker's anger at having to repair the damage to the wall without any help.",
+          "text": "They express the speaker's anger at having to repair all of the damage to the wall without any help.",
           "isCorrect": false,
           "explanation": "Incorrect. The speaker does not repair it alone: \"I let my neighbour know beyond the hill; / And on a day we meet to walk the line\" (lines 12–13). Lines 1–11 describe the damage calmly, with no sign of anger."
         }
@@ -567,7 +567,7 @@
         {
           "id": "ELA-RC-309-d",
           "label": "D",
-          "text": "It shows that a full year passes before the speaker is finally ready to tell the secret.",
+          "text": "It shows that a full year passes before the speaker is finally ready to tell the listener the secret.",
           "isCorrect": false,
           "explanation": "Incorrect. The secret is never told. The poem ends with \"Perhaps my secret I may say, / Or you may guess\" (lines 33–34), so even summer brings only a maybe."
         }
@@ -734,7 +734,7 @@
         {
           "id": "ELA-RC-312-c",
           "label": "C",
-          "text": "The speaker will now tell the secret as a reward for the listener's kindness.",
+          "text": "The speaker will now tell the secret as a reward for the listener's kindness and good-will.",
           "isCorrect": false,
           "explanation": "Incorrect. The phrase \"untested still\" means the speaker will not put the promise to the test now, so the secret stays kept. The poem ends with only \"Perhaps\" (line 33)."
         },
@@ -914,7 +914,7 @@
         {
           "id": "ELA-RC-315-d",
           "label": "D",
-          "text": "The speaker feels angry when thinking of these woods.",
+          "text": "The speaker feels angry and upset when thinking back on these woods.",
           "isCorrect": false,
           "explanation": "Incorrect. Red can suggest anger, but these woods are among the \"Places I love\" (line 1), memories that \"heal\" the speaker (line 2)."
         }
@@ -964,7 +964,7 @@
         {
           "id": "ELA-RC-316-c",
           "label": "C",
-          "text": "The speaker regrets a lost romance more than missing any place.",
+          "text": "The speaker regrets a lost romance more than the speaker misses any of these places.",
           "isCorrect": false,
           "explanation": "Incorrect. The kiss is used to describe how much the speaker wants the spring; \"As for\" makes the two wishes equal. The poem is about places, and it says nothing of a lost romance."
         },
@@ -1257,7 +1257,7 @@
         {
           "id": "ELA-RC-321-b",
           "label": "B",
-          "text": "It shows that the caged bird is content as long as it can watch the spring.",
+          "text": "It shows that the caged bird is content as long as it can sit and watch the spring.",
           "isCorrect": false,
           "explanation": "Incorrect. The first line ends with \"alas!\", a cry of sorrow, and the next stanza shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9)."
         },
@@ -1315,7 +1315,7 @@
         {
           "id": "ELA-RC-322-b",
           "label": "B",
-          "text": "The bars are weak and about to break, so the bird will soon be free.",
+          "text": "The bars are weak and about to break, so the bird will soon escape and be free.",
           "isCorrect": false,
           "explanation": "Incorrect. Nothing suggests the bars are breaking. The bird \"must fly back to his perch and cling\" (line 10)."
         },
@@ -1365,7 +1365,7 @@
         {
           "id": "ELA-RC-323-a",
           "label": "A",
-          "text": "It was caught only recently, so the cage has never hurt it before.",
+          "text": "It was caught only recently, so the cage has never hurt it in any way before.",
           "isCorrect": false,
           "explanation": "Incorrect. The phrase \"old, old scars\" shows injuries from long before. This choice is contradicted by the lines."
         },
