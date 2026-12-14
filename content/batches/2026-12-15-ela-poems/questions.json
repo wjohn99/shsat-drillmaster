@@ -1,0 +1,1589 @@
+{
+  "batch": "2026-12-15-ela-poems",
+  "description": "26 new SHSAT ELA reading items on four public-domain poems (Frost, \"Mending Wall,\" 1914; Rossetti, \"My Secret,\" 1862; Teasdale, \"Places,\" 1920; Dunbar, \"Sympathy,\" 1899), passages RC-P301 to RC-P304, items ELA-RC-301 to ELA-RC-326. Written by Claude to content/AUTHORING.md and content/triage/RULES.md to grow the poem share toward the 15% target in content/triage/PEARSON-COVERAGE.md. Question types follow the official poem items on Forms A to D: central idea, how lines or stanzas contribute, word choice and tone, figurative language, point of view, evidence, and comparison of parts. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 13 Module 1 and 13 Module 2; 23 MC4, 2 INDY-MS, 1 INDY-DND. Sets run in file order. All items are Provisional until independent review and a second team member's review.",
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "factCheck": [
+    "Checked 2026-12-14. All four poems were published before 1929 and are public domain in the U.S. Each text was copied programmatically from the Project Gutenberg plain-text file (via the GITenberg mirror on raw.githubusercontent.com, because gutenberg.org was not reachable from this session) and compared line by line with the passage body by script. Only typographic changes were made: line indents removed, Gutenberg's double hyphens printed as dashes, Frost's capitalized first word set in normal case, Rossetti's printed line numbers removed.",
+    "RC-P301 Mending Wall: Robert Frost, North of Boston (London: David Nutt, 1914), per the Gutenberg eBook #3026 front matter and contents. 45 lines, about 387 words.",
+    "RC-P302 My Secret: Christina Rossetti. The Gutenberg eBook #16950 (World's Classics edition, Oxford University Press, 1913) lists 'My Secret' under 'Goblin Market, and Other Poems, 1862' and states that volume was first published in 1862. LitCharts (https://www.litcharts.com/poetry/christina-rossetti/winter-my-secret) and Interesting Literature (https://interestingliterature.com/tag/winter-my-secret/) report the 1862 title as 'Winter: My Secret'; the first edition itself was not checked, so the passage uses the source's title 'My Secret' and the text of the 1913 edition. 34 lines, about 235 words.",
+    "RC-P303 Places: Sara Teasdale, Flame and Shadow (New York: Macmillan, 1920), Gutenberg eBook #591, in the section 'Memories'. 24 lines, about 215 words. The place names (Saxton's, Boonton, Cromwell) are left unexplained; no question depends on where they are.",
+    "RC-P304 Sympathy: Paul Laurence Dunbar, Lyrics of the Hearthside (1899); the Gutenberg eBook #18338 (The Complete Poems, Dodd, Mead, 1922) prints it in the 'Lyrics of the Hearthside' section. 21 lines, about 186 words.",
+    "Official-form check: no poem or poet in this batch, and no poet already in the DrillMaster bank (Millay), appears on the NYC SHSAT Grade 8 Practice Tests Forms A to D or on the 2017-18 to 2025-26 official forms; checked by title and author search of the local index (no form text copied).",
+    "Glossary definitions are standard dictionary senses. 'Peck' as a unit of measure (two dry gallons) is not defined numerically in the passage."
+  ],
+  "passages": [
+    {
+      "id": "RC-P301",
+      "title": "Mending Wall",
+      "sourceMeta": "Poem · Robert Frost, \"Mending Wall,\" in *North of Boston* (London: David Nutt, 1914). Public domain in the U.S. Text from Project Gutenberg eBook #3026 (https://www.gutenberg.org/ebooks/3026), retrieved from the GITenberg mirror of the Gutenberg plain-text file (https://raw.githubusercontent.com/GITenberg/North-of-Boston_3026/master/3026.txt). The source prints the first word in capitals (SOMETHING) as a typographic opening; it is set in normal case here. Spelling (neighbour, offence) follows the source.",
+      "body": "In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.\n\nMending Wall\nby Robert Frost\n\n     Something there is that doesn't love a wall,\n     That sends the frozen-ground-swell under it,\n     And spills the upper boulders in the sun;\n     And makes gaps even two can pass abreast.\n 5   The work of hunters is another thing:\n     I have come after them and made repair\n     Where they have left not one stone on a stone,\n     But they would have the rabbit out of hiding,\n     To please the yelping dogs. The gaps I mean,\n10   No one has seen them made or heard them made,\n     But at spring mending-time we find them there.\n     I let my neighbour know beyond the hill;\n     And on a day we meet to walk the line\n     And set the wall between us once again.\n15   We keep the wall between us as we go.\n     To each the boulders that have fallen to each.\n     And some are loaves and some so nearly balls\n     We have to use a spell to make them balance:\n     \"Stay where you are until our backs are turned!\"\n20   We wear our fingers rough with handling them.\n     Oh, just another kind of out-door game,\n     One on a side. It comes to little more:\n     There where it is we do not need the wall:\n     He is all pine and I am apple orchard.\n25   My apple trees will never get across\n     And eat the cones under his pines, I tell him.\n     He only says, \"Good fences make good neighbours.\"\n     Spring is the mischief in me, and I wonder\n     If I could put a notion in his head:\n30   \"Why do they make good neighbours? Isn't it\n     Where there are cows? But here there are no cows.\n     Before I built a wall I'd ask to know\n     What I was walling in or walling out,\n     And to whom I was like to give offence.\n35   Something there is that doesn't love a wall,\n     That wants it down.\" I could say \"Elves\" to him,\n     But it's not elves exactly, and I'd rather\n     He said it for himself. I see him there\n     Bringing a stone grasped firmly by the top\n40   In each hand, like an old-stone savage armed.\n     He moves in darkness as it seems to me,\n     Not of woods only and the shade of trees.\n     He will not go behind his father's saying,\n     And he likes having thought of it so well\n45   He says again, \"Good fences make good neighbours.\"\n\nfrozen-ground-swell: the rising and heaving of soil as the ground freezes\nabreast: side by side\nspell: magic words\nlike to give offence: likely to give offense\nold-stone: from the Old Stone Age, the earliest period of human history"
+    },
+    {
+      "id": "RC-P302",
+      "title": "My Secret",
+      "sourceMeta": "Poem · Christina Rossetti, \"My Secret,\" first published (as \"Winter: My Secret\") in *Goblin Market and Other Poems* (London and Cambridge: Macmillan, 1862). Public domain in the U.S. Text from Project Gutenberg eBook #16950, *Goblin Market, The Prince's Progress, and Other Poems* (Oxford University Press, The World's Classics, 1913), which lists the poem among the contents of the 1862 volume (https://www.gutenberg.org/ebooks/16950), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/Goblin-Market-The-Prince-s-Progress-and-Other-Poems_16950/master/16950.txt). The source's printed line numbers and stanza indents are omitted.",
+      "body": "In this poem, the speaker answers someone who wants to hear the speaker's secret.\n\nMy Secret\nby Christina Rossetti\n\n     I tell my secret? No indeed, not I:\n     Perhaps some day, who knows?\n     But not to-day; it froze, and blows, and snows,\n     And you're too curious: fie!\n 5   You want to hear it? well:\n     Only, my secret's mine, and I won't tell.\n\n     Or, after all, perhaps there's none:\n     Suppose there is no secret after all,\n     But only just my fun.\n10   To-day's a nipping day, a biting day;\n     In which one wants a shawl,\n     A veil, a cloak, and other wraps:\n     I cannot ope to every one who taps,\n     And let the draughts come whistling through my hall;\n15   Come bounding and surrounding me,\n     Come buffeting, astounding me,\n     Nipping and clipping through my wraps and all.\n     I wear my mask for warmth: who ever shows\n     His nose to Russian snows\n20   To be pecked at by every wind that blows?\n     You would not peck? I thank you for good will,\n     Believe, but leave that truth untested still.\n\n     Spring's an expansive time: yet I don't trust\n     March with its peck of dust,\n25   Nor April with its rainbow-crowned brief showers,\n     Nor even May, whose flowers\n     One frost may wither through the sunless hours.\n\n     Perhaps some languid summer day,\n     When drowsy birds sing less and less,\n30   And golden fruit is ripening to excess,\n     If there's not too much sun nor too much cloud,\n     And the warm wind is neither still nor loud,\n     Perhaps my secret I may say,\n     Or you may guess.\n\nfie: an old exclamation meaning \"shame on you\"\nope: open\ndraughts: drafts; currents of cold air\nbuffeting: striking again and again\npeck: in line 24, an old unit of measure\nlanguid: slow and relaxed, without energy"
+    },
+    {
+      "id": "RC-P303",
+      "title": "Places",
+      "sourceMeta": "Poem · Sara Teasdale, \"Places,\" in *Flame and Shadow* (New York: Macmillan, 1920). Public domain in the U.S. Text from Project Gutenberg eBook #591 (https://www.gutenberg.org/ebooks/591), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/Flame-and-Shadow_591/master/591.txt). The source indents every second line; the indents are omitted here. The source's double hyphen is printed as a dash.",
+      "body": "In this poem, the speaker remembers several places.\n\nPlaces\nby Sara Teasdale\n\n     Places I love come back to me like music,\n     Hush me and heal me when I am very tired;\n     I see the oak woods at Saxton's flaming\n     In a flare of crimson by the frost newly fired;\n 5   And I am thirsty for the spring in the valley\n     As for a kiss ungiven and long desired.\n\n     I know a bright world of snowy hills at Boonton,\n     A blue and white dazzling light on everything one sees,\n     The ice-covered branches of the hemlocks sparkle\n10   Bending low and tinkling in the sharp thin breeze,\n     And iridescent crystals fall and crackle on the snow-crust\n     With the winter sun drawing cold blue shadows from the trees.\n\n     Violet now, in veil on veil of evening\n     The hills across from Cromwell grow dreamy and far;\n15   A wood-thrush is singing soft as a viol\n     In the heart of the hollow where the dark pools are;\n     The primrose has opened her pale yellow flowers\n     And heaven is lighting star after star.\n\n     Places I love come back to me like music—\n20   Mid-ocean, midnight, the waves buzz drowsily;\n     In the ship's deep churning the eerie phosphorescence\n     Is like the souls of people who were drowned at sea,\n     And I can hear a man's voice, speaking, hushed, insistent,\n     At midnight, in mid-ocean, hour on hour to me.\n\nhemlocks: evergreen trees\niridescent: shining with shifting rainbow colors\nviol: an old stringed instrument played with a bow\nphosphorescence: a soft glow given off by tiny living things in seawater at night"
+    },
+    {
+      "id": "RC-P304",
+      "title": "Sympathy",
+      "sourceMeta": "Poem · Paul Laurence Dunbar, \"Sympathy,\" in *Lyrics of the Hearthside* (New York: Dodd, Mead and Company, 1899). Public domain in the U.S. Text from Project Gutenberg eBook #18338, *The Complete Poems of Paul Laurence Dunbar* (Dodd, Mead, 1922), section \"Lyrics of the Hearthside\" (https://www.gutenberg.org/ebooks/18338), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/The-Complete-Poems-of-Paul-Laurence-Dunbar_18338/master/18338.txt). Line indents are omitted; the source's double hyphens are printed as dashes.",
+      "body": "In this poem, the speaker describes a bird kept in a cage.\n\nSympathy\nby Paul Laurence Dunbar\n\n     I know what the caged bird feels, alas!\n     When the sun is bright on the upland slopes;\n     When the wind stirs soft through the springing grass,\n     And the river flows like a stream of glass;\n 5   When the first bird sings and the first bud opes,\n     And the faint perfume from its chalice steals—\n     I know what the caged bird feels!\n\n     I know why the caged bird beats his wing\n     Till its blood is red on the cruel bars;\n10   For he must fly back to his perch and cling\n     When he fain would be on the bough a-swing;\n     And a pain still throbs in the old, old scars\n     And they pulse again with a keener sting—\n     I know why he beats his wing!\n\n15   I know why the caged bird sings, ah me,\n     When his wing is bruised and his bosom sore,—\n     When he beats his bars and he would be free;\n     It is not a carol of joy or glee,\n     But a prayer that he sends from his heart's deep core,\n20   But a plea, that upward to Heaven he flings—\n     I know why the caged bird sings!\n\nupland: high ground\nopes: opens\nchalice: a cup; here, the cup-shaped part of a flower\nfain: gladly\na-swing: swinging\nbosom: chest\ncarol: a song"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ELA-RC-301",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-THE"
+      ],
+      "passageId": "RC-P301",
+      "stem": "Which statement best describes a central idea of the poem?",
+      "solutionExplanation": "The speaker notices that \"Something there is that doesn't love a wall\" (line 1) and wonders what the wall is for: \"Before I built a wall I'd ask to know / What I was walling in or walling out\" (lines 32–33). The neighbor answers only with \"Good fences make good neighbours,\" which he says in line 27 and again in line 45. He \"will not go behind his father's saying\" (line 43). The central idea is this contrast between a person who questions a custom and a person who follows it without asking why.\n\nTutor tip: Have the student say in one sentence what each man thinks about the wall, then look for the choice that includes both men.",
+      "commonTrap": "Students pick the choice about protecting farms because the neighbor's saying is repeated and sounds like the poem's message. The poem presents that saying as the neighbor's view, and the speaker questions it.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 7",
+        "skill": "Identify a theme or central idea developed by the speaker's thoughts across a whole poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 6-7 is a theme question on a different, modern poem. This item asks for a central idea built from a contrast between two people in a narrative poem; the stem, poem and all choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-301-a",
+          "label": "A",
+          "text": "Two neighbors enjoy competing in a friendly contest each spring.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker calls the repair work \"just another kind of out-door game\" (line 21), but adds \"It comes to little more\" (line 22) and then questions the wall. The game image is one passing detail, and the poem shows no contest between the men."
+        },
+        {
+          "id": "ELA-RC-301-b",
+          "label": "B",
+          "text": "Walls are needed to protect farms from hunters and wandering animals.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This is closer to the neighbor's belief than to the poem's idea. The speaker points out that \"here there are no cows\" (line 31) and that the apple trees \"will never get across\" to the pines (line 25). The hunters are mentioned only as one cause of gaps, and the speaker repairs after them without asking for a wall to stop them."
+        },
+        {
+          "id": "ELA-RC-301-c",
+          "label": "C",
+          "text": "Nature slowly destroys everything that people build.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Line 1 says \"Something there is that doesn't love a wall,\" but the poem is about this one wall and the two men's views of it. It never claims that nature destroys everything people build. This choice stretches one line into a broad claim."
+        },
+        {
+          "id": "ELA-RC-301-d",
+          "label": "D",
+          "text": "One neighbor questions why the wall is kept, while the other holds to an old saying without asking why.",
+          "isCorrect": true,
+          "explanation": "Correct. The speaker asks what the wall is for: \"Before I built a wall I'd ask to know / What I was walling in or walling out\" (lines 32–33). The neighbor answers only with his father's saying and \"will not go behind\" it (line 43). The poem is built on this contrast."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-302",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P301",
+      "stem": "How do lines 1–11 contribute to the development of ideas in the poem?",
+      "solutionExplanation": "Lines 1–11 introduce \"Something there is that doesn't love a wall\" (line 1): a force that heaves the frozen ground, spills the top boulders, and leaves gaps that no one has seen made (line 10). The hunters' damage is described as \"another thing\" (line 5). The speaker returns to the opening line in line 35, using it as part of the argument against the wall. So the opening sets up the question the rest of the poem explores: if something keeps pulling the wall down, why keep building it?\n\nTutor tip: Have the student find where line 1 appears again later in the poem and explain what the speaker uses it for there.",
+      "commonTrap": "Students choose the hunters because they are the only named cause of damage. Line 5 sets the hunters aside as \"another thing,\" and the gaps the speaker means have no seen cause.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 5 Item 3",
+        "skill": "Explain how the opening lines of a poem contribute to the development of its ideas."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as C 5-3 (what opening lines contribute), on a different poem. The stem names a longer opening passage, and the choices are new; the key ties the opening to the speaker's later argument.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-302-a",
+          "label": "A",
+          "text": "They show that the neighbor secretly damages the wall each winter.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker says of the gaps, \"No one has seen them made or heard them made\" (line 10). Nothing in the poem blames the neighbor; this choice supplies a cause the poem never gives."
+        },
+        {
+          "id": "ELA-RC-302-b",
+          "label": "B",
+          "text": "They establish that hunters are the main reason the wall must be repaired.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker sets the hunters' damage apart: \"The work of hunters is another thing\" (line 5). The gaps the speaker means have no known cause (lines 9–11)."
+        },
+        {
+          "id": "ELA-RC-302-c",
+          "label": "C",
+          "text": "They describe an unknown force that breaks the wall each year, which prepares for the speaker's question of why the wall is kept at all.",
+          "isCorrect": true,
+          "explanation": "Correct. Lines 1–4 describe a \"Something\" that heaves the frozen ground and \"makes gaps even two can pass abreast\" (line 4). The gaps appear every year with no seen cause (lines 10–11). The speaker repeats line 1 in line 35 while arguing that the wall is not needed, so the opening sets up the poem's central question."
+        },
+        {
+          "id": "ELA-RC-302-d",
+          "label": "D",
+          "text": "They express the speaker's anger at having to repair the wall alone.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker does not repair it alone: \"I let my neighbour know beyond the hill; / And on a day we meet to walk the line\" (lines 12–13). Lines 1–11 describe the damage calmly, with no sign of anger."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-303",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P301",
+      "stem": "In line 28, the speaker says, \"Spring is the mischief in me.\" What does the word \"mischief\" suggest about the speaker in this moment?",
+      "solutionExplanation": "Here \"mischief\" means playful trouble-making. Line 29 says what the speaker has in mind: \"If I could put a notion in his head.\" The speaker then imagines asking the neighbor why good fences make good neighbors (lines 30–34). The word shows a teasing, lively mood, not a plan to do harm.\n\nTutor tip: Have the student read the line right after the word and say what the speaker wants to do; then ask whether that plan is harmful or playful.",
+      "commonTrap": "Students choose the choice about knocking down the wall because \"mischief\" can mean causing damage. In context the speaker's mischief is a \"notion\" to put in the neighbor's head.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 4",
+        "skill": "Explain what the word choice in specific lines conveys about the speaker."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 6-4 asks about the word choice across several lines of description. This item focuses on one word that describes the speaker's mood and asks what it reveals about the speaker's intentions; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-303-a",
+          "label": "A",
+          "text": "The speaker plans to knock down part of the wall while the neighbor is not looking.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This takes \"mischief\" to mean real damage. Line 29 shows what the speaker has in mind: \"If I could put a notion in his head.\" The mischief is an idea, not harm to the wall."
+        },
+        {
+          "id": "ELA-RC-303-b",
+          "label": "B",
+          "text": "The speaker feels a playful urge to stir up the neighbor's thinking.",
+          "isCorrect": true,
+          "explanation": "Correct. The next line explains the mischief: \"I wonder / If I could put a notion in his head\" (lines 28–29). The speaker wants to tease the neighbor into questioning his saying, which is a playful kind of trouble."
+        },
+        {
+          "id": "ELA-RC-303-c",
+          "label": "C",
+          "text": "The speaker feels guilty about not wanting to repair the wall.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The word \"mischief\" can sound like wrongdoing, but the speaker shows no guilt. The lines that follow are curious and teasing, not sorry."
+        },
+        {
+          "id": "ELA-RC-303-d",
+          "label": "D",
+          "text": "The speaker is too tired from the spring work to argue.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker is eager to argue, not too tired. Right after this line, the speaker imagines asking the neighbor a string of pointed questions (lines 30–34)."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-304",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P301",
+      "stem": "In lines 39–42, the speaker describes the neighbor carrying stones \"like an old-stone savage armed\" and says, \"He moves in darkness as it seems to me.\" These descriptions suggest that the speaker sees the neighbor as someone",
+      "solutionExplanation": "The speaker pictures the neighbor with a stone in each hand \"like an old-stone savage armed\" (line 40), a man from the earliest age of human history. The speaker adds that the neighbor \"moves in darkness,\" and line 42 says this darkness is \"Not of woods only and the shade of trees.\" It is the darkness of a mind that does not question, which line 43 confirms: \"He will not go behind his father's saying.\" Together the images suggest thinking that belongs to the past and has never been examined.\n\nTutor tip: Have the student reread line 42 and explain what other kind of darkness the speaker could mean besides shade.",
+      "commonTrap": "Students take \"darkness\" or \"armed\" literally. Line 42 says the darkness is \"Not of woods only,\" which tells the reader to look for a figurative meaning.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 4 Item 1",
+        "skill": "Explain what a comparison in specific lines of a poem is used to convey."
+      },
+      "matchType": "close",
+      "originalityNote": "Same structure as D 4-1 (what a comparison in named lines conveys), on a different poem. Here the comparison describes another person and its meaning depends on the line that follows; the stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-304-a",
+          "label": "A",
+          "text": "whose thinking belongs to the distant past and has never been examined.",
+          "isCorrect": true,
+          "explanation": "Correct. The comparison links the neighbor to people of the Old Stone Age, the earliest period of human history. The darkness is \"Not of woods only and the shade of trees\" (line 42), so it is also a darkness of the mind. The next line explains it: \"He will not go behind his father's saying\" (line 43)."
+        },
+        {
+          "id": "ELA-RC-304-b",
+          "label": "B",
+          "text": "who is a threat and might use the stones as weapons.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This takes \"armed\" literally. The neighbor is lifting stones to rebuild the wall, and the speaker never shows any fear of him."
+        },
+        {
+          "id": "ELA-RC-304-c",
+          "label": "C",
+          "text": "whose strength and skill the speaker admires.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The neighbor grips each stone \"firmly\" (line 39), but the comparison and the darkness are not praise. The speaker is troubled by the neighbor's refusal to think about the wall."
+        },
+        {
+          "id": "ELA-RC-304-d",
+          "label": "D",
+          "text": "who keeps working late into the night after the speaker goes home.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"darkness\" literally. Line 42 says the darkness is \"Not of woods only and the shade of trees,\" which signals a meaning beyond actual shadow. Nothing in the poem mentions night."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-305",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV"
+      ],
+      "passageId": "RC-P301",
+      "stem": "Which lines best support the idea that the wall serves no practical purpose where it divides the two properties?",
+      "solutionExplanation": "The claim is that the wall does no useful work where it stands. The speaker points out that one side is pine trees and the other is apple orchard, then jokes that \"My apple trees will never get across / And eat the cones under his pines\" (lines 25–26). Trees stay where they are planted, so the wall keeps nothing in and nothing out. The other choices describe the wall's damage, the repair work, or the neighbor's opposing view.\n\nTutor tip: Have the student restate the claim in their own words, then test each choice by asking whether it shows the wall is useless or shows something else about the wall.",
+      "commonTrap": "Students pick the neighbor's saying because it is the best-known line and it is about whether walls are good. It states the neighbor's belief that the wall is useful, the opposite of the claim.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 2",
+        "skill": "Choose the quoted lines that best support a stated idea about a poem."
+      },
+      "matchType": "close",
+      "originalityNote": "Same structure as B 6-2 (which quoted lines support a stated idea), on a different poem with a different claim. The distractors are lines on the same topic (the wall) that do not prove the claim, plus one line that argues the opposite.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-305-a",
+          "label": "A",
+          "text": "\"That sends the frozen-ground-swell under it, / And spills the upper boulders in the sun;\" (lines 2–3)",
+          "isCorrect": false,
+          "explanation": "Incorrect. These lines explain how the wall breaks down. They say nothing about whether the wall is useful."
+        },
+        {
+          "id": "ELA-RC-305-b",
+          "label": "B",
+          "text": "\"We keep the wall between us as we go. / To each the boulders that have fallen to each.\" (lines 15–16)",
+          "isCorrect": false,
+          "explanation": "Incorrect. These lines describe how the two men share the work of rebuilding. They do not show whether the wall is needed."
+        },
+        {
+          "id": "ELA-RC-305-c",
+          "label": "C",
+          "text": "\"My apple trees will never get across / And eat the cones under his pines, I tell him.\" (lines 25–26)",
+          "isCorrect": true,
+          "explanation": "Correct. Apple trees cannot cross a property line or eat pine cones, so there is nothing on either side for the wall to keep in or out. The speaker's joke shows that the wall has no practical job here."
+        },
+        {
+          "id": "ELA-RC-305-d",
+          "label": "D",
+          "text": "\"He only says, 'Good fences make good neighbours.'\" (line 27)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This is the neighbor's reason for keeping the wall. It argues the opposite of the claim."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-306",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P301",
+      "stem": "Which two statements about the speaker are supported by the poem? Select two answers.",
+      "solutionExplanation": "Two statements are supported. First, the speaker takes part in the repair while doubting the wall: \"I let my neighbour know beyond the hill\" (line 12), yet \"There where it is we do not need the wall\" (line 23). Second, the speaker wants the neighbor to reach a new idea himself: \"I'd rather / He said it for himself\" (lines 37–38). The elves are a joke the speaker never even says aloud, the cows are named only to be ruled out, and nothing compares the speaker's feelings about the hunters and the neighbor.\n\nTutor tip: For each choice, have the student point to the exact line that proves it; a choice with no line to point to is out.",
+      "commonTrap": "Students choose the elves statement because the speaker mentions \"Elves.\" The next words, \"it's not elves exactly,\" show the word is a playful hint, not a belief.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 1 Item 4",
+        "skill": "Select two statements about how a poem develops the speaker's point of view."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 1-4 asks for two ways a poet develops the speaker's point of view in one stanza. This item asks which two statements about the speaker's actions and wishes the whole poem supports; the statements and distractor errors are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-306-a",
+          "label": "A",
+          "text": "The speaker helps rebuild the wall each year even while doubting that it is needed.",
+          "isCorrect": true,
+          "explanation": "Correct. The speaker is the one who calls the neighbor to the job: \"I let my neighbour know beyond the hill\" (line 12). Yet the speaker also says, \"There where it is we do not need the wall\" (line 23)."
+        },
+        {
+          "id": "ELA-RC-306-b",
+          "label": "B",
+          "text": "The speaker believes that elves are knocking down the stones.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker only thinks of saying \"Elves\" and then admits \"it's not elves exactly\" (line 37). The word is a teasing hint, not a belief."
+        },
+        {
+          "id": "ELA-RC-306-c",
+          "label": "C",
+          "text": "The speaker would like the neighbor to arrive at a new idea on his own.",
+          "isCorrect": true,
+          "explanation": "Correct. The speaker could offer an answer but would \"rather / He said it for himself\" (lines 37–38). The speaker wants the neighbor to think, not simply to be told."
+        },
+        {
+          "id": "ELA-RC-306-d",
+          "label": "D",
+          "text": "The speaker is angrier at the hunters than at the neighbor.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker repairs the hunters' damage (lines 5–7) without complaint, and the poem never compares the speaker's feelings about the hunters and the neighbor. This choice is unsupported."
+        },
+        {
+          "id": "ELA-RC-306-e",
+          "label": "E",
+          "text": "The speaker thinks the wall is needed to keep cows from wandering.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker mentions cows only to rule them out as a reason: \"But here there are no cows\" (line 31)."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers.",
+        "solutionExplanation": "Two statements are supported. First, the speaker takes part in the repair while doubting the wall: \"I let my neighbour know beyond the hill\" (line 12), yet \"There where it is we do not need the wall\" (line 23). Second, the speaker wants the neighbor to reach a new idea himself: \"I'd rather / He said it for himself\" (lines 37–38). The elves are a joke the speaker never even says aloud, the cows are named only to be ruled out, and nothing compares the speaker's feelings about the hunters and the neighbor.\n\nTutor tip: For each choice, have the student point to the exact line that proves it; a choice with no line to point to is out."
+      }
+    },
+    {
+      "id": "ELA-RC-307",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-TXT"
+      ],
+      "passageId": "RC-P301",
+      "stem": "How does the poet use the neighbor's spoken words to contrast the two men?",
+      "solutionExplanation": "The neighbor's only words in the poem are \"Good fences make good neighbours,\" spoken in line 27 and again in line 45. He \"only says\" it, and he \"will not go behind his father's saying\" (line 43). The speaker, by contrast, reasons that \"here there are no cows\" (line 31) and wants to know \"What I was walling in or walling out\" (line 33). A short, repeated saying set against a stream of questions shows one man accepting a tradition and the other examining it.\n\nTutor tip: Have the student list everything the neighbor says in the poem and everything the speaker says or wonders, then compare the two lists.",
+      "commonTrap": "Students choose the choice about the two men agreeing because the poem ends on the neighbor's saying. Ending on his words shows that he has not changed, not that the speaker now agrees.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 5 Item 8",
+        "skill": "Explain how a poet uses dialogue to contrast two people's points of view."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as C 5-8 (dialogue used to contrast two points of view), on a different poem with a different pair of people and a different disagreement. The stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-307-a",
+          "label": "A",
+          "text": "The neighbor speaks at length about his worries while the speaker stays silent, showing that the neighbor cares more about the wall.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The neighbor says only one short saying, twice (lines 27 and 45), and line 27 says he \"only says\" it. He never explains a worry, and the speaker is the one who talks and wonders."
+        },
+        {
+          "id": "ELA-RC-307-b",
+          "label": "B",
+          "text": "The neighbor's words explain the reasons for the wall while the speaker refuses to listen to them.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reverses the two men. The neighbor never gives a reason, and the speaker is the one who wonders, \"Why do they make good neighbours?\" (line 30)."
+        },
+        {
+          "id": "ELA-RC-307-c",
+          "label": "C",
+          "text": "The neighbor's saying wins the speaker over by the end, showing that the two men finally agree.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker never agrees. Just before the last line, the speaker says the neighbor \"will not go behind his father's saying\" (line 43) and \"likes having thought of it so well\" (line 44), a gently mocking comment, since the saying was his father's."
+        },
+        {
+          "id": "ELA-RC-307-d",
+          "label": "D",
+          "text": "The neighbor repeats only an old saying while the speaker reasons and asks questions, showing that one man accepts tradition and the other examines it.",
+          "isCorrect": true,
+          "explanation": "Correct. The neighbor's whole speech is \"Good fences make good neighbours,\" a saying from his father (line 43). The speaker reasons about trees and cows and wonders what the wall is walling in or out (lines 30–34). The contrast in their words is a contrast in how they think."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-308",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-THE",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P302",
+      "stem": "Which choice best describes the speaker's tone toward the listener throughout the poem?",
+      "solutionExplanation": "From the first line the speaker refuses the listener's request, but in a joking way: the listener is \"too curious: fie!\" (line 4), and the secret may be \"only just my fun\" (line 9). The speaker thanks the listener \"for good will\" (line 21) and ends with a hint that the listener \"may guess\" (line 34). The tone is playful and teasing.\n\nTutor tip: Have the student find two places where the speaker seems to be joking, then ask whether a bitter or lonely person would joke that way.",
+      "commonTrap": "Students choose \"bitter and insulted\" because of \"too curious: fie!\" in line 4. A few lines later the speaker suggests the whole secret may be \"only just my fun,\" which is teasing, not anger.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 4 Item 5",
+        "skill": "Describe how a poet conveys the speaker's point of view throughout a poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 4-5 asks how the poet conveys the speaker's point of view. This item asks the student to name the speaker's tone toward a listener with short word-pair choices; the poem, structure and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-308-a",
+          "label": "A",
+          "text": "playful and teasing",
+          "isCorrect": true,
+          "explanation": "Correct. The speaker scolds the listener as \"too curious\" with a joking \"fie!\" (line 4), hints that there may be \"no secret after all, / But only just my fun\" (lines 8–9), and ends by suggesting that \"you may guess\" (line 34). The speaker enjoys keeping the listener guessing."
+        },
+        {
+          "id": "ELA-RC-308-b",
+          "label": "B",
+          "text": "bitter and insulted",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker does call the listener \"too curious\" (line 4), but then jokes that the secret may be \"only just my fun\" (line 9) and even says, \"I thank you for good will\" (line 21). Nothing shows real hurt."
+        },
+        {
+          "id": "ELA-RC-308-c",
+          "label": "C",
+          "text": "lonely and eager to confide",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker refuses to tell, line after line. A speaker eager to confide would share the secret, not put it off to \"some languid summer day\" (line 28)."
+        },
+        {
+          "id": "ELA-RC-308-d",
+          "label": "D",
+          "text": "humble and apologetic",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker never apologizes. \"Only, my secret's mine, and I won't tell\" (line 6) is confident, not humble."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-309",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT"
+      ],
+      "passageId": "RC-P302",
+      "stem": "The poem moves from winter (lines 1–22) to spring (lines 23–27) to summer (lines 28–34). How does this organization contribute to the poem's meaning?",
+      "solutionExplanation": "Each season matches how open the speaker is. In winter the speaker refuses outright: \"But not to-day; it froze, and blows, and snows\" (line 3). In spring the speaker still holds back, not trusting March, April or May (lines 23–27). Only on a mild summer day, with \"not too much sun nor too much cloud\" (line 31), might the speaker share, and even then it is only \"Perhaps\" (line 33). The movement through the year builds toward a possible reveal that never quite arrives.\n\nTutor tip: Have the student say, for each season, whether the speaker is ready to tell, and how sure the speaker sounds.",
+      "commonTrap": "Students choose the full-year choice because the poem moves through the seasons and seems headed for an answer. The last lines say only \"Perhaps,\" so the secret is still kept.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 1",
+        "skill": "Explain how the structure of a poem affects its meaning."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 6-1 asks about a poem's overall form. This item names a seasonal sequence and asks how it shapes the speaker's changing willingness to share; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-309-a",
+          "label": "A",
+          "text": "It shows the speaker growing gloomier as the year goes on.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reverses the poem. The last stanza is the warmest and gentlest, with \"golden fruit\" (line 30) and a \"warm wind\" (line 32)."
+        },
+        {
+          "id": "ELA-RC-309-b",
+          "label": "B",
+          "text": "It reveals that the speaker's secret is about how the seasons change.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The seasons describe when the speaker might share, not what the secret is. The poem never reveals what the secret is about."
+        },
+        {
+          "id": "ELA-RC-309-c",
+          "label": "C",
+          "text": "It links the speaker's openness to the seasons, moving from a firm refusal in cold weather to a possible, but still uncertain, sharing on a mild summer day.",
+          "isCorrect": true,
+          "explanation": "Correct. In winter the speaker says \"not to-day\" (line 3) and stays wrapped against the cold. Spring brings no change, because the speaker does not \"trust\" its months (lines 23–27). Only a gentle summer day might bring the secret out, and even then the speaker says only \"Perhaps my secret I may say\" (line 33)."
+        },
+        {
+          "id": "ELA-RC-309-d",
+          "label": "D",
+          "text": "It shows that a full year passes before the speaker finally tells the secret.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The secret is never told. The poem ends with \"Perhaps my secret I may say, / Or you may guess\" (lines 33–34), so even summer brings only a maybe."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-310",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-VOC"
+      ],
+      "passageId": "RC-P302",
+      "stem": "In line 18, the speaker says, \"I wear my mask for warmth.\" The mask most likely represents",
+      "solutionExplanation": "On a cold day the speaker wants \"a shawl, / A veil, a cloak, and other wraps\" (lines 11–12) and will not \"ope to every one who taps\" (line 13). The mask in line 18 belongs to this set of coverings. Because the whole poem is about a secret the speaker will not reveal, the mask stands for the speaker's guarded manner: it keeps private thoughts covered the way wraps keep out the cold.\n\nTutor tip: Have the student list the coverings in lines 11–12 and explain what the speaker is protecting with all of them.",
+      "commonTrap": "Students take the mask as real winter clothing because the poem describes a cold day. The stem asks what the mask represents, and the poem's subject, a secret kept covered, points to a figurative meaning.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 4 Item 6",
+        "skill": "Determine what an image in a poem represents about the speaker."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 4-6 asks what a central image represents about the speaker's feelings. This item asks about a single figurative object within an extended metaphor; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-310-a",
+          "label": "A",
+          "text": "a real face covering that the speaker wears only during snowstorms.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads the line only literally. The mask belongs to a list of wraps that protect the speaker from \"every wind that blows\" (line 20), and the poem is about keeping a secret covered, so the mask stands for more than clothing."
+        },
+        {
+          "id": "ELA-RC-310-b",
+          "label": "B",
+          "text": "a disguise the speaker uses to trick the listener into telling a secret.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker is keeping a secret, not trying to learn one. Nothing in the poem shows the speaker tricking the listener."
+        },
+        {
+          "id": "ELA-RC-310-c",
+          "label": "C",
+          "text": "the speaker's shame about what the secret contains.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker never shows shame, and the secret may even be \"only just my fun\" (line 9). This choice adds a feeling the poem does not support."
+        },
+        {
+          "id": "ELA-RC-310-d",
+          "label": "D",
+          "text": "the speaker's guarded manner, which keeps private thoughts covered the way wraps keep out the cold.",
+          "isCorrect": true,
+          "explanation": "Correct. The speaker has just listed \"a shawl, / A veil, a cloak, and other wraps\" (lines 11–12) and refuses to \"ope to every one who taps\" (line 13). The mask continues this picture: the speaker keeps what is inside covered, just as the secret stays covered."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-311",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-THE"
+      ],
+      "passageId": "RC-P302",
+      "stem": "Read lines 15–17: \"Come bounding and surrounding me, / Come buffeting, astounding me, / Nipping and clipping through my wraps and all.\" What effect do the rhyming words in these lines create?",
+      "solutionExplanation": "Lines 13–14 say the speaker cannot open to everyone and \"let the draughts come whistling through my hall.\" Lines 15–17 show what those drafts would do: come \"bounding and surrounding,\" \"buffeting,\" \"Nipping and clipping.\" The quick, rhyming words pile up like gusts striking from every side, making the cold seem forceful and hard to escape. That is why the speaker stays wrapped up.\n\nTutor tip: Have the student read the three lines aloud quickly and describe what the wind is doing in each line.",
+      "commonTrap": "Students hear the bouncy rhymes and decide the speaker is having fun outdoors. The words describe what the speaker wants to shut out.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 5 Item 6",
+        "skill": "Explain the impact of specific sound words in lines of a poem."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as C 5-6 (the impact of a group of sound words in named lines), on a different poem. Here the words rhyme and describe weather the speaker shuts out; the stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-311-a",
+          "label": "A",
+          "text": "They make the wind seem gentle and soothing.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The words describe a wind that is \"buffeting\" and \"Nipping,\" striking and biting the speaker. Nothing about it is gentle."
+        },
+        {
+          "id": "ELA-RC-311-b",
+          "label": "B",
+          "text": "They make the cold drafts seem forceful and relentless, which helps explain why the speaker stays wrapped up.",
+          "isCorrect": true,
+          "explanation": "Correct. The rhyming words pile up quickly, like gusts striking from every side. They describe what the drafts would do if the speaker opened up (lines 13–14), which is why the speaker keeps the door, and the secret, shut."
+        },
+        {
+          "id": "ELA-RC-311-c",
+          "label": "C",
+          "text": "They show that the speaker enjoys being out in the winter weather.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The rhymes have a bouncy sound, but they describe a wind the speaker wants to keep out. On this \"biting day\" (line 10) the speaker wants every wrap available."
+        },
+        {
+          "id": "ELA-RC-311-d",
+          "label": "D",
+          "text": "They describe a storm that has already damaged the speaker's home.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The lines describe what the drafts would do if the speaker let them in (lines 13–14), not damage that has already happened."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-312",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P302",
+      "stem": "Read lines 21–22: \"You would not peck? I thank you for good will, / Believe, but leave that truth untested still.\" What do these lines suggest about the speaker?",
+      "solutionExplanation": "In lines 18–20 the speaker explains that no one shows a bare face to be \"pecked at by every wind that blows.\" The listener answers that they would not peck. The speaker accepts this with thanks and \"Believe,\" but decides to \"leave that truth untested still\" (line 22). In other words: I believe you mean well, but I still won't take the risk. The speaker trusts the listener's good will and keeps the secret anyway.\n\nTutor tip: Have the student put line 22 into everyday words, starting with \"I believe you, but . . .\"",
+      "commonTrap": "Students read \"untested\" as distrust and choose the lying choice. The speaker says \"Believe\" in the same line, so the point is caution, not suspicion of the listener.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 1 Item 5",
+        "skill": "Explain how specific lines help convey the speaker's point of view."
+      },
+      "matchType": "close",
+      "originalityNote": "Same structure as A 1-5 (read named lines, then explain what they convey about the speaker), on a different poem. The lines here are an exchange with a listener; the choices and their errors are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-312-a",
+          "label": "A",
+          "text": "The speaker accepts that the listener means well but still chooses not to share.",
+          "isCorrect": true,
+          "explanation": "Correct. The listener promises not to \"peck,\" that is, not to hurt the speaker as the wind would. The speaker gives thanks \"for good will\" and says \"Believe,\" but adds \"leave that truth untested still.\" The speaker trusts the promise yet will not risk finding out."
+        },
+        {
+          "id": "ELA-RC-312-b",
+          "label": "B",
+          "text": "The speaker thinks the listener is lying about meaning well.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker says \"Believe,\" accepting the listener's promise. Choosing not to test a promise is caution, not an accusation of lying."
+        },
+        {
+          "id": "ELA-RC-312-c",
+          "label": "C",
+          "text": "The speaker will now tell the secret as a reward for the listener's kindness.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrase \"untested still\" means the speaker will not put the promise to the test now, so the secret stays kept. The poem ends with only \"Perhaps\" (line 33)."
+        },
+        {
+          "id": "ELA-RC-312-d",
+          "label": "D",
+          "text": "The speaker is apologizing for having been rude to the listener.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker thanks the listener but never apologizes, and the playful refusal goes on into the next stanza."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-313",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV"
+      ],
+      "passageId": "RC-P302",
+      "stem": "Which lines best support the idea that the speaker distrusts even pleasant times because they can change suddenly?",
+      "solutionExplanation": "The claim has two parts: a pleasant time, and a sudden change that makes it untrustworthy. Lines 26–27 have both. May has \"flowers,\" but \"One frost may wither\" them. That is why the speaker refuses to trust \"even May.\" The other choices show a harsh day, a hopeful summer day, or a question about whether the secret exists.\n\nTutor tip: Have the student underline both parts of the claim, then check that the chosen lines show a pleasant time and a sudden change.",
+      "commonTrap": "Students choose the summer lines because they are the most pleasant in the poem. Those lines describe when the speaker might share, so they show hope rather than distrust.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 4 Item 4",
+        "skill": "Choose the lines from a poem that best show an idea contrasting with another."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 4-4 asks which lines contrast with a stated idea about a season. This item asks which lines support a two-part claim about the speaker's distrust; the poem, claim and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-313-a",
+          "label": "A",
+          "text": "\"To-day's a nipping day, a biting day; / In which one wants a shawl,\" (lines 10–11)",
+          "isCorrect": false,
+          "explanation": "Incorrect. These lines describe a harsh day, not a pleasant one that might change."
+        },
+        {
+          "id": "ELA-RC-313-b",
+          "label": "B",
+          "text": "\"Or, after all, perhaps there's none: / Suppose there is no secret after all,\" (lines 7–8)",
+          "isCorrect": false,
+          "explanation": "Incorrect. These lines question whether the secret exists. They say nothing about pleasant times changing."
+        },
+        {
+          "id": "ELA-RC-313-c",
+          "label": "C",
+          "text": "\"Perhaps some languid summer day, / When drowsy birds sing less and less,\" (lines 28–29)",
+          "isCorrect": false,
+          "explanation": "Incorrect. These lines describe a calm day on which the speaker might share the secret. They show hope, not distrust."
+        },
+        {
+          "id": "ELA-RC-313-d",
+          "label": "D",
+          "text": "\"Nor even May, whose flowers / One frost may wither through the sunless hours.\" (lines 26–27)",
+          "isCorrect": true,
+          "explanation": "Correct. May is a pleasant, flowering month, yet the speaker will not trust it, because a single frost could kill its flowers. The lines show both parts of the claim: a pleasant time and a sudden change."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-314",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-THE"
+      ],
+      "passageId": "RC-P303",
+      "stem": "Which statement best expresses a central idea of the poem?",
+      "solutionExplanation": "The first two lines state the idea: \"Places I love come back to me like music, / Hush me and heal me when I am very tired\" (lines 1–2). Each stanza then brings back a remembered place, from oak woods to snowy hills to evening hills to the sea at night, and line 19 repeats the opening words. The memories arrive on their own and soothe the speaker.\n\nTutor tip: Have the student reread the first two lines, then say what all four stanzas have in common.",
+      "commonTrap": "Students choose the winter choice because the second stanza has the most vivid details. One stanza cannot carry a central idea that the other three do not share.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 4 Item 6",
+        "skill": "Determine how a central idea is developed over the course of a poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 4-6 asks how a central idea is developed through the speaker. This item asks for the central idea itself in a poem of remembered places; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-314-a",
+          "label": "A",
+          "text": "The speaker regrets leaving home and plans to return to stay.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker longs for these places (line 5), but never mentions leaving home or any plan to return. This choice is unsupported."
+        },
+        {
+          "id": "ELA-RC-314-b",
+          "label": "B",
+          "text": "Memories of beloved places return to the speaker and bring comfort.",
+          "isCorrect": true,
+          "explanation": "Correct. The poem opens with \"Places I love come back to me like music, / Hush me and heal me when I am very tired\" (lines 1–2), and the opening words return in line 19. Each stanza then brings back one remembered place."
+        },
+        {
+          "id": "ELA-RC-314-c",
+          "label": "C",
+          "text": "Winter is the most beautiful season in the places the speaker remembers.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Only the second stanza is wintry. Other stanzas show woods turned crimson by frost, hills at evening, and the sea at midnight, and the poem never ranks the seasons."
+        },
+        {
+          "id": "ELA-RC-314-d",
+          "label": "D",
+          "text": "Traveling by ship is more exciting than staying in one place.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The ship appears only in the last stanza, and the poem never compares travel with staying home."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-315",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-THE"
+      ],
+      "passageId": "RC-P303",
+      "stem": "In lines 3–4, the speaker sees the oak woods \"flaming / In a flare of crimson by the frost newly fired.\" What does this word choice convey?",
+      "solutionExplanation": "Frost has turned the oak leaves \"crimson,\" a deep red. The words \"flaming,\" \"flare,\" and \"fired\" compare the color to fire, so the leaves seem to burn with brightness. The word choice makes the memory vivid and intense, not destructive.\n\nTutor tip: Have the student picture what frost does to oak leaves in the fall, then reread the fire words and explain what they are describing.",
+      "commonTrap": "Students take the fire words literally. The lines say the woods are fired \"by the frost,\" which signals a comparison, not a real fire.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 4 Item 2",
+        "skill": "Explain what the word choice in specific lines conveys about an image."
+      },
+      "matchType": "close",
+      "originalityNote": "Same structure as D 4-2 (what the word choice in named lines conveys), on a different poem and image. The stem quotes a color image and the distractors are literal and emotional misreadings; all wording is new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-315-a",
+          "label": "A",
+          "text": "The woods were destroyed by a fire.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"flaming\" and \"fired\" literally. The frost, not a fire, has changed the woods, and the place is one the speaker loves (line 1)."
+        },
+        {
+          "id": "ELA-RC-315-b",
+          "label": "B",
+          "text": "The frost has left the woods bare and gray.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This ignores \"crimson,\" a bright red. The lines describe vivid color, not bare branches."
+        },
+        {
+          "id": "ELA-RC-315-c",
+          "label": "C",
+          "text": "The oak leaves have turned such a bright red that they seem to be burning.",
+          "isCorrect": true,
+          "explanation": "Correct. The word \"crimson\" is a deep red. Frost has turned the leaves this color, and words like \"flaming,\" \"flare,\" and \"fired\" make the color look as bright as fire."
+        },
+        {
+          "id": "ELA-RC-315-d",
+          "label": "D",
+          "text": "The speaker feels angry when thinking of these woods.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Red can suggest anger, but these woods are among the \"Places I love\" (line 1), memories that \"heal\" the speaker (line 2)."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-316",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL"
+      ],
+      "passageId": "RC-P303",
+      "stem": "In lines 5–6, the speaker is \"thirsty for the spring in the valley / As for a kiss ungiven and long desired.\" What does this comparison suggest?",
+      "solutionExplanation": "The word \"thirsty\" here means longing, not a need for water. The speaker wants the valley spring \"As for a kiss ungiven and long desired,\" something wished for over a long time and never received. The comparison shows how deep the speaker's longing for the place is.\n\nTutor tip: Have the student fill in the sentence \"The speaker wants the spring as much as ___,\" then decide what kind of wanting that is.",
+      "commonTrap": "Students read \"thirsty\" literally, or decide the kiss is the real subject. The kiss is the second half of a comparison that measures the speaker's longing for a place.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 5",
+        "skill": "Explain the idea a comparison in specific lines conveys."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 6-5 asks what a comparison of buildings to an object conveys. This item asks what a simile about longing conveys; the comparison type, poem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-316-a",
+          "label": "A",
+          "text": "The water from the spring tastes sweeter than any other water.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The comparison is about how much the speaker wants the spring, not about the taste of its water."
+        },
+        {
+          "id": "ELA-RC-316-b",
+          "label": "B",
+          "text": "The speaker needs water after a long walk through the valley.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"thirsty\" literally. The speaker is remembering places that \"come back\" (line 1), not walking through them, and the comparison describes a kind of longing."
+        },
+        {
+          "id": "ELA-RC-316-c",
+          "label": "C",
+          "text": "The speaker regrets a lost romance more than missing any place.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The kiss is used to describe how much the speaker wants the spring; \"As for\" makes the two wishes equal. The poem is about places, and it says nothing of a lost romance."
+        },
+        {
+          "id": "ELA-RC-316-d",
+          "label": "D",
+          "text": "The speaker longs for the place as strongly as for something deeply wished for but never received.",
+          "isCorrect": true,
+          "explanation": "Correct. The comparison sets the speaker's wish for the valley spring beside a wish for \"a kiss ungiven and long desired,\" something wanted for a long time and never received. The speaker's longing for the place is that deep."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-317",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT"
+      ],
+      "passageId": "RC-P303",
+      "stem": "How does the final stanza (lines 19–24) differ from the three stanzas before it?",
+      "solutionExplanation": "Stanzas 1–3 each bring back a scene on land: oak woods, snowy hills, and hills at evening. The final stanza, though it repeats the opening words, is set \"Mid-ocean, midnight\" (line 20). It closes on a sound rather than a view: the speaker can \"hear a man's voice, speaking, hushed, insistent\" (line 23). The poem ends with a memory centered on a person, not a landscape.\n\nTutor tip: Have the student list where each stanza takes place and what the speaker sees or hears there, then look for what changes in the last one.",
+      "commonTrap": "Students choose the return to the oak woods because line 19 repeats line 1. The repeated words bring back the opening idea, but the place described is new.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 5 Item 4",
+        "skill": "Explain how part of a poem contributes to the development of its ideas."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 5-4 asks what a single line contributes. This item asks how a final stanza differs from the rest of the poem; the structure question, poem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-317-a",
+          "label": "A",
+          "text": "It moves from the land to the open sea at night and ends with a person's voice instead of a landscape.",
+          "isCorrect": true,
+          "explanation": "Correct. The first three stanzas take place on land: woods, snowy hills, and hills at evening. The last stanza is set \"Mid-ocean, midnight\" (line 20) and ends with \"a man's voice, speaking, hushed, insistent\" (line 23)."
+        },
+        {
+          "id": "ELA-RC-317-b",
+          "label": "B",
+          "text": "It returns to the oak woods described in the first stanza.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Line 19 repeats line 1, which may suggest a return, but the setting moves to \"Mid-ocean, midnight\" (line 20). The oak woods are not mentioned again."
+        },
+        {
+          "id": "ELA-RC-317-c",
+          "label": "C",
+          "text": "It reveals that the speaker is afraid of the ocean.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The glow in the water is \"eerie\" (line 21), but the speaker never expresses fear, and the stanza begins by naming these as \"Places I love\" (line 19)."
+        },
+        {
+          "id": "ELA-RC-317-d",
+          "label": "D",
+          "text": "It explains why the speaker left the places described earlier.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The poem never says why or whether the speaker left any place. This choice is unsupported."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-318",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV"
+      ],
+      "passageId": "RC-P303",
+      "stem": "Which line best supports the idea that remembering these places calms the speaker?",
+      "solutionExplanation": "The claim is about the effect of the memories on the speaker. Line 2 says the remembered places \"Hush me and heal me when I am very tired.\" To hush is to quiet and to heal is to make well, so the memories calm the speaker. The other lines describe the places themselves; words like \"dreamy\" and \"drowsily\" describe the hills and the waves, not the speaker.\n\nTutor tip: Have the student check who or what each calm-sounding word describes: the speaker, or the place.",
+      "commonTrap": "Students choose a line with a calm-sounding word, \"dreamy\" or \"drowsily.\" Those words describe the scenery, not the speaker's feelings.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 5 Item 2",
+        "skill": "Choose the lines that reveal how a setting affects the speaker."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as C 5-2 (lines that show a setting's effect on people), on a different poem. Here the choices are single lines and the distractors use calm-sounding words that describe the scenery instead of the speaker.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-318-a",
+          "label": "A",
+          "text": "\"I know a bright world of snowy hills at Boonton,\" (line 7)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This line describes a place, not its effect on the speaker."
+        },
+        {
+          "id": "ELA-RC-318-b",
+          "label": "B",
+          "text": "\"Hush me and heal me when I am very tired;\" (line 2)",
+          "isCorrect": true,
+          "explanation": "Correct. The remembered places \"Hush\" and \"heal\" the speaker when the speaker is tired. This line names the calming effect directly."
+        },
+        {
+          "id": "ELA-RC-318-c",
+          "label": "C",
+          "text": "\"The hills across from Cromwell grow dreamy and far;\" (line 14)",
+          "isCorrect": false,
+          "explanation": "Incorrect. The word \"dreamy\" describes how the hills look as evening falls, not how the speaker feels."
+        },
+        {
+          "id": "ELA-RC-318-d",
+          "label": "D",
+          "text": "\"Mid-ocean, midnight, the waves buzz drowsily;\" (line 20)",
+          "isCorrect": false,
+          "explanation": "Incorrect. The word \"drowsily\" describes the sound of the waves, not the effect of the memories on the speaker."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-319",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "INDY-MS",
+      "tags": [
+        "RC-TXT",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P303",
+      "stem": "Which two phrases from the poem appeal mainly to the sense of hearing? Select two answers.",
+      "solutionExplanation": "Two phrases describe sounds. In line 15 a wood-thrush is \"singing soft as a viol,\" a sound compared to a stringed instrument. In line 20 \"the waves buzz drowsily,\" and to buzz is to make a sound. The other phrases describe colors and light: \"dazzling light,\" \"Violet,\" and the glow of the \"phosphorescence.\"\n\nTutor tip: Have the student ask of each phrase, \"Could I hear this with my eyes closed?\"",
+      "commonTrap": "Students choose the phosphorescence because \"eerie\" sounds spooky, like a noise in the dark. The glossary explains that phosphorescence is a glow, which is seen, not heard.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 1 Item 4",
+        "skill": "Select two correct answers about how a poet develops a poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "Uses the select-two format of A 1-4, but asks about sensory imagery instead of the speaker's point of view; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-319-a",
+          "label": "A",
+          "text": "\"A wood-thrush is singing soft as a viol\" (line 15)",
+          "isCorrect": true,
+          "explanation": "Correct. A bird's singing, compared to a stringed instrument, is a sound."
+        },
+        {
+          "id": "ELA-RC-319-b",
+          "label": "B",
+          "text": "\"A blue and white dazzling light\" (line 8)",
+          "isCorrect": false,
+          "explanation": "Incorrect. Color and dazzling light appeal to sight."
+        },
+        {
+          "id": "ELA-RC-319-c",
+          "label": "C",
+          "text": "\"the waves buzz drowsily\" (line 20)",
+          "isCorrect": true,
+          "explanation": "Correct. The word \"buzz\" names a sound; the speaker is describing what the waves sound like at night."
+        },
+        {
+          "id": "ELA-RC-319-d",
+          "label": "D",
+          "text": "\"Violet now, in veil on veil of evening\" (line 13)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This describes the color and dimming light of evening, which appeal to sight."
+        },
+        {
+          "id": "ELA-RC-319-e",
+          "label": "E",
+          "text": "\"the eerie phosphorescence\" (line 21)",
+          "isCorrect": false,
+          "explanation": "Incorrect. Phosphorescence is a glow in the water, something seen. The word \"eerie\" gives it a strange feeling, but the image is of light, not sound."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers.",
+        "solutionExplanation": "Two phrases describe sounds. In line 15 a wood-thrush is \"singing soft as a viol,\" a sound compared to a stringed instrument. In line 20 \"the waves buzz drowsily,\" and to buzz is to make a sound. The other phrases describe colors and light: \"dazzling light,\" \"Violet,\" and the glow of the \"phosphorescence.\"\n\nTutor tip: Have the student ask of each phrase, \"Could I hear this with my eyes closed?\""
+      }
+    },
+    {
+      "id": "ELA-RC-320",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-THE"
+      ],
+      "passageId": "RC-P304",
+      "stem": "Which statement best describes a central idea of the poem?",
+      "solutionExplanation": "Each stanza begins and ends with the speaker's claim \"I know\": what the caged bird feels, why it beats its wing, and why it sings. The bird longs to be \"on the bough a-swing\" (line 11) and \"would be free\" (line 17), and its song is \"a prayer\" (line 19), not joy. The central idea is the speaker's deep understanding of the bird's suffering and its longing for freedom.\n\nTutor tip: Have the student count how many times the speaker says \"I know,\" then say what the speaker knows.",
+      "commonTrap": "Students choose the choice about pets because the poem shows a suffering caged bird. The poem describes and explains the bird's pain; it never argues about what people should do.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 7",
+        "skill": "Identify a theme or central idea developed across a whole poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 6-7 is a theme question on a different, modern poem. This item asks for the central idea of a short lyric with a refrain; the stem, poem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-320-a",
+          "label": "A",
+          "text": "People should not keep wild birds as pets.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The poem never says what people should do. It describes what the caged bird feels and why it sings. This choice is unsupported."
+        },
+        {
+          "id": "ELA-RC-320-b",
+          "label": "B",
+          "text": "Spring is a joyful season that makes every creature sing.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The free bird sings in spring (line 5), but the caged bird's song \"is not a carol of joy or glee\" (line 18)."
+        },
+        {
+          "id": "ELA-RC-320-c",
+          "label": "C",
+          "text": "The speaker deeply understands the caged bird's suffering and its longing to be free.",
+          "isCorrect": true,
+          "explanation": "Correct. Every stanza begins and ends with \"I know,\" and the speaker explains the bird's feelings, its pain, and its song, a plea from a bird that \"would be free\" (line 17)."
+        },
+        {
+          "id": "ELA-RC-320-d",
+          "label": "D",
+          "text": "Birds sing mainly to warn one another of danger.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The poem never mentions warnings. It says the caged bird's song is \"a prayer\" (line 19)."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-321",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-MI"
+      ],
+      "passageId": "RC-P304",
+      "stem": "How does the first stanza (lines 1–7) contribute to the development of a central idea of the poem?",
+      "solutionExplanation": "The first stanza lists the signs of spring: the bright sun, the soft wind in \"the springing grass\" (line 3), the river, \"the first bird\" singing, and the first bud opening (line 5). The stanza begins and ends with \"I know what the caged bird feels,\" so these are things the bird can sense but cannot reach. This free, bright world sets up the contrast with the bird's captivity, its struggle in stanza 2, and its sorrowful song in stanza 3.\n\nTutor tip: Have the student list the things in the first stanza that the caged bird cannot do or reach, then explain how that list makes the next stanza more painful.",
+      "commonTrap": "Students choose the speaker's love of nature because the stanza is full of natural beauty. The lines that open and close the stanza tie that beauty to what the caged bird feels.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 1 Item 1",
+        "skill": "Explain how the description in a poem's first stanza helps establish a central idea."
+      },
+      "matchType": "close",
+      "originalityNote": "Same structure as A 1-1 (how a first stanza's description helps establish a central idea), on a different poem and central idea. The stem wording and all choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-321-a",
+          "label": "A",
+          "text": "It describes the bright, free world of spring outside the cage, which sets up the bird's pain in the stanzas that follow.",
+          "isCorrect": true,
+          "explanation": "Correct. Sun on \"the upland slopes\" (line 2), wind in the grass, a flowing river, and \"the first bird\" singing (line 5) make up a world the caged bird cannot join. The stanza is framed by \"I know what the caged bird feels,\" so this beauty is what the bird longs for, and stanzas 2 and 3 show the pain of that longing."
+        },
+        {
+          "id": "ELA-RC-321-b",
+          "label": "B",
+          "text": "It shows that the caged bird is content as long as it can watch the spring.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The first line ends with \"alas!\", a cry of sorrow, and the next stanza shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9)."
+        },
+        {
+          "id": "ELA-RC-321-c",
+          "label": "C",
+          "text": "It explains how the bird was captured.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The poem never says how the bird came to be caged. This choice is unsupported."
+        },
+        {
+          "id": "ELA-RC-321-d",
+          "label": "D",
+          "text": "It shows that the speaker's love of nature is the poem's main subject.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The nature details matter because of what they mean to the caged bird. The stanza begins and ends with \"I know what the caged bird feels\" (lines 1 and 7), which keeps the focus on the bird."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-322",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-THE"
+      ],
+      "passageId": "RC-P304",
+      "stem": "In line 9, the speaker calls the bars of the cage \"cruel.\" What does this word choice convey?",
+      "solutionExplanation": "Objects cannot be cruel, so calling the bars \"cruel\" gives them a human quality. The word shows how the speaker sees the cage: as something that causes suffering, since the bird beats its wing against the bars \"Till its blood is red\" (line 9). The word expresses the speaker's sorrow and anger at the bird's captivity.\n\nTutor tip: Have the student ask, \"Can bars really be cruel?\" and then explain what the speaker is saying about the cage by using that word.",
+      "commonTrap": "Students choose the sharp-edges choice because the bird bleeds on the bars. Line 8 shows the bird \"beats his wing\" against them; the bleeding comes from that struggle, and \"cruel\" shows how the speaker feels about the cage.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 5 Item 5",
+        "skill": "Explain the impact of specific words or phrases on the meaning of a poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 5-5 asks about the impact of two phrases about visibility. This item asks what a single word that gives an object a human quality conveys; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-322-a",
+          "label": "A",
+          "text": "The bars are badly made and have sharp edges.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"cruel\" as a description of how the bars are built. The bird bleeds because it beats its wing against them again and again (lines 8–9), not because they are poorly made."
+        },
+        {
+          "id": "ELA-RC-322-b",
+          "label": "B",
+          "text": "The bars are about to break, so the bird will soon be free.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nothing suggests the bars are breaking. The bird \"must fly back to his perch and cling\" (line 10)."
+        },
+        {
+          "id": "ELA-RC-322-c",
+          "label": "C",
+          "text": "The bird is cruel to itself.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The word describes the bars, not the bird. The speaker sympathizes with the bird and explains why it struggles."
+        },
+        {
+          "id": "ELA-RC-322-d",
+          "label": "D",
+          "text": "The speaker sees the cage as a cause of suffering, not just a container.",
+          "isCorrect": true,
+          "explanation": "Correct. Bars cannot really be cruel. Giving them this quality shows the speaker's view that the cage itself causes the bird's pain, as the bird beats its wing \"Till its blood is red on the cruel bars\" (line 9)."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-323",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF"
+      ],
+      "passageId": "RC-P304",
+      "stem": "Read lines 12–13: \"And a pain still throbs in the old, old scars / And they pulse again with a keener sting.\" What do these lines suggest about the bird?",
+      "solutionExplanation": "The bird has \"old, old scars,\" so it has been hurt many times before. A pain \"still throbs\" in them, and they \"pulse again with a keener sting.\" The words \"again\" and \"keener\" show that each new struggle against the bars brings back the old pain more sharply. The lines suggest a long, repeated struggle that keeps hurting more.\n\nTutor tip: Have the student explain what \"old, old\" and \"again\" each tell about how long the bird has been struggling.",
+      "commonTrap": "Students choose the healed-injuries choice because scars usually mean a wound has closed. These scars \"still\" throb and \"pulse again,\" so the pain has not ended.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 6 Item 3",
+        "skill": "Explain how specific lines develop a central idea of a poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 6-3 asks how named lines develop a theme. This item asks what two lines imply about the subject's past, an inference question; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-323-a",
+          "label": "A",
+          "text": "It was caught only recently and has not been hurt before.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrase \"old, old scars\" shows injuries from long before. This choice is contradicted by the lines."
+        },
+        {
+          "id": "ELA-RC-323-b",
+          "label": "B",
+          "text": "It has fought against the cage many times, and each new struggle makes old wounds hurt even more.",
+          "isCorrect": true,
+          "explanation": "Correct. Scars come from earlier injuries, and \"old, old\" shows they are very old. They \"pulse again with a keener sting,\" so each new struggle reopens the old pain more sharply."
+        },
+        {
+          "id": "ELA-RC-323-c",
+          "label": "C",
+          "text": "Its old injuries have healed and no longer cause pain.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The pain \"still throbs\" in the scars. This choice is contradicted by the lines."
+        },
+        {
+          "id": "ELA-RC-323-d",
+          "label": "D",
+          "text": "Another bird in the cage has attacked it.",
+          "isCorrect": false,
+          "explanation": "Incorrect. No other bird is in the cage. The injuries come from the bird beating its wing against the bars (lines 8–9). This choice is unsupported."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-324",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV"
+      ],
+      "passageId": "RC-P304",
+      "stem": "Which line best supports the idea that the caged bird's song does not express happiness?",
+      "solutionExplanation": "The claim is about the caged bird's song. In the third stanza the speaker explains why the caged bird sings and says, \"It is not a carol of joy or glee\" (line 18). The song is \"a prayer\" (line 19) instead. The other lines describe a free bird, the caged bird's wish, or the world outside.\n\nTutor tip: Have the student check that the chosen line is about the caged bird's song, not about another bird or another part of the poem.",
+      "commonTrap": "Students choose line 5 because it mentions a bird singing. That bird is free and singing in spring; the claim is about the caged bird's song.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 1 Item 2",
+        "skill": "Choose the detail from a poem that best reflects a stated idea."
+      },
+      "matchType": "close",
+      "originalityNote": "Same structure as A 1-2 (which quoted detail reflects a stated idea), on a different poem and idea. The distractors include a line about a different singing bird; all choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-324-a",
+          "label": "A",
+          "text": "\"When the first bird sings and the first bud opes,\" (line 5)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This bird is singing in the free world of spring. It is not the caged bird."
+        },
+        {
+          "id": "ELA-RC-324-b",
+          "label": "B",
+          "text": "\"When he fain would be on the bough a-swing;\" (line 11)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This line shows what the caged bird wishes for, not what its song expresses."
+        },
+        {
+          "id": "ELA-RC-324-c",
+          "label": "C",
+          "text": "\"It is not a carol of joy or glee,\" (line 18)",
+          "isCorrect": true,
+          "explanation": "Correct. This line, about the caged bird's song, says directly that the song is not joyful."
+        },
+        {
+          "id": "ELA-RC-324-d",
+          "label": "D",
+          "text": "\"And the river flows like a stream of glass;\" (line 4)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This line describes the world outside the cage and says nothing about the bird's song."
+        }
+      ]
+    },
+    {
+      "id": "ELA-RC-325",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "RC-TXT",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P304",
+      "stem": "Each stanza of the poem focuses on a different part of the caged bird's experience. Match each stanza with the description that best fits it.",
+      "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and the bird never escapes.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions.",
+      "commonTrap": "Students place \"anger at the person who caged it\" with stanza 2 because of the \"cruel bars.\" No such person appears in the poem; stanza 2 is about the bird's own struggle against the cage.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 1 Item 7",
+        "skill": "Sort parts of a poem by the idea each develops, in a drag-and-drop item."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 1-7 sorts quotations into two theme boxes. This item matches each stanza to the part of the subject's experience it focuses on, with two unused distractors; the poem, task and wording are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "dnd": {
+        "instruction": "Move one description into each box. Not all descriptions will be used.",
+        "pool": [
+          {
+            "id": "d1",
+            "text": "the free, growing world outside that the bird cannot join",
+            "explanation": "Belongs with stanza 1. Lines 2–5 describe the bright sun, soft wind, flowing river, singing bird and opening bud of spring, the world the caged bird cannot reach."
+          },
+          {
+            "id": "d2",
+            "text": "the bird's painful, repeated struggle against the cage",
+            "explanation": "Belongs with stanza 2. The bird beats its wing \"Till its blood is red on the cruel bars\" (line 9), and old scars \"pulse again\" (line 13)."
+          },
+          {
+            "id": "d3",
+            "text": "what the bird's song truly expresses",
+            "explanation": "Belongs with stanza 3. The song \"is not a carol of joy or glee\" (line 18) but \"a prayer that he sends from his heart's deep core\" (line 19)."
+          },
+          {
+            "id": "d4",
+            "text": "the bird's anger at the person who caged it",
+            "explanation": "Not used. No person who caged the bird appears in the poem. The bars are called \"cruel\" (line 9), and the bird's song is a prayer, not an angry cry."
+          },
+          {
+            "id": "d5",
+            "text": "the bird's escape at the end of the poem",
+            "explanation": "Not used. The bird never escapes. In the last stanza it still \"beats his bars\" (line 17)."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "Stanza 1 (lines 1–7)"
+          },
+          {
+            "id": "z2",
+            "prompt": "Stanza 2 (lines 8–14)"
+          },
+          {
+            "id": "z3",
+            "prompt": "Stanza 3 (lines 15–21)"
+          }
+        ],
+        "correctMapping": {
+          "z1": "d1",
+          "z2": "d2",
+          "z3": "d3"
+        },
+        "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and the bird never escapes.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions."
+      }
+    },
+    {
+      "id": "ELA-RC-326",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P304",
+      "stem": "The poem is titled \"Sympathy.\" How does the speaker's repeated statement \"I know\" help develop the idea in the title?",
+      "solutionExplanation": "Each stanza begins and ends with \"I know\": what the caged bird feels, why it beats its wing, why it sings. These are inner experiences, not facts anyone could observe. By claiming to know them, and by sighing \"alas!\" (line 1) and \"ah me\" (line 15), the speaker suggests feeling the bird's pain as if it were the speaker's own. That shared suffering is the sympathy named in the title.\n\nTutor tip: Have the student list the three things the speaker says \"I know,\" then ask how a person could know those things about a bird.",
+      "commonTrap": "Students choose the pity choice because \"sympathy\" can mean feeling sorry for someone. The speaker does more than feel sorry; the repeated \"I know\" claims full understanding.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 4 Item 5",
+        "skill": "Describe how a poet conveys the speaker's point of view throughout a poem."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 4-5 asks how the poet conveys the speaker's view of nature. This item links a repeated phrase to the poem's title to explain the speaker's point of view; the poem, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-326-a",
+          "label": "A",
+          "text": "It suggests that the speaker understands the bird's pain from the inside, as if sharing its longing for freedom.",
+          "isCorrect": true,
+          "explanation": "Correct. The speaker claims to know the bird's feelings, the reason for its struggle, and the meaning of its song. Knowing another's suffering this closely suggests the speaker shares it, and that shared feeling is what sympathy means here."
+        },
+        {
+          "id": "ELA-RC-326-b",
+          "label": "B",
+          "text": "It shows that the speaker has studied birds closely and is an expert on their behavior.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This treats \"I know\" as scientific knowledge. The speaker knows feelings, \"what the caged bird feels\" (line 1), not facts about bird behavior, and the poem never mentions study."
+        },
+        {
+          "id": "ELA-RC-326-c",
+          "label": "C",
+          "text": "It shows that the speaker pities the bird but cannot really understand it.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This contradicts the poem. The speaker says \"I know\" again and again, claiming full understanding."
+        },
+        {
+          "id": "ELA-RC-326-d",
+          "label": "D",
+          "text": "It shows the speaker boasting to readers about knowing more than they do.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The speaker's tone is sorrowful, not proud: \"alas!\" (line 1) and \"ah me\" (line 15)."
+        }
+      ]
+    }
+  ]
+}
