@@ -239,7 +239,7 @@
       "subject": "MATH",
       "module": "2",
       "subtype": "MC4_A-D",
-      "stem": "In a school election, Rivera received r votes and Chen received c votes. The number of votes Rivera received was at most 12 less than 3 times the number of votes Chen received. Which inequality must be true about r and c?",
+      "stem": "In a school election, Rivera received r votes and Chen received c votes. Rivera received at most as many votes as the number that is 12 less than 3 times the number of votes Chen received. Which inequality must be true about r and c?",
       "solutionExplanation": "Build the amount in the order the words describe it. Three times the number of Chen's votes is 3c. Twelve less than that is 3c − 12. Rivera's votes are at most this amount, so r ≤ 3c − 12. Check with numbers: if Chen received 50 votes, then 3(50) − 12 = 138, so Rivera received 138 votes or fewer; 130 fits and 140 does not.\n\nTutor tip: If the student chose r ≥ 3c − 12, drill 'at most' as ≤; if r ≤ 3(c − 12), have them say which operation happens first in '12 less than 3 times'; if r ≤ 12 − 3c, have them test a value and notice that 12 − 3c is negative for most vote counts.",
       "commonTrap": "Students write 12 − 3c because the 12 comes first in the sentence. '12 less than' an amount means subtract 12 from that amount, so the inequality uses 3c − 12.",
       "tags": [
@@ -254,14 +254,14 @@
           "label": "A",
           "text": "r ≤ 3c − 12",
           "isCorrect": true,
-          "explanation": "Correct. Three times Chen's votes is 3c, and 12 less than that is 3c − 12. 'At most' means Rivera's total is less than or equal to that amount: r ≤ 3c − 12."
+          "explanation": "Correct. Three times Chen's votes is 3c, and 12 less than that is 3c − 12. 'At most as many as' means Rivera's total is less than or equal to that amount: r ≤ 3c − 12."
         },
         {
           "id": "MATH-ALG-014-v3-b",
           "label": "B",
           "text": "r ≥ 3c − 12",
           "isCorrect": false,
-          "explanation": "This reads 'at most' as 'at least.' It says Rivera received 3c − 12 votes or more, but 'at most' means that number or fewer."
+          "explanation": "This reads 'at most as many as' as 'at least as many as.' It says Rivera received 3c − 12 votes or more, but 'at most' means that number or fewer."
         },
         {
           "id": "MATH-ALG-014-v3-c",

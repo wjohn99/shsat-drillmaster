@@ -8,7 +8,8 @@
       "module": "1",
       "subtype": "INDY-EE",
       "tags": [
-        "APP-PLG"
+        "APP-PLG",
+        "ALG-LIN"
       ],
       "stem": "In the equation 2a + 5b = 61, a and b are numbers. What is the value of 4a when b = 7?",
       "solutionExplanation": "Substitute b = 7: 2a + 5(7) = 61, so 2a + 35 = 61. Subtract 35 from both sides: 2a = 26. Divide both sides by 2: a = 13. The question asks for 4a, and 4 × 13 = 52. (Since 4a is twice 2a, it is also 2 × 26 = 52.)\n\nTutor tip: If the student entered 13, have them circle what the question asks for before solving; if 104, have them write 4a as 2 × 2a; if 192, review undoing an addition by subtracting from both sides.",
@@ -41,8 +42,8 @@
       "contentVersion": 2,
       "changeType": "substantive",
       "revisedBy": "Claude Code (Dec 14 originality rewrite)",
-      "revisionNotes": "Rewritten for originality. The old item used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74. The new item substitutes one value into a linear equation with a sum, 2a + 5b = 61, and asks for 4a, so the relationship and the question both change. Wrong answers come from stopping at a (13), multiplying 2a by 4 (104), and adding 35 instead of subtracting (192). Format, module and tag unchanged.",
-      "changeSummary": "Rewritten for originality. The old item used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74. The new item substitutes one value into a linear equation with a sum, 2a + 5b = 61, and asks for 4a, so the relationship and the question both change. Wrong answers come from stopping at a (13), multiplying 2a by 4 (104), and adding 35 instead of subtracting (192). Format, module and tag unchanged.",
+      "revisionNotes": "Rewritten for originality. The old item used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74. The new item substitutes one value into a linear equation with a sum, 2a + 5b = 61, and asks for 4a, so the relationship and the question both change. Wrong answers come from stopping at a (13), multiplying 2a by 4 (104), and adding 35 instead of subtracting (192). Format and module unchanged; added ALG-LIN.",
+      "changeSummary": "Rewritten for originality. The old item used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74. The new item substitutes one value into a linear equation with a sum, 2a + 5b = 61, and asks for 4a, so the relationship and the question both change. Wrong answers come from stopping at a (13), multiplying 2a by 4 (104), and adding 35 instead of subtracting (192). Format and module unchanged; added ALG-LIN.",
       "pearsonSource": {
         "form": "B",
         "item": "Math Item 18",
@@ -287,9 +288,9 @@
       "tags": [
         "GEO-CRC"
       ],
-      "stem": "A circular garden bed has a circumference of 16π feet. The bed is divided into 8 equal wedge-shaped sections, and tomatoes are planted in 3 of the sections. How many square feet of the garden bed are planted with tomatoes?",
-      "solutionExplanation": "The circumference is 2πr = 16π, so r = 8 feet. The area of the whole bed is πr² = π(8²) = 64π square feet. The 8 sections are equal, so each one has an area of 64π ÷ 8 = 8π square feet. Three sections cover 3 × 8π = 24π square feet.\n\nTutor tip: If the student chose 96π, have them write C = 2πr and solve for r before finding the area; if 6π, have them check that an area answer comes from the area, not the circumference; if 40π, have them reread which sections the question asks about.",
-      "commonTrap": "Students read the 16 in 16π as the radius and get 96π. Circumference is 2πr, so 16π = 2πr gives a radius of 8 feet.",
+      "stem": "A circular fountain has a radius of 6 feet. A stone walkway of the same width surrounds the fountain all the way around. The walkway covers an area of 28π square feet. How wide is the walkway?",
+      "solutionExplanation": "Let R be the radius of the outer edge of the walkway. The fountain and the walkway together form a circle of radius R, so its area is the fountain's area plus the walkway's area: πR² = π(6²) + 28π = 36π + 28π = 64π. So R² = 64 and R = 8 feet. The walkway's width is the outer radius minus the fountain's radius: 8 − 6 = 2 feet. Check: π(8²) − π(6²) = 64π − 36π = 28π.\n\nTutor tip: If the student chose 8 feet, have them label both radii on a sketch and subtract; if 14 feet, have them check whether the given number is an area or a length; if 2 1/3 feet, have them find the ring's area as the big circle minus the small circle.",
+      "commonTrap": "Students find the outer radius, 8 feet, and stop. The walkway is the ring between the two circles, so its width is 8 − 6 = 2 feet.",
       "reviewStatus": "provisional",
       "originalAuthor": "Aris Costea",
       "trackerReviewer": "",
@@ -298,45 +299,45 @@
         {
           "id": "MATH-GEO-021-v2-a",
           "label": "A",
-          "text": "6π square feet",
-          "isCorrect": false,
-          "explanation": "This takes 3/8 of the circumference: 3/8 × 16π = 6π. That is a length around the edge, not an area. Find the radius and the whole area first."
+          "text": "2 feet",
+          "isCorrect": true,
+          "explanation": "Correct. The fountain covers π(6²) = 36π square feet, so the fountain and walkway together cover 36π + 28π = 64π square feet. Then R² = 64 and the outer radius is R = 8 feet, so the walkway is 8 − 6 = 2 feet wide."
         },
         {
           "id": "MATH-GEO-021-v2-b",
           "label": "B",
-          "text": "24π square feet",
-          "isCorrect": true,
-          "explanation": "Correct. The radius is 16π ÷ 2π = 8 feet, so the whole bed has an area of π(8²) = 64π square feet. Three of the 8 equal sections cover 3/8 × 64π = 24π square feet."
+          "text": "2 1/3 feet",
+          "isCorrect": false,
+          "explanation": "This treats the walkway's area as the fountain's circumference times the width: 12π × w = 28π, so w = 2 1/3. The outer edge of the walkway is longer than the fountain's edge, so this shortcut does not give the area of the ring. Subtract the areas of two circles instead."
         },
         {
           "id": "MATH-GEO-021-v2-c",
           "label": "C",
-          "text": "40π square feet",
+          "text": "8 feet",
           "isCorrect": false,
-          "explanation": "This is the area of the other 5 sections: 5/8 × 64π = 40π. The question asks about the 3 sections with tomatoes."
+          "explanation": "This is the outer radius, measured from the center of the fountain to the outer edge of the walkway. The walkway's width is the outer radius minus the fountain's radius: 8 − 6 = 2 feet."
         },
         {
           "id": "MATH-GEO-021-v2-d",
           "label": "D",
-          "text": "96π square feet",
+          "text": "14 feet",
           "isCorrect": false,
-          "explanation": "This uses 16 feet as the radius: π(16²) = 256π, and 3/8 × 256π = 96π. A circumference of 16π feet means the diameter is 16 feet, so the radius is 8 feet."
+          "explanation": "This uses circumferences instead of areas: 2πR − 12π = 28π gives 2R = 40, R = 20 and a width of 20 − 6 = 14 feet. The 28π square feet is an area, so compare πR² with π(6²)."
         }
       ],
       "action": "rewrite",
       "contentVersion": 2,
       "changeType": "substantive",
       "revisedBy": "Claude Code (Dec 14 originality rewrite)",
-      "revisionNotes": "Rewritten for originality. The old item matched Fall 2026 B 15 (a small plate centered on a large plate; find the uncovered area). The new item has a single circle, a garden bed split into 8 equal sections, and asks for the area of 3 of them: the student finds the radius from the circumference, the whole area, and then a fraction of it. Wrong answers come from using 16 as the radius (96π), taking a fraction of the circumference (6π), and finding the other 5 sections (40π). Module and tag unchanged; all choice IDs are new.",
-      "changeSummary": "Rewritten for originality. The old item matched Fall 2026 B 15 (a small plate centered on a large plate; find the uncovered area). The new item has a single circle, a garden bed split into 8 equal sections, and asks for the area of 3 of them: the student finds the radius from the circumference, the whole area, and then a fraction of it. Wrong answers come from using 16 as the radius (96π), taking a fraction of the circumference (6π), and finding the other 5 sections (40π). Module and tag unchanged; all choice IDs are new.",
+      "revisionNotes": "Rewritten for originality. The old item matched Fall 2026 B 15 in setting and structure (a small plate centered on a large plate; find the uncovered area). The new item keeps the ring skill but reverses it: a fountain's radius and the area of the walkway around it are given, and the student works back to the outer radius (R² = 36 + 28 = 64) and then the walkway's width. Wrong answers come from stopping at the outer radius (8), using circumferences instead of areas (14), and treating the ring's area as the inner circumference times the width (2 1/3). Module and tag unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched Fall 2026 B 15 in setting and structure (a small plate centered on a large plate; find the uncovered area). The new item keeps the ring skill but reverses it: a fountain's radius and the area of the walkway around it are given, and the student works back to the outer radius (R² = 36 + 28 = 64) and then the walkway's width. Wrong answers come from stopping at the outer radius (8), using circumferences instead of areas (14), and treating the ring's area as the inner circumference times the width (2 1/3). Module and tag unchanged; all choice IDs are new.",
       "pearsonSource": {
         "form": "B",
         "item": "Math Item 15",
-        "skill": "Find a circle's radius from its circumference, then find an area."
+        "skill": "Find the area of a ring between two circles that share a center."
       },
       "matchType": "loose",
-      "originalityNote": "B 15 places a smaller plate on a larger one and asks for the ring between them. This item has one circle divided into equal sections and asks for the area of 3 of the 8 sections; there is no second circle and no subtraction of areas. The setting and the structure differ, and no wording is shared."
+      "originalityNote": "B 15 gives both circles and asks for the ring's area. This item gives the inner radius and the ring's area and asks for the ring's width, so the student adds areas and works back to a radius instead of subtracting two known areas. The setting (a fountain and walkway, not plates) and the question differ, and no wording is shared."
     },
     {
       "id": "MATH-APP-018",
@@ -567,8 +568,8 @@
       "contentVersion": 2,
       "changeType": "substantive",
       "revisedBy": "Claude Code (Dec 14 originality rewrite)",
-      "revisionNotes": "Rewritten for originality; replaces the Dec 12 draft of this id in content/triage/2026-12-12-rewrites-pending-jed/math.json, which only changed the transfer from 8 to 6 and so still matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total; that item's own transfer is 6). The new item has one unknown: boxes of markers, 10 kept, the rest shared equally among 4 friends, and the student chooses the equation (6g − 10) ÷ 4 = 8. Wrong answers come from leaving out the parentheses, adding the kept bars, and sharing before keeping. Module 1 as in the Dec 12 triage decision (one translation step, no solving); tag unchanged; all choice IDs are new.",
-      "changeSummary": "Rewritten for originality; replaces the Dec 12 draft of this id in content/triage/2026-12-12-rewrites-pending-jed/math.json, which only changed the transfer from 8 to 6 and so still matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total; that item's own transfer is 6). The new item has one unknown: boxes of markers, 10 kept, the rest shared equally among 4 friends, and the student chooses the equation (6g − 10) ÷ 4 = 8. Wrong answers come from leaving out the parentheses, adding the kept bars, and sharing before keeping. Module 1 as in the Dec 12 triage decision (one translation step, no solving); tag unchanged; all choice IDs are new.",
+      "revisionNotes": "Rewritten for originality; replaces the Dec 12 draft of this id in content/triage/2026-12-12-rewrites-pending-jed/math.json, which only changed the transfer from 8 to 6 and so still matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total; that item's own transfer is 6). The new item has one unknown: boxes of markers, 10 kept, the rest shared equally among 4 friends, and the student chooses the equation (6g − 10) ÷ 4 = 8. Wrong answers come from leaving out the parentheses, adding the kept markers, and sharing before keeping. Module 1 as in the Dec 12 triage decision (one translation step, no solving); tag unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality; replaces the Dec 12 draft of this id in content/triage/2026-12-12-rewrites-pending-jed/math.json, which only changed the transfer from 8 to 6 and so still matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total; that item's own transfer is 6). The new item has one unknown: boxes of markers, 10 kept, the rest shared equally among 4 friends, and the student chooses the equation (6g − 10) ÷ 4 = 8. Wrong answers come from leaving out the parentheses, adding the kept markers, and sharing before keeping. Module 1 as in the Dec 12 triage decision (one translation step, no solving); tag unchanged; all choice IDs are new.",
       "pearsonSource": {
         "form": "C",
         "item": "Math Item 5",
