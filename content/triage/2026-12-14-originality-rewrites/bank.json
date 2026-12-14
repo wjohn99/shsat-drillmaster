@@ -50,7 +50,14 @@
         "skill": "Substitute a given value into an equation in two variables and solve for the other variable."
       },
       "matchType": "loose",
-      "originalityNote": "2019–20 Form B #74 and Fall 2026 B 18 both use a product of two variables equal to a constant. This item uses a linear equation with a sum, substitutes one value instead of several, and asks for a multiple of the solved variable (4a) instead of a sum of values. The relationship, the steps and the question all differ, and no wording is shared."
+      "originalityNote": "2019–20 Form B #74 and Fall 2026 B 18 both use a product of two variables equal to a constant. This item uses a linear equation with a sum, substitutes one value instead of several, and asks for a multiple of the solved variable (4a) instead of a sum of values. The relationship, the steps and the question all differ, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key 52 and traps 13, 104, 192 recomputed. Tags lacked ALG-LIN for the solving step; added as secondary."
+      }
     },
     {
       "id": "MATH-APP-020",
@@ -99,7 +106,14 @@
         "skill": "Write and solve a two-step linear equation from a story."
       },
       "matchType": "loose",
-      "originalityNote": "Fall 2026 B 48 (and older forms) gives a container's full capacity and removes items to reach half full. This item has no capacity and no 'half full': a group's size drops by a fixed number and then doubles, and the student undoes both steps in reverse order. D 45 is a savings story with a weekly amount; this item is about membership and reversing a doubling. No wording is shared."
+      "originalityNote": "Fall 2026 B 48 (and older forms) gives a container's full capacity and removes items to reach half full. This item has no capacity and no 'half full': a group's size drops by a fixed number and then doubles, and the student undoes both steps in reverse order. D 45 is a savings story with a weekly amount; this item is about membership and reversing a doubling. No wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 26 and traps 8, 77, 21.5 recomputed. Same two-step linear skill; no longer the half-full shelf frame."
+      }
     },
     {
       "id": "MATH-APP-019",
@@ -159,7 +173,14 @@
         "skill": "Use integer operations with a constant rate of change over time."
       },
       "matchType": "loose",
-      "originalityNote": "B 10 starts from one temperature, gives the hourly drop, and asks for the temperature at a later clock time. This item is a diver's position below the surface; it gives two positions instead of the rate, so the student first finds the rate from a change between two negative numbers and then finds an earlier position. The context, the given information and the question all differ, and no wording is shared."
+      "originalityNote": "B 10 starts from one temperature, gives the hourly drop, and asks for the temperature at a later clock time. This item is a diver's position below the surface; it gives two positions instead of the rate, so the student first finds the rate from a change between two negative numbers and then finds an earlier position. The context, the given information and the question all differ, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key -46 and traps -62, -38, -26 recomputed. Same integer rate-of-change skill; no longer the falling-temperature frame."
+      }
     },
     {
       "id": "MATH-ALG-025",
@@ -219,7 +240,14 @@
         "skill": "Write an inequality for an unknown amount that, added to a known amount, must stay within a limit."
       },
       "matchType": "loose",
-      "originalityNote": "2024–25 Form A #77 cuts a length into two unequal pieces and halves it to bound the shorter piece, with both endpoints excluded. This item adds liquid to a partly filled pitcher, so the bound comes from subtracting mixed numbers with regrouping, and the upper endpoint is included. The story, the operation and the endpoint reasoning all differ, and no wording is shared."
+      "originalityNote": "2024–25 Form A #77 cuts a length into two unequal pieces and halves it to bound the shorter piece, with both endpoints excluded. This item adds liquid to a partly filled pitcher, so the bound comes from subtracting mixed numbers with regrouping, and the upper endpoint is included. The story, the operation and the endpoint reasoning all differ, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 0 < w <= 3 1/2 recomputed; endpoints justified by the stem. Same inequality-with-fractions skill; no longer the cut-ribbon frame."
+      }
     },
     {
       "id": "MATH-APP-015",
@@ -278,7 +306,14 @@
         "skill": "Find an elapsed time from a constant rate and work with minutes and hours."
       },
       "matchType": "loose",
-      "originalityNote": "2019–20 Form A #66 repeats a fixed cycle from a start time and asks when the nth cycle ends. This item has no repeating cycle: the student counts the gaps between stops on a route (one fewer than the stops) and then adds minutes across an hour boundary. The setting, the counting step and the distractors are new, and no wording is shared."
+      "originalityNote": "2019–20 Form A #66 repeats a fixed cycle from a start time and asks when the nth cycle ends. This item has no repeating cycle: the student counts the gaps between stops on a route (one fewer than the stops) and then adds minutes across an hour boundary. The setting, the counting step and the distractors are new, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 8:48 a.m. (8 gaps x 7 min) and traps recomputed. Same elapsed-time skill; not close to the revolving-sign item."
+      }
     },
     {
       "id": "MATH-GEO-021",
@@ -337,7 +372,14 @@
         "skill": "Find the area of a ring between two circles that share a center."
       },
       "matchType": "loose",
-      "originalityNote": "B 15 gives both circles and asks for the ring's area. This item gives the inner radius and the ring's area and asks for the ring's width, so the student adds areas and works back to a radius instead of subtracting two known areas. The setting (a fountain and walkway, not plates) and the question differ, and no wording is shared."
+      "originalityNote": "B 15 gives both circles and asks for the ring's area. This item gives the inner radius and the ring's area and asks for the ring's width, so the student adds areas and works back to a radius instead of subtracting two known areas. The setting (a fountain and walkway, not plates) and the question differ, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "First draft drifted from ring area to sector area and was close to an official sector item (same 1/8 link, same 24pi key). Rewritten as fountain-and-walkway ring width: key 2 ft, traps 2 1/3, 8, 14 recomputed; ring skill kept; reversed structure differs from B 15."
+      }
     },
     {
       "id": "MATH-APP-018",
@@ -398,7 +440,14 @@
         "skill": "Compare two purchase options with a strict inequality and find the greatest whole-number value that keeps one option cheaper."
       },
       "matchType": "loose",
-      "originalityNote": "B 9 compares a package price with a number of single sheets and solves for the number of sheets. This item compares two stores, finds one price from a percent discount and the other from a coupon, and solves for a regular price. Only the final idea (a strict inequality and the greatest whole number) is kept; the setting, the steps and the unknown differ, and no wording is shared."
+      "originalityNote": "B 9 compares a package price with a number of single sheets and solves for the number of sheets. This item compares two stores, finds one price from a percent discount and the other from a coupon, and solves for a regular price. Only the final idea (a strict inequality and the greatest whole number) is kept; the setting, the steps and the unknown differ, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 58 and traps 30, 38, 59 recomputed. Same strict-inequality greatest-whole-number skill; not close to B 9."
+      }
     },
     {
       "id": "MATH-APP-025",
@@ -457,7 +506,14 @@
         "skill": "Write and solve a linear equation from a total cost made up of two kinds of items."
       },
       "matchType": "loose",
-      "originalityNote": "2024–25 Form A #84 compares three days' counts to a base day and gives the total count. This item has two price-weighted groups with a dollar total and a difference between the counts; there are no days and no base-day comparison. The setting, the structure and the distractor paths are new, and no wording is shared."
+      "originalityNote": "2024–25 Form A #84 compares three days' counts to a base day and gives the total count. This item has two price-weighted groups with a dollar total and a difference between the counts; there are no days and no base-day comparison. The setting, the structure and the distractor paths are new, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 39 and traps 18, 24, 42 recomputed. Same one-variable linear story skill; no longer the three-day production frame."
+      }
     },
     {
       "id": "MATH-APP-016",
@@ -517,7 +573,14 @@
         "skill": "Convert a rate to different units using given unit relationships."
       },
       "matchType": "loose",
-      "originalityNote": "2019–20 Form A #85 finds a speed from kilometers and hours and converts it to miles per hour. This item is about a volume of water, scales a 10-minute rate to a whole day, and converts milliliters to liters; it asks for a total, not a speed. No choice repeats that item's choices, and no wording is shared."
+      "originalityNote": "2019–20 Form A #85 finds a speed from kilometers and hours and converts it to miles per hour. This item is about a volume of water, scales a 10-minute rate to a whole day, and converts milliliters to liters; it asks for a total, not a speed. No choice repeats that item's choices, and no wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 21.6 and traps 0.9, 3.6, 21,600 recomputed. Same rate and unit-conversion skill; choices no longer match the official item's."
+      }
     },
     {
       "id": "MATH-ALG-024",
@@ -576,7 +639,14 @@
         "skill": "Translate a story with several steps into an equation or expression."
       },
       "matchType": "loose",
-      "originalityNote": "2019–20 Form A #97 and Fall 2026 A 8 have one person give items to another and then compare the two totals as a multiple. This item has one unknown, a keep-then-share sequence, and an equation built from grouping and division; there is no transfer between two people and no 'times as many' comparison. No wording is shared."
+      "originalityNote": "2019–20 Form A #97 and Fall 2026 A 8 have one person give items to another and then compare the two totals as a multiple. This item has one unknown, a keep-then-share sequence, and an equation built from grouping and division; there is no transfer between two people and no 'times as many' comparison. No wording is shared.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key (6g - 10) / 4 = 8 (g = 7) and traps checked. Fixed a typo in revisionNotes ('kept bars' to 'kept markers'). One unknown instead of a transfer; translation skill kept."
+      }
     }
   ]
 }

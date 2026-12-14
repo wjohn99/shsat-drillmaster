@@ -58,7 +58,14 @@
         "skill": "Rewrite a linear expression by combining or factoring terms."
       },
       "matchType": "loose",
-      "originalityNote": "2019–20 Form B #74 gives a product equal to a constant and adds three values of one variable. This item gives a linear equation in two variables and asks for a related expression found by factoring out 3, with no solving. The relationship, the question and the method all differ, and no wording is shared. It also differs from the bank rewrite of this id."
+      "originalityNote": "2019–20 Form B #74 gives a product equal to a constant and adds three values of one variable. This item gives a linear equation in two variables and asks for a related expression found by factoring out 3, with no solving. The relationship, the question and the method all differ, and no wording is shared. It also differs from the bank rewrite of this id.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 47 and traps 19, 42, 57 recomputed. Fits the slot's ALG-EXP tag, Module 2 kept; differs from the bank draft."
+      }
     },
     {
       "id": "MATH-ALG-024",
@@ -116,7 +123,14 @@
         "skill": "Write an equation for two quantities after each one changes, including a fractional part."
       },
       "matchType": "loose",
-      "originalityNote": "2019–20 Form A #97 has one person give items to another and then have a multiple of the other's total. Here there is no transfer: one person spends a fraction of her money, the other earns a fixed amount, and the result is an equality. The setting, the operations and the comparison all differ, and no wording is shared. It also differs from the bank rewrite of this id."
+      "originalityNote": "2019–20 Form A #97 has one person give items to another and then have a multiple of the other's total. Here there is no transfer: one person spends a fraction of her money, the other earns a fixed amount, and the result is an equality. The setting, the operations and the comparison all differ, and no wording is shared. It also differs from the bank rewrite of this id.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key (2/3)r = t + 12 checked; each distractor is a named error. Slot skill and Module 2 kept; no transfer; differs from the bank draft."
+      }
     },
     {
       "id": "MATH-APP-001",
@@ -174,7 +188,14 @@
         "skill": "Combine two constant rates given over different time units by converting each to a common unit before adding."
       },
       "matchType": "loose",
-      "originalityNote": "A 30 gives two people's rates over different numbers of minutes and asks for the total made in one hour. This item uses hoses filling a pond, gives one rate per 10 minutes and the other per hour, and asks for the time to reach a given total. No wording is shared with A 30, and the setting, numbers and key differ from the bank rewrite of this id."
+      "originalityNote": "A 30 gives two people's rates over different numbers of minutes and asks for the total made in one hour. This item uses hoses filling a pond, gives one rate per 10 minutes and the other per hour, and asks for the time to reach a given total. No wording is shared with A 30, and the setting, numbers and key differ from the bank rewrite of this id.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 64 and traps 10, 128, 160 recomputed. Slot skill and Module 1 kept; target reversed from A 30; setting, numbers and key differ from the bank draft."
+      }
     },
     {
       "id": "MATH-NUM-002",
@@ -232,7 +253,14 @@
       },
       "matchType": "loose",
       "originalityNote": "A 14 uses two consecutive integers, changes each one and multiplies. This item uses three consecutive even integers and the expression 3c − a. No wording is shared, and the parity, sum, expression and key differ from the bank rewrite of this id.",
-      "reviewStatus": "provisional"
+      "reviewStatus": "provisional",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key -20 and traps -52, -36, -24 recomputed. Slot skill and Module 2 kept; no longer the A 14 frame; same template as the bank draft with different parity, numbers and expression."
+      }
     },
     {
       "id": "MATH-ALG-014",
@@ -290,7 +318,14 @@
         "skill": "Translate a comparison with 'at most' or 'at least' between two quantities into an inequality."
       },
       "matchType": "loose",
-      "originalityNote": "B 47 says one age is at least a fixed amount more than another and asks for the matching difference inequality. This item uses election votes, 'at most', and a multiple minus a constant, so the student must also order 3c and 12 correctly. No wording is shared, and the setting, phrase, operation and inequality direction differ from the bank rewrite of this id."
+      "originalityNote": "B 47 says one age is at least a fixed amount more than another and asks for the matching difference inequality. This item uses election votes, 'at most', and a multiple minus a constant, so the student must also order 3c and 12 correctly. No wording is shared, and the setting, phrase, operation and inequality direction differ from the bank rewrite of this id.",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "The original 'at most 12 less than 3 times' wording also allowed r >= 3c - 12 (choice B). Reworded to 'at most as many votes as the number that is 12 less than 3 times'; now only r <= 3c - 12 fits."
+      }
     }
   ]
 }
