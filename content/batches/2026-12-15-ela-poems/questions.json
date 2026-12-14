@@ -1,17 +1,17 @@
 {
   "batch": "2026-12-15-ela-poems",
-  "description": "26 new SHSAT ELA reading items on four public-domain poems (Frost, \"Mending Wall,\" 1914; Rossetti, \"My Secret,\" 1862; Teasdale, \"Places,\" 1920; Dunbar, \"Sympathy,\" 1899), passages RC-P301 to RC-P304, items ELA-RC-301 to ELA-RC-326. Written by Claude to content/AUTHORING.md and content/triage/RULES.md to grow the poem share toward the 15% target in content/triage/PEARSON-COVERAGE.md. Question types follow the official poem items on Forms A to D: central idea, how lines or stanzas contribute, word choice and tone, figurative language, point of view, evidence, and comparison of parts. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 13 Module 1 and 13 Module 2; 23 MC4, 2 INDY-MS, 1 INDY-DND. Sets run in file order. All items are Provisional until independent review and a second team member's review.",
+  "description": "26 new SHSAT ELA reading items on four public-domain poems (Frost, \"Mending Wall,\" 1914; Rossetti, \"Winter: My Secret,\" 1862; Teasdale, \"Places,\" 1920; Dunbar, \"Sympathy,\" 1899), passages RC-P301 to RC-P304, items ELA-RC-301 to ELA-RC-326. Written by Claude to content/AUTHORING.md and content/triage/RULES.md to grow the poem share toward the 15% target in content/triage/PEARSON-COVERAGE.md. Question types follow the official poem items on Forms A to D: central idea, how lines or stanzas contribute, word choice and tone, figurative language, point of view, evidence, and comparison of parts. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 13 Module 1 and 13 Module 2; 23 MC4, 2 INDY-MS, 1 INDY-DND. Sets run in file order. All items are Provisional until independent review and a second team member's review.",
   "reviewStatusValues": {
     "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
     "final": "Also reviewed by a second team member. Badge removed."
   },
   "factCheck": [
-    "Checked 2026-12-14. All four poems were published before 1929 and are public domain in the U.S. Each text was copied programmatically from the Project Gutenberg plain-text file (via the GITenberg mirror on raw.githubusercontent.com, because gutenberg.org was not reachable from this session) and compared line by line with the passage body by script. Only typographic changes were made: line indents removed, Gutenberg's double hyphens printed as dashes, Frost's capitalized first word set in normal case, Rossetti's printed line numbers removed.",
-    "RC-P301 Mending Wall: Robert Frost, North of Boston (London: David Nutt, 1914), per the Gutenberg eBook #3026 front matter and contents. 45 lines, about 387 words.",
-    "RC-P302 My Secret: Christina Rossetti. The Gutenberg eBook #16950 (World's Classics edition, Oxford University Press, 1913) lists 'My Secret' under 'Goblin Market, and Other Poems, 1862' and states that volume was first published in 1862. LitCharts (https://www.litcharts.com/poetry/christina-rossetti/winter-my-secret) and Interesting Literature (https://interestingliterature.com/tag/winter-my-secret/) report the 1862 title as 'Winter: My Secret'; the first edition itself was not checked, so the passage uses the source's title 'My Secret' and the text of the 1913 edition. 34 lines, about 235 words.",
+    "Checked 2026-12-14. All four poems were published before 1929 and are public domain in the U.S. Each text was copied programmatically from the Project Gutenberg plain-text file (via the GITenberg mirror on raw.githubusercontent.com, because gutenberg.org was not reachable from this session) and compared line by line with the passage body by script. Only typographic changes were made: line indents removed, Gutenberg's double hyphens printed as dashes, Frost's capitalized first word set in normal case.",
+    "RC-P301 Mending Wall: Robert Frost, North of Boston (London: David Nutt, 1914), per the Gutenberg eBook #3026 front matter and contents. 45 lines, about 387 words. Length exception: AUTHORING.md says poems run 20 to 40 lines; this poem is kept whole at 45 lines because the official forms print poems up to about 41 to 42 lines and the poem cannot be cut without losing its ending.",
+    "RC-P302 Winter: My Secret: Christina Rossetti, first published in Goblin Market and Other Poems (Macmillan, 1862), as stated in the Gutenberg eBook #16950 (World's Classics edition, 1913), which lists the poem under the 1862 volume. Text and title from the 1876 Author's Edition (Gutenberg #19188), where the poem is titled 'Winter: My Secret' and line 21 reads 'good-will'; the 1913 edition titles it 'My Secret' and prints 'good will' but is otherwise word-for-word the same. 34 lines, about 235 words.",
     "RC-P303 Places: Sara Teasdale, Flame and Shadow (New York: Macmillan, 1920), Gutenberg eBook #591, in the section 'Memories'. 24 lines, about 215 words. The place names (Saxton's, Boonton, Cromwell) are left unexplained; no question depends on where they are.",
     "RC-P304 Sympathy: Paul Laurence Dunbar, Lyrics of the Hearthside (1899); the Gutenberg eBook #18338 (The Complete Poems, Dodd, Mead, 1922) prints it in the 'Lyrics of the Hearthside' section. 21 lines, about 186 words.",
-    "Official-form check: no poem or poet in this batch, and no poet already in the DrillMaster bank (Millay), appears on the NYC SHSAT Grade 8 Practice Tests Forms A to D or on the 2017-18 to 2025-26 official forms; checked by title and author search of the local index (no form text copied).",
+    "Official-form check: no poem or poet in this batch, and no poet already in the DrillMaster bank (Millay), appears on the NYC SHSAT Grade 8 Practice Tests Forms A to D or on the 2017-18 to 2025-26 official forms; checked by title and author search of the local index (no form text copied). The 2021-22 and 2022-23 forms were OCR'd separately by the reviewer and show no overlap (the only match is the name 'R. Frost' in a math item).",
     "Glossary definitions are standard dictionary senses. 'Peck' as a unit of measure (two dry gallons) is not defined numerically in the passage."
   ],
   "passages": [
@@ -19,13 +19,13 @@
       "id": "RC-P301",
       "title": "Mending Wall",
       "sourceMeta": "Poem · Robert Frost, \"Mending Wall,\" in *North of Boston* (London: David Nutt, 1914). Public domain in the U.S. Text from Project Gutenberg eBook #3026 (https://www.gutenberg.org/ebooks/3026), retrieved from the GITenberg mirror of the Gutenberg plain-text file (https://raw.githubusercontent.com/GITenberg/North-of-Boston_3026/master/3026.txt). The source prints the first word in capitals (SOMETHING) as a typographic opening; it is set in normal case here. Spelling (neighbour, offence) follows the source.",
-      "body": "In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.\n\nMending Wall\nby Robert Frost\n\n     Something there is that doesn't love a wall,\n     That sends the frozen-ground-swell under it,\n     And spills the upper boulders in the sun;\n     And makes gaps even two can pass abreast.\n 5   The work of hunters is another thing:\n     I have come after them and made repair\n     Where they have left not one stone on a stone,\n     But they would have the rabbit out of hiding,\n     To please the yelping dogs. The gaps I mean,\n10   No one has seen them made or heard them made,\n     But at spring mending-time we find them there.\n     I let my neighbour know beyond the hill;\n     And on a day we meet to walk the line\n     And set the wall between us once again.\n15   We keep the wall between us as we go.\n     To each the boulders that have fallen to each.\n     And some are loaves and some so nearly balls\n     We have to use a spell to make them balance:\n     \"Stay where you are until our backs are turned!\"\n20   We wear our fingers rough with handling them.\n     Oh, just another kind of out-door game,\n     One on a side. It comes to little more:\n     There where it is we do not need the wall:\n     He is all pine and I am apple orchard.\n25   My apple trees will never get across\n     And eat the cones under his pines, I tell him.\n     He only says, \"Good fences make good neighbours.\"\n     Spring is the mischief in me, and I wonder\n     If I could put a notion in his head:\n30   \"Why do they make good neighbours? Isn't it\n     Where there are cows? But here there are no cows.\n     Before I built a wall I'd ask to know\n     What I was walling in or walling out,\n     And to whom I was like to give offence.\n35   Something there is that doesn't love a wall,\n     That wants it down.\" I could say \"Elves\" to him,\n     But it's not elves exactly, and I'd rather\n     He said it for himself. I see him there\n     Bringing a stone grasped firmly by the top\n40   In each hand, like an old-stone savage armed.\n     He moves in darkness as it seems to me,\n     Not of woods only and the shade of trees.\n     He will not go behind his father's saying,\n     And he likes having thought of it so well\n45   He says again, \"Good fences make good neighbours.\"\n\nfrozen-ground-swell: the rising and heaving of soil as the ground freezes\nabreast: side by side\nspell: magic words\nlike to give offence: likely to give offense\nold-stone: from the Old Stone Age, the earliest period of human history"
+      "body": "In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.\n\nMending Wall\nby Robert Frost\n\n     Something there is that doesn't love a wall,\n     That sends the frozen-ground-swell under it,\n     And spills the upper boulders in the sun;\n     And makes gaps even two can pass abreast.\n 5   The work of hunters is another thing:\n     I have come after them and made repair\n     Where they have left not one stone on a stone,\n     But they would have the rabbit out of hiding,\n     To please the yelping dogs. The gaps I mean,\n10   No one has seen them made or heard them made,\n     But at spring mending-time we find them there.\n     I let my neighbour know beyond the hill;\n     And on a day we meet to walk the line\n     And set the wall between us once again.\n15   We keep the wall between us as we go.\n     To each the boulders that have fallen to each.\n     And some are loaves and some so nearly balls\n     We have to use a spell to make them balance:\n     \"Stay where you are until our backs are turned!\"\n20   We wear our fingers rough with handling them.\n     Oh, just another kind of out-door game,\n     One on a side. It comes to little more:\n     There where it is we do not need the wall:\n     He is all pine and I am apple orchard.\n25   My apple trees will never get across\n     And eat the cones under his pines, I tell him.\n     He only says, \"Good fences make good neighbours.\"\n     Spring is the mischief in me, and I wonder\n     If I could put a notion in his head:\n30   \"Why do they make good neighbours? Isn't it\n     Where there are cows? But here there are no cows.\n     Before I built a wall I'd ask to know\n     What I was walling in or walling out,\n     And to whom I was like to give offence.\n35   Something there is that doesn't love a wall,\n     That wants it down.\" I could say \"Elves\" to him,\n     But it's not elves exactly, and I'd rather\n     He said it for himself. I see him there\n     Bringing a stone grasped firmly by the top\n40   In each hand, like an old-stone savage armed.\n     He moves in darkness as it seems to me,\n     Not of woods only and the shade of trees.\n     He will not go behind his father's saying,\n     And he likes having thought of it so well\n45   He says again, \"Good fences make good neighbours.\"\n\nfrozen-ground-swell: the rising and heaving of soil as the ground freezes\nabreast: side by side\nspell: magic words\nlike to give offence: likely to give offense\nold-stone: from the earliest period of human history\ngo behind: look past; question"
     },
     {
       "id": "RC-P302",
-      "title": "My Secret",
-      "sourceMeta": "Poem · Christina Rossetti, \"My Secret,\" first published (as \"Winter: My Secret\") in *Goblin Market and Other Poems* (London and Cambridge: Macmillan, 1862). Public domain in the U.S. Text from Project Gutenberg eBook #16950, *Goblin Market, The Prince's Progress, and Other Poems* (Oxford University Press, The World's Classics, 1913), which lists the poem among the contents of the 1862 volume (https://www.gutenberg.org/ebooks/16950), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/Goblin-Market-The-Prince-s-Progress-and-Other-Poems_16950/master/16950.txt). The source's printed line numbers and stanza indents are omitted.",
-      "body": "In this poem, the speaker answers someone who wants to hear the speaker's secret.\n\nMy Secret\nby Christina Rossetti\n\n     I tell my secret? No indeed, not I:\n     Perhaps some day, who knows?\n     But not to-day; it froze, and blows, and snows,\n     And you're too curious: fie!\n 5   You want to hear it? well:\n     Only, my secret's mine, and I won't tell.\n\n     Or, after all, perhaps there's none:\n     Suppose there is no secret after all,\n     But only just my fun.\n10   To-day's a nipping day, a biting day;\n     In which one wants a shawl,\n     A veil, a cloak, and other wraps:\n     I cannot ope to every one who taps,\n     And let the draughts come whistling through my hall;\n15   Come bounding and surrounding me,\n     Come buffeting, astounding me,\n     Nipping and clipping through my wraps and all.\n     I wear my mask for warmth: who ever shows\n     His nose to Russian snows\n20   To be pecked at by every wind that blows?\n     You would not peck? I thank you for good will,\n     Believe, but leave that truth untested still.\n\n     Spring's an expansive time: yet I don't trust\n     March with its peck of dust,\n25   Nor April with its rainbow-crowned brief showers,\n     Nor even May, whose flowers\n     One frost may wither through the sunless hours.\n\n     Perhaps some languid summer day,\n     When drowsy birds sing less and less,\n30   And golden fruit is ripening to excess,\n     If there's not too much sun nor too much cloud,\n     And the warm wind is neither still nor loud,\n     Perhaps my secret I may say,\n     Or you may guess.\n\nfie: an old exclamation meaning \"shame on you\"\nope: open\ndraughts: drafts; currents of cold air\nbuffeting: striking again and again\npeck: in line 24, an old unit of measure\nlanguid: slow and relaxed, without energy"
+      "title": "Winter: My Secret",
+      "sourceMeta": "Poem · Christina Rossetti, \"Winter: My Secret,\" first published in *Goblin Market and Other Poems* (London and Cambridge: Macmillan, 1862). Public domain in the U.S. Text from Rossetti's *Poems*, Author's Edition, Revised and Enlarged (1876; the Gutenberg scan is of the 1906 Boston printing by Little, Brown, and Company), Project Gutenberg eBook #19188 (https://www.gutenberg.org/ebooks/19188), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/Poems_19188/master/19188.txt). Stanza indents are omitted.",
+      "body": "In this poem, the speaker answers someone who wants to hear the speaker's secret.\n\nWinter: My Secret\nby Christina Rossetti\n\n     I tell my secret? No indeed, not I:\n     Perhaps some day, who knows?\n     But not to-day; it froze, and blows, and snows,\n     And you're too curious: fie!\n 5   You want to hear it? well:\n     Only, my secret's mine, and I won't tell.\n\n     Or, after all, perhaps there's none:\n     Suppose there is no secret after all,\n     But only just my fun.\n10   To-day's a nipping day, a biting day;\n     In which one wants a shawl,\n     A veil, a cloak, and other wraps:\n     I cannot ope to every one who taps,\n     And let the draughts come whistling through my hall;\n15   Come bounding and surrounding me,\n     Come buffeting, astounding me,\n     Nipping and clipping through my wraps and all.\n     I wear my mask for warmth: who ever shows\n     His nose to Russian snows\n20   To be pecked at by every wind that blows?\n     You would not peck? I thank you for good-will,\n     Believe, but leave that truth untested still.\n\n     Spring's an expansive time: yet I don't trust\n     March with its peck of dust,\n25   Nor April with its rainbow-crowned brief showers,\n     Nor even May, whose flowers\n     One frost may wither through the sunless hours.\n\n     Perhaps some languid summer day,\n     When drowsy birds sing less and less,\n30   And golden fruit is ripening to excess,\n     If there's not too much sun nor too much cloud,\n     And the warm wind is neither still nor loud,\n     Perhaps my secret I may say,\n     Or you may guess.\n\nfie: an old exclamation meaning \"shame on you\"\nope: open\ndraughts: drafts; currents of cold air\nbuffeting: striking again and again\npeck: in line 24, an old unit of measure\nlanguid: slow and relaxed, without energy"
     },
     {
       "id": "RC-P303",
@@ -37,7 +37,7 @@
       "id": "RC-P304",
       "title": "Sympathy",
       "sourceMeta": "Poem · Paul Laurence Dunbar, \"Sympathy,\" in *Lyrics of the Hearthside* (New York: Dodd, Mead and Company, 1899). Public domain in the U.S. Text from Project Gutenberg eBook #18338, *The Complete Poems of Paul Laurence Dunbar* (Dodd, Mead, 1922), section \"Lyrics of the Hearthside\" (https://www.gutenberg.org/ebooks/18338), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/The-Complete-Poems-of-Paul-Laurence-Dunbar_18338/master/18338.txt). Line indents are omitted; the source's double hyphens are printed as dashes.",
-      "body": "In this poem, the speaker describes a bird kept in a cage.\n\nSympathy\nby Paul Laurence Dunbar\n\n     I know what the caged bird feels, alas!\n     When the sun is bright on the upland slopes;\n     When the wind stirs soft through the springing grass,\n     And the river flows like a stream of glass;\n 5   When the first bird sings and the first bud opes,\n     And the faint perfume from its chalice steals—\n     I know what the caged bird feels!\n\n     I know why the caged bird beats his wing\n     Till its blood is red on the cruel bars;\n10   For he must fly back to his perch and cling\n     When he fain would be on the bough a-swing;\n     And a pain still throbs in the old, old scars\n     And they pulse again with a keener sting—\n     I know why he beats his wing!\n\n15   I know why the caged bird sings, ah me,\n     When his wing is bruised and his bosom sore,—\n     When he beats his bars and he would be free;\n     It is not a carol of joy or glee,\n     But a prayer that he sends from his heart's deep core,\n20   But a plea, that upward to Heaven he flings—\n     I know why the caged bird sings!\n\nupland: high ground\nopes: opens\nchalice: a cup; here, the cup-shaped part of a flower\nfain: gladly\na-swing: swinging\nbosom: chest\ncarol: a song"
+      "body": "In this poem, the speaker describes a bird kept in a cage.\n\nSympathy\nby Paul Laurence Dunbar\n\n     I know what the caged bird feels, alas!\n     When the sun is bright on the upland slopes;\n     When the wind stirs soft through the springing grass,\n     And the river flows like a stream of glass;\n 5   When the first bird sings and the first bud opes,\n     And the faint perfume from its chalice steals—\n     I know what the caged bird feels!\n\n     I know why the caged bird beats his wing\n     Till its blood is red on the cruel bars;\n10   For he must fly back to his perch and cling\n     When he fain would be on the bough a-swing;\n     And a pain still throbs in the old, old scars\n     And they pulse again with a keener sting—\n     I know why he beats his wing!\n\n15   I know why the caged bird sings, ah me,\n     When his wing is bruised and his bosom sore,—\n     When he beats his bars and he would be free;\n     It is not a carol of joy or glee,\n     But a prayer that he sends from his heart's deep core,\n20   But a plea, that upward to Heaven he flings—\n     I know why the caged bird sings!\n\nupland: high ground\nopes: opens\nchalice: a cup; here, the cup-shaped part of a flower\nfain: gladly\na-swing: swinging\nbosom: chest\nkeener: sharper\ncarol: a song"
     }
   ],
   "questions": [
@@ -81,7 +81,7 @@
           "label": "B",
           "text": "Walls are needed to protect farms from hunters and wandering animals.",
           "isCorrect": false,
-          "explanation": "Incorrect. This is closer to the neighbor's belief than to the poem's idea. The speaker points out that \"here there are no cows\" (line 31) and that the apple trees \"will never get across\" to the pines (line 25). The hunters are mentioned only as one cause of gaps, and the speaker repairs after them without asking for a wall to stop them."
+          "explanation": "Incorrect. This is the kind of reason the speaker imagines behind the neighbor's saying (\"Isn't it / Where there are cows?\"), not the poem's idea. The speaker points out that \"here there are no cows\" (line 31) and that the apple trees \"will never get across\" to the pines (line 25). The hunters are mentioned only as one cause of gaps, and the speaker repairs after them without asking for a wall to stop them."
         },
         {
           "id": "ELA-RC-301-c",
@@ -93,7 +93,7 @@
         {
           "id": "ELA-RC-301-d",
           "label": "D",
-          "text": "One neighbor questions why the wall is kept, while the other holds to an old saying without asking why.",
+          "text": "One man questions why the wall is kept; the other repeats an old saying.",
           "isCorrect": true,
           "explanation": "Correct. The speaker asks what the wall is for: \"Before I built a wall I'd ask to know / What I was walling in or walling out\" (lines 32–33). The neighbor answers only with his father's saying and \"will not go behind\" it (line 43). The poem is built on this contrast."
         }
@@ -130,28 +130,28 @@
         {
           "id": "ELA-RC-302-a",
           "label": "A",
-          "text": "They show that the neighbor secretly damages the wall each winter.",
+          "text": "They show that the neighbor secretly damages the wall each winter so that he can rebuild it.",
           "isCorrect": false,
           "explanation": "Incorrect. The speaker says of the gaps, \"No one has seen them made or heard them made\" (line 10). Nothing in the poem blames the neighbor; this choice supplies a cause the poem never gives."
         },
         {
           "id": "ELA-RC-302-b",
           "label": "B",
-          "text": "They establish that hunters are the main reason the wall must be repaired.",
+          "text": "They establish that hunters and their dogs are the main reason the wall must be repaired.",
           "isCorrect": false,
           "explanation": "Incorrect. The speaker sets the hunters' damage apart: \"The work of hunters is another thing\" (line 5). The gaps the speaker means have no known cause (lines 9–11)."
         },
         {
           "id": "ELA-RC-302-c",
           "label": "C",
-          "text": "They describe an unknown force that breaks the wall each year, which prepares for the speaker's question of why the wall is kept at all.",
+          "text": "They describe an unseen force that breaks the wall each year, setting up the question of why it is kept.",
           "isCorrect": true,
           "explanation": "Correct. Lines 1–4 describe a \"Something\" that heaves the frozen ground and \"makes gaps even two can pass abreast\" (line 4). The gaps appear every year with no seen cause (lines 10–11). The speaker repeats line 1 in line 35 while arguing that the wall is not needed, so the opening sets up the poem's central question."
         },
         {
           "id": "ELA-RC-302-d",
           "label": "D",
-          "text": "They express the speaker's anger at having to repair the wall alone.",
+          "text": "They express the speaker's anger at having to repair the damage to the wall without any help.",
           "isCorrect": false,
           "explanation": "Incorrect. The speaker does not repair it alone: \"I let my neighbour know beyond the hill; / And on a day we meet to walk the line\" (lines 12–13). Lines 1–11 describe the damage calmly, with no sign of anger."
         }
@@ -225,16 +225,16 @@
         "RC-INF"
       ],
       "passageId": "RC-P301",
-      "stem": "In lines 39–42, the speaker describes the neighbor carrying stones \"like an old-stone savage armed\" and says, \"He moves in darkness as it seems to me.\" These descriptions suggest that the speaker sees the neighbor as someone",
-      "solutionExplanation": "The speaker pictures the neighbor with a stone in each hand \"like an old-stone savage armed\" (line 40), a man from the earliest age of human history. The speaker adds that the neighbor \"moves in darkness,\" and line 42 says this darkness is \"Not of woods only and the shade of trees.\" It is the darkness of a mind that does not question, which line 43 confirms: \"He will not go behind his father's saying.\" Together the images suggest thinking that belongs to the past and has never been examined.\n\nTutor tip: Have the student reread line 42 and explain what other kind of darkness the speaker could mean besides shade.",
-      "commonTrap": "Students take \"darkness\" or \"armed\" literally. Line 42 says the darkness is \"Not of woods only,\" which tells the reader to look for a figurative meaning.",
+      "stem": "In lines 41–42, the speaker says that the neighbor \"moves in darkness as it seems to me, / Not of woods only and the shade of trees.\" These lines suggest that the speaker sees the neighbor as someone",
+      "solutionExplanation": "The speaker says the neighbor \"moves in darkness,\" then adds that it is \"Not of woods only and the shade of trees\" (line 42). So the darkness is more than shade: it is a darkness of the mind. Line 43 says what it is: \"He will not go behind his father's saying.\" The neighbor holds on to an old idea passed down to him and never examines it.\n\nTutor tip: Have the student reread line 42 and explain what other kind of darkness the speaker could mean besides shade, then check the answer against line 43.",
+      "commonTrap": "Students take \"darkness\" literally, as night or shade. Line 42 says the darkness is \"Not of woods only,\" which tells the reader to look for a figurative meaning.",
       "pearsonSource": {
-        "form": "D",
-        "item": "Passage Set 4 Item 1",
-        "skill": "Explain what a comparison in specific lines of a poem is used to convey."
+        "form": "A",
+        "item": "Passage Set 1 Item 5",
+        "skill": "Explain how specific lines help convey the speaker's point of view."
       },
-      "matchType": "close",
-      "originalityNote": "Same structure as D 4-1 (what a comparison in named lines conveys), on a different poem. Here the comparison describes another person and its meaning depends on the line that follows; the stem and choices are new.",
+      "matchType": "loose",
+      "originalityNote": "A 1-5 asks how named lines convey the speaker's point of view. This item asks what a figurative description of another person shows about how the speaker sees him; the poem, stem and choices are new.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -246,23 +246,23 @@
         {
           "id": "ELA-RC-304-a",
           "label": "A",
-          "text": "whose thinking belongs to the distant past and has never been examined.",
+          "text": "who holds on to old ideas without ever examining them.",
           "isCorrect": true,
-          "explanation": "Correct. The comparison links the neighbor to people of the Old Stone Age, the earliest period of human history. The darkness is \"Not of woods only and the shade of trees\" (line 42), so it is also a darkness of the mind. The next line explains it: \"He will not go behind his father's saying\" (line 43)."
+          "explanation": "Correct. The darkness is \"Not of woods only and the shade of trees\" (line 42), so it is also a darkness of the mind. The next line explains what that darkness is: \"He will not go behind his father's saying\" (line 43). The neighbor keeps an inherited idea and never looks past it."
         },
         {
           "id": "ELA-RC-304-b",
           "label": "B",
-          "text": "who is a threat and might use the stones as weapons.",
+          "text": "who is dangerous and cannot be trusted.",
           "isCorrect": false,
-          "explanation": "Incorrect. This takes \"armed\" literally. The neighbor is lifting stones to rebuild the wall, and the speaker never shows any fear of him."
+          "explanation": "Incorrect. This reads the darkness as menace. The speaker never shows fear of the neighbor, and line 43 explains the darkness as a refusal to question \"his father's saying,\" not as a threat."
         },
         {
           "id": "ELA-RC-304-c",
           "label": "C",
-          "text": "whose strength and skill the speaker admires.",
+          "text": "who feels sad and lonely while working on the wall.",
           "isCorrect": false,
-          "explanation": "Incorrect. The neighbor grips each stone \"firmly\" (line 39), but the comparison and the darkness are not praise. The speaker is troubled by the neighbor's refusal to think about the wall."
+          "explanation": "Incorrect. This reads the darkness as a gloomy mood. Nothing in the poem describes the neighbor's feelings as sad or lonely; line 43 ties the darkness to how he thinks, not how he feels."
         },
         {
           "id": "ELA-RC-304-d",
@@ -452,7 +452,7 @@
         {
           "id": "ELA-RC-307-d",
           "label": "D",
-          "text": "The neighbor repeats only an old saying while the speaker reasons and asks questions, showing that one man accepts tradition and the other examines it.",
+          "text": "The neighbor only repeats an old saying while the speaker reasons and raises questions, showing one man accepts tradition and the other examines it.",
           "isCorrect": true,
           "explanation": "Correct. The neighbor's whole speech is \"Good fences make good neighbours,\" a saying from his father (line 43). The speaker reasons about trees and cows and wonders what the wall is walling in or out (lines 30–34). The contrast in their words is a contrast in how they think."
         }
@@ -469,7 +469,7 @@
       ],
       "passageId": "RC-P302",
       "stem": "Which choice best describes the speaker's tone toward the listener throughout the poem?",
-      "solutionExplanation": "From the first line the speaker refuses the listener's request, but in a joking way: the listener is \"too curious: fie!\" (line 4), and the secret may be \"only just my fun\" (line 9). The speaker thanks the listener \"for good will\" (line 21) and ends with a hint that the listener \"may guess\" (line 34). The tone is playful and teasing.\n\nTutor tip: Have the student find two places where the speaker seems to be joking, then ask whether a bitter or lonely person would joke that way.",
+      "solutionExplanation": "From the first line the speaker refuses the listener's request, but in a joking way: the listener is \"too curious: fie!\" (line 4), and the secret may be \"only just my fun\" (line 9). The speaker thanks the listener \"for good-will\" (line 21) and ends with a hint that the listener \"may guess\" (line 34). The tone is playful and teasing.\n\nTutor tip: Have the student find two places where the speaker seems to be joking, then ask whether a bitter or lonely person would joke that way.",
       "commonTrap": "Students choose \"bitter and insulted\" because of \"too curious: fie!\" in line 4. A few lines later the speaker suggests the whole secret may be \"only just my fun,\" which is teasing, not anger.",
       "pearsonSource": {
         "form": "C",
@@ -498,7 +498,7 @@
           "label": "B",
           "text": "bitter and insulted",
           "isCorrect": false,
-          "explanation": "Incorrect. The speaker does call the listener \"too curious\" (line 4), but then jokes that the secret may be \"only just my fun\" (line 9) and even says, \"I thank you for good will\" (line 21). Nothing shows real hurt."
+          "explanation": "Incorrect. The speaker does call the listener \"too curious\" (line 4), but then jokes that the secret may be \"only just my fun\" (line 9) and even says, \"I thank you for good-will\" (line 21). Nothing shows real hurt."
         },
         {
           "id": "ELA-RC-308-c",
@@ -546,28 +546,28 @@
         {
           "id": "ELA-RC-309-a",
           "label": "A",
-          "text": "It shows the speaker growing gloomier as the year goes on.",
+          "text": "It shows the speaker growing gloomier and less willing to share as the year goes on.",
           "isCorrect": false,
           "explanation": "Incorrect. This reverses the poem. The last stanza is the warmest and gentlest, with \"golden fruit\" (line 30) and a \"warm wind\" (line 32)."
         },
         {
           "id": "ELA-RC-309-b",
           "label": "B",
-          "text": "It reveals that the speaker's secret is about how the seasons change.",
+          "text": "It reveals that the speaker's secret is about how the seasons change over a year.",
           "isCorrect": false,
           "explanation": "Incorrect. The seasons describe when the speaker might share, not what the secret is. The poem never reveals what the secret is about."
         },
         {
           "id": "ELA-RC-309-c",
           "label": "C",
-          "text": "It links the speaker's openness to the seasons, moving from a firm refusal in cold weather to a possible, but still uncertain, sharing on a mild summer day.",
+          "text": "It links how open the speaker is to the weather: a firm \"no\" in winter, only a \"perhaps\" in summer.",
           "isCorrect": true,
           "explanation": "Correct. In winter the speaker says \"not to-day\" (line 3) and stays wrapped against the cold. Spring brings no change, because the speaker does not \"trust\" its months (lines 23–27). Only a gentle summer day might bring the secret out, and even then the speaker says only \"Perhaps my secret I may say\" (line 33)."
         },
         {
           "id": "ELA-RC-309-d",
           "label": "D",
-          "text": "It shows that a full year passes before the speaker finally tells the secret.",
+          "text": "It shows that a full year passes before the speaker is finally ready to tell the secret.",
           "isCorrect": false,
           "explanation": "Incorrect. The secret is never told. The poem ends with \"Perhaps my secret I may say, / Or you may guess\" (lines 33–34), so even summer brings only a maybe."
         }
@@ -580,7 +580,7 @@
       "subtype": "MC4_A-D",
       "tags": [
         "RC-ANL",
-        "RC-VOC"
+        "RC-INF"
       ],
       "passageId": "RC-P302",
       "stem": "In line 18, the speaker says, \"I wear my mask for warmth.\" The mask most likely represents",
@@ -625,9 +625,9 @@
         {
           "id": "ELA-RC-310-d",
           "label": "D",
-          "text": "the speaker's guarded manner, which keeps private thoughts covered the way wraps keep out the cold.",
+          "text": "the speaker's guarded manner, which keeps private thoughts covered",
           "isCorrect": true,
-          "explanation": "Correct. The speaker has just listed \"a shawl, / A veil, a cloak, and other wraps\" (lines 11–12) and refuses to \"ope to every one who taps\" (line 13). The mask continues this picture: the speaker keeps what is inside covered, just as the secret stays covered."
+          "explanation": "Correct. The speaker has just listed \"a shawl, / A veil, a cloak, and other wraps\" (lines 11–12) and refuses to \"ope to every one who taps\" (line 13). The mask continues this picture: the speaker keeps private thoughts covered the way wraps keep out the cold, just as the secret stays covered."
         }
       ]
     },
@@ -637,7 +637,7 @@
       "module": "1",
       "subtype": "MC4_A-D",
       "tags": [
-        "RC-VOC",
+        "RC-TXT",
         "RC-THE"
       ],
       "passageId": "RC-P302",
@@ -669,7 +669,7 @@
         {
           "id": "ELA-RC-311-b",
           "label": "B",
-          "text": "They make the cold drafts seem forceful and relentless, which helps explain why the speaker stays wrapped up.",
+          "text": "They make the cold drafts seem forceful and hard to escape.",
           "isCorrect": true,
           "explanation": "Correct. The rhyming words pile up quickly, like gusts striking from every side. They describe what the drafts would do if the speaker opened up (lines 13–14), which is why the speaker keeps the door, and the secret, shut."
         },
@@ -699,9 +699,9 @@
         "RC-ANL"
       ],
       "passageId": "RC-P302",
-      "stem": "Read lines 21–22: \"You would not peck? I thank you for good will, / Believe, but leave that truth untested still.\" What do these lines suggest about the speaker?",
-      "solutionExplanation": "In lines 18–20 the speaker explains that no one shows a bare face to be \"pecked at by every wind that blows.\" The listener answers that they would not peck. The speaker accepts this with thanks and \"Believe,\" but decides to \"leave that truth untested still\" (line 22). In other words: I believe you mean well, but I still won't take the risk. The speaker trusts the listener's good will and keeps the secret anyway.\n\nTutor tip: Have the student put line 22 into everyday words, starting with \"I believe you, but . . .\"",
-      "commonTrap": "Students read \"untested\" as distrust and choose the lying choice. The speaker says \"Believe\" in the same line, so the point is caution, not suspicion of the listener.",
+      "stem": "Read lines 21–22: \"You would not peck? I thank you for good-will, / Believe, but leave that truth untested still.\" What do these lines suggest about the speaker?",
+      "solutionExplanation": "In lines 18–20 the speaker explains that no one shows a bare face to be \"pecked at by every wind that blows.\" The listener answers that they would not peck. The speaker thanks the listener \"for good-will\" but decides to \"leave that truth untested still\" (line 22). In other words: I believe you mean well, but I still won't take the risk. The speaker trusts the listener's good-will and keeps the secret anyway.\n\nTutor tip: Have the student put line 22 into everyday words, starting with \"I believe you, but . . .\"",
+      "commonTrap": "Students read \"untested\" as distrust and choose the lying choice. The speaker has just thanked the listener \"for good-will\" (line 21), so the point is caution, not suspicion.",
       "pearsonSource": {
         "form": "A",
         "item": "Passage Set 1 Item 5",
@@ -722,14 +722,14 @@
           "label": "A",
           "text": "The speaker accepts that the listener means well but still chooses not to share.",
           "isCorrect": true,
-          "explanation": "Correct. The listener promises not to \"peck,\" that is, not to hurt the speaker as the wind would. The speaker gives thanks \"for good will\" and says \"Believe,\" but adds \"leave that truth untested still.\" The speaker trusts the promise yet will not risk finding out."
+          "explanation": "Correct. The listener promises not to \"peck,\" that is, not to hurt the speaker as the wind would. The speaker gives thanks \"for good-will\" but adds \"leave that truth untested still.\" The speaker trusts the promise yet will not risk finding out."
         },
         {
           "id": "ELA-RC-312-b",
           "label": "B",
           "text": "The speaker thinks the listener is lying about meaning well.",
           "isCorrect": false,
-          "explanation": "Incorrect. The speaker says \"Believe,\" accepting the listener's promise. Choosing not to test a promise is caution, not an accusation of lying."
+          "explanation": "Incorrect. The speaker thanks the listener \"for good-will\" (line 21), so the speaker does not accuse the listener of lying. Choosing not to test a promise is caution."
         },
         {
           "id": "ELA-RC-312-c",
@@ -907,7 +907,7 @@
         {
           "id": "ELA-RC-315-c",
           "label": "C",
-          "text": "The oak leaves have turned such a bright red that they seem to be burning.",
+          "text": "The oak leaves are so bright a red that they seem to burn.",
           "isCorrect": true,
           "explanation": "Correct. The word \"crimson\" is a deep red. Frost has turned the leaves this color, and words like \"flaming,\" \"flare,\" and \"fired\" make the color look as bright as fire."
         },
@@ -971,9 +971,9 @@
         {
           "id": "ELA-RC-316-d",
           "label": "D",
-          "text": "The speaker longs for the place as strongly as for something deeply wished for but never received.",
+          "text": "The speaker longs for the place as much as for a wish never granted.",
           "isCorrect": true,
-          "explanation": "Correct. The comparison sets the speaker's wish for the valley spring beside a wish for \"a kiss ungiven and long desired,\" something wanted for a long time and never received. The speaker's longing for the place is that deep."
+          "explanation": "Correct. The comparison sets the speaker's wish for the valley spring beside a wish for \"a kiss ungiven and long desired,\" a wish held for a long time and never granted. The speaker's longing for the place is that deep."
         }
       ]
     },
@@ -1007,14 +1007,14 @@
         {
           "id": "ELA-RC-317-a",
           "label": "A",
-          "text": "It moves from the land to the open sea at night and ends with a person's voice instead of a landscape.",
+          "text": "It moves to the sea at night and ends with a voice instead of a landscape.",
           "isCorrect": true,
           "explanation": "Correct. The first three stanzas take place on land: woods, snowy hills, and hills at evening. The last stanza is set \"Mid-ocean, midnight\" (line 20) and ends with \"a man's voice, speaking, hushed, insistent\" (line 23)."
         },
         {
           "id": "ELA-RC-317-b",
           "label": "B",
-          "text": "It returns to the oak woods described in the first stanza.",
+          "text": "It returns to the oak woods that the speaker described in the first stanza.",
           "isCorrect": false,
           "explanation": "Incorrect. Line 19 repeats line 1, which may suggest a return, but the setting moves to \"Mid-ocean, midnight\" (line 20). The oak woods are not mentioned again."
         },
@@ -1199,14 +1199,14 @@
         {
           "id": "ELA-RC-320-b",
           "label": "B",
-          "text": "Spring is a joyful season that makes every creature sing.",
+          "text": "Spring is a joyful season that makes every creature, caged or free, want to sing.",
           "isCorrect": false,
           "explanation": "Incorrect. The free bird sings in spring (line 5), but the caged bird's song \"is not a carol of joy or glee\" (line 18)."
         },
         {
           "id": "ELA-RC-320-c",
           "label": "C",
-          "text": "The speaker deeply understands the caged bird's suffering and its longing to be free.",
+          "text": "The speaker understands the caged bird's pain and its longing to be free.",
           "isCorrect": true,
           "explanation": "Correct. Every stanza begins and ends with \"I know,\" and the speaker explains the bird's feelings, its pain, and its song, a plea from a bird that \"would be free\" (line 17)."
         },
@@ -1250,7 +1250,7 @@
         {
           "id": "ELA-RC-321-a",
           "label": "A",
-          "text": "It describes the bright, free world of spring outside the cage, which sets up the bird's pain in the stanzas that follow.",
+          "text": "It shows the bright spring world the bird cannot join, setting up its pain later.",
           "isCorrect": true,
           "explanation": "Correct. Sun on \"the upland slopes\" (line 2), wind in the grass, a flowing river, and \"the first bird\" singing (line 5) make up a world the caged bird cannot join. The stanza is framed by \"I know what the caged bird feels,\" so this beauty is what the bird longs for, and stanzas 2 and 3 show the pain of that longing."
         },
@@ -1264,7 +1264,7 @@
         {
           "id": "ELA-RC-321-c",
           "label": "C",
-          "text": "It explains how the bird was captured.",
+          "text": "It explains how the bird was captured and why it was put in a cage.",
           "isCorrect": false,
           "explanation": "Incorrect. The poem never says how the bird came to be caged. This choice is unsupported."
         },
@@ -1315,7 +1315,7 @@
         {
           "id": "ELA-RC-322-b",
           "label": "B",
-          "text": "The bars are about to break, so the bird will soon be free.",
+          "text": "The bars are weak and about to break, so the bird will soon be free.",
           "isCorrect": false,
           "explanation": "Incorrect. Nothing suggests the bars are breaking. The bird \"must fly back to his perch and cling\" (line 10)."
         },
@@ -1365,14 +1365,14 @@
         {
           "id": "ELA-RC-323-a",
           "label": "A",
-          "text": "It was caught only recently and has not been hurt before.",
+          "text": "It was caught only recently, so the cage has never hurt it before.",
           "isCorrect": false,
           "explanation": "Incorrect. The phrase \"old, old scars\" shows injuries from long before. This choice is contradicted by the lines."
         },
         {
           "id": "ELA-RC-323-b",
           "label": "B",
-          "text": "It has fought against the cage many times, and each new struggle makes old wounds hurt even more.",
+          "text": "It has struggled many times, and each struggle makes old wounds hurt more.",
           "isCorrect": true,
           "explanation": "Correct. Scars come from earlier injuries, and \"old, old\" shows they are very old. They \"pulse again with a keener sting,\" so each new struggle reopens the old pain more sharply."
         },
@@ -1386,9 +1386,9 @@
         {
           "id": "ELA-RC-323-d",
           "label": "D",
-          "text": "Another bird in the cage has attacked it.",
+          "text": "Another bird kept in the same cage has attacked it and hurt it.",
           "isCorrect": false,
-          "explanation": "Incorrect. No other bird is in the cage. The injuries come from the bird beating its wing against the bars (lines 8–9). This choice is unsupported."
+          "explanation": "Incorrect. The poem mentions no other bird in the cage. The injuries come from the bird beating its wing against the bars (lines 8–9). This choice is unsupported."
         }
       ]
     },
@@ -1460,7 +1460,7 @@
       ],
       "passageId": "RC-P304",
       "stem": "Each stanza of the poem focuses on a different part of the caged bird's experience. Match each stanza with the description that best fits it.",
-      "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and the bird never escapes.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions.",
+      "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and nothing shows the bird expects its plea to win its freedom.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions.",
       "commonTrap": "Students place \"anger at the person who caged it\" with stanza 2 because of the \"cruel bars.\" No such person appears in the poem; stanza 2 is about the bird's own struggle against the cage.",
       "pearsonSource": {
         "form": "A",
@@ -1501,8 +1501,8 @@
           },
           {
             "id": "d5",
-            "text": "the bird's escape at the end of the poem",
-            "explanation": "Not used. The bird never escapes. In the last stanza it still \"beats his bars\" (line 17)."
+            "text": "the bird's belief that its song will soon win its freedom",
+            "explanation": "Not used. Stanza 3 calls the song a prayer and a plea flung \"upward to Heaven\" (line 20); a plea asks for freedom, and nothing shows the bird expects to get it."
           }
         ],
         "zones": [
@@ -1524,7 +1524,7 @@
           "z2": "d2",
           "z3": "d3"
         },
-        "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and the bird never escapes.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions."
+        "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and nothing shows the bird expects its plea to win its freedom.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions."
       }
     },
     {
@@ -1558,7 +1558,7 @@
         {
           "id": "ELA-RC-326-a",
           "label": "A",
-          "text": "It suggests that the speaker understands the bird's pain from the inside, as if sharing its longing for freedom.",
+          "text": "It suggests the speaker feels the bird's pain as if sharing its longing.",
           "isCorrect": true,
           "explanation": "Correct. The speaker claims to know the bird's feelings, the reason for its struggle, and the meaning of its song. Knowing another's suffering this closely suggests the speaker shares it, and that shared feeling is what sympathy means here."
         },
