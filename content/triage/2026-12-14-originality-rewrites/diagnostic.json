@@ -1,0 +1,296 @@
+{
+  "track": "diagnostic",
+  "description": "Drafts, pending Jed's review: originality rewrites of 5 diagnostic math items (Dec 14, 2026). Same IDs, slots, skills and modules. Built from the diagnostic records, not copied from the bank drafts. Not loaded by the app.",
+  "questions": [
+    {
+      "id": "MATH-ALG-016",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "If 3x − 2y = 14, what is the value of 9x − 6y + 5?",
+      "solutionExplanation": "Notice that 9x is 3 times 3x and 6y is 3 times 2y, so 9x − 6y = 3(3x − 2y) = 3 × 14 = 42. Then 9x − 6y + 5 = 42 + 5 = 47. There is no need to find x and y. Many pairs of values make 3x − 2y = 14 true, and each gives the same result; for example, x = 6 and y = 2 give 9(6) − 6(2) + 5 = 54 − 12 + 5 = 47.\n\nTutor tip: If the student chose 19, have them rewrite 9x − 6y as 3(3x − 2y) before substituting; if 42, have them check that every term of the expression was used; if 57, have them factor out the 3 only from the terms that share it.",
+      "commonTrap": "Students see 14 and add 5 to get 19, without noticing that 9x − 6y is 3 times 3x − 2y. Factor out the 3 first: 3 × 14 = 42, then add 5.",
+      "tags": [
+        "ALG-EXP"
+      ],
+      "timeToSolve": 90,
+      "createdAt": "2026-09-17T12:00:00Z",
+      "reviewStatus": "provisional",
+      "choices": [
+        {
+          "id": "MATH-ALG-016-v3-a",
+          "label": "A",
+          "text": "19",
+          "isCorrect": false,
+          "explanation": "This adds 5 to 14 without first multiplying by 3. The expression 9x − 6y is 3 times 3x − 2y, so it equals 3 × 14 = 42, not 14."
+        },
+        {
+          "id": "MATH-ALG-016-v3-b",
+          "label": "B",
+          "text": "42",
+          "isCorrect": false,
+          "explanation": "This is the value of 9x − 6y. The expression also adds 5, so its value is 42 + 5 = 47."
+        },
+        {
+          "id": "MATH-ALG-016-v3-c",
+          "label": "C",
+          "text": "47",
+          "isCorrect": true,
+          "explanation": "Correct. 9x − 6y = 3(3x − 2y) = 3 × 14 = 42, and 42 + 5 = 47."
+        },
+        {
+          "id": "MATH-ALG-016-v3-d",
+          "label": "D",
+          "text": "57",
+          "isCorrect": false,
+          "explanation": "This multiplies the 5 by 3 as well: 3 × (14 + 5) = 57. Only 9x − 6y is 3 times 3x − 2y; the 5 is added once."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 3,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The diagnostic copy used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74, with two distractors (189, 210) that had no error path. The new item keeps the slot's skill (expressions) and Module 2: given 3x − 2y = 14, find 9x − 6y + 5 by seeing the expression as 3(3x − 2y) + 5. Wrong answers come from not scaling (19), dropping the + 5 (42), and scaling the 5 too (57). Different from the bank rewrite of this id (2a + 5b = 61, find 4a). All choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The diagnostic copy used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74, with two distractors (189, 210) that had no error path. The new item keeps the slot's skill (expressions) and Module 2: given 3x − 2y = 14, find 9x − 6y + 5 by seeing the expression as 3(3x − 2y) + 5. Wrong answers come from not scaling (19), dropping the + 5 (42), and scaling the 5 too (57). Different from the bank rewrite of this id (2a + 5b = 61, find 4a). All choice IDs are new.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 6",
+        "skill": "Rewrite a linear expression by combining or factoring terms."
+      },
+      "matchType": "loose",
+      "originalityNote": "2019–20 Form B #74 gives a product equal to a constant and adds three values of one variable. This item gives a linear equation in two variables and asks for a related expression found by factoring out 3, with no solving. The relationship, the question and the method all differ, and no wording is shared. It also differs from the bank rewrite of this id."
+    },
+    {
+      "id": "MATH-ALG-024",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "Rosa has r dollars, and Tom has t dollars. If Rosa spends one-third of her money and Tom earns $12, they will then have the same amount of money. Which equation relates r and t?",
+      "solutionExplanation": "Rosa spends one-third of r dollars, so she has r − (1/3)r = (2/3)r dollars left. Tom earns $12, so he has t + 12 dollars. They then have the same amount, so (2/3)r = t + 12. Check with numbers: if r = 60, Rosa spends $20 and has $40 left; Tom must then have $40, so t = 28, and (2/3)(60) = 40 = 28 + 12.\n\nTutor tip: If the student chose (1/3)r = t + 12, have them separate the amount spent from the amount left; if r − 1/3 = t + 12, have them write one-third of r as (1/3)r; if (2/3)r + 12 = t, have them label whose amount each change belongs to.",
+      "commonTrap": "Students put the amount Rosa spends, (1/3)r, on her side of the equation. The equation compares what each person has afterward, and Rosa has (2/3)r left.",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "timeToSolve": 90,
+      "createdAt": "2026-09-17T12:00:00Z",
+      "reviewStatus": "provisional",
+      "choices": [
+        {
+          "id": "MATH-ALG-024-v3-a",
+          "label": "A",
+          "text": "(1/3)r = t + 12",
+          "isCorrect": false,
+          "explanation": "This uses the amount Rosa spends, (1/3)r, instead of the amount she has left. After spending one-third, she has two-thirds of her money, (2/3)r."
+        },
+        {
+          "id": "MATH-ALG-024-v3-b",
+          "label": "B",
+          "text": "(2/3)r = t + 12",
+          "isCorrect": true,
+          "explanation": "Correct. After spending one-third of r, Rosa has r − (1/3)r = (2/3)r dollars. Tom then has t + 12 dollars. The amounts are equal, so (2/3)r = t + 12."
+        },
+        {
+          "id": "MATH-ALG-024-v3-c",
+          "label": "C",
+          "text": "r − 1/3 = t + 12",
+          "isCorrect": false,
+          "explanation": "This subtracts one-third of a dollar instead of one-third of Rosa's money. One-third of her money is (1/3)r, not 1/3."
+        },
+        {
+          "id": "MATH-ALG-024-v3-d",
+          "label": "D",
+          "text": "(2/3)r + 12 = t",
+          "isCorrect": false,
+          "explanation": "This adds the $12 to Rosa's side. Tom is the one who earns $12, so his amount becomes t + 12, and Rosa's amount is (2/3)r."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 3,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The diagnostic copy matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total). The new item keeps the slot's skill (writing an equation for two quantities after a change) and Module 2, but nothing passes between the two people: Rosa spends one-third of her money, Tom earns $12, and the results are equal. Wrong answers come from using the amount spent (1/3)r, subtracting 1/3 of a dollar, and adding the $12 to the wrong person. Different from the bank rewrite of this id (boxes of markers, one unknown). All choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The diagnostic copy matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total). The new item keeps the slot's skill (writing an equation for two quantities after a change) and Module 2, but nothing passes between the two people: Rosa spends one-third of her money, Tom earns $12, and the results are equal. Wrong answers come from using the amount spent (1/3)r, subtracting 1/3 of a dollar, and adding the $12 to the wrong person. Different from the bank rewrite of this id (boxes of markers, one unknown). All choice IDs are new.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 26",
+        "skill": "Write an equation for two quantities after each one changes, including a fractional part."
+      },
+      "matchType": "loose",
+      "originalityNote": "2019–20 Form A #97 has one person give items to another and then have a multiple of the other's total. Here there is no transfer: one person spends a fraction of her money, the other earns a fixed amount, and the result is an equality. The setting, the operations and the comparison all differ, and no wording is shared. It also differs from the bank rewrite of this id."
+    },
+    {
+      "id": "MATH-APP-001",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "Two hoses are filling an empty garden pond, and each hose works at a constant rate. Hose A puts in 15 gallons of water every 10 minutes. Hose B puts in 60 gallons of water per hour. Both hoses are turned on at the same time. After how many minutes will the pond hold 160 gallons of water?",
+      "solutionExplanation": "Write both rates per minute. Hose A: 15 gallons ÷ 10 minutes = 1.5 gallons per minute. Hose B: 60 gallons ÷ 60 minutes = 1 gallon per minute. Together the hoses put in 1.5 + 1 = 2.5 gallons per minute, so 160 gallons take 160 ÷ 2.5 = 64 minutes. Check in hours: Hose A puts in 6 × 15 = 90 gallons per hour, so together the hoses put in 90 + 60 = 150 gallons per hour, and 160/150 of an hour is 16/15 × 60 = 64 minutes.\n\nTutor tip: If the student chose 10 or 128, have them rewrite both rates per minute (or both per hour) before combining them; if 160, have them reread the stem and include both hoses.",
+      "commonTrap": "Students add 15 and 60 as if both were hourly rates and get 75 gallons per hour, which leads to 128 minutes. Hose A's 15 gallons take only 10 minutes, so its hourly rate is 90 gallons.",
+      "tags": [
+        "APP-RTD"
+      ],
+      "timeToSolve": 90,
+      "createdAt": "2026-06-26T12:00:00Z",
+      "reviewStatus": "provisional",
+      "choices": [
+        {
+          "id": "MATH-APP-001-v3-a",
+          "label": "A",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This treats 15 gallons every 10 minutes as 15 gallons per minute: 15 + 1 = 16 gallons per minute, and 160 ÷ 16 = 10. Hose A takes 10 minutes for 15 gallons, so it puts in only 15 ÷ 10 = 1.5 gallons per minute."
+        },
+        {
+          "id": "MATH-APP-001-v3-b",
+          "label": "B",
+          "text": "64",
+          "isCorrect": true,
+          "explanation": "Correct. Hose A puts in 15 ÷ 10 = 1.5 gallons per minute, and Hose B puts in 60 ÷ 60 = 1 gallon per minute. Together they put in 2.5 gallons per minute, and 160 ÷ 2.5 = 64 minutes."
+        },
+        {
+          "id": "MATH-APP-001-v3-c",
+          "label": "C",
+          "text": "128",
+          "isCorrect": false,
+          "explanation": "This adds 15 and 60 as if both were gallons per hour: 75 gallons per hour, and 160/75 of an hour is 128 minutes. Hose A puts in 15 gallons every 10 minutes, which is 6 × 15 = 90 gallons per hour."
+        },
+        {
+          "id": "MATH-APP-001-v3-d",
+          "label": "D",
+          "text": "160",
+          "isCorrect": false,
+          "explanation": "This uses only Hose B: at 1 gallon per minute, 160 gallons take 160 minutes. Both hoses are on, so add Hose A's 1.5 gallons per minute before dividing."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 3,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality, following the bank fix for this id. The diagnostic copy was a near copy of Fall 2026 A 30 (two people making slides at rates over different numbers of minutes; total in one hour). The new item uses two hoses filling a pond, one rate per 10 minutes and one per hour, and reverses the target: the total is given and the student finds the time. Wrong answers come from reading 15 every 10 minutes as 15 per minute (10), adding the two numbers as hourly rates (128), and using one hose (160). Kept at Module 1 for the diagnostic slot; the numbers are small (1.5 + 1 = 2.5 gallons per minute). Different setting, rates and key from the bank draft (pretzel machines, 48 minutes). All choice IDs are new.",
+      "changeSummary": "Rewritten for originality, following the bank fix for this id. The diagnostic copy was a near copy of Fall 2026 A 30 (two people making slides at rates over different numbers of minutes; total in one hour). The new item uses two hoses filling a pond, one rate per 10 minutes and one per hour, and reverses the target: the total is given and the student finds the time. Wrong answers come from reading 15 every 10 minutes as 15 per minute (10), adding the two numbers as hourly rates (128), and using one hose (160). Kept at Module 1 for the diagnostic slot; the numbers are small (1.5 + 1 = 2.5 gallons per minute). Different setting, rates and key from the bank draft (pretzel machines, 48 minutes). All choice IDs are new.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 30",
+        "skill": "Combine two constant rates given over different time units by converting each to a common unit before adding."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 30 gives two people's rates over different numbers of minutes and asks for the total made in one hour. This item uses hoses filling a pond, gives one rate per 10 minutes and the other per hour, and asks for the time to reach a given total. No wording is shared with A 30, and the setting, numbers and key differ from the bank rewrite of this id."
+    },
+    {
+      "id": "MATH-NUM-002",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT"
+      ],
+      "timeToSolve": 90,
+      "createdAt": "2026-09-17T12:00:00Z",
+      "stem": "Three consecutive even integers add up to −42. Let a be the least of these integers and c be the greatest. What is the value of 3c − a?",
+      "choices": [
+        {
+          "id": "MATH-NUM-002-v2-a",
+          "label": "A",
+          "text": "−52",
+          "isCorrect": false,
+          "explanation": "This finds the right integers but treats subtracting −16 as subtracting 16: 3(−12) − 16 = −36 − 16 = −52. Subtracting −16 is the same as adding 16."
+        },
+        {
+          "id": "MATH-NUM-002-v2-b",
+          "label": "B",
+          "text": "−36",
+          "isCorrect": false,
+          "explanation": "This takes −12 as the least integer and −16 as the greatest: 3(−16) − (−12) = −48 + 12 = −36. Among negative numbers, the one farther from 0 is less, so −16 is the least and −12 is the greatest."
+        },
+        {
+          "id": "MATH-NUM-002-v2-c",
+          "label": "C",
+          "text": "−24",
+          "isCorrect": false,
+          "explanation": "This uses consecutive integers instead of consecutive even integers. Consecutive integers that add up to −42 are −15, −14 and −13, and 3(−13) − (−15) = −39 + 15 = −24. Consecutive even integers are 2 apart."
+        },
+        {
+          "id": "MATH-NUM-002-v2-d",
+          "label": "D",
+          "text": "−20",
+          "isCorrect": true,
+          "explanation": "Correct. The integers are −16, −14 and −12, so a = −16 and c = −12. Then 3c − a = 3(−12) − (−16) = −36 + 16 = −20."
+        }
+      ],
+      "solutionExplanation": "Let the least integer be n. Consecutive even integers are 2 apart, so the integers are n, n + 2 and n + 4. Their sum is 3n + 6 = −42, so 3n = −48 and n = −16. The integers are −16, −14 and −12. The least is a = −16 and the greatest is c = −12. Then 3c − a = 3(−12) − (−16) = −36 + 16 = −20.\n\nTutor tip: If the student chose −36, have them place the three integers on a number line to see which is least; if −52, review subtracting a negative number; if −24, have them write out what consecutive even integers look like before setting up the sum.",
+      "commonTrap": "Students pick −12 as the least integer because 12 is less than 16, which gives −36. On a number line, −16 is to the left of −12, so −16 is the least.",
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality, following the bank fix for this id. The diagnostic copy repeated the frame of Fall 2026 A 14 (two consecutive integers with a negative sum, adjust each one, multiply) with new numbers, and its choices had no explanations. The new item keeps the slot's skill (integers) and Module 2: three consecutive even integers with a sum of −42, then 3c − a, which depends on knowing which negative integer is least. Wrong answers come from swapping least and greatest (−36), subtracting a negative as a positive (−52), and using consecutive instead of consecutive even integers (−24). Different parity, sum, expression and key from the bank draft (three consecutive odd integers, p − 2q = 17). Every choice is new, with a new ID.",
+      "changeSummary": "Rewritten for originality, following the bank fix for this id. The diagnostic copy repeated the frame of Fall 2026 A 14 (two consecutive integers with a negative sum, adjust each one, multiply) with new numbers, and its choices had no explanations. The new item keeps the slot's skill (integers) and Module 2: three consecutive even integers with a sum of −42, then 3c − a, which depends on knowing which negative integer is least. Wrong answers come from swapping least and greatest (−36), subtracting a negative as a positive (−52), and using consecutive instead of consecutive even integers (−24). Different parity, sum, expression and key from the bank draft (three consecutive odd integers, p − 2q = 17). Every choice is new, with a new ID.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 14",
+        "skill": "Find consecutive integers from a negative sum, then combine them in a way that depends on which is smaller."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 14 uses two consecutive integers, changes each one and multiplies. This item uses three consecutive even integers and the expression 3c − a. No wording is shared, and the parity, sum, expression and key differ from the bank rewrite of this id.",
+      "reviewStatus": "provisional"
+    },
+    {
+      "id": "MATH-ALG-014",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "In a school election, Rivera received r votes and Chen received c votes. The number of votes Rivera received was at most 12 less than 3 times the number of votes Chen received. Which inequality must be true about r and c?",
+      "solutionExplanation": "Build the amount in the order the words describe it. Three times the number of Chen's votes is 3c. Twelve less than that is 3c − 12. Rivera's votes are at most this amount, so r ≤ 3c − 12. Check with numbers: if Chen received 50 votes, then 3(50) − 12 = 138, so Rivera received 138 votes or fewer; 130 fits and 140 does not.\n\nTutor tip: If the student chose r ≥ 3c − 12, drill 'at most' as ≤; if r ≤ 3(c − 12), have them say which operation happens first in '12 less than 3 times'; if r ≤ 12 − 3c, have them test a value and notice that 12 − 3c is negative for most vote counts.",
+      "commonTrap": "Students write 12 − 3c because the 12 comes first in the sentence. '12 less than' an amount means subtract 12 from that amount, so the inequality uses 3c − 12.",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "timeToSolve": 90,
+      "createdAt": "2026-09-17T12:00:00Z",
+      "reviewStatus": "provisional",
+      "choices": [
+        {
+          "id": "MATH-ALG-014-v3-a",
+          "label": "A",
+          "text": "r ≤ 3c − 12",
+          "isCorrect": true,
+          "explanation": "Correct. Three times Chen's votes is 3c, and 12 less than that is 3c − 12. 'At most' means Rivera's total is less than or equal to that amount: r ≤ 3c − 12."
+        },
+        {
+          "id": "MATH-ALG-014-v3-b",
+          "label": "B",
+          "text": "r ≥ 3c − 12",
+          "isCorrect": false,
+          "explanation": "This reads 'at most' as 'at least.' It says Rivera received 3c − 12 votes or more, but 'at most' means that number or fewer."
+        },
+        {
+          "id": "MATH-ALG-014-v3-c",
+          "label": "C",
+          "text": "r ≤ 3(c − 12)",
+          "isCorrect": false,
+          "explanation": "This subtracts 12 from Chen's votes before tripling, which works out to r ≤ 3c − 36. The phrase '12 less than 3 times' the number means triple first, then subtract 12."
+        },
+        {
+          "id": "MATH-ALG-014-v3-d",
+          "label": "D",
+          "text": "r ≤ 12 − 3c",
+          "isCorrect": false,
+          "explanation": "This reverses the subtraction. '12 less than 3 times c' means start with 3c and take away 12, which is 3c − 12, not 12 − 3c."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 3,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality, following the bank fix for this id. The diagnostic copy repeated the sentence frame of Fall 2026 B 47 (one age at least a fixed number of years more than another; choose the difference inequality). The new item keeps the slot's skill (linear inequalities) and Module 2 with a new setting (election votes), 'at most' instead of 'at least', and an amount built from a multiple minus a constant. Wrong answers come from reading 'at most' as 'at least' (≥), subtracting before tripling (3(c − 12)), and reversing the order of the subtraction (12 − 3c). Different setting, phrase and inequality direction from the bank draft (theater tickets, 'at least 15 more than twice'). All choice IDs are new.",
+      "changeSummary": "Rewritten for originality, following the bank fix for this id. The diagnostic copy repeated the sentence frame of Fall 2026 B 47 (one age at least a fixed number of years more than another; choose the difference inequality). The new item keeps the slot's skill (linear inequalities) and Module 2 with a new setting (election votes), 'at most' instead of 'at least', and an amount built from a multiple minus a constant. Wrong answers come from reading 'at most' as 'at least' (≥), subtracting before tripling (3(c − 12)), and reversing the order of the subtraction (12 − 3c). Different setting, phrase and inequality direction from the bank draft (theater tickets, 'at least 15 more than twice'). All choice IDs are new.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 47",
+        "skill": "Translate a comparison with 'at most' or 'at least' between two quantities into an inequality."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 47 says one age is at least a fixed amount more than another and asks for the matching difference inequality. This item uses election votes, 'at most', and a multiple minus a constant, so the student must also order 3c and 12 correctly. No wording is shared, and the setting, phrase, operation and inequality direction differ from the bank rewrite of this id."
+    }
+  ]
+}

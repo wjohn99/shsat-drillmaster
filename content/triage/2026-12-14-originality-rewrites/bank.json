@@ -1,0 +1,581 @@
+{
+  "track": "bank",
+  "description": "Drafts, pending Jed's review: originality rewrites of 10 bank math items found too close to official SHSAT items (Dec 14, 2026). Not loaded by the app.",
+  "questions": [
+    {
+      "id": "MATH-ALG-016",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "APP-PLG"
+      ],
+      "stem": "In the equation 2a + 5b = 61, a and b are numbers. What is the value of 4a when b = 7?",
+      "solutionExplanation": "Substitute b = 7: 2a + 5(7) = 61, so 2a + 35 = 61. Subtract 35 from both sides: 2a = 26. Divide both sides by 2: a = 13. The question asks for 4a, and 4 × 13 = 52. (Since 4a is twice 2a, it is also 2 × 26 = 52.)\n\nTutor tip: If the student entered 13, have them circle what the question asks for before solving; if 104, have them write 4a as 2 × 2a; if 192, review undoing an addition by subtracting from both sides.",
+      "commonTrap": "Students solve for a, get 13, and enter it. The question asks for 4a, so one more step is needed: 4 × 13 = 52.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "ee": {
+        "acceptableAnswers": [
+          "52"
+        ],
+        "instruction": "Enter your answer as a whole number."
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "13",
+          "explanation": "This is the value of a, not 4a. When b = 7, 2a + 35 = 61, so 2a = 26 and a = 13. The question asks for 4a, which is 4 × 13 = 52."
+        },
+        {
+          "answer": "104",
+          "explanation": "This multiplies 2a by 4: 4 × 26 = 104. Since 4a is twice 2a, the value is 2 × 26 = 52."
+        },
+        {
+          "answer": "192",
+          "explanation": "This adds 35 to 61 instead of subtracting it: 2a = 96, so a = 48 and 4a = 192. To undo + 35, subtract 35 from both sides."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74. The new item substitutes one value into a linear equation with a sum, 2a + 5b = 61, and asks for 4a, so the relationship and the question both change. Wrong answers come from stopping at a (13), multiplying 2a by 4 (104), and adding 35 instead of subtracting (192). Format, module and tag unchanged.",
+      "changeSummary": "Rewritten for originality. The old item used the same equation shape (a product of two variables equal to a constant) and the same question (add the values of one variable for three values of the other) as 2019–20 Form B #74. The new item substitutes one value into a linear equation with a sum, 2a + 5b = 61, and asks for 4a, so the relationship and the question both change. Wrong answers come from stopping at a (13), multiplying 2a by 4 (104), and adding 35 instead of subtracting (192). Format, module and tag unchanged.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 18",
+        "skill": "Substitute a given value into an equation in two variables and solve for the other variable."
+      },
+      "matchType": "loose",
+      "originalityNote": "2019–20 Form B #74 and Fall 2026 B 18 both use a product of two variables equal to a constant. This item uses a linear equation with a sum, substitutes one value instead of several, and asks for a multiple of the solved variable (4a) instead of a sum of values. The relationship, the steps and the question all differ, and no wording is shared."
+    },
+    {
+      "id": "MATH-APP-020",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "A nature club had some members at the start of March. During March, 9 members left the club. During April, the number of members doubled. At the end of April, the club had 34 members. How many members did the club have at the start of March?",
+      "solutionExplanation": "Let x be the number of members at the start of March. After 9 members left, the club had x − 9 members. That number doubled in April, so 2(x − 9) = 34. Divide both sides by 2: x − 9 = 17. Add 9 to both sides: x = 26. Check: 26 − 9 = 17, and 2 × 17 = 34.\n\nTutor tip: If the student entered 8 or 77, have them undo the steps in reverse order with the opposite operation (divide by 2, then add 9); if 21.5, have them put parentheses around x − 9 before doubling.",
+      "commonTrap": "Students work backward but keep the original operation for the 9 members: 34 ÷ 2 = 17, then 17 − 9 = 8. Working backward reverses every step, so the 9 members who left are added back: 17 + 9 = 26.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "ee": {
+        "acceptableAnswers": [
+          "26"
+        ],
+        "instruction": "Enter your answer as a whole number."
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "8",
+          "explanation": "This undoes the doubling correctly, 34 ÷ 2 = 17, but then subtracts the 9 members again: 17 − 9 = 8. Those 9 members left before April, so working backward means adding them back: 17 + 9 = 26."
+        },
+        {
+          "answer": "77",
+          "explanation": "This undoes the doubling by multiplying instead of dividing: 34 × 2 = 68, and 68 + 9 = 77. To work backward from a doubling, divide by 2."
+        },
+        {
+          "answer": "21.5",
+          "explanation": "This doubles the starting number and then subtracts 9: 2x − 9 = 34, so x = 21.5. The 9 members left before the doubling, so the amount that doubled is x − 9, and the equation is 2(x − 9) = 34. A number of members must also be a whole number."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item used the same setting and logic as Fall 2026 B 48 and older forms (a shelf with a full capacity; remove some items and it is half full; solve for the starting number). The new item drops the capacity and the half-full idea: a club loses 9 members and then doubles, and the student reverses both steps with 2(x − 9) = 34. Wrong answers come from subtracting the 9 again when working backward (8), multiplying instead of dividing (77), and doubling before the 9 leave (21.5). Format, module and tag unchanged.",
+      "changeSummary": "Rewritten for originality. The old item used the same setting and logic as Fall 2026 B 48 and older forms (a shelf with a full capacity; remove some items and it is half full; solve for the starting number). The new item drops the capacity and the half-full idea: a club loses 9 members and then doubles, and the student reverses both steps with 2(x − 9) = 34. Wrong answers come from subtracting the 9 again when working backward (8), multiplying instead of dividing (77), and doubling before the 9 leave (21.5). Format, module and tag unchanged.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 45",
+        "skill": "Write and solve a two-step linear equation from a story."
+      },
+      "matchType": "loose",
+      "originalityNote": "Fall 2026 B 48 (and older forms) gives a container's full capacity and removes items to reach half full. This item has no capacity and no 'half full': a group's size drops by a fixed number and then doubles, and the student undoes both steps in reverse order. D 45 is a savings story with a weekly amount; this item is about membership and reversing a doubling. No wording is shared."
+    },
+    {
+      "id": "MATH-APP-019",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "APP-RTD"
+      ],
+      "stem": "A diver is 54 feet below the surface of a lake, at a position of −54 feet. She rises toward the surface at a constant rate. Nine minutes later, she is at a position of −18 feet. What was her position 2 minutes after she started rising?",
+      "solutionExplanation": "Her position changed from −54 feet to −18 feet. The change is −18 − (−54) = −18 + 54 = 36 feet, so she rose 36 feet in 9 minutes, or 36 ÷ 9 = 4 feet per minute. In the first 2 minutes she rose 2 × 4 = 8 feet, so her position was −54 + 8 = −46 feet.\n\nTutor tip: If the student chose −38, review subtracting a negative number to find a change; if −62, have them decide whether rising makes the position number greater or less; if −26, have them mark the starting position before counting minutes.",
+      "commonTrap": "Students add 54 and 18 to get a change of 72 feet, which doubles the rate to 8 feet per minute and gives −38 feet. The distance from −54 to −18 is −18 − (−54) = 36 feet.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-019-v2-a",
+          "label": "A",
+          "text": "−62 feet",
+          "isCorrect": false,
+          "explanation": "This moves the diver down instead of up: −54 − 8 = −62. She is rising, so her position number increases toward 0."
+        },
+        {
+          "id": "MATH-APP-019-v2-b",
+          "label": "B",
+          "text": "−46 feet",
+          "isCorrect": true,
+          "explanation": "Correct. She rose from −54 to −18, a change of −18 − (−54) = 36 feet in 9 minutes, or 4 feet per minute. After 2 minutes she was at −54 + 8 = −46 feet."
+        },
+        {
+          "id": "MATH-APP-019-v2-c",
+          "label": "C",
+          "text": "−38 feet",
+          "isCorrect": false,
+          "explanation": "This adds the two depths, 54 + 18 = 72, as the change, so the rate becomes 72 ÷ 9 = 8 feet per minute and the position becomes −54 + 16 = −38. The change from −54 to −18 is −18 − (−54) = 36 feet."
+        },
+        {
+          "id": "MATH-APP-019-v2-d",
+          "label": "D",
+          "text": "−26 feet",
+          "isCorrect": false,
+          "explanation": "This starts from −18, her position at the end, and goes back 2 minutes: −18 − 8 = −26. That is where she was 2 minutes before she reached −18, not 2 minutes after she started."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched Fall 2026 B 10 in context and structure (an afternoon temperature falling a fixed amount per hour; find the temperature at a later clock time). The new item is a diver rising through a lake: two positions are given, the student finds the rate from the change between two negative numbers, and then finds a position partway through. Wrong answers come from adding the depths to get the change (−38), moving the wrong direction (−62), and counting from the end position (−26). Module and tags unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched Fall 2026 B 10 in context and structure (an afternoon temperature falling a fixed amount per hour; find the temperature at a later clock time). The new item is a diver rising through a lake: two positions are given, the student finds the rate from the change between two negative numbers, and then finds a position partway through. Wrong answers come from adding the depths to get the change (−38), moving the wrong direction (−62), and counting from the end position (−26). Module and tags unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 10",
+        "skill": "Use integer operations with a constant rate of change over time."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 10 starts from one temperature, gives the hourly drop, and asks for the temperature at a later clock time. This item is a diver's position below the surface; it gives two positions instead of the rate, so the student first finds the rate from a change between two negative numbers and then finds an earlier position. The context, the given information and the question all differ, and no wording is shared."
+    },
+    {
+      "id": "MATH-ALG-025",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN",
+        "NUM-FR"
+      ],
+      "stem": "A pitcher holds 5 1/4 cups of liquid when it is filled to the top. It now contains 1 3/4 cups of water. Dev will add w cups of juice to the pitcher, and the pitcher must not overflow. Which inequality shows all possible values of w?",
+      "solutionExplanation": "The water and the juice together can be at most 5 1/4 cups, so 1 3/4 + w ≤ 5 1/4. Subtract 1 3/4 from both sides. Write 5 1/4 as 4 5/4; then 4 5/4 − 1 3/4 = 3 2/4 = 3 1/2. So w ≤ 3 1/2. Dev adds some juice, so w > 0. Together, 0 < w ≤ 3 1/2.\n\nTutor tip: If the student chose 0 < w < 3 1/2, have them test w = 3 1/2 in the story (does the pitcher overflow?); if 4 1/2, practice regrouping a whole number before subtracting fractions; if 5 1/4, have them reread what is already in the pitcher.",
+      "commonTrap": "Students subtract 5 − 1 and 3/4 − 1/4 separately and get 4 1/2. Because 1/4 is less than 3/4, one whole must be regrouped as 4/4 first, which gives 3 1/2.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-ALG-025-v2-a",
+          "label": "A",
+          "text": "0 < w < 3 1/2",
+          "isCorrect": false,
+          "explanation": "This leaves out w = 3 1/2. Adding exactly 3 1/2 cups fills the pitcher to the top without overflowing, so 3 1/2 is allowed."
+        },
+        {
+          "id": "MATH-ALG-025-v2-b",
+          "label": "B",
+          "text": "0 < w ≤ 3 1/2",
+          "isCorrect": true,
+          "explanation": "Correct. The pitcher has room for 5 1/4 − 1 3/4 = 3 1/2 more cups. Dev adds some juice, so w > 0, and filling exactly to the top is allowed, so w ≤ 3 1/2."
+        },
+        {
+          "id": "MATH-ALG-025-v2-c",
+          "label": "C",
+          "text": "0 < w ≤ 4 1/2",
+          "isCorrect": false,
+          "explanation": "This subtracts the parts without regrouping: 5 − 1 = 4 and 3/4 − 1/4 = 1/2, giving 4 1/2. Since 1/4 is less than 3/4, regroup first: 5 1/4 = 4 5/4, and 4 5/4 − 1 3/4 = 3 2/4 = 3 1/2."
+        },
+        {
+          "id": "MATH-ALG-025-v2-d",
+          "label": "D",
+          "text": "0 < w ≤ 5 1/4",
+          "isCorrect": false,
+          "explanation": "This uses the full size of the pitcher and ignores the 1 3/4 cups of water already in it."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched 2024–25 Form A #77 (a mixed-number length cut into two unequal pieces; choose the inequality for the shorter piece). The new item fills a pitcher that already holds some water: the bound comes from subtracting mixed numbers with regrouping, and the endpoint reasoning changes (the upper endpoint is included because filling to the top is allowed; 0 is excluded because juice is added). Wrong answers come from excluding the full-pitcher case, subtracting without regrouping (4 1/2), and ignoring the water already in the pitcher (5 1/4). Module and tags unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched 2024–25 Form A #77 (a mixed-number length cut into two unequal pieces; choose the inequality for the shorter piece). The new item fills a pitcher that already holds some water: the bound comes from subtracting mixed numbers with regrouping, and the endpoint reasoning changes (the upper endpoint is included because filling to the top is allowed; 0 is excluded because juice is added). Wrong answers come from excluding the full-pitcher case, subtracting without regrouping (4 1/2), and ignoring the water already in the pitcher (5 1/4). Module and tags unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 41",
+        "skill": "Write an inequality for an unknown amount that, added to a known amount, must stay within a limit."
+      },
+      "matchType": "loose",
+      "originalityNote": "2024–25 Form A #77 cuts a length into two unequal pieces and halves it to bound the shorter piece, with both endpoints excluded. This item adds liquid to a partly filled pitcher, so the bound comes from subtracting mixed numbers with regrouping, and the upper endpoint is included. The story, the operation and the endpoint reasoning all differ, and no wording is shared."
+    },
+    {
+      "id": "MATH-APP-015",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD"
+      ],
+      "stem": "A shuttle bus makes 9 stops along its route, counting the first stop and the last stop. It takes 7 minutes to travel from each stop to the next, and the bus does not wait at any stop. The bus leaves the first stop at 7:52 a.m. At what time does it arrive at the last stop?",
+      "solutionExplanation": "The trips are the gaps between stops. With 9 stops in a row there are 9 − 1 = 8 gaps, so the ride takes 8 × 7 = 56 minutes. From 7:52 a.m., 8 minutes brings the time to 8:00 a.m., and the remaining 56 − 8 = 48 minutes brings it to 8:48 a.m.\n\nTutor tip: If the student chose 8:41 or 8:55, have them draw the stops as dots and count the gaps; if 8:08, have them add time in two parts, first up to the next hour.",
+      "commonTrap": "Students multiply 9 stops by 7 minutes and get 63 minutes, or 8:55 a.m. The bus travels between stops, and 9 stops have only 8 trips between them.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-015-v2-a",
+          "label": "A",
+          "text": "8:08 a.m.",
+          "isCorrect": false,
+          "explanation": "This finds 8 × 7 = 56 minutes but adds as if an hour had 100 minutes: 52 + 56 = 108, written as 8:08. An hour has 60 minutes, so 108 minutes after 7:00 is 1 hour 48 minutes after 7:00, or 8:48 a.m."
+        },
+        {
+          "id": "MATH-APP-015-v2-b",
+          "label": "B",
+          "text": "8:41 a.m.",
+          "isCorrect": false,
+          "explanation": "This uses 7 trips, one for each stop between the first and the last, and gets 7 × 7 = 49 minutes. With 9 stops in a row there are 8 trips between them."
+        },
+        {
+          "id": "MATH-APP-015-v2-c",
+          "label": "C",
+          "text": "8:48 a.m.",
+          "isCorrect": true,
+          "explanation": "Correct. Nine stops in a row have 8 trips between them, and 8 × 7 = 56 minutes. 7:52 a.m. plus 56 minutes is 8:48 a.m."
+        },
+        {
+          "id": "MATH-APP-015-v2-d",
+          "label": "D",
+          "text": "8:55 a.m.",
+          "isCorrect": false,
+          "explanation": "This uses one trip for each of the 9 stops: 9 × 7 = 63 minutes. The bus starts at the first stop, so there are only 8 trips between the 9 stops."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched 2019–20 Form A #66 (something turns once every fixed number of minutes from a start time; find when the nth turn ends). The new item is a shuttle bus route: the student counts the gaps between 9 stops (8, not 9) and then adds 56 minutes across an hour boundary. Wrong answers come from treating an hour as 100 minutes (8:08), counting only the stops in between (8:41), and counting a trip for every stop (8:55). Module and tag unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched 2019–20 Form A #66 (something turns once every fixed number of minutes from a start time; find when the nth turn ends). The new item is a shuttle bus route: the student counts the gaps between 9 stops (8, not 9) and then adds 56 minutes across an hour boundary. Wrong answers come from treating an hour as 100 minutes (8:08), counting only the stops in between (8:41), and counting a trip for every stop (8:55). Module and tag unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 9",
+        "skill": "Find an elapsed time from a constant rate and work with minutes and hours."
+      },
+      "matchType": "loose",
+      "originalityNote": "2019–20 Form A #66 repeats a fixed cycle from a start time and asks when the nth cycle ends. This item has no repeating cycle: the student counts the gaps between stops on a route (one fewer than the stops) and then adds minutes across an hour boundary. The setting, the counting step and the distractors are new, and no wording is shared."
+    },
+    {
+      "id": "MATH-GEO-021",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-CRC"
+      ],
+      "stem": "A circular garden bed has a circumference of 16π feet. The bed is divided into 8 equal wedge-shaped sections, and tomatoes are planted in 3 of the sections. How many square feet of the garden bed are planted with tomatoes?",
+      "solutionExplanation": "The circumference is 2πr = 16π, so r = 8 feet. The area of the whole bed is πr² = π(8²) = 64π square feet. The 8 sections are equal, so each one has an area of 64π ÷ 8 = 8π square feet. Three sections cover 3 × 8π = 24π square feet.\n\nTutor tip: If the student chose 96π, have them write C = 2πr and solve for r before finding the area; if 6π, have them check that an area answer comes from the area, not the circumference; if 40π, have them reread which sections the question asks about.",
+      "commonTrap": "Students read the 16 in 16π as the radius and get 96π. Circumference is 2πr, so 16π = 2πr gives a radius of 8 feet.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Aris Costea",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-GEO-021-v2-a",
+          "label": "A",
+          "text": "6π square feet",
+          "isCorrect": false,
+          "explanation": "This takes 3/8 of the circumference: 3/8 × 16π = 6π. That is a length around the edge, not an area. Find the radius and the whole area first."
+        },
+        {
+          "id": "MATH-GEO-021-v2-b",
+          "label": "B",
+          "text": "24π square feet",
+          "isCorrect": true,
+          "explanation": "Correct. The radius is 16π ÷ 2π = 8 feet, so the whole bed has an area of π(8²) = 64π square feet. Three of the 8 equal sections cover 3/8 × 64π = 24π square feet."
+        },
+        {
+          "id": "MATH-GEO-021-v2-c",
+          "label": "C",
+          "text": "40π square feet",
+          "isCorrect": false,
+          "explanation": "This is the area of the other 5 sections: 5/8 × 64π = 40π. The question asks about the 3 sections with tomatoes."
+        },
+        {
+          "id": "MATH-GEO-021-v2-d",
+          "label": "D",
+          "text": "96π square feet",
+          "isCorrect": false,
+          "explanation": "This uses 16 feet as the radius: π(16²) = 256π, and 3/8 × 256π = 96π. A circumference of 16π feet means the diameter is 16 feet, so the radius is 8 feet."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched Fall 2026 B 15 (a small plate centered on a large plate; find the uncovered area). The new item has a single circle, a garden bed split into 8 equal sections, and asks for the area of 3 of them: the student finds the radius from the circumference, the whole area, and then a fraction of it. Wrong answers come from using 16 as the radius (96π), taking a fraction of the circumference (6π), and finding the other 5 sections (40π). Module and tag unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched Fall 2026 B 15 (a small plate centered on a large plate; find the uncovered area). The new item has a single circle, a garden bed split into 8 equal sections, and asks for the area of 3 of them: the student finds the radius from the circumference, the whole area, and then a fraction of it. Wrong answers come from using 16 as the radius (96π), taking a fraction of the circumference (6π), and finding the other 5 sections (40π). Module and tag unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 15",
+        "skill": "Find a circle's radius from its circumference, then find an area."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 15 places a smaller plate on a larger one and asks for the ring between them. This item has one circle divided into equal sections and asks for the area of 3 of the 8 sections; there is no second circle and no subtraction of areas. The setting and the structure differ, and no wording is shared."
+    },
+    {
+      "id": "MATH-APP-018",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-FIN",
+        "ALG-LIN",
+        "APP-PCT"
+      ],
+      "stem": "At Store A, a jacket has a regular price of $70 and is on sale for 30% off. At Store B, the same jacket has a regular price of x dollars, where x is a whole number. Kira has a coupon for $10 off the regular price at Store B. What is the greatest value of x for which Kira would pay less for the jacket at Store B than at Store A? (Ignore sales tax.)",
+      "solutionExplanation": "Store A takes 30% off $70. Since 30% of 70 is 21, the sale price is 70 − 21 = $49. At Store B, Kira pays x − 10 dollars. She pays less at Store B when x − 10 < 49. Add 10 to both sides: x < 59. Since x is a whole number, the greatest possible value is 58. Check: at x = 58 she pays $48 at Store B, which is less than $49; at x = 59 she pays $49, which is not less.\n\nTutor tip: If the student chose 59, have them test the boundary value (equal is not less); if 30, have them separate the amount saved from the sale price; if 38, review which way a coupon changes a price.",
+      "commonTrap": "Students solve x − 10 = 49 and choose 59. At $59 the two prices are equal, and the question asks when Store B costs less, so the answer is 58.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-018-v2-a",
+          "label": "A",
+          "text": "30",
+          "isCorrect": false,
+          "explanation": "This uses the amount saved at Store A, 30% of $70 = $21, as if it were the sale price: x − 10 < 21 gives x < 31, so x = 30. The sale price is $70 − $21 = $49."
+        },
+        {
+          "id": "MATH-APP-018-v2-b",
+          "label": "B",
+          "text": "38",
+          "isCorrect": false,
+          "explanation": "This adds the coupon instead of subtracting it: x + 10 < 49 gives x < 39, so x = 38. A coupon for $10 off lowers the price, so Kira pays x − 10 dollars."
+        },
+        {
+          "id": "MATH-APP-018-v2-c",
+          "label": "C",
+          "text": "58",
+          "isCorrect": true,
+          "explanation": "Correct. Store A's sale price is 0.7 × $70 = $49. At Store B, Kira pays x − 10 dollars, and x − 10 < 49 means x < 59. The greatest whole number less than 59 is 58, and she would pay $48."
+        },
+        {
+          "id": "MATH-APP-018-v2-d",
+          "label": "D",
+          "text": "59",
+          "isCorrect": false,
+          "explanation": "At x = 59, Kira would pay $59 − $10 = $49 at Store B, the same as at Store A. The question asks for a price at which she pays less."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched Fall 2026 B 9 (a package price versus single sheets at a unit price; greatest number of sheets for which singles cost less). The new item compares two stores: one price comes from a 30% discount and the other from a $10 coupon, and the unknown is a regular price, not a quantity. Wrong answers come from the equal-cost value (59), adding the coupon (38), and using the amount saved as the sale price (30). Added APP-PCT because the item now uses a percent discount; module unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched Fall 2026 B 9 (a package price versus single sheets at a unit price; greatest number of sheets for which singles cost less). The new item compares two stores: one price comes from a 30% discount and the other from a $10 coupon, and the unknown is a regular price, not a quantity. Wrong answers come from the equal-cost value (59), adding the coupon (38), and using the amount saved as the sale price (30). Added APP-PCT because the item now uses a percent discount; module unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 9",
+        "skill": "Compare two purchase options with a strict inequality and find the greatest whole-number value that keeps one option cheaper."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 9 compares a package price with a number of single sheets and solves for the number of sheets. This item compares two stores, finds one price from a percent discount and the other from a coupon, and solves for a regular price. Only the final idea (a strict inequality and the greatest whole number) is kept; the setting, the steps and the unknown differ, and no wording is shared."
+    },
+    {
+      "id": "MATH-APP-025",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "A garden center sells small plants for $3 each and large plants for $7 each. On Saturday, it sold 15 more small plants than large plants, and its plant sales totaled $285. How many small plants did the garden center sell on Saturday?",
+      "solutionExplanation": "Let L be the number of large plants. Then the number of small plants is L + 15. The small plants bring in 3(L + 15) dollars and the large plants bring in 7L dollars, so 3(L + 15) + 7L = 285. Distribute: 3L + 45 + 7L = 285, so 10L + 45 = 285. Subtract 45 from both sides: 10L = 240, so L = 24. The garden center sold 24 + 15 = 39 small plants. Check: 39 × $3 = $117, 24 × $7 = $168, and $117 + $168 = $285.\n\nTutor tip: If the student chose 24, have them label what L stands for and reread the question; if 42, review distributing the price over L + 15; if 18, have them write which group has 15 more before writing the equation.",
+      "commonTrap": "Students solve correctly for L = 24 and choose it. L is the number of large plants, so the number of small plants is 24 + 15 = 39.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-025-v2-a",
+          "label": "A",
+          "text": "18",
+          "isCorrect": false,
+          "explanation": "This gives the 15 extra plants to the large plants, writing large = s + 15: 3s + 7(s + 15) = 285, so 10s = 180 and s = 18. The stem says there were 15 more small plants."
+        },
+        {
+          "id": "MATH-APP-025-v2-b",
+          "label": "B",
+          "text": "24",
+          "isCorrect": false,
+          "explanation": "This is the number of large plants, L. The question asks for small plants, which is L + 15."
+        },
+        {
+          "id": "MATH-APP-025-v2-c",
+          "label": "C",
+          "text": "39",
+          "isCorrect": true,
+          "explanation": "Correct. With L large plants, 3(L + 15) + 7L = 285, so 10L + 45 = 285, 10L = 240 and L = 24. The number of small plants is 24 + 15 = 39."
+        },
+        {
+          "id": "MATH-APP-025-v2-d",
+          "label": "D",
+          "text": "42",
+          "isCorrect": false,
+          "explanation": "This leaves the 15 extra plants without their price: 3L + 15 + 7L = 285, so 10L = 270, L = 27, and 27 + 15 = 42. Each of the 15 extra plants costs $3, so they add 3 × 15 = $45."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched 2024–25 Form A #84 (three days of production: one day a fixed amount more than a base day, another a fixed amount fewer, total given). The new item has two kinds of plants at different prices, a dollar total, and a difference between the two counts, so each group is weighted by its price. Wrong answers come from stopping at the large-plant count (24), giving the extra 15 to the wrong group (18), and not multiplying the 15 by its price (42). Module and tag unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched 2024–25 Form A #84 (three days of production: one day a fixed amount more than a base day, another a fixed amount fewer, total given). The new item has two kinds of plants at different prices, a dollar total, and a difference between the two counts, so each group is weighted by its price. Wrong answers come from stopping at the large-plant count (24), giving the extra 15 to the wrong group (18), and not multiplying the 15 by its price (42). Module and tag unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 18",
+        "skill": "Write and solve a linear equation from a total cost made up of two kinds of items."
+      },
+      "matchType": "loose",
+      "originalityNote": "2024–25 Form A #84 compares three days' counts to a base day and gives the total count. This item has two price-weighted groups with a dollar total and a difference between the counts; there are no days and no base-day comparison. The setting, the structure and the distractor paths are new, and no wording is shared."
+    },
+    {
+      "id": "MATH-APP-016",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD",
+        "NUM-RAT"
+      ],
+      "stem": "A leaky faucet drips 150 milliliters of water every 10 minutes. At this rate, how many liters of water does the faucet drip in 1 day? (1 liter = 1,000 milliliters)",
+      "solutionExplanation": "One hour has 60 ÷ 10 = 6 periods of 10 minutes, so the faucet drips 6 × 150 = 900 milliliters per hour. One day has 24 hours, so it drips 24 × 900 = 21,600 milliliters per day. Since 1 liter = 1,000 milliliters, divide by 1,000: 21,600 ÷ 1,000 = 21.6 liters.\n\nTutor tip: If the student chose 3.6, have them count the 10-minute periods in an hour; if 0.9, have them check the time unit the question asks for; if 21,600, have them check the volume unit.",
+      "commonTrap": "Students find 21,600 and stop. That number is in milliliters; dividing by 1,000 gives 21.6 liters.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-016-v2-a",
+          "label": "A",
+          "text": "0.9",
+          "isCorrect": false,
+          "explanation": "This is the amount for 1 hour: 6 × 150 = 900 milliliters, or 0.9 liter. A day has 24 hours, so multiply by 24."
+        },
+        {
+          "id": "MATH-APP-016-v2-b",
+          "label": "B",
+          "text": "3.6",
+          "isCorrect": false,
+          "explanation": "This treats the rate as 150 milliliters every hour instead of every 10 minutes: 24 × 150 = 3,600 milliliters, or 3.6 liters. There are six 10-minute periods in each hour."
+        },
+        {
+          "id": "MATH-APP-016-v2-c",
+          "label": "C",
+          "text": "21.6",
+          "isCorrect": true,
+          "explanation": "Correct. The faucet drips 6 × 150 = 900 milliliters per hour and 24 × 900 = 21,600 milliliters per day. Since 1 liter = 1,000 milliliters, that is 21,600 ÷ 1,000 = 21.6 liters."
+        },
+        {
+          "id": "MATH-APP-016-v2-d",
+          "label": "D",
+          "text": "21,600",
+          "isCorrect": false,
+          "explanation": "This is the amount in milliliters. The question asks for liters, so divide by 1,000: 21,600 ÷ 1,000 = 21.6."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality. The old item matched 2019–20 Form A #85 (a distance in kilometers over hours, converted to miles per hour with 1 mile = 1.6 kilometers), and two of its choices, 15 and 38.4, matched that item's choices. The new item is a leaking faucet: a volume every 10 minutes, scaled to a day and converted from milliliters to liters. New numbers and new choices (0.9, 3.6, 21.6, 21,600): stopping at one hour, treating the rate as hourly, and not converting to liters. Module and tags unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality. The old item matched 2019–20 Form A #85 (a distance in kilometers over hours, converted to miles per hour with 1 mile = 1.6 kilometers), and two of its choices, 15 and 38.4, matched that item's choices. The new item is a leaking faucet: a volume every 10 minutes, scaled to a day and converted from milliliters to liters. New numbers and new choices (0.9, 3.6, 21.6, 21,600): stopping at one hour, treating the rate as hourly, and not converting to liters. Module and tags unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 2",
+        "skill": "Convert a rate to different units using given unit relationships."
+      },
+      "matchType": "loose",
+      "originalityNote": "2019–20 Form A #85 finds a speed from kilometers and hours and converts it to miles per hour. This item is about a volume of water, scales a 10-minute rate to a whole day, and converts milliliters to liters; it asks for a total, not a speed. No choice repeats that item's choices, and no wording is shared."
+    },
+    {
+      "id": "MATH-ALG-024",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Jaylen bought g boxes of markers, and each box has 6 markers. He kept 10 markers for himself and shared the rest equally among 4 friends. Each friend got 8 markers. Which equation can be used to find g?",
+      "solutionExplanation": "Jaylen starts with 6g markers. He keeps 10, so 6g − 10 markers are shared. Splitting them equally among 4 friends gives each friend (6g − 10) ÷ 4 markers, and each friend got 8. So (6g − 10) ÷ 4 = 8. Solving: 6g − 10 = 32, 6g = 42, and g = 7. Check: 7 boxes hold 42 markers, 42 − 10 = 32, and 32 ÷ 4 = 8.\n\nTutor tip: If the student chose 6g − 10 ÷ 4 = 8, have them put parentheses around an amount before dividing it; if 6g ÷ 4 − 10 = 8, have them list the steps of the story in order; if (6g + 10) ÷ 4 = 8, have them decide whether the kept markers are added or taken away.",
+      "commonTrap": "Students leave out the parentheses and write 6g − 10 ÷ 4 = 8. By the order of operations, that divides only the 10 by 4. The whole amount left, 6g − 10, is shared, so it goes in parentheses.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-ALG-024-v2-a",
+          "label": "A",
+          "text": "(6g − 10) ÷ 4 = 8",
+          "isCorrect": true,
+          "explanation": "Correct. Jaylen has 6g markers. After he keeps 10, there are 6g − 10 markers left, and sharing them equally among 4 friends gives each friend (6g − 10) ÷ 4 markers, which is 8."
+        },
+        {
+          "id": "MATH-ALG-024-v2-b",
+          "label": "B",
+          "text": "6g − 10 ÷ 4 = 8",
+          "isCorrect": false,
+          "explanation": "Without parentheses, only the 10 is divided by 4, so this equation means 6g − 2.5 = 8. The whole amount left, 6g − 10, is shared, so it needs parentheses."
+        },
+        {
+          "id": "MATH-ALG-024-v2-c",
+          "label": "C",
+          "text": "(6g + 10) ÷ 4 = 8",
+          "isCorrect": false,
+          "explanation": "This adds the 10 markers Jaylen kept. The markers he kept are not shared, so they are taken away: 6g − 10."
+        },
+        {
+          "id": "MATH-ALG-024-v2-d",
+          "label": "D",
+          "text": "6g ÷ 4 − 10 = 8",
+          "isCorrect": false,
+          "explanation": "This shares all 6g markers first and then takes 10 away from each friend's share. Jaylen kept his 10 markers before sharing, so subtract 10 first and then divide by 4."
+        }
+      ],
+      "action": "rewrite",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "revisedBy": "Claude Code (Dec 14 originality rewrite)",
+      "revisionNotes": "Rewritten for originality; replaces the Dec 12 draft of this id in content/triage/2026-12-12-rewrites-pending-jed/math.json, which only changed the transfer from 8 to 6 and so still matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total; that item's own transfer is 6). The new item has one unknown: boxes of markers, 10 kept, the rest shared equally among 4 friends, and the student chooses the equation (6g − 10) ÷ 4 = 8. Wrong answers come from leaving out the parentheses, adding the kept bars, and sharing before keeping. Module 1 as in the Dec 12 triage decision (one translation step, no solving); tag unchanged; all choice IDs are new.",
+      "changeSummary": "Rewritten for originality; replaces the Dec 12 draft of this id in content/triage/2026-12-12-rewrites-pending-jed/math.json, which only changed the transfer from 8 to 6 and so still matched 2019–20 Form A #97 (one person gives some items to another and then has a multiple of the other's total; that item's own transfer is 6). The new item has one unknown: boxes of markers, 10 kept, the rest shared equally among 4 friends, and the student chooses the equation (6g − 10) ÷ 4 = 8. Wrong answers come from leaving out the parentheses, adding the kept bars, and sharing before keeping. Module 1 as in the Dec 12 triage decision (one translation step, no solving); tag unchanged; all choice IDs are new.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 5",
+        "skill": "Translate a story with several steps into an equation or expression."
+      },
+      "matchType": "loose",
+      "originalityNote": "2019–20 Form A #97 and Fall 2026 A 8 have one person give items to another and then compare the two totals as a multiple. This item has one unknown, a keep-then-share sequence, and an equation built from grouping and division; there is no transfer between two people and no 'times as many' comparison. No wording is shared."
+    }
+  ]
+}
