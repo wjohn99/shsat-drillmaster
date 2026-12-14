@@ -3,6 +3,7 @@
  * finding has exactly one ledger disposition, and every "fixed" finding points at a revision
  * that cites it. Plus linked-item and near-duplicate safety.
  */
+import { readdirSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { rawRevisionFiles } from "@/data/contentRevisions";
@@ -10,10 +11,19 @@ import { loadContentBatches } from "@/data/contentBatches";
 import { diagnosticQuestions } from "@/data/diagnosticQuestions";
 import { trackerQuestions } from "@/data/trackerQuestions";
 import { loadFullPracticeCatalog, loadRevisedBank } from "@/data/questionCatalog";
-import { AUDIT_DIR, readCsv, readFindingsIndex, readLedger } from "./contentFixtures";
+import { AUDIT_DIR, ROOT, readCsv, readFindingsIndex, readJson, readLedger } from "./contentFixtures";
 
 const index = readFindingsIndex();
 const ledger = readLedger();
+
+/** Batches dated after the audit are gated by independent review (contentPipeline.test.ts), not the audit. */
+const batchDir = path.join(ROOT, "content/batches");
+const postAuditIds = new Set(
+  readdirSync(batchDir, { withFileTypes: true })
+    .filter((d) => d.isDirectory() && /^\d{4}-\d{2}-\d{2}/.test(d.name) && d.name.slice(0, 10) > "2026-10-17")
+    .flatMap((d) => readJson<{ questions: { id: string }[] }>(path.join(batchDir, d.name, "questions.json")).questions)
+    .map((q) => `bank:${q.id}`),
+);
 
 describe("coverage of the 442 audited versions", () => {
   const rows = readCsv(path.join(AUDIT_DIR, "all-reviewed-versions.csv"));
@@ -37,7 +47,7 @@ describe("coverage of the 442 audited versions", () => {
     const unseen = [
       ...[...bankIds].map((id) => `bank:${id}`),
       ...[...diagnosticIds].map((id) => `diagnostic:${id}`),
-    ].filter((key) => !audited.has(key));
+    ].filter((key) => !audited.has(key) && !postAuditIds.has(key));
     expect(unseen).toEqual([]);
   });
 });

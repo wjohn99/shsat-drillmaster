@@ -1,0 +1,1458 @@
+{
+  "batch": "2026-12-14-math-stats-prob",
+  "description": "24 new original SHSAT Math items in statistics and probability (mean, median, mode and range with missing-value and effect-of-change problems; simple and compound probability; counting; overlapping-group survey counts; two-way and probability tables; sample-based predictions). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 12 Module 1 and 12 Module 2; 15 MC4, 3 INDY-CGT, 4 INDY-EE, 1 INDY-MS, 1 INDY-DND. All items are Provisional until independent review and a second team member's review.",
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "questions": [
+    {
+      "id": "MATH-DAT-201",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "Marisol practiced the violin on six days. Her practice times, in minutes, were 30, 50, 45, 25, 55, and x. The mean of her six practice times was 42 minutes. What is the value of x?",
+      "choices": [
+        {
+          "id": "MATH-DAT-201-a",
+          "label": "A",
+          "text": "5",
+          "isCorrect": false,
+          "explanation": "This multiplies the mean by 5 instead of 6: 5 × 42 = 210, and 210 − 205 = 5. There are six practice times, so the six times must add to 6 × 42 = 252."
+        },
+        {
+          "id": "MATH-DAT-201-b",
+          "label": "B",
+          "text": "41",
+          "isCorrect": false,
+          "explanation": "This is the mean of the five known times, 205 ÷ 5 = 41. The question asks for the sixth time that makes the mean of all six times 42."
+        },
+        {
+          "id": "MATH-DAT-201-c",
+          "label": "C",
+          "text": "42",
+          "isCorrect": false,
+          "explanation": "This assumes the missing time equals the mean. The five known times average only 41, so the sixth time must be greater than 42 to bring the mean up to 42."
+        },
+        {
+          "id": "MATH-DAT-201-d",
+          "label": "D",
+          "text": "47",
+          "isCorrect": true,
+          "explanation": "Correct. The six times add to 6 × 42 = 252, and 252 − 205 = 47."
+        }
+      ],
+      "solutionExplanation": "A mean of 42 minutes for six days means the six times add to 6 × 42 = 252 minutes. The five known times add to 30 + 50 + 45 + 25 + 55 = 205 minutes. So x = 252 − 205 = 47. Check: (205 + 47) ÷ 6 = 252 ÷ 6 = 42.\n\nTutor tip: If the student chose C, have them put 42 in for x, add all six times, and divide by 6 to see the result is not 42; if A, have them count the values in the list before multiplying; if B, have them reread what x stands for.",
+      "commonTrap": "Students assume the missing value must equal the mean, 42 (choice C). That is true only when the other values already average 42. These five average 41, so x has to be greater than 42: 252 − 205 = 47.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 7",
+        "skill": "Use the total of a data set (number of values × mean) to work with an unknown value."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 7 compares two students' means through equal totals of course grades. This item gives a list of six practice times with one unknown and asks for the missing value from the mean. The setting, structure and question target all differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-202",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "The heights, in inches, of seven tomato plants are listed below.\n\n18, 24, 15, 21, 27, 16, 20\n\nAn eighth tomato plant that is 25 inches tall is added to the list. What is the median height of the eight plants?",
+      "choices": [
+        {
+          "id": "MATH-DAT-202-a",
+          "label": "A",
+          "text": "20",
+          "isCorrect": false,
+          "explanation": "This is the median of the original seven plants. With eight values, the median is the mean of the 4th and 5th values in order, 20 and 21."
+        },
+        {
+          "id": "MATH-DAT-202-b",
+          "label": "B",
+          "text": "20.5",
+          "isCorrect": true,
+          "explanation": "Correct. In order the heights are 15, 16, 18, 20, 21, 24, 25, 27. The two middle values are 20 and 21, and (20 + 21) ÷ 2 = 20.5."
+        },
+        {
+          "id": "MATH-DAT-202-c",
+          "label": "C",
+          "text": "20.75",
+          "isCorrect": false,
+          "explanation": "This is the mean of the eight heights, 166 ÷ 8 = 20.75, not the middle value."
+        },
+        {
+          "id": "MATH-DAT-202-d",
+          "label": "D",
+          "text": "24",
+          "isCorrect": false,
+          "explanation": "This takes the middle of the list without sorting it. In the order given, with 25 at the end, the 4th and 5th values are 21 and 27, and (21 + 27) ÷ 2 = 24."
+        }
+      ],
+      "solutionExplanation": "Sort the eight heights: 15, 16, 18, 20, 21, 24, 25, 27. With an even number of values, the median is the mean of the two middle values, the 4th and 5th: (20 + 21) ÷ 2 = 20.5 inches.\n\nTutor tip: If the student chose D, have them rewrite the list from least to greatest before finding the middle; if A, have them count the values after the new plant is added; if C, have them say the difference between adding and dividing and finding the middle.",
+      "commonTrap": "Students keep the old median, 20, because the new plant seems to change only one value. With eight values there is no single middle value, so the median becomes the mean of 20 and 21, which is 20.5.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 32",
+        "skill": "Find a measure of center or spread from a set of data."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 32 reads the range and interquartile range from a box plot of temperatures. This item gives a list of plant heights, adds a value, and asks for the new median of an even-sized list. The setting, data display and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-203",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "A librarian recorded the number of books returned late on each of 6 days.\n\n4, 6, 7, 11, 13, 19\n\nOn a seventh day, the number of books returned late was equal to the mean of the first 6 days. Compared with the data for the first 6 days, which statement about the data for all 7 days is true?",
+      "choices": [
+        {
+          "id": "MATH-DAT-203-a",
+          "label": "A",
+          "text": "The mean and the median both stay the same.",
+          "isCorrect": false,
+          "explanation": "This assumes that adding a value equal to the mean changes nothing. The mean does stay 10, but the median moves from 9, the mean of 7 and 11, to 10, the new middle value."
+        },
+        {
+          "id": "MATH-DAT-203-b",
+          "label": "B",
+          "text": "The mean stays the same, and the median increases.",
+          "isCorrect": true,
+          "explanation": "Correct. The total goes from 60 to 70 and the count from 6 to 7, so the mean stays 70 ÷ 7 = 10. In order, 4, 6, 7, 10, 11, 13, 19 has a median of 10, up from 9."
+        },
+        {
+          "id": "MATH-DAT-203-c",
+          "label": "C",
+          "text": "The mean decreases, and the median stays the same.",
+          "isCorrect": false,
+          "explanation": "This divides the old total, 60, by 7 days, which is about 8.6, as if the seventh day added no books. The seventh day adds 10 books, so the mean is 70 ÷ 7 = 10, the same as before."
+        },
+        {
+          "id": "MATH-DAT-203-d",
+          "label": "D",
+          "text": "The mean increases, and the median increases.",
+          "isCorrect": false,
+          "explanation": "This assumes any added value raises the mean because the total grows. The total grows by exactly the old mean, 10, so the new mean is 70 ÷ 7 = 10, unchanged."
+        }
+      ],
+      "solutionExplanation": "First 6 days: the total is 4 + 6 + 7 + 11 + 13 + 19 = 60, so the mean is 60 ÷ 6 = 10. With 6 values, the median is the mean of the 3rd and 4th values: (7 + 11) ÷ 2 = 9. On the seventh day, 10 books were returned late. The new total is 70, and 70 ÷ 7 = 10, so the mean stays the same. In order, the 7 values are 4, 6, 7, 10, 11, 13, 19, and the middle (4th) value is 10. The median increases from 9 to 10.\n\nTutor tip: If the student chose A, have them write the new list in order and circle the middle number; if C or D, have them find the new total and divide by 7 before deciding what happens to the mean.",
+      "commonTrap": "Students reason that adding the mean changes nothing and choose A. Adding a value equal to the mean keeps the mean the same, but the median depends on position. The new value, 10, falls between 7 and 11, so it becomes the new middle value.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 7",
+        "skill": "Reason about how the mean of a data set depends on its total and its number of values."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 7 compares two students' means through equal totals. This item asks how the mean and median change when a value equal to the mean is added to a list. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-204",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "DAT-STA",
+        "ALG-LIN"
+      ],
+      "stem": "The students in a class reported how many times they visited the public library last month.\n\n0 visits: 3 students\n1 visit: 8 students\n2 visits: 5 students\n3 visits: k students\n\nThe mean number of visits for all the students in the class was 1.5. What is the value of k?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "4",
+          "4.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "2",
+          "explanation": "This divides by 16 students and leaves the k students out of the count: (18 + 3k) ÷ 16 = 1.5 gives 3k = 6. The k students also add to the number of students, so divide by 16 + k."
+        },
+        {
+          "answer": "1",
+          "explanation": "This leaves the 3 students with 0 visits out of the count: (18 + 3k) ÷ (13 + k) = 1.5 gives k = 1. Students with 0 visits add nothing to the total but still count as students."
+        },
+        {
+          "answer": "6",
+          "explanation": "This finds that 16 students averaging 1.5 visits need 24 visits, 6 more than 18, and enters the 6 extra visits as the number of students. Each student in the last group makes 3 visits and also adds 1 to the count."
+        }
+      ],
+      "solutionExplanation": "The known groups make 0 × 3 + 1 × 8 + 2 × 5 = 18 visits. The k students make 3k visits, so the total is 18 + 3k visits. The class has 3 + 8 + 5 + k = 16 + k students. Since the mean is 1.5, (18 + 3k) ÷ (16 + k) = 1.5. Multiply both sides by 16 + k: 18 + 3k = 24 + 1.5k. Subtract 1.5k and 18 from both sides: 1.5k = 6, so k = 4. Check: 18 + 12 = 30 visits for 20 students, and 30 ÷ 20 = 1.5.\n\nTutor tip: If the student entered 2 or 1, have them count every student in the class when k = 4 and recheck the average; if 6, have them say how many visits each student in the last group made.",
+      "commonTrap": "Students divide the total by the 16 students they can see and forget that the k students are also part of the class. That gives (18 + 3k) ÷ 16 = 1.5 and k = 2. The number of students is 16 + k, not 16.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 49",
+        "skill": "Use a frequency table to work with the mean of a data set."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 49 gives a complete frequency table and asks for the mean. This item gives the mean and asks for a missing frequency, which needs an equation with the unknown on both sides. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-205",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "DAT-STA",
+        "DAT-GR"
+      ],
+      "stem": "The table shows the number of laps each of four swimmers swam on Monday and on Friday.\n\nWhat is the range of all eight numbers in the table?",
+      "choices": [
+        {
+          "id": "MATH-DAT-205-a",
+          "label": "A",
+          "text": "9",
+          "isCorrect": false,
+          "explanation": "This is the range of the Monday column only, 23 − 14 = 9. The question asks about all eight numbers, including Friday."
+        },
+        {
+          "id": "MATH-DAT-205-b",
+          "label": "B",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This subtracts the first number in the table from the last one, 28 − 18 = 10. The range uses the greatest and least values, wherever they appear."
+        },
+        {
+          "id": "MATH-DAT-205-c",
+          "label": "C",
+          "text": "11",
+          "isCorrect": false,
+          "explanation": "This is the greatest change for one swimmer, Cole's 25 − 14 = 11. The range compares the greatest and least of all eight numbers."
+        },
+        {
+          "id": "MATH-DAT-205-d",
+          "label": "D",
+          "text": "16",
+          "isCorrect": true,
+          "explanation": "Correct. The greatest number is 30 and the least is 14, so the range is 30 − 14 = 16."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "caption": "Laps Swum",
+          "headers": [
+            "Swimmer",
+            "Monday",
+            "Friday"
+          ],
+          "rows": [
+            [
+              "Ana",
+              "18",
+              "26"
+            ],
+            [
+              "Ben",
+              "23",
+              "30"
+            ],
+            [
+              "Cole",
+              "14",
+              "25"
+            ],
+            [
+              "Dee",
+              "20",
+              "28"
+            ]
+          ]
+        }
+      },
+      "solutionExplanation": "The range is the greatest value minus the least value. Of all eight numbers, the greatest is 30 (Ben on Friday) and the least is 14 (Cole on Monday). The range is 30 − 14 = 16 laps.\n\nTutor tip: If the student chose A, have them reread which numbers the question includes; if B, have them circle the largest and smallest numbers before subtracting; if C, have them say what is being compared when they subtract within one row.",
+      "commonTrap": "Students subtract within one row or one column, for example Cole's 25 − 14 = 11. The question asks for the range of all eight numbers, so find the greatest (30) and least (14) anywhere in the table.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 40",
+        "skill": "Find the range of data presented in a table."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 40 gives each section's lowest score and range, so the highest scores must be rebuilt before the overall range is found. This item gives the raw counts for two days and asks for the range of all of them. The setting, table layout and steps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-206",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "A softball team scored the following numbers of runs in 8 games.\n\n2, 7, 4, 3, 2, 6, 2, 6\n\nBy how many runs is the mean greater than the median?",
+      "choices": [
+        {
+          "id": "MATH-DAT-206-a",
+          "label": "A",
+          "text": "0.5",
+          "isCorrect": true,
+          "explanation": "Correct. The mean is 32 ÷ 8 = 4. In order, 2, 2, 2, 3, 4, 6, 6, 7, the median is (3 + 4) ÷ 2 = 3.5. The difference is 4 − 3.5 = 0.5."
+        },
+        {
+          "id": "MATH-DAT-206-b",
+          "label": "B",
+          "text": "1",
+          "isCorrect": false,
+          "explanation": "This uses only one of the two middle values, 3, as the median: 4 − 3 = 1. With eight values, the median is the mean of the 4th and 5th values, 3 and 4."
+        },
+        {
+          "id": "MATH-DAT-206-c",
+          "label": "C",
+          "text": "1.5",
+          "isCorrect": false,
+          "explanation": "This finds the middle of the list without sorting it. In the order given, the 4th and 5th values are 3 and 2, which gives 2.5, and 4 − 2.5 = 1.5."
+        },
+        {
+          "id": "MATH-DAT-206-d",
+          "label": "D",
+          "text": "2",
+          "isCorrect": false,
+          "explanation": "This uses the mode, 2, in place of the median: 4 − 2 = 2. The mode is the most common value; the median is the middle value."
+        }
+      ],
+      "solutionExplanation": "Mean: the runs add to 2 + 7 + 4 + 3 + 2 + 6 + 2 + 6 = 32, and 32 ÷ 8 = 4. Median: in order, the runs are 2, 2, 2, 3, 4, 6, 6, 7. With eight values, the median is the mean of the 4th and 5th values, (3 + 4) ÷ 2 = 3.5. The mean is greater by 4 − 3.5 = 0.5 run.\n\nTutor tip: If the student chose C, have them sort the list before finding the middle; if B, have them count how many values sit on each side of their middle number; if D, have them say in their own words what the median is.",
+      "commonTrap": "Students find the middle of the list in the order given, (3 + 2) ÷ 2 = 2.5, and get 4 − 2.5 = 1.5. The list must be sorted first: 2, 2, 2, 3, 4, 6, 6, 7 has a median of 3.5.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 32",
+        "skill": "Find and compare measures of a data set."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 32 finds the difference between the range and the interquartile range read from a box plot. This item gives an unsorted list of eight values and asks for the difference between the mean and the median. The setting, data display and measures used differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-207",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "Five students took a 40-point quiz, and the mean of their five scores was 18. The teacher then regraded one student's quiz and changed that score to 30. The mean of the five scores became 21. What was that student's original score?",
+      "choices": [
+        {
+          "id": "MATH-DAT-207-a",
+          "label": "A",
+          "text": "15",
+          "isCorrect": true,
+          "explanation": "Correct. The total went from 5 × 18 = 90 to 5 × 21 = 105, an increase of 15. The new score, 30, is 15 more than the original score, so the original score was 30 − 15 = 15."
+        },
+        {
+          "id": "MATH-DAT-207-b",
+          "label": "B",
+          "text": "27",
+          "isCorrect": false,
+          "explanation": "This subtracts the 3-point rise in the mean from 30. A 3-point rise in the mean of 5 scores is a 15-point rise in the total, so the score went up by 15, not 3."
+        },
+        {
+          "id": "MATH-DAT-207-c",
+          "label": "C",
+          "text": "36",
+          "isCorrect": false,
+          "explanation": "This treats 30 as a sixth score added to the five: 6 × 21 − 90 = 36. One score was changed, not added, so there are still five scores."
+        },
+        {
+          "id": "MATH-DAT-207-d",
+          "label": "D",
+          "text": "45",
+          "isCorrect": false,
+          "explanation": "This adds the 15-point increase to 30 instead of subtracting it. The new score is 15 more than the original, so the original is 30 − 15."
+        }
+      ],
+      "solutionExplanation": "The five scores first added to 5 × 18 = 90. After the change, they add to 5 × 21 = 105. Only one score changed, so it went up by 105 − 90 = 15. The new score is 30, so the original score was 30 − 15 = 15.\n\nTutor tip: If the student chose B, have them multiply each mean by the number of students and compare the totals; if C, have them count the scores after the change; if D, have them say whether the new score is higher or lower than the original.",
+      "commonTrap": "Students see the mean rise by 3 and subtract 3 from 30 to get 27 (choice B). The mean of 5 scores rises by 3 only when the total rises by 5 × 3 = 15, so the score changed by 15.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 7",
+        "skill": "Use totals (number of values × mean) to compare means."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 7 compares two students' means through equal totals with different numbers of courses. This item has one value change inside a fixed group and asks for the original value from the old and new means. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-208",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB",
+        "NUM-RAT"
+      ],
+      "stem": "A raffle drum holds only green tickets and yellow tickets. There are 28 yellow tickets in the drum. If one ticket is drawn at random, the probability that it is green is 3/7. How many green tickets are in the drum?",
+      "choices": [
+        {
+          "id": "MATH-DAT-208-a",
+          "label": "A",
+          "text": "7",
+          "isCorrect": false,
+          "explanation": "This finds one part and stops. Since 4/7 of the tickets are yellow, 28 ÷ 4 = 7 tickets is one seventh of the drum. Green is 3 of those parts: 3 × 7 = 21."
+        },
+        {
+          "id": "MATH-DAT-208-b",
+          "label": "B",
+          "text": "12",
+          "isCorrect": false,
+          "explanation": "This takes 3/7 of the 28 yellow tickets: 3/7 × 28 = 12. The fraction 3/7 is the share of all the tickets that are green, not a share of the yellow tickets."
+        },
+        {
+          "id": "MATH-DAT-208-c",
+          "label": "C",
+          "text": "21",
+          "isCorrect": true,
+          "explanation": "Correct. Yellow tickets are 1 − 3/7 = 4/7 of the drum, so 28 is 4/7 of the total. The total is 28 ÷ 4/7 = 49, and 49 − 28 = 21 green tickets."
+        },
+        {
+          "id": "MATH-DAT-208-d",
+          "label": "D",
+          "text": "49",
+          "isCorrect": false,
+          "explanation": "This is the total number of tickets in the drum. The question asks for the green tickets: 49 − 28 = 21."
+        }
+      ],
+      "solutionExplanation": "The probability of green is 3/7, so the probability of yellow is 1 − 3/7 = 4/7. That means 28 yellow tickets are 4/7 of all the tickets. One seventh of the drum is 28 ÷ 4 = 7 tickets, so the drum holds 7 × 7 = 49 tickets. The number of green tickets is 49 − 28 = 21. Check: 21/49 = 3/7.\n\nTutor tip: If the student chose B, have them say which group the 3/7 describes; if A or D, have them reread what the question asks for and check their answer by writing green over total.",
+      "commonTrap": "Students multiply 3/7 by the 28 yellow tickets and get 12 (choice B). The 3/7 is a share of the whole drum, which is not given. First use the yellow share, 4/7, to find the whole: 49 tickets.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 15",
+        "skill": "Use a given probability and a known count to find an unknown number of items."
+      },
+      "matchType": "close",
+      "originalityNote": "Like A 15, a probability and one count are used to find another count. This item changes the setting, the numbers and a step: the probability given is for the other color, so students must first find the share for the color whose count is known (4/7).",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-209",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "The lockers in a hallway are numbered from 115 to 164, inclusive. One locker is chosen at random. What is the probability, as a percent, that the number of the chosen locker ends in the digit 7?",
+      "ee": {
+        "instruction": "Enter your answer as a percent. You do not need to enter the % sign.",
+        "acceptableAnswers": [
+          "10",
+          "10.0",
+          "10%"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "10.2",
+          "explanation": "This counts 164 − 115 = 49 lockers, and 5/49 is about 10.2%. Both 115 and 164 are included, so there are 164 − 115 + 1 = 50 lockers."
+        },
+        {
+          "answer": "2",
+          "explanation": "This is the probability of choosing one particular locker, 1/50 = 2%. Five lockers end in 7: 117, 127, 137, 147, and 157."
+        },
+        {
+          "answer": "0.1",
+          "explanation": "This is the probability written as a decimal, 5/50 = 0.1. The question asks for a percent: 0.1 = 10%."
+        }
+      ],
+      "solutionExplanation": "Count the lockers: from 115 to 164, inclusive, there are 164 − 115 + 1 = 50 lockers. The numbers that end in 7 are 117, 127, 137, 147, and 157, so 5 lockers. The probability is 5/50 = 1/10 = 10%.\n\nTutor tip: If the student entered 10.2, have them count the lockers from 115 to 120 on their fingers and compare with 120 − 115; if 2, have them list every locker number that ends in 7; if 0.1, have them change the decimal to a percent.",
+      "commonTrap": "Students subtract 164 − 115 = 49 to count the lockers and get 5/49, about 10.2%. When both end numbers are included, add 1: there are 50 lockers.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 7",
+        "skill": "Find a probability, written as a percent, for a random choice from a numbered list."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 7 asks for the probability of choosing one particular numbered book. This item asks for the probability that the number has a property (ends in 7), so students must count the matching outcomes and the inclusive total. The setting and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-210",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A school cafeteria offers 4 soups, one of which is tomato, and 5 sandwiches, two of which are turkey. Theo picks one soup and one sandwich at random. What is the probability that Theo picks tomato soup and a sandwich that is not turkey?",
+      "choices": [
+        {
+          "id": "MATH-DAT-210-a",
+          "label": "A",
+          "text": "1/10",
+          "isCorrect": false,
+          "explanation": "This uses the probability of a turkey sandwich, 2/5, instead of a sandwich that is not turkey: 1/4 × 2/5 = 1/10. Three of the 5 sandwiches are not turkey."
+        },
+        {
+          "id": "MATH-DAT-210-b",
+          "label": "B",
+          "text": "3/20",
+          "isCorrect": true,
+          "explanation": "Correct. The probability of tomato soup is 1/4 and of a sandwich that is not turkey is 3/5, so 1/4 × 3/5 = 3/20."
+        },
+        {
+          "id": "MATH-DAT-210-c",
+          "label": "C",
+          "text": "4/9",
+          "isCorrect": false,
+          "explanation": "This adds the good choices, 1 + 3 = 4, and divides by all 9 items on the menu. The soup and sandwich are two separate choices, so multiply their probabilities."
+        },
+        {
+          "id": "MATH-DAT-210-d",
+          "label": "D",
+          "text": "17/20",
+          "isCorrect": false,
+          "explanation": "This adds the two probabilities: 1/4 + 3/5 = 17/20. Both events must happen, so multiply them."
+        }
+      ],
+      "solutionExplanation": "The probability of picking tomato soup is 1/4. Since 5 − 2 = 3 sandwiches are not turkey, the probability of a sandwich that is not turkey is 3/5. The two picks do not affect each other, so multiply: 1/4 × 3/5 = 3/20. Another way: there are 4 × 5 = 20 equally likely soup-and-sandwich pairs, and 1 × 3 = 3 of them are tomato with a non-turkey sandwich.\n\nTutor tip: If the student chose A, have them underline the word not in the question; if C, have them count all 20 soup-and-sandwich pairs; if D, have them check whether their answer is smaller than each single probability, since both picks must happen.",
+      "commonTrap": "Students add the two probabilities, 1/4 + 3/5 = 17/20 (choice D). When both things must happen, multiply. A combined answer larger than either single probability is a warning sign.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 12",
+        "skill": "Find the probability that two independent events both happen."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 12 combines two chance devices and has students plot the probability on a number line. This item uses two menu choices with a 'not' condition on one of them, in multiple-choice form. The setting, answer format and conditions differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-211",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A coach will randomly choose 2 of the 12 runners on a team, one after the other, to carry the team flags. Of the 12 runners, 5 are seventh graders and 7 are eighth graders. What is the probability that exactly one of the two runners chosen is a seventh grader?",
+      "choices": [
+        {
+          "id": "MATH-DAT-211-a",
+          "label": "A",
+          "text": "5/33",
+          "isCorrect": false,
+          "explanation": "This is the probability that both runners are seventh graders: 5/12 × 4/11 = 20/132 = 5/33. The question asks for exactly one seventh grader."
+        },
+        {
+          "id": "MATH-DAT-211-b",
+          "label": "B",
+          "text": "35/132",
+          "isCorrect": false,
+          "explanation": "This counts only one order, a seventh grader first and an eighth grader second: 5/12 × 7/11 = 35/132. An eighth grader first and a seventh grader second also gives exactly one seventh grader."
+        },
+        {
+          "id": "MATH-DAT-211-c",
+          "label": "C",
+          "text": "35/72",
+          "isCorrect": false,
+          "explanation": "This keeps 12 runners for the second pick, as if the first runner could be chosen again: 2 × 5/12 × 7/12 = 35/72. After one runner is chosen, 11 remain."
+        },
+        {
+          "id": "MATH-DAT-211-d",
+          "label": "D",
+          "text": "35/66",
+          "isCorrect": true,
+          "explanation": "Correct. Seventh grader then eighth grader: 5/12 × 7/11 = 35/132. Eighth grader then seventh grader: 7/12 × 5/11 = 35/132. Together: 70/132 = 35/66."
+        }
+      ],
+      "solutionExplanation": "There are two orders that give exactly one seventh grader. Seventh grader first, then eighth grader: 5/12 × 7/11 = 35/132. Eighth grader first, then seventh grader: 7/12 × 5/11 = 35/132. The second pick is out of 11 runners because the first runner is not chosen again. Add the two orders: 35/132 + 35/132 = 70/132 = 35/66.\n\nTutor tip: If the student chose B, have them list the two possible orders of one seventh grader and one eighth grader; if C, have them say how many runners are left for the second pick; if A, have them reread the word exactly.",
+      "commonTrap": "Students multiply 5/12 × 7/11 and stop at 35/132 (choice B). That covers only a seventh grader chosen first. The order eighth grader then seventh grader also has exactly one seventh grader, so the answer is twice as large.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 19",
+        "skill": "Find a compound probability when items are chosen one at a time without replacement."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 19 asks for the probability that two draws without replacement both avoid one group. This item asks for exactly one from each group, which needs two orders added together. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-212",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A box held 60 tea bags, and 18 of them were mint. Omar has used 14 tea bags from the box, and 5 of those were mint. He takes one of the remaining tea bags at random. What is the probability that it is not mint?",
+      "choices": [
+        {
+          "id": "MATH-DAT-212-a",
+          "label": "A",
+          "text": "7/10",
+          "isCorrect": false,
+          "explanation": "This uses the full box: 42 of 60 tea bags are not mint, and 42/60 = 7/10. Omar has already used 14 tea bags, so only 46 remain."
+        },
+        {
+          "id": "MATH-DAT-212-b",
+          "label": "B",
+          "text": "13/46",
+          "isCorrect": false,
+          "explanation": "This is the probability that the tea bag is mint: 18 − 5 = 13 mint bags out of 46. The question asks for a tea bag that is not mint."
+        },
+        {
+          "id": "MATH-DAT-212-c",
+          "label": "C",
+          "text": "14/23",
+          "isCorrect": false,
+          "explanation": "This treats all 14 used tea bags as non-mint: 42 − 14 = 28, and 28/46 = 14/23. Only 14 − 5 = 9 of the used bags were not mint."
+        },
+        {
+          "id": "MATH-DAT-212-d",
+          "label": "D",
+          "text": "33/46",
+          "isCorrect": true,
+          "explanation": "Correct. 60 − 14 = 46 tea bags remain. Of the 42 non-mint bags, 9 were used, so 33 remain. The probability is 33/46."
+        }
+      ],
+      "solutionExplanation": "After Omar used 14 tea bags, 60 − 14 = 46 remain. The box started with 60 − 18 = 42 non-mint tea bags. Of the 14 used bags, 5 were mint, so 14 − 5 = 9 were not mint. That leaves 42 − 9 = 33 non-mint bags. The probability is 33/46. Check: 13 mint + 33 non-mint = 46.\n\nTutor tip: If the student chose A, have them find how many tea bags are left in the box; if C, have them split the 14 used bags into mint and non-mint; if B, have them underline the word not in the question.",
+      "commonTrap": "Students use the original box, 42/60 = 7/10 (choice A). Fourteen tea bags are gone, so both the number of non-mint bags and the total have changed. Use what remains: 33 out of 46.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 36",
+        "skill": "Find a probability after some items have already been removed."
+      },
+      "matchType": "close",
+      "originalityNote": "Same idea as C 36 (some items are already removed, so the probability uses what remains), with a new setting and new numbers. The target changes to the complement (not mint), which adds a step.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-213",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "DAT-PROB",
+        "DAT-GR"
+      ],
+      "stem": "The table shows the probability that Ana receives different numbers of text messages during her lunch period. The probability for exactly 2 texts is missing.\n\nWhat is the probability that Ana receives at least 2 texts during her lunch period?",
+      "choices": [
+        {
+          "id": "MATH-DAT-213-a",
+          "label": "A",
+          "text": "0.20",
+          "isCorrect": false,
+          "explanation": "This is the probability of 3 or more texts only. At least 2 texts also includes exactly 2 texts."
+        },
+        {
+          "id": "MATH-DAT-213-b",
+          "label": "B",
+          "text": "0.35",
+          "isCorrect": false,
+          "explanation": "This is the missing probability for exactly 2 texts. At least 2 texts also includes 3 or more texts: 0.35 + 0.20 = 0.55."
+        },
+        {
+          "id": "MATH-DAT-213-c",
+          "label": "C",
+          "text": "0.45",
+          "isCorrect": false,
+          "explanation": "This is the probability of fewer than 2 texts, 0.15 + 0.30 = 0.45. At least 2 means 2 or more."
+        },
+        {
+          "id": "MATH-DAT-213-d",
+          "label": "D",
+          "text": "0.55",
+          "isCorrect": true,
+          "explanation": "Correct. The probabilities add to 1, so the missing value is 1 − 0.65 = 0.35. Then 0.35 + 0.20 = 0.55."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "caption": "Texts During Lunch",
+          "headers": [
+            "Number of Texts",
+            "Probability"
+          ],
+          "rows": [
+            [
+              "0",
+              "0.15"
+            ],
+            [
+              "1",
+              "0.30"
+            ],
+            [
+              "2",
+              "?"
+            ],
+            [
+              "3 or more",
+              "0.20"
+            ]
+          ]
+        }
+      },
+      "solutionExplanation": "The probabilities of all the outcomes add to 1. The given values add to 0.15 + 0.30 + 0.20 = 0.65, so the probability of exactly 2 texts is 1 − 0.65 = 0.35. At least 2 texts means exactly 2 or 3 or more: 0.35 + 0.20 = 0.55. Another way: 1 − (0.15 + 0.30) = 0.55.\n\nTutor tip: If the student chose A or B, have them list every row of the table that counts as at least 2; if C, have them say whether 0 and 1 are at least 2.",
+      "commonTrap": "Students find the missing value, 0.35, and stop (choice B). That is the probability of exactly 2 texts. At least 2 also includes the 3-or-more row.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 39",
+        "skill": "Use a table of probabilities to find the probability of a range of outcomes."
+      },
+      "matchType": "close",
+      "originalityNote": "Same table-of-probabilities form as D 39, with a new setting and new values. One probability is left blank, so students must first use the fact that the probabilities add to 1, and the target is at least 2.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-214",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "Two fair number cubes, each with faces numbered 1 through 6, are rolled. What is the probability that the product of the two numbers rolled is a multiple of 6?",
+      "choices": [
+        {
+          "id": "MATH-DAT-214-a",
+          "label": "A",
+          "text": "1/9",
+          "isCorrect": false,
+          "explanation": "This counts only products equal to 6: 1 and 6, 6 and 1, 2 and 3, 3 and 2, which is 4/36 = 1/9. Products such as 12, 18, and 36 are also multiples of 6."
+        },
+        {
+          "id": "MATH-DAT-214-b",
+          "label": "B",
+          "text": "11/36",
+          "isCorrect": false,
+          "explanation": "This counts only the rolls that include a 6. Rolls without a 6 can still have a product that is a multiple of 6: 2 and 3, 3 and 2, 3 and 4, 4 and 3."
+        },
+        {
+          "id": "MATH-DAT-214-c",
+          "label": "C",
+          "text": "8/21",
+          "isCorrect": false,
+          "explanation": "This treats a roll such as 2 and 3 as the same outcome as 3 and 2, which leaves 21 outcomes. The two cubes are different, so there are 36 equally likely outcomes."
+        },
+        {
+          "id": "MATH-DAT-214-d",
+          "label": "D",
+          "text": "5/12",
+          "isCorrect": true,
+          "explanation": "Correct. 11 rolls include a 6, and 4 more (2 and 3, 3 and 2, 3 and 4, 4 and 3) have a product of 6 or 12. That is 15 of 36, and 15/36 = 5/12."
+        }
+      ],
+      "solutionExplanation": "There are 6 × 6 = 36 equally likely outcomes. A product is a multiple of 6 if a 6 is rolled, which happens in 11 outcomes: 6 with a 6 on the first cube plus 6 with a 6 on the second, minus 1 because the roll 6 and 6 is counted twice. Without a 6, the product needs a factor of 3, which only the 3 can supply, and a factor of 2, from a 2 or a 4: 2 and 3, 3 and 2, 3 and 4, 4 and 3. That is 4 more outcomes. The probability is 15/36 = 5/12.\n\nTutor tip: If the student chose B, have them test the roll 3 and 4; if A, have them list a few multiples of 6 greater than 6; if C, have them color the two cubes differently and recount the ways to roll a 2 and a 3.",
+      "commonTrap": "Students count only the rolls that include a 6 and get 11/36 (choice B). A product can also be a multiple of 6 when one cube shows a 3 and the other shows a 2 or a 4, which adds 4 outcomes.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 29",
+        "skill": "Find a probability for two independent random results by counting outcomes."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 29 uses two spinners and asks for the probability of one exact product. This item uses two number cubes and asks for a product that is a multiple of 6, which needs both a counted case and a factor argument. The setting, condition and count differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-215",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "Lena must sign up for exactly 3 of the 5 after-school clubs her school offers: art, chess, debate, robotics, and science. The order of the clubs does not matter. How many different groups of 3 clubs can she choose?",
+      "choices": [
+        {
+          "id": "MATH-DAT-215-a",
+          "label": "A",
+          "text": "10",
+          "isCorrect": true,
+          "explanation": "Correct. Listing the groups by first letter gives ACD, ACR, ACS, ADR, ADS, ARS, CDR, CDS, CRS, and DRS, which is 10 groups."
+        },
+        {
+          "id": "MATH-DAT-215-b",
+          "label": "B",
+          "text": "15",
+          "isCorrect": false,
+          "explanation": "This multiplies the number of clubs by the number she picks: 5 × 3 = 15. That does not count groups. Listing them gives only 10."
+        },
+        {
+          "id": "MATH-DAT-215-c",
+          "label": "C",
+          "text": "30",
+          "isCorrect": false,
+          "explanation": "This counts ordered choices, 5 × 4 × 3 = 60, and divides by 2. Each group of 3 clubs can be ordered 3 × 2 × 1 = 6 ways, so divide by 6."
+        },
+        {
+          "id": "MATH-DAT-215-d",
+          "label": "D",
+          "text": "60",
+          "isCorrect": false,
+          "explanation": "This counts the clubs in order: 5 × 4 × 3 = 60. Art, chess, debate is the same group as debate, chess, art, so each group is counted 6 times."
+        }
+      ],
+      "solutionExplanation": "List the groups in an organized way, using the first letter of each club (A, C, D, R, S). Groups with art: ACD, ACR, ACS, ADR, ADS, ARS (6). Groups without art but with chess: CDR, CDS, CRS (3). Groups with neither art nor chess: DRS (1). That is 6 + 3 + 1 = 10 groups. Check: choosing in order gives 5 × 4 × 3 = 60, and each group of 3 is counted 3 × 2 × 1 = 6 times, so 60 ÷ 6 = 10.\n\nTutor tip: If the student chose D or C, have them write out every order of art, chess, and debate and count them; if B, have them list the groups starting with art and see how the count grows.",
+      "commonTrap": "Students count ordered choices, 5 × 4 × 3 = 60 (choice D), or remember dividing by 2 for pairs and get 30. A group of 3 can be ordered 6 ways, so divide by 6, or list the groups to get 10.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 29",
+        "skill": "Count the groups that can be chosen from a set when order does not matter."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 29 counts pairs chosen from a small set. This item chooses groups of 3, where each group appears 6 times in an ordered count, so the pair shortcut of dividing by 2 no longer works. The setting, group size and traps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-216",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A club gives each member a 3-digit ID code made from the digits 1, 2, 3, 4, and 5. No digit can be used more than once in a code, and every code must be an even number. How many different ID codes are possible?",
+      "choices": [
+        {
+          "id": "MATH-DAT-216-a",
+          "label": "A",
+          "text": "24",
+          "isCorrect": true,
+          "explanation": "Correct. The last digit must be 2 or 4 (2 choices). Then 4 digits are left for the first place and 3 for the middle: 2 × 4 × 3 = 24."
+        },
+        {
+          "id": "MATH-DAT-216-b",
+          "label": "B",
+          "text": "30",
+          "isCorrect": false,
+          "explanation": "This assumes half of the 60 codes are even. Only 2 of the 5 digits are even, so only 2/5 of the 60 codes end in an even digit: 24."
+        },
+        {
+          "id": "MATH-DAT-216-c",
+          "label": "C",
+          "text": "50",
+          "isCorrect": false,
+          "explanation": "This lets digits repeat in the first two places: 5 × 5 × 2 = 50. No digit can be used more than once."
+        },
+        {
+          "id": "MATH-DAT-216-d",
+          "label": "D",
+          "text": "60",
+          "isCorrect": false,
+          "explanation": "This counts every code with no repeated digits, 5 × 4 × 3 = 60, and ignores the rule that the code must be even."
+        }
+      ],
+      "solutionExplanation": "Fill the place with a rule first. An even number ends in an even digit, so the last digit is 2 or 4: 2 choices. That leaves 4 digits for the first place and then 3 for the middle place. The number of codes is 2 × 4 × 3 = 24.\n\nTutor tip: If the student chose D or B, have them write the last digit first and ask which digits are allowed there; if C, have them reread the rule about using a digit more than once.",
+      "commonTrap": "Students take half of the 60 codes, 30, assuming even and odd codes are equally common (choice B). Only 2 of the 5 digits are even, so fill the last place first: 2 × 4 × 3 = 24.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 31",
+        "skill": "Use the counting principle to count possible arrangements."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 31 multiplies a size choice by a count of topping pairs. This item counts no-repeat codes with an even-number rule, so the restricted place must be filled first. The setting, structure and restriction differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-217",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "At a snack stand, each camper picks one fruit, either an apple (A) or a pear (P), and one drink: milk (M), juice (J), or water (W). Which list gives every possible outcome for one camper's fruit and drink?",
+      "choices": [
+        {
+          "id": "MATH-DAT-217-a",
+          "label": "A",
+          "text": "A, P, M, J, W",
+          "isCorrect": false,
+          "explanation": "This lists the five single items. Each outcome is a pair: one fruit and one drink."
+        },
+        {
+          "id": "MATH-DAT-217-b",
+          "label": "B",
+          "text": "AM, AJ, AW, PM, PJ",
+          "isCorrect": false,
+          "explanation": "This stops before pairing the pear with every drink. PW, a pear with water, is missing."
+        },
+        {
+          "id": "MATH-DAT-217-c",
+          "label": "C",
+          "text": "AM, AJ, AW, PM, PJ, PW",
+          "isCorrect": true,
+          "explanation": "Correct. Each of the 2 fruits is paired with each of the 3 drinks, so there are 2 × 3 = 6 outcomes."
+        },
+        {
+          "id": "MATH-DAT-217-d",
+          "label": "D",
+          "text": "AM, AJ, AW, PM, PJ, PW, AP, MJ, MW, JW",
+          "isCorrect": false,
+          "explanation": "This also pairs two fruits or two drinks, such as AP or MJ. A camper picks exactly one fruit and one drink, so those are not possible."
+        }
+      ],
+      "solutionExplanation": "Each outcome is one fruit paired with one drink. Pair the apple with each drink: AM, AJ, AW. Pair the pear with each drink: PM, PJ, PW. That gives 2 × 3 = 6 outcomes, which is the list in choice C.\n\nTutor tip: If the student chose B, have them write each fruit on its own line and list every drink next to it; if D, have them reread what one camper picks; if A, have them say what one complete choice looks like.",
+      "commonTrap": "Students list pairs without a system and miss one, such as PW (choice B). Pairing each fruit with every drink in turn makes sure all 2 × 3 = 6 outcomes appear.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 38",
+        "skill": "Identify the sample space of a probability experiment."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 38 lists the outcomes of drawing two marbles from one bag, where two of the same color are possible and order does not matter. This item has two separate choices, a fruit and a drink, so each outcome pairs one item from each group. The setting and structure differ; the task, identifying a sample space, is the skill.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-218",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A music school has 60 students. Of these students, 34 take piano lessons, 22 take guitar lessons, and 9 take both piano and guitar lessons. How many students at the music school take neither piano nor guitar lessons?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "13",
+          "13.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "4",
+          "explanation": "This subtracts both groups from 60: 60 − 34 − 22 = 4. The 9 students who take both are in both groups, so they were subtracted twice."
+        },
+        {
+          "answer": "47",
+          "explanation": "This is the number of students who take piano, guitar, or both: 34 + 22 − 9 = 47. The question asks for the students who take neither: 60 − 47 = 13."
+        }
+      ],
+      "solutionExplanation": "Students who take piano, guitar, or both: 34 + 22 − 9 = 47. The 9 is subtracted because those students are counted in both the 34 and the 22. A Venn diagram shows the same thing: piano only is 34 − 9 = 25, guitar only is 22 − 9 = 13, and both is 9, for 25 + 13 + 9 = 47. The students who take neither: 60 − 47 = 13.\n\nTutor tip: If the student entered 4, have them draw two overlapping circles and fill in the overlap first; if 47, have them reread which students the question asks about.",
+      "commonTrap": "Students subtract 34 and 22 from 60 and get 4. The 9 students who take both lessons are in both counts, so subtracting both groups removes them twice. Add them back once: 60 − 47 = 13.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 4",
+        "skill": "Use overlapping-group (Venn diagram) survey counts to find an unknown count."
+      },
+      "matchType": "close",
+      "originalityNote": "Same overlapping-group survey idea as A 4, with a new setting and numbers. A 4 gives both groups, the overlap and the neither group and asks for the total; this item gives the total and asks for the neither group, so the target changes.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-219",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-DND",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "Nine people recorded how many minutes they waited for a train one morning.\n\n11, 23, 29, 19, 27, 14, 11, 8, 11\n\nComplete each sentence about the wait times.",
+      "dnd": {
+        "instruction": "Move the correct answer to each box. Not all answers will be used.",
+        "pool": [
+          {
+            "id": "p1",
+            "text": "3",
+            "explanation": "Not used. 3 is the number of times 11 appears. The mode is the value that appears most often, 11, not how many times it appears."
+          },
+          {
+            "id": "p2",
+            "text": "11",
+            "explanation": "Correct for the mode. 11 appears three times, more often than any other wait time."
+          },
+          {
+            "id": "p3",
+            "text": "14",
+            "explanation": "Correct for the median. In order, 8, 11, 11, 11, 14, 19, 23, 27, 29, the middle (5th) of the 9 values is 14."
+          },
+          {
+            "id": "p4",
+            "text": "17",
+            "explanation": "Not used. 17 is the mean, 153 ÷ 9 = 17. It is not the median, the mode, or the range."
+          },
+          {
+            "id": "p5",
+            "text": "21",
+            "explanation": "Correct for the range. The longest wait is 29 minutes and the shortest is 8 minutes: 29 − 8 = 21."
+          },
+          {
+            "id": "p6",
+            "text": "27",
+            "explanation": "Not used. 27 is the middle (5th) number in the list as given, before sorting. Sorted, the 5th value is 14."
+          },
+          {
+            "id": "p7",
+            "text": "29",
+            "explanation": "Not used. 29 is the longest wait. The range is the longest wait minus the shortest: 29 − 8 = 21."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "beforeText": "The median wait time is",
+            "afterText": "minutes."
+          },
+          {
+            "id": "z2",
+            "beforeText": "The mode of the wait times is",
+            "afterText": "minutes."
+          },
+          {
+            "id": "z3",
+            "beforeText": "The range of the wait times is",
+            "afterText": "minutes."
+          }
+        ],
+        "correctMapping": {
+          "z1": "p3",
+          "z2": "p2",
+          "z3": "p5"
+        }
+      },
+      "solutionExplanation": "Sort the wait times: 8, 11, 11, 11, 14, 19, 23, 27, 29. With 9 values, the median is the 5th value, 14 minutes. The mode is the value that appears most often: 11 appears three times, so the mode is 11 minutes. The range is the greatest value minus the least value: 29 − 8 = 21 minutes.\n\nTutor tip: If the student put 27 in the first box, have them sort the list before finding the middle; if 3 in the second box, have them say whether the answer should be a wait time or a count; if 29 in the third box, have them say what the range measures.",
+      "commonTrap": "Students pick the middle number of the list as written, 27, without sorting it first. The median is the middle of the sorted list, 14.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 49",
+        "skill": "Find measures of center and spread for a data set and complete sentences with them."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 49 reads the range and interquartile range from a box plot and drags in their difference. This item gives an unsorted list of wait times and asks for the median, mode and range. The setting, data display and measures differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-220",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "Each of 40 campers was asked whether they signed up for canoeing and whether they signed up for archery. Of the 40 campers, 26 signed up for canoeing, 21 signed up for archery, and 5 signed up for neither activity. How many campers signed up for exactly one of the two activities?",
+      "choices": [
+        {
+          "id": "MATH-DAT-220-a",
+          "label": "A",
+          "text": "12",
+          "isCorrect": false,
+          "explanation": "This is the number of campers who signed up for both activities: 26 + 21 − 35 = 12. The question asks for exactly one activity."
+        },
+        {
+          "id": "MATH-DAT-220-b",
+          "label": "B",
+          "text": "23",
+          "isCorrect": true,
+          "explanation": "Correct. 35 campers signed up for at least one activity and 12 for both, so 35 − 12 = 23 signed up for exactly one."
+        },
+        {
+          "id": "MATH-DAT-220-c",
+          "label": "C",
+          "text": "33",
+          "isCorrect": false,
+          "explanation": "This forgets the 5 campers who signed up for neither. Using 40 instead of 35 gives 26 + 21 − 40 = 7 for both and 40 − 7 = 33 for exactly one."
+        },
+        {
+          "id": "MATH-DAT-220-d",
+          "label": "D",
+          "text": "35",
+          "isCorrect": false,
+          "explanation": "This is the number of campers who signed up for at least one activity, 40 − 5 = 35. It still includes the 12 campers who signed up for both."
+        }
+      ],
+      "solutionExplanation": "Since 5 campers signed up for neither, 40 − 5 = 35 signed up for at least one activity. The counts 26 and 21 add to 47, which is 12 more than 35, so 12 campers are counted twice: they signed up for both. Exactly one activity: 35 − 12 = 23. Check: canoeing only is 26 − 12 = 14, archery only is 21 − 12 = 9, and 14 + 9 = 23.\n\nTutor tip: If the student chose C, have them place the 5 campers outside the two circles of a Venn diagram first; if A or D, have them shade the part of the diagram that means exactly one activity.",
+      "commonTrap": "Students skip the 5 campers who chose neither and treat all 40 as signed up for something, which gives 7 for both and 33 for exactly one (choice C). Only 35 campers are in the two circles.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 17",
+        "skill": "Use overlapping-group counts to find the number of members in part of a group."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 17 gives the total in either group and the two group sizes and asks what fraction is in both. This item adds a neither group and asks for exactly one activity, which needs the overlap found and then removed. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-221",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "DAT-PROB",
+        "DAT-GR"
+      ],
+      "stem": "A survey asked 80 eighth graders whether they ride the bus to school and whether they have a library card. Some of the results are shown in the table.\n\nOne of the 80 students is chosen at random. What is the probability that the student does not ride the bus and does not have a library card?",
+      "choices": [
+        {
+          "id": "MATH-DAT-221-a",
+          "label": "A",
+          "text": "3/20",
+          "isCorrect": false,
+          "explanation": "This uses the students who ride the bus and have no library card: 30 − 18 = 12, and 12/80 = 3/20. The question asks about students who do not ride the bus."
+        },
+        {
+          "id": "MATH-DAT-221-b",
+          "label": "B",
+          "text": "3/10",
+          "isCorrect": true,
+          "explanation": "Correct. 50 students do not ride the bus, and 26 of them have a library card, so 24 have neither. 24/80 = 3/10."
+        },
+        {
+          "id": "MATH-DAT-221-c",
+          "label": "C",
+          "text": "13/40",
+          "isCorrect": false,
+          "explanation": "This uses the students who do not ride the bus but do have a library card: 44 − 18 = 26, and 26/80 = 13/40. Those 26 must be subtracted from the 50 non-bus riders."
+        },
+        {
+          "id": "MATH-DAT-221-d",
+          "label": "D",
+          "text": "12/25",
+          "isCorrect": false,
+          "explanation": "This divides the 24 students by the 50 who do not ride the bus: 24/50 = 12/25. The student is chosen from all 80 students."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "caption": "Survey of 80 Eighth Graders",
+          "headers": [
+            "",
+            "Library Card",
+            "No Library Card",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Rides the bus",
+              "18",
+              "",
+              "30"
+            ],
+            [
+              "Does not ride the bus",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Total",
+              "44",
+              "",
+              "80"
+            ]
+          ]
+        }
+      },
+      "solutionExplanation": "Fill in the missing cells. Students who do not ride the bus: 80 − 30 = 50. Students with a library card who do not ride the bus: 44 − 18 = 26. So 50 − 26 = 24 students do not ride the bus and do not have a library card. The student is chosen from all 80, so the probability is 24/80 = 3/10. Check: 18 + 12 + 26 + 24 = 80.\n\nTutor tip: If the student chose D, have them reread from which group the student is chosen; if A or C, have them label each empty cell in words before filling it in.",
+      "commonTrap": "Students find the 24 students correctly but divide by the 50 who do not ride the bus (choice D). The student is chosen from all 80 students surveyed, so divide by 80.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 39",
+        "skill": "Find the probability that a randomly chosen member has neither of two features, using overlapping counts."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 39 describes two overlapping features in sentences. This item gives a partly filled two-way table with totals, so students must fill in missing cells before finding the probability. The setting, data display and steps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-222",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA",
+        "NUM-RAT"
+      ],
+      "stem": "A school has 360 eighth graders. Kai surveyed a random sample of 40 of these eighth graders, and 14 of them said they ride a bike to school. Using Kai's results, about how many of the school's 360 eighth graders would be expected to ride a bike to school?",
+      "choices": [
+        {
+          "id": "MATH-DAT-222-a",
+          "label": "A",
+          "text": "35",
+          "isCorrect": false,
+          "explanation": "This is the percent of the sample who ride a bike, 14/40 = 35%. The question asks for a number of students: 35% of 360 is 126."
+        },
+        {
+          "id": "MATH-DAT-222-b",
+          "label": "B",
+          "text": "112",
+          "isCorrect": false,
+          "explanation": "This applies the sample rate only to the 320 students who were not in the sample, 14/40 × 320 = 112, and leaves out the 14 bike riders already in the sample. The question asks about all 360 eighth graders."
+        },
+        {
+          "id": "MATH-DAT-222-c",
+          "label": "C",
+          "text": "126",
+          "isCorrect": true,
+          "explanation": "Correct. 14/40 = 7/20 of the sample ride a bike, and 7/20 × 360 = 126."
+        },
+        {
+          "id": "MATH-DAT-222-d",
+          "label": "D",
+          "text": "234",
+          "isCorrect": false,
+          "explanation": "This predicts the number who do not ride a bike: 26/40 × 360 = 234."
+        }
+      ],
+      "solutionExplanation": "In the sample, 14 out of 40 students ride a bike, which is 14/40 = 7/20, or 35%. A random sample is expected to be representative, so predict that 7/20 of all 360 eighth graders ride a bike: 7/20 × 360 = 126. A proportion gives the same answer: 14/40 = x/360, so x = 126.\n\nTutor tip: If the student chose A, have them say whether their answer is a percent or a number of students; if B, have them reread which students the question asks about; if D, have them reread who 14 stands for.",
+      "commonTrap": "Students apply the rate to the 320 students outside the sample and get 112 (choice B). The question asks about all 360 eighth graders, and the 14 bike riders in the sample are part of that group.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 39",
+        "skill": "Use a random sample to predict a count in the whole population."
+      },
+      "matchType": "close",
+      "originalityNote": "Same sample-to-population prediction as C 39, with a new setting and new numbers. C 39 leaves the sample out of the prediction; this item asks about the whole population, so its trap is the reverse error.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-223",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "DAT-STA",
+        "NUM-RAT"
+      ],
+      "stem": "To estimate the number of fish in a pond, a biologist catches 60 fish, puts a tag on each one, and releases them. A week later, she catches 45 fish and finds that 9 of them have tags. Assume that the fish in the second catch are representative of all the fish in the pond. What is the best estimate of the total number of fish in the pond?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "300",
+          "300.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "240",
+          "explanation": "This is the estimate of the fish without tags, 300 − 60 = 240. The question asks for the total number of fish in the pond."
+        },
+        {
+          "answer": "12",
+          "explanation": "This sets up the proportion upside down: 60 × 9/45 = 12. The 60 tagged fish are 9/45 of all the fish, so the total is 60 ÷ 9/45 = 300."
+        },
+        {
+          "answer": "96",
+          "explanation": "This treats the two catches like overlapping groups: 60 + 45 − 9 = 96. That counts only the fish that were caught, not all the fish in the pond."
+        }
+      ],
+      "solutionExplanation": "In the second catch, 9 of 45 fish, or 1/5, have tags. If the catch is representative, about 1/5 of all the fish in the pond have tags. There are 60 tagged fish, so 60 is about 1/5 of the total. The total is 60 × 5 = 300 fish. As a proportion: 9/45 = 60/n, so 9n = 2,700 and n = 300.\n\nTutor tip: If the student entered 12, have them check whether 12 fish could hold 60 tagged fish; if 240, have them reread what the question asks for; if 96, have them say whether every fish in the pond was caught.",
+      "commonTrap": "Students multiply 60 by 9/45 and get 12, which is smaller than the 60 fish already tagged. The tagged fish are a part of the pond, so 60 must be 1/5 of the total, which makes the total 300.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 31",
+        "skill": "Use a representative sample to estimate the size of a population."
+      },
+      "matchType": "close",
+      "originalityNote": "Same marked-sample estimate as D 31, with a new setting (tagged fish in a pond) and new numbers. D 31 asks for the unmarked items; this item asks for the total, so the final step and the traps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    },
+    {
+      "id": "MATH-DAT-224",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "Mateo spun a spinner with red, blue, and green sections 80 times. The spinner landed on red 26 times, on blue 18 times, and on green 36 times. Based on these results, which two statements are true? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-DAT-224-a",
+          "label": "A",
+          "text": "The experimental probability of landing on green is 0.45.",
+          "isCorrect": true,
+          "explanation": "Correct. The spinner landed on green 36 of 80 times, and 36 ÷ 80 = 0.45."
+        },
+        {
+          "id": "MATH-DAT-224-b",
+          "label": "B",
+          "text": "The experimental probability of landing on red is 1/3.",
+          "isCorrect": false,
+          "explanation": "This assumes the three colors are equally likely. The experimental probability comes from the results: 26/80 = 13/40, which is 0.325."
+        },
+        {
+          "id": "MATH-DAT-224-c",
+          "label": "C",
+          "text": "The experimental probability of landing on blue is 9/31.",
+          "isCorrect": false,
+          "explanation": "This divides the 18 blue results by the 62 results that were not blue. Divide by all 80 spins: 18/80 = 9/40."
+        },
+        {
+          "id": "MATH-DAT-224-d",
+          "label": "D",
+          "text": "If Mateo spins the spinner 200 more times, he can expect it to land on green about 90 times in those 200 spins.",
+          "isCorrect": true,
+          "explanation": "Correct. Using the experimental probability, 0.45 × 200 = 90."
+        },
+        {
+          "id": "MATH-DAT-224-e",
+          "label": "E",
+          "text": "If Mateo spins the spinner 200 more times, he can expect it to land on green about 126 times in those 200 spins.",
+          "isCorrect": false,
+          "explanation": "This adds the 36 green results from the first 80 spins to the 90 expected in the new spins. The statement asks only about the next 200 spins."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "An experimental probability is the number of times an outcome happened divided by the number of trials. Green: 36/80 = 0.45, so A is true. Red: 26/80 = 0.325, not 1/3, so B is false. Blue: 18/80 = 9/40, not 9/31, so C is false. In 200 new spins, Mateo can expect about 0.45 × 200 = 90 green results, so D is true and E, which adds the 36 earlier results, is false.\n\nTutor tip: If the student chose B, have them compare 26 with one third of 80; if C, have them say what number goes on the bottom of the fraction; if E, have them reread which spins the statement is about.",
+      "commonTrap": "Students assume a spinner with three colors lands on each color 1/3 of the time and choose B. The results show the sections are not equally likely; an experimental probability must come from the counts, 26/80 for red.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 49",
+        "skill": "Use an experimental probability to make a prediction."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 49 uses one observed percent to predict a total that includes earlier tosses. This item has students judge five statements about experimental probabilities and predictions from color counts; its trap adds earlier results into a prediction about new spins only. The setting, format and structure differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-14T12:00:00Z"
+    }
+  ]
+}
