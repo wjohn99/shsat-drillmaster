@@ -60,7 +60,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-202",
@@ -116,7 +123,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-203",
@@ -172,7 +186,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Choice C rewritten so it reflects one named mistake (mean from the old total over 7 days, median found correctly); rechecked after fix."
+      }
     },
     {
       "id": "MATH-DAT-204",
@@ -220,7 +241,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-205",
@@ -310,7 +338,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-206",
@@ -366,7 +401,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-207",
@@ -422,7 +464,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Quiz changed from 40 to 50 points so distractor D (45) is a possible score; rechecked after fix."
+      }
     },
     {
       "id": "MATH-DAT-208",
@@ -479,7 +528,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-209",
@@ -527,7 +583,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Relabeled close: keeps D 7 structure (numbered inclusive range, percent answer). Originality note rechecked."
+      }
     },
     {
       "id": "MATH-DAT-210",
@@ -583,7 +646,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-211",
@@ -639,7 +709,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Relabeled close: keeps A 19 structure (two draws without replacement from two groups). Originality note rechecked."
+      }
     },
     {
       "id": "MATH-DAT-212",
@@ -695,7 +772,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-213",
@@ -780,7 +864,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-214",
@@ -836,7 +927,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Relabeled close: keeps D 29 structure (two devices, condition on the product). Originality note rechecked."
+      }
     },
     {
       "id": "MATH-DAT-215",
@@ -892,7 +990,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Relabeled close: keeps A 29 structure (unordered group from a small set). Originality note rechecked."
+      }
     },
     {
       "id": "MATH-DAT-216",
@@ -948,7 +1053,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-217",
@@ -1004,7 +1116,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Relabeled close: keeps D 38 structure (which list is the sample space). Originality note rechecked."
+      }
     },
     {
       "id": "MATH-DAT-218",
@@ -1047,7 +1166,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Total changed from 60 to 62 (key 15) because the guitar-only count, 13, equaled the old key; re-solved from scratch after fix."
+      }
     },
     {
       "id": "MATH-DAT-219",
@@ -1135,7 +1261,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-220",
@@ -1191,7 +1324,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-221",
@@ -1280,7 +1420,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-222",
@@ -1337,7 +1484,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-223",
@@ -1385,7 +1539,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "MATH-DAT-224",
@@ -1452,7 +1613,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-14T12:00:00Z"
+      "createdAt": "2026-12-14T12:00:00Z",
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, tags, module, scope, Tutor tip, Pearson citation and label checked. No issues."
+      }
     }
   ]
 }
