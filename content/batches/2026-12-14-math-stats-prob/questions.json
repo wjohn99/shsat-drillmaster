@@ -145,9 +145,9 @@
         {
           "id": "MATH-DAT-203-c",
           "label": "C",
-          "text": "The mean decreases, and the median stays the same.",
+          "text": "The mean decreases, and the median increases.",
           "isCorrect": false,
-          "explanation": "This divides the old total, 60, by 7 days, which is about 8.6, as if the seventh day added no books. The seventh day adds 10 books, so the mean is 70 ÷ 7 = 10, the same as before."
+          "explanation": "This divides the old total, 60, by 7 days, about 8.6, leaving the seventh day's 10 books out of the total. The median does rise from 9 to 10, but the new total is 70, so the mean is 70 ÷ 7 = 10, unchanged."
         },
         {
           "id": "MATH-DAT-203-d",
@@ -376,7 +376,7 @@
       "tags": [
         "DAT-STA"
       ],
-      "stem": "Five students took a 40-point quiz, and the mean of their five scores was 18. The teacher then regraded one student's quiz and changed that score to 30. The mean of the five scores became 21. What was that student's original score?",
+      "stem": "Five students took a 50-point quiz, and the mean of their five scores was 18. The teacher then regraded one student's quiz and changed that score to 30. The mean of the five scores became 21. What was that student's original score?",
       "choices": [
         {
           "id": "MATH-DAT-207-a",
@@ -519,8 +519,8 @@
         "item": "Math Item 7",
         "skill": "Find a probability, written as a percent, for a random choice from a numbered list."
       },
-      "matchType": "loose",
-      "originalityNote": "D 7 asks for the probability of choosing one particular numbered book. This item asks for the probability that the number has a property (ends in 7), so students must count the matching outcomes and the inclusive total. The setting and question target differ.",
+      "matchType": "close",
+      "originalityNote": "Keeps D 7's structure: one item is chosen at random from a set numbered consecutively over an inclusive range, and the probability is entered as a percent. Changed: the setting (lockers instead of library books), the numbers, and the event, which is a property of the number (ends in 7) rather than one particular item, so students count the matching outcomes as well as the inclusive total.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -631,8 +631,8 @@
         "item": "Math Item 19",
         "skill": "Find a compound probability when items are chosen one at a time without replacement."
       },
-      "matchType": "loose",
-      "originalityNote": "A 19 asks for the probability that two draws without replacement both avoid one group. This item asks for exactly one from each group, which needs two orders added together. The setting, structure and question target differ.",
+      "matchType": "close",
+      "originalityNote": "Keeps A 19's structure: two members are selected one at a time without replacement from a group made of two kinds, and the answer is a compound probability. Changed: the setting (runners chosen to carry flags instead of cards), the numbers, and the target, exactly one of each kind instead of both avoiding one kind, so the two orders must be added.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -828,8 +828,8 @@
         "item": "Math Item 29",
         "skill": "Find a probability for two independent random results by counting outcomes."
       },
-      "matchType": "loose",
-      "originalityNote": "D 29 uses two spinners and asks for the probability of one exact product. This item uses two number cubes and asks for a product that is a multiple of 6, which needs both a counted case and a factor argument. The setting, condition and count differ.",
+      "matchType": "close",
+      "originalityNote": "Keeps D 29's structure: two fair devices with equally likely numbered outcomes are used once each, and the question asks for the probability that the product of the two numbers meets a condition, counted over the full grid of outcomes. Changed: two number cubes numbered 1 to 6 (36 outcomes) instead of two four-section spinners, and the condition is a multiple of 6 instead of one exact product.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -884,8 +884,8 @@
         "item": "Math Item 29",
         "skill": "Count the groups that can be chosen from a set when order does not matter."
       },
-      "matchType": "loose",
-      "originalityNote": "A 29 counts pairs chosen from a small set. This item chooses groups of 3, where each group appears 6 times in an ordered count, so the pair shortcut of dividing by 2 no longer works. The setting, group size and traps differ.",
+      "matchType": "close",
+      "originalityNote": "Keeps A 29's structure: a person chooses an unordered group from a small set of distinct items, and the question asks how many different groups are possible. Changed: the setting (after-school clubs instead of cookies) and the group size, 3 of 5 instead of a pair, so each group appears 6 times in an ordered count and the divide-by-2 shortcut fails.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -996,8 +996,8 @@
         "item": "Math Item 38",
         "skill": "Identify the sample space of a probability experiment."
       },
-      "matchType": "loose",
-      "originalityNote": "D 38 lists the outcomes of drawing two marbles from one bag, where two of the same color are possible and order does not matter. This item has two separate choices, a fruit and a drink, so each outcome pairs one item from each group. The setting and structure differ; the task, identifying a sample space, is the skill.",
+      "matchType": "close",
+      "originalityNote": "Keeps D 38's structure: a multiple-choice question asks which list of letter-coded outcomes is the sample space of an experiment. Changed: the setting (a snack stand instead of marbles in a bag) and the experiment, two separate choices (one fruit and one drink) instead of two draws from one bag, so the outcomes and the wrong lists differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -1014,26 +1014,26 @@
       "tags": [
         "DAT-PROB"
       ],
-      "stem": "A music school has 60 students. Of these students, 34 take piano lessons, 22 take guitar lessons, and 9 take both piano and guitar lessons. How many students at the music school take neither piano nor guitar lessons?",
+      "stem": "A music school has 62 students. Of these students, 34 take piano lessons, 22 take guitar lessons, and 9 take both piano and guitar lessons. How many students at the music school take neither piano nor guitar lessons?",
       "ee": {
         "instruction": "Enter your answer as a number.",
         "acceptableAnswers": [
-          "13",
-          "13.0"
+          "15",
+          "15.0"
         ]
       },
       "commonWrongAnswers": [
         {
-          "answer": "4",
-          "explanation": "This subtracts both groups from 60: 60 − 34 − 22 = 4. The 9 students who take both are in both groups, so they were subtracted twice."
+          "answer": "6",
+          "explanation": "This subtracts both groups from 62: 62 − 34 − 22 = 6. The 9 students who take both are in both groups, so they were subtracted twice."
         },
         {
           "answer": "47",
-          "explanation": "This is the number of students who take piano, guitar, or both: 34 + 22 − 9 = 47. The question asks for the students who take neither: 60 − 47 = 13."
+          "explanation": "This is the number of students who take piano, guitar, or both: 34 + 22 − 9 = 47. The question asks for the students who take neither: 62 − 47 = 15."
         }
       ],
-      "solutionExplanation": "Students who take piano, guitar, or both: 34 + 22 − 9 = 47. The 9 is subtracted because those students are counted in both the 34 and the 22. A Venn diagram shows the same thing: piano only is 34 − 9 = 25, guitar only is 22 − 9 = 13, and both is 9, for 25 + 13 + 9 = 47. The students who take neither: 60 − 47 = 13.\n\nTutor tip: If the student entered 4, have them draw two overlapping circles and fill in the overlap first; if 47, have them reread which students the question asks about.",
-      "commonTrap": "Students subtract 34 and 22 from 60 and get 4. The 9 students who take both lessons are in both counts, so subtracting both groups removes them twice. Add them back once: 60 − 47 = 13.",
+      "solutionExplanation": "Students who take piano, guitar, or both: 34 + 22 − 9 = 47. The 9 is subtracted because those students are counted in both the 34 and the 22. A Venn diagram shows the same thing: piano only is 34 − 9 = 25, guitar only is 22 − 9 = 13, and both is 9, for 25 + 13 + 9 = 47. The students who take neither: 62 − 47 = 15.\n\nTutor tip: If the student entered 6, have them draw two overlapping circles and fill in the overlap first; if 47, have them reread which students the question asks about.",
+      "commonTrap": "Students subtract 34 and 22 from 62 and get 6. The 9 students who take both lessons are in both counts, so subtracting both groups removes them twice. Add them back once: 62 − 47 = 15.",
       "pearsonSource": {
         "form": "A",
         "item": "Math Item 4",
