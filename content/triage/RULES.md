@@ -24,6 +24,7 @@ Nothing goes to John until Jed has reviewed it.
 - The explanation, the trap answers and the "what to study next" pointer must be tight.
 - Every trap answer is tied to a named student error.
 - Multi step math questions carry every skill they use in `tags` (up to three), primary skill first.
+- The correct answer must not stand out by length. In a batch, the key is the longest choice no more often than chance (about 1 in 4), and never by more than about 15%. Checked by script before review (added Dec 14, 2026, after the poems batch review found the key was the longest choice in 17 of 23 items).
 
 ## The five batch rules
 
