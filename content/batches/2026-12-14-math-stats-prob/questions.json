@@ -105,11 +105,11 @@
       "commonTrap": "Students keep the old median, 20, because the new plant seems to change only one value. With eight values there is no single middle value, so the median becomes the mean of 20 and 21, which is 20.5.",
       "pearsonSource": {
         "form": "C",
-        "item": "Math Item 32",
-        "skill": "Find a measure of center or spread from a set of data."
+        "item": "Math Item 49",
+        "skill": "Find the median of a data set (box plot items build on medians and quartiles)."
       },
       "matchType": "loose",
-      "originalityNote": "C 32 reads the range and interquartile range from a box plot of temperatures. This item gives a list of plant heights, adds a value, and asks for the new median of an even-sized list. The setting, data display and question target differ.",
+      "originalityNote": "C 49 has students read the range and interquartile range (which rests on medians) from a box plot and drag in the values and their difference. This item gives a list of plant heights, adds a value, and asks for the new median of an even-sized list. The setting, data display and question target differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -160,12 +160,12 @@
       "solutionExplanation": "First 6 days: the total is 4 + 6 + 7 + 11 + 13 + 19 = 60, so the mean is 60 ÷ 6 = 10. With 6 values, the median is the mean of the 3rd and 4th values: (7 + 11) ÷ 2 = 9. On the seventh day, 10 books were returned late. The new total is 70, and 70 ÷ 7 = 10, so the mean stays the same. In order, the 7 values are 4, 6, 7, 10, 11, 13, 19, and the middle (4th) value is 10. The median increases from 9 to 10.\n\nTutor tip: If the student chose A, have them write the new list in order and circle the middle number; if C or D, have them find the new total and divide by 7 before deciding what happens to the mean.",
       "commonTrap": "Students reason that adding the mean changes nothing and choose A. Adding a value equal to the mean keeps the mean the same, but the median depends on position. The new value, 10, falls between 7 and 11, so it becomes the new middle value.",
       "pearsonSource": {
-        "form": "A",
-        "item": "Math Item 7",
-        "skill": "Reason about how the mean of a data set depends on its total and its number of values."
+        "form": "C",
+        "item": "Math Item 49",
+        "skill": "Find the median and other measures of a data set (box plot items build on medians and quartiles)."
       },
       "matchType": "loose",
-      "originalityNote": "A 7 compares two students' means through equal totals. This item asks how the mean and median change when a value equal to the mean is added to a list. The setting, structure and question target differ.",
+      "originalityNote": "C 49 has students read the range and interquartile range (which rests on medians) from a box plot and drag in the values and their difference. This item asks how the mean and median change when a value equal to the mean is added to a list. The setting, structure and question target differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -298,12 +298,12 @@
       "solutionExplanation": "The range is the greatest value minus the least value. Of all eight numbers, the greatest is 30 (Ben on Friday) and the least is 14 (Cole on Monday). The range is 30 − 14 = 16 laps.\n\nTutor tip: If the student chose A, have them reread which numbers the question includes; if B, have them circle the largest and smallest numbers before subtracting; if C, have them say what is being compared when they subtract within one row.",
       "commonTrap": "Students subtract within one row or one column, for example Cole's 25 − 14 = 11. The question asks for the range of all eight numbers, so find the greatest (30) and least (14) anywhere in the table.",
       "pearsonSource": {
-        "form": "A",
-        "item": "Math Item 40",
-        "skill": "Find the range of data presented in a table."
+        "form": "C",
+        "item": "Math Item 32",
+        "skill": "Find the range of a data set."
       },
       "matchType": "loose",
-      "originalityNote": "A 40 gives each section's lowest score and range, so the highest scores must be rebuilt before the overall range is found. This item gives the raw counts for two days and asks for the range of all of them. The setting, table layout and steps differ.",
+      "originalityNote": "C 32 has students read the range and interquartile range from a box plot of temperatures and subtract them. This item gives the raw counts for two days and asks for the range of all of them. The setting, table layout and steps differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -356,10 +356,10 @@
       "pearsonSource": {
         "form": "C",
         "item": "Math Item 32",
-        "skill": "Find and compare measures of a data set."
+        "skill": "Find and compare measures of a data set (median and range on the forms)."
       },
       "matchType": "loose",
-      "originalityNote": "C 32 finds the difference between the range and the interquartile range read from a box plot. This item gives an unsorted list of eight values and asks for the difference between the mean and the median. The setting, data display and measures used differ.",
+      "originalityNote": "C 32 has students read the range and interquartile range from a box plot of temperatures and subtract them. This item gives an unsorted list of eight values and asks for the difference between the mean and the median. The setting, data display and measures used differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -1063,13 +1063,13 @@
         "pool": [
           {
             "id": "p1",
-            "text": "3",
-            "explanation": "Not used. 3 is the number of times 11 appears. The mode is the value that appears most often, 11, not how many times it appears."
+            "text": "11",
+            "explanation": "Not used. 11 is the wait time that appears most often (three times). It is not the middle value, the average, or the spread."
           },
           {
             "id": "p2",
-            "text": "11",
-            "explanation": "Correct for the mode. 11 appears three times, more often than any other wait time."
+            "text": "18.5",
+            "explanation": "Not used. 18.5 averages only the least and greatest wait times, (8 + 29) ÷ 2. The mean uses all nine values: 153 ÷ 9 = 17."
           },
           {
             "id": "p3",
@@ -1079,7 +1079,7 @@
           {
             "id": "p4",
             "text": "17",
-            "explanation": "Not used. 17 is the mean, 153 ÷ 9 = 17. It is not the median, the mode, or the range."
+            "explanation": "Correct for the mean. The nine wait times add to 153 minutes, and 153 ÷ 9 = 17."
           },
           {
             "id": "p5",
@@ -1105,7 +1105,7 @@
           },
           {
             "id": "z2",
-            "beforeText": "The mode of the wait times is",
+            "beforeText": "The mean wait time is",
             "afterText": "minutes."
           },
           {
@@ -1116,11 +1116,11 @@
         ],
         "correctMapping": {
           "z1": "p3",
-          "z2": "p2",
+          "z2": "p4",
           "z3": "p5"
         }
       },
-      "solutionExplanation": "Sort the wait times: 8, 11, 11, 11, 14, 19, 23, 27, 29. With 9 values, the median is the 5th value, 14 minutes. The mode is the value that appears most often: 11 appears three times, so the mode is 11 minutes. The range is the greatest value minus the least value: 29 − 8 = 21 minutes.\n\nTutor tip: If the student put 27 in the first box, have them sort the list before finding the middle; if 3 in the second box, have them say whether the answer should be a wait time or a count; if 29 in the third box, have them say what the range measures.",
+      "solutionExplanation": "Sort the wait times: 8, 11, 11, 11, 14, 19, 23, 27, 29. With 9 values, the median is the 5th value, 14 minutes. The mean is the total divided by the number of values: 11 + 23 + 29 + 19 + 27 + 14 + 11 + 8 + 11 = 153, and 153 ÷ 9 = 17 minutes. The range is the greatest value minus the least value: 29 − 8 = 21 minutes.\n\nTutor tip: If the student put 27 in the first box, have them sort the list before finding the middle; if 18.5 in the second box, have them add all nine wait times before dividing; if 29 in the third box, have them say what the range measures.",
       "commonTrap": "Students pick the middle number of the list as written, 27, without sorting it first. The median is the middle of the sorted list, 14.",
       "pearsonSource": {
         "form": "C",
@@ -1128,7 +1128,7 @@
         "skill": "Find measures of center and spread for a data set and complete sentences with them."
       },
       "matchType": "loose",
-      "originalityNote": "C 49 reads the range and interquartile range from a box plot and drags in their difference. This item gives an unsorted list of wait times and asks for the median, mode and range. The setting, data display and measures differ.",
+      "originalityNote": "C 49 has students read the range and interquartile range (which rests on medians) from a box plot and drag in the values and their difference. This item gives an unsorted list of wait times and asks for the median, mean and range. The setting, data display and measures differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
