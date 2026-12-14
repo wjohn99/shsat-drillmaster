@@ -1,0 +1,1227 @@
+Question ID,Passage ID,Author,Type,Module,Skill Tag,Format,Passage,Question,Choice A,Choice B,Choice C,Choice D,Correct Answer,Explanation,Common Trap,Reviewer,Status,Error,Suggested Change,Published Date,Choice A Explanation,Choice B Explanation,Choice C Explanation,Choice D Explanation,Choice E,Choice E Explanation,Choice F,Choice F Explanation,TEI Spec (JSON),Revised By,Revision Notes
+ELA-RC-301,RC-P301,Claude,RC,Module 1,RC-MI; RC-THE,Multiple Choice Question,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question",Which statement best describes a central idea of the poem?,Two neighbors enjoy competing in a friendly contest each spring.,"Walls are needed to protect farms from hunters, their dogs, and wandering animals.",Nature slowly destroys everything that people build.,One man questions why the wall is kept; the other repeats an old saying.,D,"The speaker notices that ""Something there is that doesn't love a wall"" (line 1) and wonders what the wall is for: ""Before I built a wall I'd ask to know / What I was walling in or walling out"" (lines 32–33). The neighbor answers only with ""Good fences make good neighbours,"" which he says in line 27 and again in line 45. He ""will not go behind his father's saying"" (line 43). The central idea is this contrast between a person who questions a custom and a person who follows it without asking why.
+
+Tutor tip: Have the student say in one sentence what each man thinks about the wall, then look for the choice that includes both men.","Students pick the choice about protecting farms because the neighbor's saying is repeated and sounds like the poem's message. The poem presents that saying as the neighbor's view, and the speaker questions it.",,Provisional,,,,"Incorrect. The speaker calls the repair work ""just another kind of out-door game"" (line 21), but adds ""It comes to little more"" (line 22) and then questions the wall. The game image is one passing detail, and the poem shows no contest between the men.","Incorrect. This is the kind of reason the speaker imagines behind the neighbor's saying (""Isn't it / Where there are cows?""), not the poem's idea. The speaker points out that ""here there are no cows"" (line 31) and that the apple trees ""will never get across"" to the pines (line 25). The hunters and their ""yelping dogs"" (line 9) are mentioned only as one cause of gaps, and the speaker repairs after them without asking for a wall to stop them.","Incorrect. Line 1 says ""Something there is that doesn't love a wall,"" but the poem is about this one wall and the two men's views of it. It never claims that nature destroys everything people build. This choice stretches one line into a broad claim.","Correct. The speaker asks what the wall is for: ""Before I built a wall I'd ask to know / What I was walling in or walling out"" (lines 32–33). The neighbor answers only with his father's saying and ""will not go behind"" it (line 43). The poem is built on this contrast.",,,,,,Claude (writer),New item.
+ELA-RC-302,RC-P301,Claude,RC,Module 2,RC-TXT; RC-ANL,Multiple Choice Question,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question",How do lines 1–11 contribute to the development of ideas in the poem?,They show that the neighbor secretly damages the wall each winter so that he can rebuild it.,They establish that hunters and their dogs are the main reason the wall must be repaired.,"They describe an unseen force that breaks the wall each year, setting up the question of why it is kept.",They express the speaker's anger at having to repair all of the damage to the wall without any help.,C,"Lines 1–11 introduce ""Something there is that doesn't love a wall"" (line 1): a force that heaves the frozen ground, spills the top boulders, and leaves gaps that no one has seen made (line 10). The hunters' damage is described as ""another thing"" (line 5). The speaker returns to the opening line in line 35, using it as part of the argument against the wall. So the opening sets up the question the rest of the poem explores: if something keeps pulling the wall down, why keep building it?
+
+Tutor tip: Have the student find where line 1 appears again later in the poem and explain what the speaker uses it for there.","Students choose the hunters because they are the only named cause of damage. Line 5 sets the hunters aside as ""another thing,"" and the gaps the speaker means have no seen cause.",,Provisional,,,,"Incorrect. The speaker says of the gaps, ""No one has seen them made or heard them made"" (line 10). Nothing in the poem blames the neighbor; this choice supplies a cause the poem never gives.","Incorrect. The speaker sets the hunters' damage apart: ""The work of hunters is another thing"" (line 5). The gaps the speaker means have no known cause (lines 9–11).","Correct. Lines 1–4 describe a ""Something"" that heaves the frozen ground and ""makes gaps even two can pass abreast"" (line 4). The gaps appear every year with no seen cause (lines 10–11). The speaker repeats line 1 in line 35 while arguing that the wall is not needed, so the opening sets up the poem's central question.","Incorrect. The speaker does not repair it alone: ""I let my neighbour know beyond the hill; / And on a day we meet to walk the line"" (lines 12–13). Lines 1–11 describe the damage calmly, with no sign of anger.",,,,,,Claude (writer),New item.
+ELA-RC-303,RC-P301,Claude,RC,Module 1,RC-VOC; RC-ANL,Multiple Choice Question,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question","In line 28, the speaker says, ""Spring is the mischief in me."" What does the word ""mischief"" suggest about the speaker in this moment?",The speaker plans to knock down part of the wall while the neighbor is not looking.,The speaker feels a playful urge to stir up the neighbor's thinking.,The speaker feels guilty about not wanting to repair the wall.,The speaker is too tired from the spring work to argue.,B,"Here ""mischief"" means playful trouble-making. Line 29 says what the speaker has in mind: ""If I could put a notion in his head."" The speaker then imagines asking the neighbor why good fences make good neighbors (lines 30–34). The word shows a teasing, lively mood, not a plan to do harm.
+
+Tutor tip: Have the student read the line right after the word and say what the speaker wants to do; then ask whether that plan is harmful or playful.","Students choose the choice about knocking down the wall because ""mischief"" can mean causing damage. In context the speaker's mischief is a ""notion"" to put in the neighbor's head.",,Provisional,,,,"Incorrect. This takes ""mischief"" to mean real damage. Line 29 shows what the speaker has in mind: ""If I could put a notion in his head."" The mischief is an idea, not harm to the wall.","Correct. The next line explains the mischief: ""I wonder / If I could put a notion in his head"" (lines 28–29). The speaker wants to tease the neighbor into questioning his saying, which is a playful kind of trouble.","Incorrect. The word ""mischief"" can sound like wrongdoing, but the speaker shows no guilt. The lines that follow are curious and teasing, not sorry.","Incorrect. The speaker is eager to argue, not too tired. Right after this line, the speaker imagines asking the neighbor a string of pointed questions (lines 30–34).",,,,,,Claude (writer),New item.
+ELA-RC-304,RC-P301,Claude,RC,Module 2,RC-ANL; RC-INF,Multiple Choice Question,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question","In lines 41–42, the speaker says that the neighbor ""moves in darkness as it seems to me, / Not of woods only and the shade of trees."" These lines suggest that the speaker sees the neighbor as someone",who holds on to old ideas without ever examining them.,who is dangerous and cannot be trusted.,who feels sad and lonely while working on the wall.,who keeps working late into the night after the speaker goes home.,A,"The speaker says the neighbor ""moves in darkness,"" then adds that it is ""Not of woods only and the shade of trees"" (line 42). So the darkness is more than shade: it is a darkness of the mind. Line 43 says what it is: ""He will not go behind his father's saying."" The neighbor holds on to an old idea passed down to him and never examines it.
+
+Tutor tip: Have the student reread line 42 and explain what other kind of darkness the speaker could mean besides shade, then check the answer against line 43.","Students take ""darkness"" literally, as night or shade. Line 42 says the darkness is ""Not of woods only,"" which tells the reader to look for a figurative meaning.",,Provisional,,,,"Correct. The darkness is ""Not of woods only and the shade of trees"" (line 42), so it is also a darkness of the mind. The next line explains what that darkness is: ""He will not go behind his father's saying"" (line 43). The neighbor keeps an inherited idea and never looks past it.","Incorrect. This reads the darkness as menace. The speaker never shows fear of the neighbor, and line 43 explains the darkness as a refusal to question ""his father's saying,"" not as a threat.","Incorrect. This reads the darkness as a gloomy mood. Nothing in the poem describes the neighbor's feelings as sad or lonely; line 43 ties the darkness to how he thinks, not how he feels.","Incorrect. This reads ""darkness"" literally. Line 42 says the darkness is ""Not of woods only and the shade of trees,"" which signals a meaning beyond actual shadow. Nothing in the poem mentions night.",,,,,,Claude (writer),New item.
+ELA-RC-305,RC-P301,Claude,RC,Module 1,RC-EV,Multiple Choice Question,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question",Which lines best support the idea that the wall serves no practical purpose where it divides the two properties?,"""That sends the frozen-ground-swell under it, / And spills the upper boulders in the sun;"" (lines 2–3)","""We keep the wall between us as we go. / To each the boulders that have fallen to each."" (lines 15–16)","""My apple trees will never get across / And eat the cones under his pines, I tell him."" (lines 25–26)","""He only says, 'Good fences make good neighbours.'"" (line 27)",C,"The claim is that the wall does no useful work where it stands. The speaker points out that one side is pine trees and the other is apple orchard, then jokes that ""My apple trees will never get across / And eat the cones under his pines"" (lines 25–26). Trees stay where they are planted, so the wall keeps nothing in and nothing out. The other choices describe the wall's damage, the repair work, or the neighbor's opposing view.
+
+Tutor tip: Have the student restate the claim in their own words, then test each choice by asking whether it shows the wall is useless or shows something else about the wall.","Students pick the neighbor's saying because it is the best-known line and it is about whether walls are good. It states the neighbor's belief that the wall is useful, the opposite of the claim.",,Provisional,,,,Incorrect. These lines explain how the wall breaks down. They say nothing about whether the wall is useful.,Incorrect. These lines describe how the two men share the work of rebuilding. They do not show whether the wall is needed.,"Correct. Apple trees cannot cross a property line or eat pine cones, so there is nothing on either side for the wall to keep in or out. The speaker's joke shows that the wall has no practical job here.",Incorrect. This is the neighbor's reason for keeping the wall. It argues the opposite of the claim.,,,,,,Claude (writer),New item.
+ELA-RC-306,RC-P301,Claude,RC,Module 2,RC-ANL; RC-INF,Multi-Select,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question",Which two statements about the speaker are supported by the poem? Select two answers.,The speaker helps rebuild the wall each year even while doubting that it is needed.,The speaker believes that elves are knocking down the stones.,The speaker would like the neighbor to arrive at a new idea on his own.,The speaker is angrier at the hunters than at the neighbor.,"A, C","Two statements are supported. First, the speaker takes part in the repair while doubting the wall: ""I let my neighbour know beyond the hill"" (line 12), yet ""There where it is we do not need the wall"" (line 23). Second, the speaker wants the neighbor to reach a new idea himself: ""I'd rather / He said it for himself"" (lines 37–38). The elves are a joke the speaker never even says aloud, the cows are named only to be ruled out, and nothing compares the speaker's feelings about the hunters and the neighbor.
+
+Tutor tip: For each choice, have the student point to the exact line that proves it; a choice with no line to point to is out.","Students choose the elves statement because the speaker mentions ""Elves."" The next words, ""it's not elves exactly,"" show the word is a playful hint, not a belief.",,Provisional,,,,"Correct. The speaker is the one who calls the neighbor to the job: ""I let my neighbour know beyond the hill"" (line 12). Yet the speaker also says, ""There where it is we do not need the wall"" (line 23).","Incorrect. The speaker only thinks of saying ""Elves"" and then admits ""it's not elves exactly"" (line 37). The word is a teasing hint, not a belief.","Correct. The speaker could offer an answer but would ""rather / He said it for himself"" (lines 37–38). The speaker wants the neighbor to think, not simply to be told.","Incorrect. The speaker repairs the hunters' damage (lines 5–7) without complaint, and the poem never compares the speaker's feelings about the hunters and the neighbor. This choice is unsupported.",The speaker thinks the wall is needed to keep cows from wandering.,"Incorrect. The speaker mentions cows only to rule them out as a reason: ""But here there are no cows"" (line 31).",,,"{""ms"": {""selectCount"": 2, ""instruction"": ""Select two answers."", ""solutionExplanation"": ""Two statements are supported. First, the speaker takes part in the repair while doubting the wall: \""I let my neighbour know beyond the hill\"" (line 12), yet \""There where it is we do not need the wall\"" (line 23). Second, the speaker wants the neighbor to reach a new idea himself: \""I'd rather / He said it for himself\"" (lines 37–38). The elves are a joke the speaker never even says aloud, the cows are named only to be ruled out, and nothing compares the speaker's feelings about the hunters and the neighbor.\n\nTutor tip: For each choice, have the student point to the exact line that proves it; a choice with no line to point to is out.""}}",Claude (writer),New item.
+ELA-RC-307,RC-P301,Claude,RC,Module 2,RC-ANL; RC-TXT,Multiple Choice Question,"In this poem, the speaker describes the yearly job of repairing a stone wall that runs between the speaker's land and a neighbor's land.
+
+Mending Wall
+by Robert Frost
+
+     Something there is that doesn't love a wall,
+     That sends the frozen-ground-swell under it,
+     And spills the upper boulders in the sun;
+     And makes gaps even two can pass abreast.
+ 5   The work of hunters is another thing:
+     I have come after them and made repair
+     Where they have left not one stone on a stone,
+     But they would have the rabbit out of hiding,
+     To please the yelping dogs. The gaps I mean,
+10   No one has seen them made or heard them made,
+     But at spring mending-time we find them there.
+     I let my neighbour know beyond the hill;
+     And on a day we meet to walk the line
+     And set the wall between us once again.
+15   We keep the wall between us as we go.
+     To each the boulders that have fallen to each.
+     And some are loaves and some so nearly balls
+     We have to use a spell to make them balance:
+     ""Stay where you are until our backs are turned!""
+20   We wear our fingers rough with handling them.
+     Oh, just another kind of out-door game,
+     One on a side. It comes to little more:
+     There where it is we do not need the wall:
+     He is all pine and I am apple orchard.
+25   My apple trees will never get across
+     And eat the cones under his pines, I tell him.
+     He only says, ""Good fences make good neighbours.""
+     Spring is the mischief in me, and I wonder
+     If I could put a notion in his head:
+30   ""Why do they make good neighbours? Isn't it
+     Where there are cows? But here there are no cows.
+     Before I built a wall I'd ask to know
+     What I was walling in or walling out,
+     And to whom I was like to give offence.
+35   Something there is that doesn't love a wall,
+     That wants it down."" I could say ""Elves"" to him,
+     But it's not elves exactly, and I'd rather
+     He said it for himself. I see him there
+     Bringing a stone grasped firmly by the top
+40   In each hand, like an old-stone savage armed.
+     He moves in darkness as it seems to me,
+     Not of woods only and the shade of trees.
+     He will not go behind his father's saying,
+     And he likes having thought of it so well
+45   He says again, ""Good fences make good neighbours.""
+
+frozen-ground-swell: the rising and heaving of soil as the ground freezes
+abreast: side by side
+spell: magic words
+like to give offence: likely to give offense
+old-stone: from the earliest period of human history
+go behind: look past; question",How does the poet use the neighbor's spoken words to contrast the two men?,"The neighbor speaks at length about his worries while the speaker stays silent, showing that the neighbor cares more about the wall.",The neighbor's words explain the reasons for the wall while the speaker refuses to listen to them.,"The neighbor's saying wins the speaker over by the end, showing that the two men finally agree.","The neighbor only repeats an old saying while the speaker reasons and raises questions, showing one man accepts tradition and the other examines it.",D,"The neighbor's only words in the poem are ""Good fences make good neighbours,"" spoken in line 27 and again in line 45. He ""only says"" it, and he ""will not go behind his father's saying"" (line 43). The speaker, by contrast, reasons that ""here there are no cows"" (line 31) and wants to know ""What I was walling in or walling out"" (line 33). A short, repeated saying set against a stream of questions shows one man accepting a tradition and the other examining it.
+
+Tutor tip: Have the student list everything the neighbor says in the poem and everything the speaker says or wonders, then compare the two lists.","Students choose the choice about the two men agreeing because the poem ends on the neighbor's saying. Ending on his words shows that he has not changed, not that the speaker now agrees.",,Provisional,,,,"Incorrect. The neighbor says only one short saying, twice (lines 27 and 45), and line 27 says he ""only says"" it. He never explains a worry, and the speaker is the one who talks and wonders.","Incorrect. This reverses the two men. The neighbor never gives a reason, and the speaker is the one who wonders, ""Why do they make good neighbours?"" (line 30).","Incorrect. The speaker never agrees. Just before the last line, the speaker says the neighbor ""will not go behind his father's saying"" (line 43) and ""likes having thought of it so well"" (line 44), a gently mocking comment, since the saying was his father's.","Correct. The neighbor's whole speech is ""Good fences make good neighbours,"" a saying from his father (line 43). The speaker reasons about trees and cows and wonders what the wall is walling in or out (lines 30–34). The contrast in their words is a contrast in how they think.",,,,,,Claude (writer),New item.
+ELA-RC-308,RC-P302,Claude,RC,Module 1,RC-THE; RC-ANL,Multiple Choice Question,"In this poem, the speaker answers someone who wants to hear the speaker's secret.
+
+Winter: My Secret
+by Christina Rossetti
+
+     I tell my secret? No indeed, not I:
+     Perhaps some day, who knows?
+     But not to-day; it froze, and blows, and snows,
+     And you're too curious: fie!
+ 5   You want to hear it? well:
+     Only, my secret's mine, and I won't tell.
+
+     Or, after all, perhaps there's none:
+     Suppose there is no secret after all,
+     But only just my fun.
+10   To-day's a nipping day, a biting day;
+     In which one wants a shawl,
+     A veil, a cloak, and other wraps:
+     I cannot ope to every one who taps,
+     And let the draughts come whistling through my hall;
+15   Come bounding and surrounding me,
+     Come buffeting, astounding me,
+     Nipping and clipping through my wraps and all.
+     I wear my mask for warmth: who ever shows
+     His nose to Russian snows
+20   To be pecked at by every wind that blows?
+     You would not peck? I thank you for good-will,
+     Believe, but leave that truth untested still.
+
+     Spring's an expansive time: yet I don't trust
+     March with its peck of dust,
+25   Nor April with its rainbow-crowned brief showers,
+     Nor even May, whose flowers
+     One frost may wither through the sunless hours.
+
+     Perhaps some languid summer day,
+     When drowsy birds sing less and less,
+30   And golden fruit is ripening to excess,
+     If there's not too much sun nor too much cloud,
+     And the warm wind is neither still nor loud,
+     Perhaps my secret I may say,
+     Or you may guess.
+
+fie: an old exclamation meaning ""shame on you""
+ope: open
+draughts: drafts; currents of cold air
+buffeting: striking again and again
+peck: in line 24, an old unit of measure
+languid: slow and relaxed, without energy",Which choice best describes the speaker's tone toward the listener throughout the poem?,playful and teasing,bitter and insulted,lonely and eager to confide,humble and apologetic,A,"From the first line the speaker refuses the listener's request, but in a joking way: the listener is ""too curious: fie!"" (line 4), and the secret may be ""only just my fun"" (line 9). The speaker thanks the listener ""for good-will"" (line 21) and ends with a hint that the listener ""may guess"" (line 34). The tone is playful and teasing.
+
+Tutor tip: Have the student find two places where the speaker seems to be joking, then ask whether a bitter or lonely person would joke that way.","Students choose ""bitter and insulted"" because of ""too curious: fie!"" in line 4. A few lines later the speaker suggests the whole secret may be ""only just my fun,"" which is teasing, not anger.",,Provisional,,,,"Correct. The speaker scolds the listener as ""too curious"" with a joking ""fie!"" (line 4), hints that there may be ""no secret after all, / But only just my fun"" (lines 8–9), and ends by suggesting that ""you may guess"" (line 34). The speaker enjoys keeping the listener guessing.","Incorrect. The speaker does call the listener ""too curious"" (line 4), but then jokes that the secret may be ""only just my fun"" (line 9) and even says, ""I thank you for good-will"" (line 21). Nothing shows real hurt.","Incorrect. The speaker refuses to tell, line after line. A speaker eager to confide would share the secret, not put it off to ""some languid summer day"" (line 28).","Incorrect. The speaker never apologizes. ""Only, my secret's mine, and I won't tell"" (line 6) is confident, not humble.",,,,,,Claude (writer),New item.
+ELA-RC-309,RC-P302,Claude,RC,Module 2,RC-TXT,Multiple Choice Question,"In this poem, the speaker answers someone who wants to hear the speaker's secret.
+
+Winter: My Secret
+by Christina Rossetti
+
+     I tell my secret? No indeed, not I:
+     Perhaps some day, who knows?
+     But not to-day; it froze, and blows, and snows,
+     And you're too curious: fie!
+ 5   You want to hear it? well:
+     Only, my secret's mine, and I won't tell.
+
+     Or, after all, perhaps there's none:
+     Suppose there is no secret after all,
+     But only just my fun.
+10   To-day's a nipping day, a biting day;
+     In which one wants a shawl,
+     A veil, a cloak, and other wraps:
+     I cannot ope to every one who taps,
+     And let the draughts come whistling through my hall;
+15   Come bounding and surrounding me,
+     Come buffeting, astounding me,
+     Nipping and clipping through my wraps and all.
+     I wear my mask for warmth: who ever shows
+     His nose to Russian snows
+20   To be pecked at by every wind that blows?
+     You would not peck? I thank you for good-will,
+     Believe, but leave that truth untested still.
+
+     Spring's an expansive time: yet I don't trust
+     March with its peck of dust,
+25   Nor April with its rainbow-crowned brief showers,
+     Nor even May, whose flowers
+     One frost may wither through the sunless hours.
+
+     Perhaps some languid summer day,
+     When drowsy birds sing less and less,
+30   And golden fruit is ripening to excess,
+     If there's not too much sun nor too much cloud,
+     And the warm wind is neither still nor loud,
+     Perhaps my secret I may say,
+     Or you may guess.
+
+fie: an old exclamation meaning ""shame on you""
+ope: open
+draughts: drafts; currents of cold air
+buffeting: striking again and again
+peck: in line 24, an old unit of measure
+languid: slow and relaxed, without energy",The poem moves from winter (lines 1–22) to spring (lines 23–27) to summer (lines 28–34). How does this organization contribute to the poem's meaning?,It shows the speaker growing gloomier and less willing to share as the year goes on.,It reveals that the speaker's secret is about how the seasons change over a year.,"It links how open the speaker is to the weather: a firm ""no"" in winter, only a ""perhaps"" in summer.",It shows that a full year passes before the speaker is finally ready to tell the listener the secret.,C,"Each season matches how open the speaker is. In winter the speaker refuses outright: ""But not to-day; it froze, and blows, and snows"" (line 3). In spring the speaker still holds back, not trusting March, April or May (lines 23–27). Only on a mild summer day, with ""not too much sun nor too much cloud"" (line 31), might the speaker share, and even then it is only ""Perhaps"" (line 33). The movement through the year builds toward a possible reveal that never quite arrives.
+
+Tutor tip: Have the student say, for each season, whether the speaker is ready to tell, and how sure the speaker sounds.","Students choose the full-year choice because the poem moves through the seasons and seems headed for an answer. The last lines say only ""Perhaps,"" so the secret is still kept.",,Provisional,,,,"Incorrect. This reverses the poem. The last stanza is the warmest and gentlest, with ""golden fruit"" (line 30) and a ""warm wind"" (line 32).","Incorrect. The seasons describe when the speaker might share, not what the secret is. The poem never reveals what the secret is about.","Correct. In winter the speaker says ""not to-day"" (line 3) and stays wrapped against the cold. Spring brings no change, because the speaker does not ""trust"" its months (lines 23–27). Only a gentle summer day might bring the secret out, and even then the speaker says only ""Perhaps my secret I may say"" (line 33).","Incorrect. The secret is never told. The poem ends with ""Perhaps my secret I may say, / Or you may guess"" (lines 33–34), so even summer brings only a maybe.",,,,,,Claude (writer),New item.
+ELA-RC-310,RC-P302,Claude,RC,Module 1,RC-ANL; RC-INF,Multiple Choice Question,"In this poem, the speaker answers someone who wants to hear the speaker's secret.
+
+Winter: My Secret
+by Christina Rossetti
+
+     I tell my secret? No indeed, not I:
+     Perhaps some day, who knows?
+     But not to-day; it froze, and blows, and snows,
+     And you're too curious: fie!
+ 5   You want to hear it? well:
+     Only, my secret's mine, and I won't tell.
+
+     Or, after all, perhaps there's none:
+     Suppose there is no secret after all,
+     But only just my fun.
+10   To-day's a nipping day, a biting day;
+     In which one wants a shawl,
+     A veil, a cloak, and other wraps:
+     I cannot ope to every one who taps,
+     And let the draughts come whistling through my hall;
+15   Come bounding and surrounding me,
+     Come buffeting, astounding me,
+     Nipping and clipping through my wraps and all.
+     I wear my mask for warmth: who ever shows
+     His nose to Russian snows
+20   To be pecked at by every wind that blows?
+     You would not peck? I thank you for good-will,
+     Believe, but leave that truth untested still.
+
+     Spring's an expansive time: yet I don't trust
+     March with its peck of dust,
+25   Nor April with its rainbow-crowned brief showers,
+     Nor even May, whose flowers
+     One frost may wither through the sunless hours.
+
+     Perhaps some languid summer day,
+     When drowsy birds sing less and less,
+30   And golden fruit is ripening to excess,
+     If there's not too much sun nor too much cloud,
+     And the warm wind is neither still nor loud,
+     Perhaps my secret I may say,
+     Or you may guess.
+
+fie: an old exclamation meaning ""shame on you""
+ope: open
+draughts: drafts; currents of cold air
+buffeting: striking again and again
+peck: in line 24, an old unit of measure
+languid: slow and relaxed, without energy","In line 18, the speaker says, ""I wear my mask for warmth."" The mask most likely represents",a real face covering that the speaker wears only during snowstorms.,a disguise the speaker uses to trick the listener into telling a secret.,the speaker's shame about what the secret contains.,"the speaker's guarded manner, which keeps private thoughts covered.",D,"On a cold day the speaker wants ""a shawl, / A veil, a cloak, and other wraps"" (lines 11–12) and will not ""ope to every one who taps"" (line 13). The mask in line 18 belongs to this set of coverings. Because the whole poem is about a secret the speaker will not reveal, the mask stands for the speaker's guarded manner: it keeps private thoughts covered the way wraps keep out the cold.
+
+Tutor tip: Have the student list the coverings in lines 11–12 and explain what the speaker is protecting with all of them.","Students take the mask as real winter clothing because the poem describes a cold day. The stem asks what the mask represents, and the poem's subject, a secret kept covered, points to a figurative meaning.",,Provisional,,,,"Incorrect. This reads the line only literally. The mask belongs to a list of wraps that protect the speaker from ""every wind that blows"" (line 20), and the poem is about keeping a secret covered, so the mask stands for more than clothing.","Incorrect. The speaker is keeping a secret, not trying to learn one. Nothing in the poem shows the speaker tricking the listener.","Incorrect. The speaker never shows shame, and the secret may even be ""only just my fun"" (line 9). This choice adds a feeling the poem does not support.","Correct. The speaker has just listed ""a shawl, / A veil, a cloak, and other wraps"" (lines 11–12) and refuses to ""ope to every one who taps"" (line 13). The mask continues this picture: the speaker keeps private thoughts covered the way wraps keep out the cold, just as the secret stays covered.",,,,,,Claude (writer),New item.
+ELA-RC-311,RC-P302,Claude,RC,Module 1,RC-TXT; RC-THE,Multiple Choice Question,"In this poem, the speaker answers someone who wants to hear the speaker's secret.
+
+Winter: My Secret
+by Christina Rossetti
+
+     I tell my secret? No indeed, not I:
+     Perhaps some day, who knows?
+     But not to-day; it froze, and blows, and snows,
+     And you're too curious: fie!
+ 5   You want to hear it? well:
+     Only, my secret's mine, and I won't tell.
+
+     Or, after all, perhaps there's none:
+     Suppose there is no secret after all,
+     But only just my fun.
+10   To-day's a nipping day, a biting day;
+     In which one wants a shawl,
+     A veil, a cloak, and other wraps:
+     I cannot ope to every one who taps,
+     And let the draughts come whistling through my hall;
+15   Come bounding and surrounding me,
+     Come buffeting, astounding me,
+     Nipping and clipping through my wraps and all.
+     I wear my mask for warmth: who ever shows
+     His nose to Russian snows
+20   To be pecked at by every wind that blows?
+     You would not peck? I thank you for good-will,
+     Believe, but leave that truth untested still.
+
+     Spring's an expansive time: yet I don't trust
+     March with its peck of dust,
+25   Nor April with its rainbow-crowned brief showers,
+     Nor even May, whose flowers
+     One frost may wither through the sunless hours.
+
+     Perhaps some languid summer day,
+     When drowsy birds sing less and less,
+30   And golden fruit is ripening to excess,
+     If there's not too much sun nor too much cloud,
+     And the warm wind is neither still nor loud,
+     Perhaps my secret I may say,
+     Or you may guess.
+
+fie: an old exclamation meaning ""shame on you""
+ope: open
+draughts: drafts; currents of cold air
+buffeting: striking again and again
+peck: in line 24, an old unit of measure
+languid: slow and relaxed, without energy","Read lines 15–17: ""Come bounding and surrounding me, / Come buffeting, astounding me, / Nipping and clipping through my wraps and all."" What effect do the rhyming words in these lines create?",They make the wind seem gentle and soothing.,They make the cold drafts seem forceful and hard to escape.,They show that the speaker enjoys being out in the winter weather.,They describe a storm that has already damaged the speaker's home.,B,"Lines 13–14 say the speaker cannot open to everyone and ""let the draughts come whistling through my hall."" Lines 15–17 show what those drafts would do: come ""bounding and surrounding,"" ""buffeting,"" ""Nipping and clipping."" The quick, rhyming words pile up like gusts striking from every side, making the cold seem forceful and hard to escape. That is why the speaker stays wrapped up.
+
+Tutor tip: Have the student read the three lines aloud quickly and describe what the wind is doing in each line.",Students hear the bouncy rhymes and decide the speaker is having fun outdoors. The words describe what the speaker wants to shut out.,,Provisional,,,,"Incorrect. The words describe a wind that is ""buffeting"" and ""Nipping,"" striking and biting the speaker. Nothing about it is gentle.","Correct. The rhyming words pile up quickly, like gusts striking from every side. They describe what the drafts would do if the speaker opened up (lines 13–14), which is why the speaker keeps the door, and the secret, shut.","Incorrect. The rhymes have a bouncy sound, but they describe a wind the speaker wants to keep out. On this ""biting day"" (line 10) the speaker wants every wrap available.","Incorrect. The lines describe what the drafts would do if the speaker let them in (lines 13–14), not damage that has already happened.",,,,,,Claude (writer),New item.
+ELA-RC-312,RC-P302,Claude,RC,Module 2,RC-INF; RC-ANL,Multiple Choice Question,"In this poem, the speaker answers someone who wants to hear the speaker's secret.
+
+Winter: My Secret
+by Christina Rossetti
+
+     I tell my secret? No indeed, not I:
+     Perhaps some day, who knows?
+     But not to-day; it froze, and blows, and snows,
+     And you're too curious: fie!
+ 5   You want to hear it? well:
+     Only, my secret's mine, and I won't tell.
+
+     Or, after all, perhaps there's none:
+     Suppose there is no secret after all,
+     But only just my fun.
+10   To-day's a nipping day, a biting day;
+     In which one wants a shawl,
+     A veil, a cloak, and other wraps:
+     I cannot ope to every one who taps,
+     And let the draughts come whistling through my hall;
+15   Come bounding and surrounding me,
+     Come buffeting, astounding me,
+     Nipping and clipping through my wraps and all.
+     I wear my mask for warmth: who ever shows
+     His nose to Russian snows
+20   To be pecked at by every wind that blows?
+     You would not peck? I thank you for good-will,
+     Believe, but leave that truth untested still.
+
+     Spring's an expansive time: yet I don't trust
+     March with its peck of dust,
+25   Nor April with its rainbow-crowned brief showers,
+     Nor even May, whose flowers
+     One frost may wither through the sunless hours.
+
+     Perhaps some languid summer day,
+     When drowsy birds sing less and less,
+30   And golden fruit is ripening to excess,
+     If there's not too much sun nor too much cloud,
+     And the warm wind is neither still nor loud,
+     Perhaps my secret I may say,
+     Or you may guess.
+
+fie: an old exclamation meaning ""shame on you""
+ope: open
+draughts: drafts; currents of cold air
+buffeting: striking again and again
+peck: in line 24, an old unit of measure
+languid: slow and relaxed, without energy","Read lines 21–22: ""You would not peck? I thank you for good-will, / Believe, but leave that truth untested still."" What do these lines suggest about the speaker?",The speaker accepts that the listener means well but still chooses not to share.,The speaker thinks the listener is lying about meaning well.,The speaker will now tell the secret as a reward for the listener's kindness and good-will.,The speaker is apologizing for having been rude to the listener.,A,"In lines 18–20 the speaker explains that no one shows a bare face to be ""pecked at by every wind that blows."" The listener answers that they would not peck. The speaker thanks the listener ""for good-will"" but decides to ""leave that truth untested still"" (line 22). In other words: I believe you mean well, but I still won't take the risk. The speaker trusts the listener's good-will and keeps the secret anyway.
+
+Tutor tip: Have the student put line 22 into everyday words, starting with ""I believe you, but . . .""","Students read ""untested"" as distrust and choose the lying choice. The speaker has just thanked the listener ""for good-will"" (line 21), so the point is caution, not suspicion.",,Provisional,,,,"Correct. The listener promises not to ""peck,"" that is, not to hurt the speaker as the wind would. The speaker gives thanks ""for good-will"" but adds ""leave that truth untested still."" The speaker trusts the promise yet will not risk finding out.","Incorrect. The speaker thanks the listener ""for good-will"" (line 21), so the speaker does not accuse the listener of lying. Choosing not to test a promise is caution.","Incorrect. The phrase ""untested still"" means the speaker will not put the promise to the test now, so the secret stays kept. The poem ends with only ""Perhaps"" (line 33).","Incorrect. The speaker thanks the listener but never apologizes, and the playful refusal goes on into the next stanza.",,,,,,Claude (writer),New item.
+ELA-RC-313,RC-P302,Claude,RC,Module 2,RC-EV,Multiple Choice Question,"In this poem, the speaker answers someone who wants to hear the speaker's secret.
+
+Winter: My Secret
+by Christina Rossetti
+
+     I tell my secret? No indeed, not I:
+     Perhaps some day, who knows?
+     But not to-day; it froze, and blows, and snows,
+     And you're too curious: fie!
+ 5   You want to hear it? well:
+     Only, my secret's mine, and I won't tell.
+
+     Or, after all, perhaps there's none:
+     Suppose there is no secret after all,
+     But only just my fun.
+10   To-day's a nipping day, a biting day;
+     In which one wants a shawl,
+     A veil, a cloak, and other wraps:
+     I cannot ope to every one who taps,
+     And let the draughts come whistling through my hall;
+15   Come bounding and surrounding me,
+     Come buffeting, astounding me,
+     Nipping and clipping through my wraps and all.
+     I wear my mask for warmth: who ever shows
+     His nose to Russian snows
+20   To be pecked at by every wind that blows?
+     You would not peck? I thank you for good-will,
+     Believe, but leave that truth untested still.
+
+     Spring's an expansive time: yet I don't trust
+     March with its peck of dust,
+25   Nor April with its rainbow-crowned brief showers,
+     Nor even May, whose flowers
+     One frost may wither through the sunless hours.
+
+     Perhaps some languid summer day,
+     When drowsy birds sing less and less,
+30   And golden fruit is ripening to excess,
+     If there's not too much sun nor too much cloud,
+     And the warm wind is neither still nor loud,
+     Perhaps my secret I may say,
+     Or you may guess.
+
+fie: an old exclamation meaning ""shame on you""
+ope: open
+draughts: drafts; currents of cold air
+buffeting: striking again and again
+peck: in line 24, an old unit of measure
+languid: slow and relaxed, without energy",Which lines best support the idea that the speaker distrusts even pleasant times because they can change suddenly?,"""To-day's a nipping day, a biting day; / In which one wants a shawl,"" (lines 10–11)","""Or, after all, perhaps there's none: / Suppose there is no secret after all,"" (lines 7–8)","""Perhaps some languid summer day, / When drowsy birds sing less and less,"" (lines 28–29)","""Nor even May, whose flowers / One frost may wither through the sunless hours."" (lines 26–27)",D,"The claim has two parts: a pleasant time, and a sudden change that makes it untrustworthy. Lines 26–27 have both. May has ""flowers,"" but ""One frost may wither"" them. That is why the speaker refuses to trust ""even May."" The other choices show a harsh day, a hopeful summer day, or a question about whether the secret exists.
+
+Tutor tip: Have the student underline both parts of the claim, then check that the chosen lines show a pleasant time and a sudden change.","Students choose the summer lines because they are the most pleasant in the poem. Those lines describe when the speaker might share, so they show hope rather than distrust.",,Provisional,,,,"Incorrect. These lines describe a harsh day, not a pleasant one that might change.",Incorrect. These lines question whether the secret exists. They say nothing about pleasant times changing.,"Incorrect. These lines describe a calm day on which the speaker might share the secret. They show hope, not distrust.","Correct. May is a pleasant, flowering month, yet the speaker will not trust it, because a single frost could kill its flowers. The lines show both parts of the claim: a pleasant time and a sudden change.",,,,,,Claude (writer),New item.
+ELA-RC-314,RC-P303,Claude,RC,Module 1,RC-MI; RC-THE,Multiple Choice Question,"In this poem, the speaker remembers several places.
+
+Places
+by Sara Teasdale
+
+     Places I love come back to me like music,
+     Hush me and heal me when I am very tired;
+     I see the oak woods at Saxton's flaming
+     In a flare of crimson by the frost newly fired;
+ 5   And I am thirsty for the spring in the valley
+     As for a kiss ungiven and long desired.
+
+     I know a bright world of snowy hills at Boonton,
+     A blue and white dazzling light on everything one sees,
+     The ice-covered branches of the hemlocks sparkle
+10   Bending low and tinkling in the sharp thin breeze,
+     And iridescent crystals fall and crackle on the snow-crust
+     With the winter sun drawing cold blue shadows from the trees.
+
+     Violet now, in veil on veil of evening
+     The hills across from Cromwell grow dreamy and far;
+15   A wood-thrush is singing soft as a viol
+     In the heart of the hollow where the dark pools are;
+     The primrose has opened her pale yellow flowers
+     And heaven is lighting star after star.
+
+     Places I love come back to me like music—
+20   Mid-ocean, midnight, the waves buzz drowsily;
+     In the ship's deep churning the eerie phosphorescence
+     Is like the souls of people who were drowned at sea,
+     And I can hear a man's voice, speaking, hushed, insistent,
+     At midnight, in mid-ocean, hour on hour to me.
+
+hemlocks: evergreen trees
+iridescent: shining with shifting rainbow colors
+viol: an old stringed instrument played with a bow
+phosphorescence: a soft glow given off by tiny living things in seawater at night",Which statement best expresses a central idea of the poem?,The speaker regrets leaving home and plans to return to stay.,Memories of beloved places return to the speaker and bring comfort.,Winter is the most beautiful season in the places the speaker remembers.,Traveling by ship is more exciting than staying in one place.,B,"The first two lines state the idea: ""Places I love come back to me like music, / Hush me and heal me when I am very tired"" (lines 1–2). Each stanza then brings back a remembered place, from oak woods to snowy hills to evening hills to the sea at night, and line 19 repeats the opening words. The memories arrive on their own and soothe the speaker.
+
+Tutor tip: Have the student reread the first two lines, then say what all four stanzas have in common.",Students choose the winter choice because the second stanza has the most vivid details. One stanza cannot carry a central idea that the other three do not share.,,Provisional,,,,"Incorrect. The speaker longs for these places (line 5), but never mentions leaving home or any plan to return. This choice is unsupported.","Correct. The poem opens with ""Places I love come back to me like music, / Hush me and heal me when I am very tired"" (lines 1–2), and the opening words return in line 19. Each stanza then brings back one remembered place.","Incorrect. Only the second stanza is wintry. Other stanzas show woods turned crimson by frost, hills at evening, and the sea at midnight, and the poem never ranks the seasons.","Incorrect. The ship appears only in the last stanza, and the poem never compares travel with staying home.",,,,,,Claude (writer),New item.
+ELA-RC-315,RC-P303,Claude,RC,Module 1,RC-VOC; RC-THE,Multiple Choice Question,"In this poem, the speaker remembers several places.
+
+Places
+by Sara Teasdale
+
+     Places I love come back to me like music,
+     Hush me and heal me when I am very tired;
+     I see the oak woods at Saxton's flaming
+     In a flare of crimson by the frost newly fired;
+ 5   And I am thirsty for the spring in the valley
+     As for a kiss ungiven and long desired.
+
+     I know a bright world of snowy hills at Boonton,
+     A blue and white dazzling light on everything one sees,
+     The ice-covered branches of the hemlocks sparkle
+10   Bending low and tinkling in the sharp thin breeze,
+     And iridescent crystals fall and crackle on the snow-crust
+     With the winter sun drawing cold blue shadows from the trees.
+
+     Violet now, in veil on veil of evening
+     The hills across from Cromwell grow dreamy and far;
+15   A wood-thrush is singing soft as a viol
+     In the heart of the hollow where the dark pools are;
+     The primrose has opened her pale yellow flowers
+     And heaven is lighting star after star.
+
+     Places I love come back to me like music—
+20   Mid-ocean, midnight, the waves buzz drowsily;
+     In the ship's deep churning the eerie phosphorescence
+     Is like the souls of people who were drowned at sea,
+     And I can hear a man's voice, speaking, hushed, insistent,
+     At midnight, in mid-ocean, hour on hour to me.
+
+hemlocks: evergreen trees
+iridescent: shining with shifting rainbow colors
+viol: an old stringed instrument played with a bow
+phosphorescence: a soft glow given off by tiny living things in seawater at night","In lines 3–4, the speaker sees the oak woods ""flaming / In a flare of crimson by the frost newly fired."" What does this word choice convey?",The woods were destroyed by a fire.,The frost has left the woods bare and gray.,The oak leaves are so bright a red that they seem to burn.,The speaker feels angry and upset when thinking back on these woods.,C,"Frost has turned the oak leaves ""crimson,"" a deep red. The words ""flaming,"" ""flare,"" and ""fired"" compare the color to fire, so the leaves seem to burn with brightness. The word choice makes the memory vivid and intense, not destructive.
+
+Tutor tip: Have the student picture what frost does to oak leaves in the fall, then reread the fire words and explain what they are describing.","Students take the fire words literally. The lines say the woods are fired ""by the frost,"" which signals a comparison, not a real fire.",,Provisional,,,,"Incorrect. This reads ""flaming"" and ""fired"" literally. The frost, not a fire, has changed the woods, and the place is one the speaker loves (line 1).","Incorrect. This ignores ""crimson,"" a bright red. The lines describe vivid color, not bare branches.","Correct. The word ""crimson"" is a deep red. Frost has turned the leaves this color, and words like ""flaming,"" ""flare,"" and ""fired"" make the color look as bright as fire.","Incorrect. Red can suggest anger, but these woods are among the ""Places I love"" (line 1), memories that ""heal"" the speaker (line 2).",,,,,,Claude (writer),New item.
+ELA-RC-316,RC-P303,Claude,RC,Module 2,RC-ANL,Multiple Choice Question,"In this poem, the speaker remembers several places.
+
+Places
+by Sara Teasdale
+
+     Places I love come back to me like music,
+     Hush me and heal me when I am very tired;
+     I see the oak woods at Saxton's flaming
+     In a flare of crimson by the frost newly fired;
+ 5   And I am thirsty for the spring in the valley
+     As for a kiss ungiven and long desired.
+
+     I know a bright world of snowy hills at Boonton,
+     A blue and white dazzling light on everything one sees,
+     The ice-covered branches of the hemlocks sparkle
+10   Bending low and tinkling in the sharp thin breeze,
+     And iridescent crystals fall and crackle on the snow-crust
+     With the winter sun drawing cold blue shadows from the trees.
+
+     Violet now, in veil on veil of evening
+     The hills across from Cromwell grow dreamy and far;
+15   A wood-thrush is singing soft as a viol
+     In the heart of the hollow where the dark pools are;
+     The primrose has opened her pale yellow flowers
+     And heaven is lighting star after star.
+
+     Places I love come back to me like music—
+20   Mid-ocean, midnight, the waves buzz drowsily;
+     In the ship's deep churning the eerie phosphorescence
+     Is like the souls of people who were drowned at sea,
+     And I can hear a man's voice, speaking, hushed, insistent,
+     At midnight, in mid-ocean, hour on hour to me.
+
+hemlocks: evergreen trees
+iridescent: shining with shifting rainbow colors
+viol: an old stringed instrument played with a bow
+phosphorescence: a soft glow given off by tiny living things in seawater at night","In lines 5–6, the speaker is ""thirsty for the spring in the valley / As for a kiss ungiven and long desired."" What does this comparison suggest?",The water from the spring tastes sweeter than any other water.,The speaker needs water after a long walk through the valley.,The speaker regrets a lost romance more than the speaker misses any of these places.,The speaker longs for the place as much as for a wish never granted.,D,"The word ""thirsty"" here means longing, not a need for water. The speaker wants the valley spring ""As for a kiss ungiven and long desired,"" something wished for over a long time and never received. The comparison shows how deep the speaker's longing for the place is.
+
+Tutor tip: Have the student fill in the sentence ""The speaker wants the spring as much as ___,"" then decide what kind of wanting that is.","Students read ""thirsty"" literally, or decide the kiss is the real subject. The kiss is the second half of a comparison that measures the speaker's longing for a place.",,Provisional,,,,"Incorrect. The comparison is about how much the speaker wants the spring, not about the taste of its water.","Incorrect. This reads ""thirsty"" literally. The speaker is remembering places that ""come back"" (line 1), not walking through them, and the comparison describes a kind of longing.","Incorrect. The kiss is used to describe how much the speaker wants the spring; ""As for"" makes the two wishes equal. The poem is about places, and it says nothing of a lost romance.","Correct. The comparison sets the speaker's wish for the valley spring beside a wish for ""a kiss ungiven and long desired,"" a wish held for a long time and never granted. The speaker's longing for the place is that deep.",,,,,,Claude (writer),New item.
+ELA-RC-317,RC-P303,Claude,RC,Module 2,RC-TXT,Multiple Choice Question,"In this poem, the speaker remembers several places.
+
+Places
+by Sara Teasdale
+
+     Places I love come back to me like music,
+     Hush me and heal me when I am very tired;
+     I see the oak woods at Saxton's flaming
+     In a flare of crimson by the frost newly fired;
+ 5   And I am thirsty for the spring in the valley
+     As for a kiss ungiven and long desired.
+
+     I know a bright world of snowy hills at Boonton,
+     A blue and white dazzling light on everything one sees,
+     The ice-covered branches of the hemlocks sparkle
+10   Bending low and tinkling in the sharp thin breeze,
+     And iridescent crystals fall and crackle on the snow-crust
+     With the winter sun drawing cold blue shadows from the trees.
+
+     Violet now, in veil on veil of evening
+     The hills across from Cromwell grow dreamy and far;
+15   A wood-thrush is singing soft as a viol
+     In the heart of the hollow where the dark pools are;
+     The primrose has opened her pale yellow flowers
+     And heaven is lighting star after star.
+
+     Places I love come back to me like music—
+20   Mid-ocean, midnight, the waves buzz drowsily;
+     In the ship's deep churning the eerie phosphorescence
+     Is like the souls of people who were drowned at sea,
+     And I can hear a man's voice, speaking, hushed, insistent,
+     At midnight, in mid-ocean, hour on hour to me.
+
+hemlocks: evergreen trees
+iridescent: shining with shifting rainbow colors
+viol: an old stringed instrument played with a bow
+phosphorescence: a soft glow given off by tiny living things in seawater at night",How does the final stanza (lines 19–24) differ from the three stanzas before it?,It moves to the sea at night and ends with a voice instead of a landscape.,It returns to the oak woods that the speaker described in the first stanza.,It reveals that the speaker is afraid of the ocean.,It explains why the speaker left the places described earlier.,A,"Stanzas 1–3 each bring back a scene on land: oak woods, snowy hills, and hills at evening. The final stanza, though it repeats the opening words, is set ""Mid-ocean, midnight"" (line 20). It closes on a sound rather than a view: the speaker can ""hear a man's voice, speaking, hushed, insistent"" (line 23). The poem ends with a memory centered on a person, not a landscape.
+
+Tutor tip: Have the student list where each stanza takes place and what the speaker sees or hears there, then look for what changes in the last one.","Students choose the return to the oak woods because line 19 repeats line 1. The repeated words bring back the opening idea, but the place described is new.",,Provisional,,,,"Correct. The first three stanzas take place on land: woods, snowy hills, and hills at evening. The last stanza is set ""Mid-ocean, midnight"" (line 20) and ends with ""a man's voice, speaking, hushed, insistent"" (line 23).","Incorrect. Line 19 repeats line 1, which may suggest a return, but the setting moves to ""Mid-ocean, midnight"" (line 20). The oak woods are not mentioned again.","Incorrect. The glow in the water is ""eerie"" (line 21), but the speaker never expresses fear, and the stanza begins by naming these as ""Places I love"" (line 19).",Incorrect. The poem never says why or whether the speaker left any place. This choice is unsupported.,,,,,,Claude (writer),New item.
+ELA-RC-318,RC-P303,Claude,RC,Module 1,RC-EV,Multiple Choice Question,"In this poem, the speaker remembers several places.
+
+Places
+by Sara Teasdale
+
+     Places I love come back to me like music,
+     Hush me and heal me when I am very tired;
+     I see the oak woods at Saxton's flaming
+     In a flare of crimson by the frost newly fired;
+ 5   And I am thirsty for the spring in the valley
+     As for a kiss ungiven and long desired.
+
+     I know a bright world of snowy hills at Boonton,
+     A blue and white dazzling light on everything one sees,
+     The ice-covered branches of the hemlocks sparkle
+10   Bending low and tinkling in the sharp thin breeze,
+     And iridescent crystals fall and crackle on the snow-crust
+     With the winter sun drawing cold blue shadows from the trees.
+
+     Violet now, in veil on veil of evening
+     The hills across from Cromwell grow dreamy and far;
+15   A wood-thrush is singing soft as a viol
+     In the heart of the hollow where the dark pools are;
+     The primrose has opened her pale yellow flowers
+     And heaven is lighting star after star.
+
+     Places I love come back to me like music—
+20   Mid-ocean, midnight, the waves buzz drowsily;
+     In the ship's deep churning the eerie phosphorescence
+     Is like the souls of people who were drowned at sea,
+     And I can hear a man's voice, speaking, hushed, insistent,
+     At midnight, in mid-ocean, hour on hour to me.
+
+hemlocks: evergreen trees
+iridescent: shining with shifting rainbow colors
+viol: an old stringed instrument played with a bow
+phosphorescence: a soft glow given off by tiny living things in seawater at night",Which line best supports the idea that remembering these places calms the speaker?,"""I know a bright world of snowy hills at Boonton,"" (line 7)","""Hush me and heal me when I am very tired;"" (line 2)","""The hills across from Cromwell grow dreamy and far;"" (line 14)","""Mid-ocean, midnight, the waves buzz drowsily;"" (line 20)",B,"The claim is about the effect of the memories on the speaker. Line 2 says the remembered places ""Hush me and heal me when I am very tired."" To hush is to quiet and to heal is to make well, so the memories calm the speaker. The other lines describe the places themselves; words like ""dreamy"" and ""drowsily"" describe the hills and the waves, not the speaker.
+
+Tutor tip: Have the student check who or what each calm-sounding word describes: the speaker, or the place.","Students choose a line with a calm-sounding word, ""dreamy"" or ""drowsily."" Those words describe the scenery, not the speaker's feelings.",,Provisional,,,,"Incorrect. This line describes a place, not its effect on the speaker.","Correct. The remembered places ""Hush"" and ""heal"" the speaker when the speaker is tired. This line names the calming effect directly.","Incorrect. The word ""dreamy"" describes how the hills look as evening falls, not how the speaker feels.","Incorrect. The word ""drowsily"" describes the sound of the waves, not the effect of the memories on the speaker.",,,,,,Claude (writer),New item.
+ELA-RC-319,RC-P303,Claude,RC,Module 1,RC-TXT; RC-ANL,Multi-Select,"In this poem, the speaker remembers several places.
+
+Places
+by Sara Teasdale
+
+     Places I love come back to me like music,
+     Hush me and heal me when I am very tired;
+     I see the oak woods at Saxton's flaming
+     In a flare of crimson by the frost newly fired;
+ 5   And I am thirsty for the spring in the valley
+     As for a kiss ungiven and long desired.
+
+     I know a bright world of snowy hills at Boonton,
+     A blue and white dazzling light on everything one sees,
+     The ice-covered branches of the hemlocks sparkle
+10   Bending low and tinkling in the sharp thin breeze,
+     And iridescent crystals fall and crackle on the snow-crust
+     With the winter sun drawing cold blue shadows from the trees.
+
+     Violet now, in veil on veil of evening
+     The hills across from Cromwell grow dreamy and far;
+15   A wood-thrush is singing soft as a viol
+     In the heart of the hollow where the dark pools are;
+     The primrose has opened her pale yellow flowers
+     And heaven is lighting star after star.
+
+     Places I love come back to me like music—
+20   Mid-ocean, midnight, the waves buzz drowsily;
+     In the ship's deep churning the eerie phosphorescence
+     Is like the souls of people who were drowned at sea,
+     And I can hear a man's voice, speaking, hushed, insistent,
+     At midnight, in mid-ocean, hour on hour to me.
+
+hemlocks: evergreen trees
+iridescent: shining with shifting rainbow colors
+viol: an old stringed instrument played with a bow
+phosphorescence: a soft glow given off by tiny living things in seawater at night",Which two phrases from the poem appeal mainly to the sense of hearing? Select two answers.,"""A wood-thrush is singing soft as a viol"" (line 15)","""A blue and white dazzling light"" (line 8)","""the waves buzz drowsily"" (line 20)","""Violet now, in veil on veil of evening"" (line 13)","A, C","Two phrases describe sounds. In line 15 a wood-thrush is ""singing soft as a viol,"" a sound compared to a stringed instrument. In line 20 ""the waves buzz drowsily,"" and to buzz is to make a sound. The other phrases describe colors and light: ""dazzling light,"" ""Violet,"" and the glow of the ""phosphorescence.""
+
+Tutor tip: Have the student ask of each phrase, ""Could I hear this with my eyes closed?""","Students choose the phosphorescence because ""eerie"" sounds spooky, like a noise in the dark. The glossary explains that phosphorescence is a glow, which is seen, not heard.",,Provisional,,,,"Correct. A bird's singing, compared to a stringed instrument, is a sound.",Incorrect. Color and dazzling light appeal to sight.,"Correct. The word ""buzz"" names a sound; the speaker is describing what the waves sound like at night.","Incorrect. This describes the color and dimming light of evening, which appeal to sight.","""the eerie phosphorescence"" (line 21)","Incorrect. Phosphorescence is a glow in the water, something seen. The word ""eerie"" gives it a strange feeling, but the image is of light, not sound.",,,"{""ms"": {""selectCount"": 2, ""instruction"": ""Select two answers."", ""solutionExplanation"": ""Two phrases describe sounds. In line 15 a wood-thrush is \""singing soft as a viol,\"" a sound compared to a stringed instrument. In line 20 \""the waves buzz drowsily,\"" and to buzz is to make a sound. The other phrases describe colors and light: \""dazzling light,\"" \""Violet,\"" and the glow of the \""phosphorescence.\""\n\nTutor tip: Have the student ask of each phrase, \""Could I hear this with my eyes closed?\""""}}",Claude (writer),New item.
+ELA-RC-320,RC-P304,Claude,RC,Module 1,RC-MI; RC-THE,Multiple Choice Question,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song",Which statement best describes a central idea of the poem?,People should not keep wild birds as pets.,"Spring is a joyful season that makes every creature, caged or free, want to sing.",The speaker understands the caged bird's pain and its longing to be free.,Birds sing mainly to warn one another of danger.,C,"Each stanza begins and ends with the speaker's claim ""I know"": what the caged bird feels, why it beats its wing, and why it sings. The bird longs to be ""on the bough a-swing"" (line 11) and ""would be free"" (line 17), and its song is ""a prayer"" (line 19), not joy. The central idea is the speaker's deep understanding of the bird's suffering and its longing for freedom.
+
+Tutor tip: Have the student count how many times the speaker says ""I know,"" then say what the speaker knows.",Students choose the choice about pets because the poem shows a suffering caged bird. The poem describes and explains the bird's pain; it never argues about what people should do.,,Provisional,,,,Incorrect. The poem never says what people should do. It describes what the caged bird feels and why it sings. This choice is unsupported.,"Incorrect. The free bird sings in spring (line 5), but the caged bird's song ""is not a carol of joy or glee"" (line 18).","Correct. Every stanza begins and ends with ""I know,"" and the speaker explains the bird's feelings, its pain, and its song, a plea from a bird that ""would be free"" (line 17).","Incorrect. The poem never mentions warnings. It says the caged bird's song is ""a prayer"" (line 19).",,,,,,Claude (writer),New item.
+ELA-RC-321,RC-P304,Claude,RC,Module 2,RC-TXT; RC-MI,Multiple Choice Question,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song",How does the first stanza (lines 1–7) contribute to the development of a central idea of the poem?,"It shows the bright spring world the bird cannot join, setting up its pain later.",It shows that the caged bird is content as long as it can sit and watch the spring.,It explains how the bird was captured and why it was put in a cage.,It shows that the speaker's love of nature is the poem's main subject.,A,"The first stanza lists the signs of spring: the bright sun, the soft wind in ""the springing grass"" (line 3), the river, ""the first bird"" singing, and the first bud opening (line 5). The stanza begins and ends with ""I know what the caged bird feels,"" so these are things the bird can sense but cannot reach. This free, bright world sets up the contrast with the bird's captivity, its struggle in stanza 2, and its sorrowful song in stanza 3.
+
+Tutor tip: Have the student list the things in the first stanza that the caged bird cannot do or reach, then explain how that list makes the next stanza more painful.",Students choose the speaker's love of nature because the stanza is full of natural beauty. The lines that open and close the stanza tie that beauty to what the caged bird feels.,,Provisional,,,,"Correct. Sun on ""the upland slopes"" (line 2), wind in the grass, a flowing river, and ""the first bird"" singing (line 5) make up a world the caged bird cannot join. The stanza is framed by ""I know what the caged bird feels,"" so this beauty is what the bird longs for, and stanzas 2 and 3 show the pain of that longing.","Incorrect. The first line ends with ""alas!"", a cry of sorrow, and the next stanza shows the bird beating its wing ""Till its blood is red on the cruel bars"" (line 9).",Incorrect. The poem never says how the bird came to be caged. This choice is unsupported.,"Incorrect. The nature details matter because of what they mean to the caged bird. The stanza begins and ends with ""I know what the caged bird feels"" (lines 1 and 7), which keeps the focus on the bird.",,,,,,Claude (writer),New item.
+ELA-RC-322,RC-P304,Claude,RC,Module 1,RC-VOC; RC-THE,Multiple Choice Question,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song","In line 9, the speaker calls the bars of the cage ""cruel."" What does this word choice convey?",The bars are badly made and have sharp edges.,"The bars are weak and about to break, so the bird will soon escape and be free.",The bird is cruel to itself.,"The speaker sees the cage as a cause of suffering, not just a container.",D,"Objects cannot be cruel, so calling the bars ""cruel"" gives them a human quality. The word shows how the speaker sees the cage: as something that causes suffering, since the bird beats its wing against the bars ""Till its blood is red"" (line 9). The word expresses the speaker's sorrow and anger at the bird's captivity.
+
+Tutor tip: Have the student ask, ""Can bars really be cruel?"" and then explain what the speaker is saying about the cage by using that word.","Students choose the sharp-edges choice because the bird bleeds on the bars. Line 8 shows the bird ""beats his wing"" against them; the bleeding comes from that struggle, and ""cruel"" shows how the speaker feels about the cage.",,Provisional,,,,"Incorrect. This reads ""cruel"" as a description of how the bars are built. The bird bleeds because it beats its wing against them again and again (lines 8–9), not because they are poorly made.","Incorrect. Nothing suggests the bars are breaking. The bird ""must fly back to his perch and cling"" (line 10).","Incorrect. The word describes the bars, not the bird. The speaker sympathizes with the bird and explains why it struggles.","Correct. Bars cannot really be cruel. Giving them this quality shows the speaker's view that the cage itself causes the bird's pain, as the bird beats its wing ""Till its blood is red on the cruel bars"" (line 9).",,,,,,Claude (writer),New item.
+ELA-RC-323,RC-P304,Claude,RC,Module 2,RC-INF,Multiple Choice Question,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song","Read lines 12–13: ""And a pain still throbs in the old, old scars / And they pulse again with a keener sting."" What do these lines suggest about the bird?","It was caught only recently, so the cage has never hurt it in any way before.","It has struggled many times, and each struggle makes old wounds hurt more.",Its old injuries have healed and no longer cause pain.,Another bird kept in the same cage has attacked it and hurt it.,B,"The bird has ""old, old scars,"" so it has been hurt many times before. A pain ""still throbs"" in them, and they ""pulse again with a keener sting."" The words ""again"" and ""keener"" show that each new struggle against the bars brings back the old pain more sharply. The lines suggest a long, repeated struggle that keeps hurting more.
+
+Tutor tip: Have the student explain what ""old, old"" and ""again"" each tell about how long the bird has been struggling.","Students choose the healed-injuries choice because scars usually mean a wound has closed. These scars ""still"" throb and ""pulse again,"" so the pain has not ended.",,Provisional,,,,"Incorrect. The phrase ""old, old scars"" shows injuries from long before. This choice is contradicted by the lines.","Correct. Scars come from earlier injuries, and ""old, old"" shows they are very old. They ""pulse again with a keener sting,"" so each new struggle reopens the old pain more sharply.","Incorrect. The pain ""still throbs"" in the scars. This choice is contradicted by the lines.",Incorrect. The poem mentions no other bird in the cage. The injuries come from the bird beating its wing against the bars (lines 8–9). This choice is unsupported.,,,,,,Claude (writer),New item.
+ELA-RC-324,RC-P304,Claude,RC,Module 1,RC-EV,Multiple Choice Question,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song",Which line best supports the idea that the caged bird's song does not express happiness?,"""When the first bird sings and the first bud opes,"" (line 5)","""When he fain would be on the bough a-swing;"" (line 11)","""It is not a carol of joy or glee,"" (line 18)","""And the river flows like a stream of glass;"" (line 4)",C,"The claim is about the caged bird's song. In the third stanza the speaker explains why the caged bird sings and says, ""It is not a carol of joy or glee"" (line 18). The song is ""a prayer"" (line 19) instead. The other lines describe a free bird, the caged bird's wish, or the world outside.
+
+Tutor tip: Have the student check that the chosen line is about the caged bird's song, not about another bird or another part of the poem.",Students choose line 5 because it mentions a bird singing. That bird is free and singing in spring; the claim is about the caged bird's song.,,Provisional,,,,Incorrect. This bird is singing in the free world of spring. It is not the caged bird.,"Incorrect. This line shows what the caged bird wishes for, not what its song expresses.","Correct. This line, about the caged bird's song, says directly that the song is not joyful.",Incorrect. This line describes the world outside the cage and says nothing about the bird's song.,,,,,,Claude (writer),New item.
+ELA-RC-325,RC-P304,Claude,RC,Module 2,RC-TXT; RC-ANL,Drag and Drop,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song",Each stanza of the poem focuses on a different part of the caged bird's experience. Match each stanza with the description that best fits it.,,,,,See TEI Spec,"Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing ""Till its blood is red on the cruel bars"" (line 9), while old scars ""pulse again with a keener sting"" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which ""is not a carol of joy or glee"" (line 18) but a prayer. No person who caged the bird appears, and nothing shows the bird expects its plea to win its freedom.
+
+Tutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions.","Students place ""anger at the person who caged it"" with stanza 2 because of the ""cruel bars."" No such person appears in the poem; stanza 2 is about the bird's own struggle against the cage.",,Provisional,,,,,,,,,,,,"{""dnd"": {""instruction"": ""Move one description into each box. Not all descriptions will be used."", ""pool"": [{""id"": ""d1"", ""text"": ""the free, growing world outside that the bird cannot join"", ""explanation"": ""Belongs with stanza 1. Lines 2–5 describe the bright sun, soft wind, flowing river, singing bird and opening bud of spring, the world the caged bird cannot reach.""}, {""id"": ""d2"", ""text"": ""the bird's painful, repeated struggle against the cage"", ""explanation"": ""Belongs with stanza 2. The bird beats its wing \""Till its blood is red on the cruel bars\"" (line 9), and old scars \""pulse again\"" (line 13).""}, {""id"": ""d3"", ""text"": ""what the bird's song truly expresses"", ""explanation"": ""Belongs with stanza 3. The song \""is not a carol of joy or glee\"" (line 18) but \""a prayer that he sends from his heart's deep core\"" (line 19).""}, {""id"": ""d4"", ""text"": ""the bird's anger at the person who caged it"", ""explanation"": ""Not used. No person who caged the bird appears in the poem. The bars are called \""cruel\"" (line 9), and the bird's song is a prayer, not an angry cry.""}, {""id"": ""d5"", ""text"": ""the bird's belief that its song will soon win its freedom"", ""explanation"": ""Not used. Stanza 3 calls the song a prayer and a plea flung \""upward to Heaven\"" (line 20); a plea asks for freedom, and nothing shows the bird expects to get it.""}], ""zones"": [{""id"": ""z1"", ""prompt"": ""Stanza 1 (lines 1–7)""}, {""id"": ""z2"", ""prompt"": ""Stanza 2 (lines 8–14)""}, {""id"": ""z3"", ""prompt"": ""Stanza 3 (lines 15–21)""}], ""correctMapping"": {""z1"": ""d1"", ""z2"": ""d2"", ""z3"": ""d3""}, ""solutionExplanation"": ""Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \""Till its blood is red on the cruel bars\"" (line 9), while old scars \""pulse again with a keener sting\"" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \""is not a carol of joy or glee\"" (line 18) but a prayer. No person who caged the bird appears, and nothing shows the bird expects its plea to win its freedom.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions.""}}",Claude (writer),New item.
+ELA-RC-326,RC-P304,Claude,RC,Module 2,RC-ANL; RC-INF,Multiple Choice Question,"In this poem, the speaker describes a bird kept in a cage.
+
+Sympathy
+by Paul Laurence Dunbar
+
+     I know what the caged bird feels, alas!
+     When the sun is bright on the upland slopes;
+     When the wind stirs soft through the springing grass,
+     And the river flows like a stream of glass;
+ 5   When the first bird sings and the first bud opes,
+     And the faint perfume from its chalice steals—
+     I know what the caged bird feels!
+
+     I know why the caged bird beats his wing
+     Till its blood is red on the cruel bars;
+10   For he must fly back to his perch and cling
+     When he fain would be on the bough a-swing;
+     And a pain still throbs in the old, old scars
+     And they pulse again with a keener sting—
+     I know why he beats his wing!
+
+15   I know why the caged bird sings, ah me,
+     When his wing is bruised and his bosom sore,—
+     When he beats his bars and he would be free;
+     It is not a carol of joy or glee,
+     But a prayer that he sends from his heart's deep core,
+20   But a plea, that upward to Heaven he flings—
+     I know why the caged bird sings!
+
+upland: high ground
+opes: opens
+chalice: a cup; here, the cup-shaped part of a flower
+fain: gladly
+a-swing: swinging
+bosom: chest
+keener: sharper
+carol: a song","The poem is titled ""Sympathy."" How does the speaker's repeated statement ""I know"" help develop the idea in the title?",It suggests the speaker feels the bird's pain as if sharing its longing.,It shows that the speaker has studied birds closely and is an expert on their behavior.,It shows that the speaker pities the bird but cannot really understand it.,It shows the speaker boasting to readers about knowing more than they do.,A,"Each stanza begins and ends with ""I know"": what the caged bird feels, why it beats its wing, why it sings. These are inner experiences, not facts anyone could observe. By claiming to know them, and by sighing ""alas!"" (line 1) and ""ah me"" (line 15), the speaker suggests feeling the bird's pain as if it were the speaker's own. That shared suffering is the sympathy named in the title.
+
+Tutor tip: Have the student list the three things the speaker says ""I know,"" then ask how a person could know those things about a bird.","Students choose the pity choice because ""sympathy"" can mean feeling sorry for someone. The speaker does more than feel sorry; the repeated ""I know"" claims full understanding.",,Provisional,,,,"Correct. The speaker claims to know the bird's feelings, the reason for its struggle, and the meaning of its song. Knowing another's suffering this closely suggests the speaker shares it, and that shared feeling is what sympathy means here.","Incorrect. This treats ""I know"" as scientific knowledge. The speaker knows feelings, ""what the caged bird feels"" (line 1), not facts about bird behavior, and the poem never mentions study.","Incorrect. This contradicts the poem. The speaker says ""I know"" again and again, claiming full understanding.","Incorrect. The speaker's tone is sorrowful, not proud: ""alas!"" (line 1) and ""ah me"" (line 15).",,,,,,Claude (writer),New item.

@@ -97,7 +97,14 @@
           "isCorrect": true,
           "explanation": "Correct. The speaker asks what the wall is for: \"Before I built a wall I'd ask to know / What I was walling in or walling out\" (lines 32–33). The neighbor answers only with his father's saying and \"will not go behind\" it (line 43). The poem is built on this contrast."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was the longest choice by 1.49x; key shortened and choice B lengthened. Choice B's explanation said the neighbor stated a reason he never gives; now tied to the speaker's cows question."
+      }
     },
     {
       "id": "ELA-RC-302",
@@ -155,7 +162,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The speaker does not repair it alone: \"I let my neighbour know beyond the hill; / And on a day we meet to walk the line\" (lines 12–13). Lines 1–11 describe the damage calmly, with no sign of anger."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.84x the longest wrong choice; key shortened and all three distractors lengthened, explanations still match."
+      }
     },
     {
       "id": "ELA-RC-303",
@@ -213,7 +227,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The speaker is eager to argue, not too tired. Right after this line, the speaker imagines asking the neighbor a string of pointed questions (lines 30–34)."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-304",
@@ -271,7 +292,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This reads \"darkness\" literally. Line 42 says the darkness is \"Not of woods only and the shade of trees,\" which signals a meaning beyond actual shadow. Nothing in the poem mentions night."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Stem quoted the dated term in line 40 and the key rested on it; rewritten to lines 41-42 with distinct menace, mood and literal-night distractors, and the term removed from every field. Pearson source updated to A 1-5, loose."
+      }
     },
     {
       "id": "ELA-RC-305",
@@ -328,7 +356,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This is the neighbor's reason for keeping the wall. It argues the opposite of the claim."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-306",
@@ -398,6 +433,13 @@
         "selectCount": 2,
         "instruction": "Select two answers.",
         "solutionExplanation": "Two statements are supported. First, the speaker takes part in the repair while doubting the wall: \"I let my neighbour know beyond the hill\" (line 12), yet \"There where it is we do not need the wall\" (line 23). Second, the speaker wants the neighbor to reach a new idea himself: \"I'd rather / He said it for himself\" (lines 37–38). The elves are a joke the speaker never even says aloud, the cows are named only to be ruled out, and nothing compares the speaker's feelings about the hunters and the neighbor.\n\nTutor tip: For each choice, have the student point to the exact line that proves it; a choice with no line to point to is out."
+      },
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
       }
     },
     {
@@ -456,7 +498,14 @@
           "isCorrect": true,
           "explanation": "Correct. The neighbor's whole speech is \"Good fences make good neighbours,\" a saying from his father (line 43). The speaker reasons about trees and cows and wonders what the wall is walling in or out (lines 30–34). The contrast in their words is a contrast in how they think."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-308",
@@ -514,7 +563,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The speaker never apologizes. \"Only, my secret's mine, and I won't tell\" (line 6) is confident, not humble."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-309",
@@ -571,7 +627,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The secret is never told. The poem ends with \"Perhaps my secret I may say, / Or you may guess\" (lines 33–34), so even summer brings only a maybe."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 2.03x the longest wrong choice; key shortened and distractors lengthened."
+      }
     },
     {
       "id": "ELA-RC-310",
@@ -629,7 +692,14 @@
           "isCorrect": true,
           "explanation": "Correct. The speaker has just listed \"a shawl, / A veil, a cloak, and other wraps\" (lines 11–12) and refuses to \"ope to every one who taps\" (line 13). The mask continues this picture: the speaker keeps private thoughts covered the way wraps keep out the cold, just as the secret stays covered."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Tag RC-VOC did not fit a symbol (now RC-ANL, RC-INF), and the key was 1.38x the longest wrong choice; key shortened. Its missing final period was then added."
+      }
     },
     {
       "id": "ELA-RC-311",
@@ -687,7 +757,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The lines describe what the drafts would do if the speaker let them in (lines 13–14), not damage that has already happened."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Tag RC-VOC did not fit a sound device (now RC-TXT, RC-THE); key also shortened to remove a length cue."
+      }
     },
     {
       "id": "ELA-RC-312",
@@ -745,7 +822,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The speaker thanks the listener but never apologizes, and the playful refusal goes on into the next stanza."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Explanations read 'Believe' as 'I believe you', a disputed reading; now rest on 'for good-will' (line 21). Quotes updated to the 1876 text's 'good-will'."
+      }
     },
     {
       "id": "ELA-RC-313",
@@ -802,7 +886,14 @@
           "isCorrect": true,
           "explanation": "Correct. May is a pleasant, flowering month, yet the speaker will not trust it, because a single frost could kill its flowers. The lines show both parts of the claim: a pleasant time and a sudden change."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-314",
@@ -860,7 +951,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The ship appears only in the last stanza, and the poem never compares travel with staying home."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-315",
@@ -918,7 +1016,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. Red can suggest anger, but these woods are among the \"Places I love\" (line 1), memories that \"heal\" the speaker (line 2)."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.40x the longest wrong choice; key shortened and choice D lengthened."
+      }
     },
     {
       "id": "ELA-RC-316",
@@ -975,7 +1080,14 @@
           "isCorrect": true,
           "explanation": "Correct. The comparison sets the speaker's wish for the valley spring beside a wish for \"a kiss ungiven and long desired,\" a wish held for a long time and never granted. The speaker's longing for the place is that deep."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.56x the longest wrong choice; key shortened and its explanation matched to the new wording."
+      }
     },
     {
       "id": "ELA-RC-317",
@@ -1032,7 +1144,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The poem never says why or whether the speaker left any place. This choice is unsupported."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.65x the longest wrong choice; key shortened and choice B lengthened."
+      }
     },
     {
       "id": "ELA-RC-318",
@@ -1089,7 +1208,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The word \"drowsily\" describes the sound of the waves, not the effect of the memories on the speaker."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-319",
@@ -1159,6 +1285,13 @@
         "selectCount": 2,
         "instruction": "Select two answers.",
         "solutionExplanation": "Two phrases describe sounds. In line 15 a wood-thrush is \"singing soft as a viol,\" a sound compared to a stringed instrument. In line 20 \"the waves buzz drowsily,\" and to buzz is to make a sound. The other phrases describe colors and light: \"dazzling light,\" \"Violet,\" and the glow of the \"phosphorescence.\"\n\nTutor tip: Have the student ask of each phrase, \"Could I hear this with my eyes closed?\""
+      },
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
       }
     },
     {
@@ -1217,7 +1350,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The poem never mentions warnings. It says the caged bird's song is \"a prayer\" (line 19)."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.49x the longest wrong choice; key shortened and choice B lengthened."
+      }
     },
     {
       "id": "ELA-RC-321",
@@ -1275,7 +1415,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The nature details matter because of what they mean to the caged bird. The stanza begins and ends with \"I know what the caged bird feels\" (lines 1 and 7), which keeps the focus on the bird."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.61x the longest wrong choice; key shortened and choices B and C lengthened."
+      }
     },
     {
       "id": "ELA-RC-322",
@@ -1333,7 +1480,14 @@
           "isCorrect": true,
           "explanation": "Correct. Bars cannot really be cruel. Giving them this quality shows the speaker's view that the cage itself causes the bird's pain, as the bird beats its wing \"Till its blood is red on the cruel bars\" (line 9)."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-323",
@@ -1390,7 +1544,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The poem mentions no other bird in the cage. The injuries come from the bird beating its wing against the bars (lines 8–9). This choice is unsupported."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Key was 1.70x the longest wrong choice; key shortened and distractors lengthened. Choice D's explanation now says the poem mentions no other bird."
+      }
     },
     {
       "id": "ELA-RC-324",
@@ -1447,7 +1608,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This line describes the world outside the cage and says nothing about the bird's song."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     },
     {
       "id": "ELA-RC-325",
@@ -1525,6 +1693,13 @@
           "z3": "d3"
         },
         "solutionExplanation": "Stanza 1 lists the signs of spring outside the cage: sun, wind, river, a singing bird, an opening bud. These make up the free world the bird cannot join. Stanza 2 shows the bird beating its wing \"Till its blood is red on the cruel bars\" (line 9), while old scars \"pulse again with a keener sting\" (line 13): a painful, repeated struggle. Stanza 3 explains the song, which \"is not a carol of joy or glee\" (line 18) but a prayer. No person who caged the bird appears, and nothing shows the bird expects its plea to win its freedom.\n\nTutor tip: Have the student read only the first line of each stanza aloud (feels, beats his wing, sings) and use those verbs to sort the descriptions."
+      },
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. Too easy for Module 2; obvious distractor d5 replaced with a subtler one (song will win freedom), explanation and nested solution updated."
       }
     },
     {
@@ -1583,7 +1758,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The speaker's tone is sorrowful, not proud: \"alas!\" (line 1) and \"ah me\" (line 15)."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "Claude (independent reviewer)",
+        "reviewedAt": "2026-12-14",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path, quotations and line numbers, tags, module, Tutor tip, Pearson citation and label checked. No issues."
+      }
     }
   ]
 }
