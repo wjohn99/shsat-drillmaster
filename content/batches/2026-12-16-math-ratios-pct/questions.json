@@ -1,0 +1,1444 @@
+{
+  "batch": "2026-12-16-math-ratios-pct",
+  "description": "24 new original SHSAT Math items in ratios, rates, proportions and percent (percent change, percent of a whole and finding the whole, successive discounts and tax, unit rates and better buys, rate, time and distance, proportional relationships and scale, ratio tables and part-to-part versus part-to-whole ratios, mixtures, unit conversion with rates, and pay). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 12 Module 1 and 12 Module 2; 15 MC4, 2 INDY-CGT, 4 INDY-EE, 2 INDY-MS, 1 INDY-DND; 20 loose and 4 close. All items are Provisional until independent review and a second team member's review.",
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "questions": [
+    {
+      "id": "MATH-APP-201",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "Last year, a school's robotics club had 80 members. This year, the club has 50 members. By what percent did the number of members decrease?",
+      "choices": [
+        {
+          "id": "MATH-APP-201-a",
+          "label": "A",
+          "text": "30%",
+          "isCorrect": false,
+          "explanation": "This is the drop in members, 80 − 50 = 30, written as a percent. The percent decrease compares the drop with the original number: 30 ÷ 80 = 0.375."
+        },
+        {
+          "id": "MATH-APP-201-b",
+          "label": "B",
+          "text": "37.5%",
+          "isCorrect": true,
+          "explanation": "Correct. The decrease is 80 − 50 = 30 members, and 30 ÷ 80 = 0.375 = 37.5%."
+        },
+        {
+          "id": "MATH-APP-201-c",
+          "label": "C",
+          "text": "60%",
+          "isCorrect": false,
+          "explanation": "This divides the decrease by the new number of members: 30 ÷ 50 = 0.6. A percent decrease uses the original number, 80, as the base."
+        },
+        {
+          "id": "MATH-APP-201-d",
+          "label": "D",
+          "text": "62.5%",
+          "isCorrect": false,
+          "explanation": "This is 50 ÷ 80 = 0.625, the new number as a percent of the original. That is the percent that is left; the decrease is 100% − 62.5% = 37.5%."
+        }
+      ],
+      "solutionExplanation": "The number of members went down by 80 − 50 = 30. Percent decrease = decrease ÷ original amount = 30 ÷ 80 = 0.375, which is 37.5%.\n\nTutor tip: If the student chose C, have them name the starting amount before dividing; if A, have them say what 30 counts (members, not percent); if D, have them subtract 62.5% from 100%.",
+      "commonTrap": "Students divide the decrease by the new number of members, 30 ÷ 50 = 60% (choice C). A percent change is measured from the starting amount, 80.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 50",
+        "skill": "Find a percent decrease between two amounts."
+      },
+      "matchType": "close",
+      "originalityNote": "D 50 asks for the percent decrease between two counts read from a table. This item keeps the one-step percent decrease with a new setting and new numbers and gives the counts in the stem, so it is labeled close.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-202",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "In a school orchestra, 18 students play the violin. These students make up 24% of the orchestra. How many students are in the orchestra?",
+      "choices": [
+        {
+          "id": "MATH-APP-202-a",
+          "label": "A",
+          "text": "4.32",
+          "isCorrect": false,
+          "explanation": "This finds 24% of 18: 0.24 × 18 = 4.32. But 18 is the part. The whole orchestra is the number that 18 is 24% of."
+        },
+        {
+          "id": "MATH-APP-202-b",
+          "label": "B",
+          "text": "22.32",
+          "isCorrect": false,
+          "explanation": "This adds 24% of 18 to 18: 18 + 4.32 = 22.32, as if the orchestra were 24% larger than the violin section. 18 is 24% of the orchestra, so 0.24 × n = 18."
+        },
+        {
+          "id": "MATH-APP-202-c",
+          "label": "C",
+          "text": "57",
+          "isCorrect": false,
+          "explanation": "This is the number of students who do not play the violin, 75 − 18 = 57. The question asks for the number of students in the whole orchestra."
+        },
+        {
+          "id": "MATH-APP-202-d",
+          "label": "D",
+          "text": "75",
+          "isCorrect": true,
+          "explanation": "Correct. 18 ÷ 0.24 = 75, and 24% of 75 is 18."
+        }
+      ],
+      "solutionExplanation": "The 18 violin players are 24% of the whole orchestra. If n is the number of students in the orchestra, then 0.24 × n = 18, so n = 18 ÷ 0.24 = 75. Check: 24% of 75 is 0.24 × 75 = 18.\n\nTutor tip: If the student chose A or B, have them say which number is the part and which is the whole; if C, have them reread what the question asks for.",
+      "commonTrap": "Students see a percent and a number and multiply, finding 24% of 18, which is 4.32 (choice A). Here 18 is the part, so it is 24% of the unknown whole.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 30",
+        "skill": "Use a part and a percent to work with the whole."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 30 gives a part and a whole and asks for the percent. This item gives the part and the percent and asks for the whole, which reverses the question target. The setting and numbers also differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-203",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "The regular price of a board game is $48 at two stores. Store A is selling the game for 25% off the regular price. Store B is selling the game for $8 off the regular price. How much more does the game cost at Store B than at Store A?",
+      "choices": [
+        {
+          "id": "MATH-APP-203-a",
+          "label": "A",
+          "text": "$4.00",
+          "isCorrect": true,
+          "explanation": "Correct. Store A charges 48 − 12 = $36 and Store B charges 48 − 8 = $40, a difference of $4.00."
+        },
+        {
+          "id": "MATH-APP-203-b",
+          "label": "B",
+          "text": "$12.00",
+          "isCorrect": false,
+          "explanation": "This is the amount taken off at Store A, 25% of $48 = $12. The question asks how the two final prices compare: $40 − $36 = $4.00."
+        },
+        {
+          "id": "MATH-APP-203-c",
+          "label": "C",
+          "text": "$17.00",
+          "isCorrect": false,
+          "explanation": "This subtracts $8 from 25 as if the 25% discount were $25 off: 25 − 8 = 17. The Store A discount is 25% of $48, which is $12."
+        },
+        {
+          "id": "MATH-APP-203-d",
+          "label": "D",
+          "text": "$28.00",
+          "isCorrect": false,
+          "explanation": "This takes both discounts off the same game: 48 − 12 − 8 = 28. Each store gives only its own discount, so the prices are $36 and $40."
+        }
+      ],
+      "solutionExplanation": "At Store A, the discount is 25% of $48: 0.25 × 48 = $12, so the price is 48 − 12 = $36. At Store B, the price is 48 − 8 = $40. The game costs 40 − 36 = $4.00 more at Store B.\n\nTutor tip: If the student chose B, have them write the price at each store before comparing; if C, have them say what 25% of $48 is in dollars; if D, have them check that each store gives only one discount.",
+      "commonTrap": "Students compare the percent with the dollar amount directly, 25 − 8 = 17 (choice C). Turn 25% of $48 into dollars, $12, before comparing.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 20",
+        "skill": "Find a percent of a price and use it to find a total cost."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 20 finds a cost from a quantity and a unit price and then adds a sales tax. This item compares a percent discount at one store with a dollar discount at another. The setting, steps and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-204",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "A bag holds only blue beads and white beads. The ratio of blue beads to white beads is 5:3. There are 18 more blue beads than white beads. How many beads are in the bag?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "72",
+          "72.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "144",
+          "explanation": "This treats the difference of 18 beads as one part: 8 × 18 = 144. Blue has 5 − 3 = 2 more parts than white, so one part is 18 ÷ 2 = 9 beads and the bag holds 8 × 9 = 72."
+        },
+        {
+          "answer": "45",
+          "explanation": "This is the number of blue beads, 5 × 9 = 45. The question asks for all the beads in the bag: 45 + 27 = 72."
+        },
+        {
+          "answer": "27",
+          "explanation": "This is the number of white beads, 3 × 9 = 27. The question asks for all the beads in the bag: 45 + 27 = 72."
+        }
+      ],
+      "solutionExplanation": "In the ratio 5:3, the blue beads are 5 parts and the white beads are 3 parts, so the blue beads have 5 − 3 = 2 more parts. These 2 parts are 18 beads, so each part is 18 ÷ 2 = 9 beads. The bag has 5 + 3 = 8 parts, or 8 × 9 = 72 beads. Check: 45 blue and 27 white beads are in the ratio 5:3, and 45 − 27 = 18.\n\nTutor tip: If the student entered 45 or 27, have them reread what the question asks for; if 144, have them say how many parts the difference of 18 beads covers.",
+      "commonTrap": "Students treat the difference of 18 beads as one part and get 8 × 18 = 144. The difference between 5 parts and 3 parts is 2 parts, so one part is 9 beads.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 25",
+        "skill": "Use a part-to-part ratio to find unknown quantities."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 25 gives one quantity in a part-to-part ratio and asks for the other. This item gives the difference between the two parts and asks for the total, which adds a step. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-205",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD"
+      ],
+      "stem": "Dana rode her bicycle 9 miles in 36 minutes at a constant speed. What was her speed in miles per hour?",
+      "choices": [
+        {
+          "id": "MATH-APP-205-a",
+          "label": "A",
+          "text": "0.25",
+          "isCorrect": false,
+          "explanation": "This is 9 ÷ 36 = 0.25 mile per minute. The question asks for miles per hour, and an hour has 60 minutes: 0.25 × 60 = 15."
+        },
+        {
+          "id": "MATH-APP-205-b",
+          "label": "B",
+          "text": "4",
+          "isCorrect": false,
+          "explanation": "This is 36 ÷ 9 = 4 minutes per mile, time divided by distance. Speed in miles per hour is distance divided by time in hours."
+        },
+        {
+          "id": "MATH-APP-205-c",
+          "label": "C",
+          "text": "5.4",
+          "isCorrect": false,
+          "explanation": "This multiplies the distance by the time in hours: 9 × 0.6 = 5.4. Speed is distance divided by time: 9 ÷ 0.6 = 15."
+        },
+        {
+          "id": "MATH-APP-205-d",
+          "label": "D",
+          "text": "15",
+          "isCorrect": true,
+          "explanation": "Correct. 36 minutes is 0.6 hour, and 9 ÷ 0.6 = 15 miles per hour."
+        }
+      ],
+      "solutionExplanation": "36 minutes is 36 ÷ 60 = 0.6 hour. Speed = distance ÷ time = 9 ÷ 0.6 = 15 miles per hour. Another way: 36 minutes goes into 60 minutes 60 ÷ 36 = 5/3 times, so in 1 hour Dana rides 9 × 5/3 = 15 miles.\n\nTutor tip: If the student chose A, have them say what units 9 ÷ 36 is in; if B, have them check which quantity goes on top for miles per hour; if C, have them estimate whether Dana goes farther or less far in a full hour than in 36 minutes.",
+      "commonTrap": "Students divide 9 by 36 and stop at 0.25 (choice A). That is miles per minute; there are 60 minutes in an hour, so 0.25 × 60 = 15 miles per hour.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 9",
+        "skill": "Use distance, time and speed with a minutes-to-hours conversion."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 9 gives a speed in miles per hour and a distance and asks for the time in minutes. This item gives the distance and the time in minutes and asks for the speed in miles per hour, so the question target and the direction of the conversion differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-206",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "NUM-RAT",
+        "DAT-GR"
+      ],
+      "stem": "The table shows the weight and price of four packages of the same brand of rice.\n\nWhich package has the lowest price per ounce?",
+      "choices": [
+        {
+          "id": "MATH-APP-206-a",
+          "label": "A",
+          "text": "Package P",
+          "isCorrect": false,
+          "explanation": "Package P has the lowest total price, $3.60, but it also holds the fewest ounces. Its price per ounce is 3.60 ÷ 12 = $0.30, more than Package R's $0.29."
+        },
+        {
+          "id": "MATH-APP-206-b",
+          "label": "B",
+          "text": "Package Q",
+          "isCorrect": false,
+          "explanation": "Package Q has the highest price per ounce, 4.80 ÷ 15 = $0.32. This choice comes from dividing ounces by price, 15 ÷ 4.80 = 3.125 ounces per dollar, and picking the smallest result. With ounces per dollar, the greatest value is the best buy."
+        },
+        {
+          "id": "MATH-APP-206-c",
+          "label": "C",
+          "text": "Package R",
+          "isCorrect": true,
+          "explanation": "Correct. 5.80 ÷ 20 = $0.29 per ounce, lower than P ($0.30), Q ($0.32) and S ($0.30)."
+        },
+        {
+          "id": "MATH-APP-206-d",
+          "label": "D",
+          "text": "Package S",
+          "isCorrect": false,
+          "explanation": "Package S is the largest package, but a larger package is not always the better buy. Its price per ounce is 9.00 ÷ 30 = $0.30, more than Package R's $0.29."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "caption": "Rice Packages",
+          "headers": [
+            "Package",
+            "Weight (ounces)",
+            "Price"
+          ],
+          "rows": [
+            [
+              "P",
+              "12",
+              "$3.60"
+            ],
+            [
+              "Q",
+              "15",
+              "$4.80"
+            ],
+            [
+              "R",
+              "20",
+              "$5.80"
+            ],
+            [
+              "S",
+              "30",
+              "$9.00"
+            ]
+          ]
+        }
+      },
+      "solutionExplanation": "Divide each price by the number of ounces. P: 3.60 ÷ 12 = $0.30. Q: 4.80 ÷ 15 = $0.32. R: 5.80 ÷ 20 = $0.29. S: 9.00 ÷ 30 = $0.30. The lowest price per ounce is $0.29, for Package R.\n\nTutor tip: If the student chose A or D, have them find the price of 1 ounce in each package; if B, have them say whether more ounces per dollar is a better or worse buy.",
+      "commonTrap": "Students pick the cheapest package (P) or the biggest package (S) without finding a unit price. Neither has the lowest price per ounce; Package R does, at $0.29.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 43",
+        "skill": "Compare unit prices to find the better buy."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 43 finds the difference in cost per item between two packs. This item asks which of four packages in a table has the lowest price per ounce, and its wrong answers come from choosing by total price, by size, or by an upside-down rate. The setting, format and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-207",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "An architect builds a model of a building using a scale of 1:50. This means 1 centimeter on the model represents 50 centimeters on the actual building. The model is 30 centimeters tall. How tall is the actual building, in meters? (1 meter = 100 centimeters)",
+      "choices": [
+        {
+          "id": "MATH-APP-207-a",
+          "label": "A",
+          "text": "0.6",
+          "isCorrect": false,
+          "explanation": "This divides by the scale: 30 ÷ 50 = 0.6. The actual building is larger than the model, so multiply: 30 × 50 = 1,500 centimeters."
+        },
+        {
+          "id": "MATH-APP-207-b",
+          "label": "B",
+          "text": "15",
+          "isCorrect": true,
+          "explanation": "Correct. 30 × 50 = 1,500 centimeters, and 1,500 ÷ 100 = 15 meters."
+        },
+        {
+          "id": "MATH-APP-207-c",
+          "label": "C",
+          "text": "150",
+          "isCorrect": false,
+          "explanation": "This divides 1,500 centimeters by 10 instead of 100. There are 100 centimeters in a meter, so 1,500 centimeters is 15 meters."
+        },
+        {
+          "id": "MATH-APP-207-d",
+          "label": "D",
+          "text": "1,500",
+          "isCorrect": false,
+          "explanation": "This is the height in centimeters, 30 × 50 = 1,500. The question asks for meters: 1,500 ÷ 100 = 15."
+        }
+      ],
+      "solutionExplanation": "Each centimeter on the model represents 50 centimeters on the building, so the building is 30 × 50 = 1,500 centimeters tall. Since 1 meter = 100 centimeters, 1,500 ÷ 100 = 15 meters.\n\nTutor tip: If the student chose D, have them reread the units the question asks for; if C, have them say how many centimeters are in a meter; if A, have them say whether the real building should be taller or shorter than the model.",
+      "commonTrap": "Students multiply by the scale and stop at 1,500 (choice D). That height is in centimeters; the question asks for meters, so divide by 100.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 1",
+        "skill": "Use a scale to find an actual measurement and convert units."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 1 asks how much of a diagram represents one unit of actual length. This item goes from a model height to an actual height with a ratio scale and then converts centimeters to meters. The setting, direction and steps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-208",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-MS",
+      "tags": [
+        "NUM-RAT",
+        "APP-RTD"
+      ],
+      "stem": "A car uses gasoline at a constant rate. It travels 84 miles on 3 gallons of gasoline. Which two statements are true? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-APP-208-a",
+          "label": "A",
+          "text": "The car travels 28 miles for each gallon of gasoline.",
+          "isCorrect": true,
+          "explanation": "Correct. 84 ÷ 3 = 28 miles per gallon."
+        },
+        {
+          "id": "MATH-APP-208-b",
+          "label": "B",
+          "text": "The car uses 28 gallons of gasoline for each mile.",
+          "isCorrect": false,
+          "explanation": "This puts the units of the rate the wrong way around. 84 ÷ 3 = 28 is miles per gallon; the car uses only 3 ÷ 84 = 1/28 gallon for each mile."
+        },
+        {
+          "id": "MATH-APP-208-c",
+          "label": "C",
+          "text": "The car travels 87 miles on 6 gallons of gasoline.",
+          "isCorrect": false,
+          "explanation": "This adds 3 to both quantities: 3 + 3 = 6 gallons and 84 + 3 = 87 miles. Six gallons is twice 3 gallons, so the car travels 2 × 84 = 168 miles."
+        },
+        {
+          "id": "MATH-APP-208-d",
+          "label": "D",
+          "text": "The car travels 140 miles on 5 gallons of gasoline.",
+          "isCorrect": true,
+          "explanation": "Correct. 5 × 28 = 140 miles."
+        },
+        {
+          "id": "MATH-APP-208-e",
+          "label": "E",
+          "text": "The car travels 420 miles on 5 gallons of gasoline.",
+          "isCorrect": false,
+          "explanation": "This multiplies 5 by 84, as if the car traveled 84 miles on each gallon: 5 × 84 = 420. The car travels 84 miles on 3 gallons, which is 28 miles per gallon, so 5 gallons gives 140 miles."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "The unit rate is 84 ÷ 3 = 28 miles per gallon, so A is true. On 5 gallons the car travels 5 × 28 = 140 miles, so D is true. B flips the units, C adds instead of multiplying (6 gallons is twice 3 gallons, so the car travels twice 84, or 168 miles), and E uses 84 as the miles for one gallon.\n\nTutor tip: If the student chose B, have them say which quantity is per gallon; if C, have them compare 6 gallons with 3 gallons and then compare the miles; if E, have them find the miles for 1 gallon first.",
+      "commonTrap": "Students add the same amount to both quantities: 3 more gallons and 3 more miles gives 87 miles on 6 gallons (choice C). In a proportional relationship, doubling the gallons doubles the miles: 168 miles.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 47",
+        "skill": "Find and use a unit rate in a proportional relationship."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 47 asks for the constant of proportionality from one pair of values. This item has students judge five statements about a unit rate and its uses, with wrong statements built on flipped units, additive thinking and a misused rate. The setting, format and structure differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-209",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-FIN"
+      ],
+      "stem": "Tanya works at a café and earns $15.50 per hour. Last week she worked 18 hours. She also received $42.00 in tips for the week. How much did Tanya earn last week in all?",
+      "choices": [
+        {
+          "id": "MATH-APP-209-a",
+          "label": "A",
+          "text": "$57.50",
+          "isCorrect": false,
+          "explanation": "This adds the hourly rate to the tips, 15.50 + 42.00 = 57.50. Tanya earns $15.50 for each of the 18 hours, so first multiply: 18 × 15.50 = 279.00."
+        },
+        {
+          "id": "MATH-APP-209-b",
+          "label": "B",
+          "text": "$279.00",
+          "isCorrect": false,
+          "explanation": "This is only her hourly pay, 18 × 15.50 = 279.00. She also received $42.00 in tips: 279.00 + 42.00 = 321.00."
+        },
+        {
+          "id": "MATH-APP-209-c",
+          "label": "C",
+          "text": "$321.00",
+          "isCorrect": true,
+          "explanation": "Correct. 18 × 15.50 = 279.00, and 279.00 + 42.00 = 321.00."
+        },
+        {
+          "id": "MATH-APP-209-d",
+          "label": "D",
+          "text": "$1,035.00",
+          "isCorrect": false,
+          "explanation": "This multiplies the tips by the hours too: 18 × (15.50 + 42.00) = 1,035.00. The $42.00 in tips was for the whole week, not for each hour."
+        }
+      ],
+      "solutionExplanation": "Her hourly pay for the week is 18 × $15.50 = $279.00. Adding the tips gives 279.00 + 42.00 = $321.00.\n\nTutor tip: If the student chose B, have them list every kind of money Tanya received; if A, have them say what $15.50 pays for; if D, have them reread whether the tips were per hour or for the week.",
+      "commonTrap": "Students find the hourly pay, $279.00, and forget the tips (choice B). The question asks for everything Tanya earned, so add the $42.00 in tips.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 4",
+        "skill": "Find a total amount from a rate of pay and a one-time amount."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 4 adds a down payment to a series of equal monthly payments. This item finds weekly earnings from an hourly rate and adds a separate amount of tips. The setting, rate and structure differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-210",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT",
+        "APP-RTD"
+      ],
+      "stem": "A leaky faucet drips 8 ounces of water every hour. At this rate, how many gallons of water does the faucet drip in one week? (1 gallon = 128 ounces)",
+      "choices": [
+        {
+          "id": "MATH-APP-210-a",
+          "label": "A",
+          "text": "0.4375",
+          "isCorrect": false,
+          "explanation": "This multiplies by 7 days as if the rate were per day: 8 × 7 = 56 ounces, and 56 ÷ 128 = 0.4375. The rate is per hour, and a week has 7 × 24 = 168 hours."
+        },
+        {
+          "id": "MATH-APP-210-b",
+          "label": "B",
+          "text": "1.5",
+          "isCorrect": false,
+          "explanation": "This is the water for one day: 8 × 24 = 192 ounces, and 192 ÷ 128 = 1.5 gallons. The question asks about one week, which is 7 days."
+        },
+        {
+          "id": "MATH-APP-210-c",
+          "label": "C",
+          "text": "10.5",
+          "isCorrect": true,
+          "explanation": "Correct. 8 × 168 = 1,344 ounces, and 1,344 ÷ 128 = 10.5 gallons."
+        },
+        {
+          "id": "MATH-APP-210-d",
+          "label": "D",
+          "text": "1,344",
+          "isCorrect": false,
+          "explanation": "This is the amount in ounces, 8 × 168 = 1,344. The question asks for gallons: 1,344 ÷ 128 = 10.5."
+        }
+      ],
+      "solutionExplanation": "One week has 7 × 24 = 168 hours. At 8 ounces per hour, the faucet drips 8 × 168 = 1,344 ounces. Since 1 gallon = 128 ounces, 1,344 ÷ 128 = 10.5 gallons.\n\nTutor tip: If the student chose A or B, have them write how many hours are in a week; if D, have them reread the unit the question asks for.",
+      "commonTrap": "Students multiply 8 ounces by 7 days and forget that each day has 24 hours, which gives 56 ounces, or 0.4375 gallon (choice A). The rate is per hour, so count the hours in a week: 168.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 32",
+        "skill": "Use a rate and unit conversions to find a total."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 32 converts a total number of cups to gallons through quarts. This item applies an hourly rate over a week and then converts ounces to gallons. The setting, rate and steps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-211",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-DND",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "A trail mix recipe uses only peanuts and raisins, in the ratio 3:2 by volume.\n\nComplete each sentence so that the trail mix keeps this ratio.",
+      "dnd": {
+        "instruction": "Move the correct answer to each box. Not all answers will be used.",
+        "pool": [
+          {
+            "id": "p1",
+            "text": "6",
+            "explanation": "Correct for the first box. 9 cups of peanuts is 3 parts of 3 cups each, so the raisins are 2 × 3 = 6 cups."
+          },
+          {
+            "id": "p2",
+            "text": "8",
+            "explanation": "Not used. 8 cups of raisins keeps the difference of 1 cup from 3:2 (9 − 1 = 8) instead of the ratio; 9:8 is not equal to 3:2. The right amount for 9 cups of peanuts is 6 cups. 8 is also the raisins, not the peanuts, in a 20-cup batch."
+          },
+          {
+            "id": "p3",
+            "text": "11",
+            "explanation": "Not used. 11 cups of peanuts adds 1 to the 10 cups of raisins, keeping the difference instead of the ratio. 10 cups of raisins is 2 parts of 5 cups, so the peanuts are 3 × 5 = 15 cups."
+          },
+          {
+            "id": "p4",
+            "text": "12",
+            "explanation": "Correct for the third box. A 20-cup batch is 5 parts of 4 cups each, so the peanuts are 3 × 4 = 12 cups."
+          },
+          {
+            "id": "p5",
+            "text": "15",
+            "explanation": "Correct for the second box. 10 cups of raisins is 2 parts of 5 cups each, so the peanuts are 3 × 5 = 15 cups."
+          },
+          {
+            "id": "p6",
+            "text": "30",
+            "explanation": "Not used. 30 treats the 20 cups as the raisins alone: 20 × 3/2 = 30. The 20 cups are the whole batch, peanuts and raisins together, so the peanuts are 3/5 of 20, or 12 cups."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "beforeText": "A batch with 9 cups of peanuts needs",
+            "afterText": "cups of raisins."
+          },
+          {
+            "id": "z2",
+            "beforeText": "A batch with 10 cups of raisins needs",
+            "afterText": "cups of peanuts."
+          },
+          {
+            "id": "z3",
+            "beforeText": "A batch with 20 cups of trail mix in all has",
+            "afterText": "cups of peanuts."
+          }
+        ],
+        "correctMapping": {
+          "z1": "p1",
+          "z2": "p5",
+          "z3": "p4"
+        }
+      },
+      "solutionExplanation": "In the ratio 3:2, peanuts are 3 parts and raisins are 2 parts. For 9 cups of peanuts, each part is 9 ÷ 3 = 3 cups, so the raisins are 2 × 3 = 6 cups. For 10 cups of raisins, each part is 10 ÷ 2 = 5 cups, so the peanuts are 3 × 5 = 15 cups. A 20-cup batch has 3 + 2 = 5 parts, so each part is 20 ÷ 5 = 4 cups and the peanuts are 3 × 4 = 12 cups.\n\nTutor tip: If the student put 8 or 11 in a box, have them check whether 9:8 or 11:10 is the same ratio as 3:2; if 30, have them say what the 20 cups count.",
+      "commonTrap": "Students keep the difference the same instead of the ratio: peanuts are 1 cup more than raisins in 3:2, so they put 8 cups of raisins with 9 cups of peanuts. Equivalent ratios come from multiplying both parts by the same number: 3:2 = 9:6.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 29",
+        "skill": "Complete a table of equivalent ratios, including a part-to-whole case."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 29 has students find a missing value in a proportional table. This item has students complete three sentences from one ratio, including one that gives the total and asks for a part. The setting, format and structure differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-212",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT",
+        "NUM-FR"
+      ],
+      "stem": "There are 60 cars in a parking lot. Of these cars, 45% are silver and 1/3 are black. The rest of the cars are other colors. How many cars are other colors?",
+      "choices": [
+        {
+          "id": "MATH-APP-212-a",
+          "label": "A",
+          "text": "13",
+          "isCorrect": true,
+          "explanation": "Correct. 27 silver cars and 20 black cars leave 60 − 27 − 20 = 13 cars."
+        },
+        {
+          "id": "MATH-APP-212-b",
+          "label": "B",
+          "text": "13.2",
+          "isCorrect": false,
+          "explanation": "This rounds 1/3 to 33%: 100% − 45% − 33% = 22%, and 22% of 60 is 13.2. One third of 60 is exactly 20 cars, so 13 cars are left."
+        },
+        {
+          "id": "MATH-APP-212-c",
+          "label": "C",
+          "text": "33",
+          "isCorrect": false,
+          "explanation": "This subtracts only the 27 silver cars: 60 − 27 = 33. The 20 black cars must be subtracted too."
+        },
+        {
+          "id": "MATH-APP-212-d",
+          "label": "D",
+          "text": "47",
+          "isCorrect": false,
+          "explanation": "This is the number of silver and black cars together, 27 + 20 = 47. The question asks for the cars that are other colors: 60 − 47 = 13."
+        }
+      ],
+      "solutionExplanation": "Silver cars: 45% of 60 = 0.45 × 60 = 27. Black cars: 1/3 of 60 = 20. Other colors: 60 − 27 − 20 = 13.\n\nTutor tip: If the student chose B, have them find 1/3 of 60 as a fraction instead of rounding it to a percent; if C, have them list every group the lot holds; if D, have them reread which cars the question asks about.",
+      "commonTrap": "Students turn 1/3 into 33% to work only in percents. That leaves 22% for other colors and 13.2 cars (choice B), which cannot be a count of cars. 1/3 of 60 is exactly 20.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 22",
+        "skill": "Use a percent and a fraction of a total to find the remaining part."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 22 reads two percents of a total from a circle graph and compares the two groups. This item mixes a percent with a fraction of a total and asks for the group that is left. The setting, display and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-213",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "A pair of hiking boots has a regular price of $64.00. The boots are on sale for 25% off the regular price. At checkout, Marco uses a coupon for an additional 10% off the sale price. Then a 5% sales tax is added. How much does Marco pay for the boots?",
+      "choices": [
+        {
+          "id": "MATH-APP-213-a",
+          "label": "A",
+          "text": "$43.20",
+          "isCorrect": false,
+          "explanation": "This is the price after both discounts, 48.00 × 0.90 = 43.20, without the sales tax. With 5% tax, Marco pays 43.20 × 1.05 = 45.36."
+        },
+        {
+          "id": "MATH-APP-213-b",
+          "label": "B",
+          "text": "$43.68",
+          "isCorrect": false,
+          "explanation": "This adds the discounts to get 35% off the regular price: 64 × 0.65 = 41.60, and 41.60 × 1.05 = 43.68. The 10% coupon is taken off the sale price of $48.00, not off $64.00."
+        },
+        {
+          "id": "MATH-APP-213-c",
+          "label": "C",
+          "text": "$44.80",
+          "isCorrect": false,
+          "explanation": "This combines all three percents into one change, −25% − 10% + 5% = −30%, and finds 64 × 0.70 = 44.80. Each percent applies to a different price, so they cannot be combined this way."
+        },
+        {
+          "id": "MATH-APP-213-d",
+          "label": "D",
+          "text": "$45.36",
+          "isCorrect": true,
+          "explanation": "Correct. 64 × 0.75 = 48.00, 48.00 × 0.90 = 43.20, and 43.20 × 1.05 = 45.36."
+        }
+      ],
+      "solutionExplanation": "Sale price: 25% off $64.00 is 64 × 0.75 = $48.00. Coupon: 10% off $48.00 is 48 × 0.90 = $43.20. Tax: 43.20 × 1.05 = $45.36. Each percent applies to the price from the step before it.\n\nTutor tip: If the student chose B or C, have them write the price after each step before moving to the next; if A, have them reread the last sentence of the question.",
+      "commonTrap": "Students add the two discounts and take 35% off $64.00, which gives $41.60 and $43.68 with tax (choice B). The 10% coupon applies to the sale price, $48.00, not to the regular price.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 19",
+        "skill": "Apply successive percent changes, including a sales tax."
+      },
+      "matchType": "close",
+      "originalityNote": "D 19 applies a markup to a cost and then adds sales tax. This item applies two discounts in a row and then a sales tax, with a new setting and new numbers. It keeps the successive-percent structure, so it is labeled close.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-214",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "A bicycle is on sale for 15% off its original price. The sale price is $170.00. What was the original price of the bicycle?",
+      "choices": [
+        {
+          "id": "MATH-APP-214-a",
+          "label": "A",
+          "text": "$144.50",
+          "isCorrect": false,
+          "explanation": "This takes 15% off the sale price again: 170 × 0.85 = 144.50. The original price is greater than the sale price."
+        },
+        {
+          "id": "MATH-APP-214-b",
+          "label": "B",
+          "text": "$185.00",
+          "isCorrect": false,
+          "explanation": "This adds 15 dollars instead of 15 percent: 170 + 15 = 185. The sale price is 85% of the original, so the original is 170 ÷ 0.85 = 200."
+        },
+        {
+          "id": "MATH-APP-214-c",
+          "label": "C",
+          "text": "$195.50",
+          "isCorrect": false,
+          "explanation": "This adds 15% of $170 back on: 170 × 1.15 = 195.50. Check: 15% off $195.50 is about $166.18, not $170."
+        },
+        {
+          "id": "MATH-APP-214-d",
+          "label": "D",
+          "text": "$200.00",
+          "isCorrect": true,
+          "explanation": "Correct. 170 ÷ 0.85 = 200, and 15% off $200 is 200 − 30 = $170."
+        }
+      ],
+      "solutionExplanation": "A 15% discount means the sale price is 100% − 15% = 85% of the original price. If p is the original price, 0.85 × p = 170, so p = 170 ÷ 0.85 = $200.00. Check: 15% of $200 is $30, and 200 − 30 = 170.\n\nTutor tip: If the student chose C, have them take 15% off $195.50 and compare the result with $170.00; if A, have them say whether the original price is more or less than the sale price; if B, have them say what 15% of a price means in dollars.",
+      "commonTrap": "Students add 15% of the sale price back on: 170 × 1.15 = $195.50 (choice C). The 15% was taken from the original price, not from $170, so the sale price is 85% of the original.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 19",
+        "skill": "Work with a price before and after a percent change."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 19 applies a percent increase and a sales tax to a known cost to find a final price. This item works backward from a sale price to the original price, so the direction and question target differ. The setting and numbers also differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-215",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "In March, the price of a video game rose by 20%. In April, the new price fell by 20%. After the April change, the price was $72. What was the price, in dollars, before the March change?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "75",
+          "75.00",
+          "75.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "72",
+          "explanation": "This assumes a 20% rise and a 20% drop cancel out. The drop is 20% of the higher price, so the final price is 0.96 times the starting price: 72 ÷ 0.96 = 75."
+        },
+        {
+          "answer": "69.12",
+          "explanation": "This applies the two changes to $72 instead of working backward: 72 × 1.2 × 0.8 = 69.12. Undo the changes by dividing: 72 ÷ 0.8 = 90, and 90 ÷ 1.2 = 75."
+        },
+        {
+          "answer": "90",
+          "explanation": "This is the price after the March rise, 72 ÷ 0.8 = 90. Undo the March rise too: 90 ÷ 1.2 = 75."
+        }
+      ],
+      "solutionExplanation": "Let p be the price before March. After a 20% rise, the price is 1.2p. After a 20% drop from that price, it is 0.8 × 1.2p = 0.96p. So 0.96p = 72 and p = 72 ÷ 0.96 = 75. Check: 75 × 1.2 = 90, and 90 × 0.8 = 72.\n\nTutor tip: If the student entered 72, have them try a starting price of $100 through both changes; if 69.12, have them check by applying the two changes to their answer; if 90, have them reread how many changes there were.",
+      "commonTrap": "Students assume a 20% rise and a 20% drop cancel out and enter 72. The drop is 20% of a larger price, so it removes more than the rise added; the price before March was $75.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 24",
+        "skill": "Apply successive percent changes to the same quantity."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 24 applies the same percent decrease twice and asks what percent of the original is left. This item applies a rise and then a drop, gives the final price, and asks for the starting price. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-216",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD"
+      ],
+      "stem": "Kai drove 60 miles from his home to a lake at an average speed of 40 miles per hour. He drove home on the same road at an average speed of 60 miles per hour. What was his average speed, in miles per hour, for the whole round trip?",
+      "choices": [
+        {
+          "id": "MATH-APP-216-a",
+          "label": "A",
+          "text": "24",
+          "isCorrect": false,
+          "explanation": "This divides the one-way distance by the total time: 60 ÷ 2.5 = 24. The 2.5 hours covers both directions, so use the round-trip distance of 120 miles."
+        },
+        {
+          "id": "MATH-APP-216-b",
+          "label": "B",
+          "text": "48",
+          "isCorrect": true,
+          "explanation": "Correct. The round trip is 120 miles in 1.5 + 1 = 2.5 hours, and 120 ÷ 2.5 = 48."
+        },
+        {
+          "id": "MATH-APP-216-c",
+          "label": "C",
+          "text": "50",
+          "isCorrect": false,
+          "explanation": "This is the mean of the two speeds, (40 + 60) ÷ 2 = 50. Kai drove longer at 40 miles per hour (1.5 hours) than at 60 (1 hour), so the average speed is less than 50."
+        },
+        {
+          "id": "MATH-APP-216-d",
+          "label": "D",
+          "text": "100",
+          "isCorrect": false,
+          "explanation": "This adds the two speeds: 40 + 60 = 100. Average speed is total distance divided by total time: 120 ÷ 2.5 = 48."
+        }
+      ],
+      "solutionExplanation": "The trip to the lake took 60 ÷ 40 = 1.5 hours, and the trip home took 60 ÷ 60 = 1 hour. The whole round trip was 60 + 60 = 120 miles in 1.5 + 1 = 2.5 hours. Average speed = total distance ÷ total time = 120 ÷ 2.5 = 48 miles per hour.\n\nTutor tip: If the student chose C, have them find how long each half of the trip took and notice that Kai spent more time at the slower speed; if A, have them check that the distance and the time cover the same trip.",
+      "commonTrap": "Students average the two speeds, (40 + 60) ÷ 2 = 50 (choice C). Kai spent more time driving at 40 miles per hour than at 60, so the average speed is total distance divided by total time: 48.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 34",
+        "skill": "Find an average speed from distance and time."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 34 finds two travelers' mean speeds from distance and time and compares them. This item has one traveler drive the same distance at two speeds and asks for the average speed of the round trip, which needs the times first. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-217",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD",
+        "NUM-FR"
+      ],
+      "stem": "Leo hiked 3/4 of a 6-mile trail in 1 hour 30 minutes, walking at a constant speed. At this speed, how many more minutes will it take him to hike the rest of the trail?",
+      "choices": [
+        {
+          "id": "MATH-APP-217-a",
+          "label": "A",
+          "text": "22.5",
+          "isCorrect": false,
+          "explanation": "This uses the whole 6-mile trail as the distance hiked: 6 ÷ 1.5 = 4 miles per hour, and 1.5 ÷ 4 = 0.375 hour = 22.5 minutes. Leo had hiked only 4.5 miles, so his speed was 3 miles per hour."
+        },
+        {
+          "id": "MATH-APP-217-b",
+          "label": "B",
+          "text": "26",
+          "isCorrect": false,
+          "explanation": "This writes 1 hour 30 minutes as 1.3 hours. Then the speed is 4.5 ÷ 1.3, and the last 1.5 miles take 1.5 × 1.3 ÷ 4.5 = 0.4333... hour, or 26 minutes. Thirty minutes is half an hour, so 1 hour 30 minutes is 1.5 hours."
+        },
+        {
+          "id": "MATH-APP-217-c",
+          "label": "C",
+          "text": "30",
+          "isCorrect": true,
+          "explanation": "Correct. Leo hiked 4.5 miles in 1.5 hours, a speed of 3 miles per hour. The last 1.5 miles take 0.5 hour, or 30 minutes."
+        },
+        {
+          "id": "MATH-APP-217-d",
+          "label": "D",
+          "text": "120",
+          "isCorrect": false,
+          "explanation": "This is the time for the whole trail, 6 ÷ 3 = 2 hours = 120 minutes. Leo has already hiked for 90 of those minutes, so 120 − 90 = 30 minutes are left."
+        }
+      ],
+      "solutionExplanation": "Leo has hiked 3/4 × 6 = 4.5 miles, so 6 − 4.5 = 1.5 miles are left. His speed is 4.5 ÷ 1.5 = 3 miles per hour (1 hour 30 minutes is 1.5 hours). The rest of the trail takes 1.5 ÷ 3 = 0.5 hour, or 30 minutes. Another way: the 1/4 that is left is one third of the 3/4 he has hiked, so it takes one third of 90 minutes, which is 30 minutes.\n\nTutor tip: If the student chose A, have them say how many miles Leo has hiked so far; if B, have them write 1 hour 30 minutes as a number of hours; if D, have them reread the word more in the question.",
+      "commonTrap": "Students use the full 6 miles as the distance Leo hiked in 1.5 hours, which gives a speed of 4 miles per hour and 22.5 minutes (choice A). Leo hiked only 3/4 of the trail, 4.5 miles, in that time.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 33",
+        "skill": "Use a rate found from part of a task to find the time for the rest."
+      },
+      "matchType": "close",
+      "originalityNote": "A 33 finds the extra time to finish a reading assignment from the time spent on its first part. This item keeps that structure with a new setting, gives the finished part as a fraction of the trail, and uses hours and minutes, so it is labeled close.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-218",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "NUM-RAT",
+        "DAT-GR"
+      ],
+      "stem": "The table shows the number of girls and the number of boys in four school clubs.\n\nIn which club is the ratio of girls to all members of the club 3:5?",
+      "choices": [
+        {
+          "id": "MATH-APP-218-a",
+          "label": "A",
+          "text": "Art",
+          "isCorrect": true,
+          "explanation": "Correct. The Art Club has 21 girls out of 21 + 14 = 35 members, and 21:35 = 3:5."
+        },
+        {
+          "id": "MATH-APP-218-b",
+          "label": "B",
+          "text": "Band",
+          "isCorrect": false,
+          "explanation": "In the Band, boys to girls is 15:25 = 3:5. That ratio compares boys with girls; girls to all members is 25:40 = 5:8."
+        },
+        {
+          "id": "MATH-APP-218-c",
+          "label": "C",
+          "text": "Chess",
+          "isCorrect": false,
+          "explanation": "In the Chess Club, boys to all members is 18:30 = 3:5. The question asks about girls; girls to all members is 12:30 = 2:5."
+        },
+        {
+          "id": "MATH-APP-218-d",
+          "label": "D",
+          "text": "Drama",
+          "isCorrect": false,
+          "explanation": "In the Drama Club, girls to boys is 18:30 = 3:5. That compares two parts; girls to all members is 18:48 = 3:8."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "caption": "Club Members",
+          "headers": [
+            "Club",
+            "Girls",
+            "Boys"
+          ],
+          "rows": [
+            [
+              "Art",
+              "21",
+              "14"
+            ],
+            [
+              "Band",
+              "25",
+              "15"
+            ],
+            [
+              "Chess",
+              "12",
+              "18"
+            ],
+            [
+              "Drama",
+              "18",
+              "30"
+            ]
+          ]
+        }
+      },
+      "solutionExplanation": "For each club, compare the girls with the total number of members. Art: 21 girls of 21 + 14 = 35 members, and 21:35 = 3:5. Band: 25:40 = 5:8. Chess: 12:30 = 2:5. Drama: 18:48 = 3:8. Only the Art Club has girls to all members in the ratio 3:5.\n\nTutor tip: If the student chose B or D, have them say whether their ratio compares girls with boys or girls with everyone; if C, have them reread which group the ratio is about.",
+      "commonTrap": "Students compare girls with boys instead of girls with all members. In the Drama Club, girls to boys is 18:30 = 3:5 (choice D), but girls to all members is 18:48 = 3:8.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 31",
+        "skill": "Find a part-to-whole ratio from a table."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 31 finds what percent of all visitors the largest group in a table makes up. This item asks which of four clubs has a given part-to-whole ratio, and its wrong answers show part-to-part, reversed and wrong-group ratios. The setting, question target and steps differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-219",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "Lena made 15 cups of fruit punch by mixing orange juice and sparkling water in the ratio 2:3. She wants to add only orange juice so that the ratio of orange juice to sparkling water becomes 4:3. How many cups of orange juice should she add?",
+      "choices": [
+        {
+          "id": "MATH-APP-219-a",
+          "label": "A",
+          "text": "0.75",
+          "isCorrect": false,
+          "explanation": "This flips the target ratio to 3:4, so the orange juice becomes 3/4 of 9 = 6.75 cups and she adds 0.75 cup. In 4:3, the orange juice comes first and is the larger amount: 4/3 × 9 = 12 cups."
+        },
+        {
+          "id": "MATH-APP-219-b",
+          "label": "B",
+          "text": "2",
+          "isCorrect": false,
+          "explanation": "This adds the change in the ratio numbers, 4 − 2 = 2. Ratio numbers are parts, not cups; the orange juice must go from 6 cups to 12 cups."
+        },
+        {
+          "id": "MATH-APP-219-c",
+          "label": "C",
+          "text": "6",
+          "isCorrect": true,
+          "explanation": "Correct. The punch has 6 cups of orange juice and 9 cups of water. For 4:3 it needs 4/3 × 9 = 12 cups of orange juice, so add 12 − 6 = 6 cups."
+        },
+        {
+          "id": "MATH-APP-219-d",
+          "label": "D",
+          "text": "12",
+          "isCorrect": false,
+          "explanation": "This is the total amount of orange juice the new punch needs, 4/3 × 9 = 12 cups. Lena already has 6 cups, so she adds 6."
+        }
+      ],
+      "solutionExplanation": "The punch has 2 + 3 = 5 parts, so each part is 15 ÷ 5 = 3 cups: 2 × 3 = 6 cups of orange juice and 3 × 3 = 9 cups of sparkling water. The water stays at 9 cups. For the ratio 4:3, orange juice must be 4/3 of the water: 4/3 × 9 = 12 cups. She should add 12 − 6 = 6 cups.\n\nTutor tip: If the student chose D, have them reread what the question asks for; if B, have them check whether 8:9 or the new amounts give 4:3; if A, have them say which quantity comes first in the ratio 4:3.",
+      "commonTrap": "Students find that the punch needs 12 cups of orange juice and choose 12 (choice D). Lena already has 6 cups, so she adds 12 − 6 = 6 cups.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 11",
+        "skill": "Find a new ratio after a quantity in a mixture changes."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 11 removes some items from one group, adds them to another, and asks for the new ratio. This item gives a starting ratio and a target ratio and asks how much of one ingredient to add. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-220",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "APP-RTD",
+        "NUM-RAT"
+      ],
+      "stem": "A snail crawls 3 feet in 4 minutes at a constant speed. What is the snail's speed in inches per hour? (1 foot = 12 inches)",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "540",
+          "540.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "45",
+          "explanation": "This is the speed in feet per hour, 3 ÷ 4 × 60 = 45. The question asks for inches per hour: 45 × 12 = 540."
+        },
+        {
+          "answer": "2160",
+          "explanation": "This multiplies 36 inches by 60 without dividing by the 4 minutes: 36 × 60 = 2,160. The snail crawls 36 inches in 4 minutes, so it crawls 9 inches per minute and 540 inches per hour."
+        },
+        {
+          "answer": "9",
+          "explanation": "This is the speed in inches per minute, 36 ÷ 4 = 9. An hour has 60 minutes: 9 × 60 = 540."
+        }
+      ],
+      "solutionExplanation": "3 feet is 3 × 12 = 36 inches. In 4 minutes the snail crawls 36 inches, so in 1 minute it crawls 36 ÷ 4 = 9 inches. In 60 minutes it crawls 9 × 60 = 540 inches. Its speed is 540 inches per hour.\n\nTutor tip: If the student entered 45, have them check the unit of their answer; if 2,160, have them say how far the snail crawls in 1 minute; if 9, have them reread the unit of time the question asks for.",
+      "commonTrap": "Students convert minutes to hours but not feet to inches: 3 ÷ 4 × 60 = 45 feet per hour. The question asks for inches, so multiply by 12: 540.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 2",
+        "skill": "Convert a rate from one pair of units to another."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 2 asks which calculation changes miles per hour to feet per second. This item asks for the value of a rate after changing feet per minute to inches per hour, which changes both units in the other direction. The setting, format and units differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-221",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "The number of visitors to a museum increased from 160 on Saturday to 200 on Sunday. Which two statements are true? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-APP-221-a",
+          "label": "A",
+          "text": "The number of visitors increased by 25%.",
+          "isCorrect": true,
+          "explanation": "Correct. The increase is 40 visitors, and 40 ÷ 160 = 0.25 = 25%."
+        },
+        {
+          "id": "MATH-APP-221-b",
+          "label": "B",
+          "text": "The number of visitors increased by 20%.",
+          "isCorrect": false,
+          "explanation": "This divides the increase by Sunday's number: 40 ÷ 200 = 0.2. A percent increase is measured from the starting number, 160: 40 ÷ 160 = 25%."
+        },
+        {
+          "id": "MATH-APP-221-c",
+          "label": "C",
+          "text": "The number of visitors on Sunday was 125% of the number on Saturday.",
+          "isCorrect": true,
+          "explanation": "Correct. 200 ÷ 160 = 1.25 = 125%."
+        },
+        {
+          "id": "MATH-APP-221-d",
+          "label": "D",
+          "text": "The number of visitors on Saturday was 75% of the number on Sunday.",
+          "isCorrect": false,
+          "explanation": "This subtracts 25% from 100%. Here the base is Sunday's number: 160 ÷ 200 = 0.8 = 80%."
+        },
+        {
+          "id": "MATH-APP-221-e",
+          "label": "E",
+          "text": "A 25% decrease from Sunday's number of visitors would bring the number back to 160.",
+          "isCorrect": false,
+          "explanation": "This assumes a 25% decrease undoes a 25% increase. A 25% decrease from 200 removes 50 visitors and gives 150."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "The increase is 200 − 160 = 40 visitors, and 40 ÷ 160 = 0.25, so the number increased by 25% (A is true). Sunday's number is 200 ÷ 160 = 1.25 = 125% of Saturday's (C is true). B divides by the wrong number, Saturday's number is 160 ÷ 200 = 80% of Sunday's (D is false), and a 25% decrease from 200 gives 200 × 0.75 = 150, not 160 (E is false).\n\nTutor tip: If the student chose B or D, have them name the base, the number after the word of or the starting number, before dividing; if E, have them find 25% of 200 and subtract it.",
+      "commonTrap": "Students assume a percent decrease undoes the same percent increase and choose E. A 25% decrease from 200 is 25% of the larger number, 50 visitors, so it gives 150, not 160.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 45",
+        "skill": "Find and interpret a percent increase."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 45 asks for one percent increase between two pay rates. This item has students judge five statements about one change, including percent of, percent change with each base, and reversing a percent change. The setting, format and structure differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-222",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT",
+        "APP-RTD"
+      ],
+      "stem": "Working together, 5 identical printers can print a set of flyers in 12 minutes. How many minutes would it take 3 of these printers, working together, to print the same set of flyers?",
+      "choices": [
+        {
+          "id": "MATH-APP-222-a",
+          "label": "A",
+          "text": "7.2",
+          "isCorrect": false,
+          "explanation": "This treats the time as proportional to the number of printers: 12 × 3/5 = 7.2. With fewer printers the job takes longer, not shorter."
+        },
+        {
+          "id": "MATH-APP-222-b",
+          "label": "B",
+          "text": "14",
+          "isCorrect": false,
+          "explanation": "This adds 1 minute for each printer removed: 5 − 3 = 2 fewer printers, so 12 + 2 = 14. The work is 5 × 12 = 60 printer-minutes, and 60 ÷ 3 = 20."
+        },
+        {
+          "id": "MATH-APP-222-c",
+          "label": "C",
+          "text": "20",
+          "isCorrect": true,
+          "explanation": "Correct. The job is 5 × 12 = 60 printer-minutes, and 60 ÷ 3 = 20 minutes."
+        },
+        {
+          "id": "MATH-APP-222-d",
+          "label": "D",
+          "text": "36",
+          "isCorrect": false,
+          "explanation": "This multiplies 12 minutes by 3 printers: 12 × 3 = 36. One printer would take 5 × 12 = 60 minutes, so 3 printers take 60 ÷ 3 = 20 minutes."
+        }
+      ],
+      "solutionExplanation": "The job takes 5 × 12 = 60 printer-minutes of work: 5 printers each working 12 minutes. With 3 printers sharing the same 60 printer-minutes, each must work 60 ÷ 3 = 20 minutes. Fewer printers need more time, so the answer should be more than 12 minutes.\n\nTutor tip: If the student chose A, have them say whether fewer printers should take more or less time; if B or D, have them find how many minutes 1 printer would take alone, then share that work among 3 printers.",
+      "commonTrap": "Students set up a direct proportion, 5/12 = 3/t or 12 × 3/5, and get 7.2 minutes (choice A). Fewer printers take longer, so the time must go up, not down.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 25",
+        "skill": "Use an inverse relationship between rate and time for a fixed amount of work."
+      },
+      "matchType": "close",
+      "originalityNote": "D 25 finds the new time for a trip of fixed length when the speed changes. This item keeps the same inverse structure, a fixed job with a new rate, in a new setting with printers working together, so it is labeled close.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-223",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT",
+        "GEO-QUAD"
+      ],
+      "stem": "A scale drawing of a rectangular patio uses the scale 1 inch = 3 feet. On the drawing, the patio is 2.5 inches wide and 4 inches long. What is the area of the actual patio?",
+      "choices": [
+        {
+          "id": "MATH-APP-223-a",
+          "label": "A",
+          "text": "10 square feet",
+          "isCorrect": false,
+          "explanation": "This is the area of the drawing, 2.5 × 4 = 10 square inches. Each inch on the drawing stands for 3 feet, so change the lengths to feet first."
+        },
+        {
+          "id": "MATH-APP-223-b",
+          "label": "B",
+          "text": "30 square feet",
+          "isCorrect": false,
+          "explanation": "This multiplies the drawing's area by the scale once: 10 × 3 = 30. Both the width and the length are multiplied by 3, so the area is 10 × 9 = 90."
+        },
+        {
+          "id": "MATH-APP-223-c",
+          "label": "C",
+          "text": "39 square feet",
+          "isCorrect": false,
+          "explanation": "This is the perimeter of the actual patio, 2 × (7.5 + 12) = 39 feet. The question asks for the area: 7.5 × 12 = 90 square feet."
+        },
+        {
+          "id": "MATH-APP-223-d",
+          "label": "D",
+          "text": "90 square feet",
+          "isCorrect": true,
+          "explanation": "Correct. The patio is 2.5 × 3 = 7.5 feet by 4 × 3 = 12 feet, and 7.5 × 12 = 90."
+        }
+      ],
+      "solutionExplanation": "Change each length with the scale first. Width: 2.5 × 3 = 7.5 feet. Length: 4 × 3 = 12 feet. Area: 7.5 × 12 = 90 square feet. Because both lengths are multiplied by 3, the area is multiplied by 3 × 3 = 9: the drawing's area is 10 square inches, and 10 × 9 = 90.\n\nTutor tip: If the student chose B, have them sketch the actual patio with its real side lengths and find its area; if A, have them use the scale; if C, have them reread whether the question asks about the distance around the patio or the space it covers.",
+      "commonTrap": "Students find the drawing's area, 2.5 × 4 = 10, and multiply by the scale once to get 30 (choice B). The scale applies to each length, so the area grows by 3 × 3 = 9: 90 square feet.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 11",
+        "skill": "Use a scale drawing to find actual measurements."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 11 uses a scale drawing of a triangle and the actual perimeter to find one actual side. This item uses a stated scale to find an actual area, where the scale applies to both dimensions. The setting, shape, measure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-APP-224",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "APP-FIN",
+        "NUM-RAT"
+      ],
+      "stem": "Jada earned $96 for 8 hours of babysitting. Theo earns $15 per hour at his job. How many hours must Theo work to earn the same amount that Jada earns in 30 hours of babysitting?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "24",
+          "24.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "37.5",
+          "explanation": "This uses the rates upside down: 30 × 15 ÷ 12 = 37.5. Jada earns 30 × 12 = $360 in 30 hours, and Theo needs 360 ÷ 15 = 24 hours to earn that much."
+        },
+        {
+          "answer": "6.4",
+          "explanation": "This is the time Theo needs to earn Jada's $96: 96 ÷ 15 = 6.4 hours. The question asks him to match what she earns in 30 hours, $360."
+        },
+        {
+          "answer": "360",
+          "explanation": "This is the amount Jada earns in 30 hours, 30 × 12 = $360, in dollars. The question asks for Theo's hours: 360 ÷ 15 = 24."
+        }
+      ],
+      "solutionExplanation": "Jada's rate is 96 ÷ 8 = $12 per hour. In 30 hours she earns 30 × 12 = $360. Theo earns $15 per hour, so he needs 360 ÷ 15 = 24 hours. Since Theo earns more per hour, he needs fewer than 30 hours.\n\nTutor tip: If the student entered 37.5, have them say whether Theo, who earns more per hour, should need more or fewer hours than Jada; if 6.4, have them reread how many hours of Jada's babysitting to match; if 360, have them check the unit of their answer.",
+      "commonTrap": "Students set up the rates upside down, 30 × 15 ÷ 12 = 37.5 hours. Theo earns more per hour than Jada, so he needs fewer hours than her 30, not more.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 30",
+        "skill": "Use two workers' rates to compare amounts of work."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 30 combines two people's constant rates to find how much they make together in an hour. This item finds one person's pay rate, uses it to find a total, and then finds the time a second person needs to match it. The setting, structure and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    }
+  ]
+}
