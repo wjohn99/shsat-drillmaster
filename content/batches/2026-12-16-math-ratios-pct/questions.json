@@ -60,7 +60,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-202",
@@ -116,7 +123,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Replaced non-integer distractor 22.32 with 72 (treats 24% as 1/4); tip letters updated. 57 kept as a named mistake."
+      }
     },
     {
       "id": "MATH-APP-203",
@@ -172,7 +186,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Common trap changed from C (25 − 8 = 17) to the more tempting B (stops at Store A's $12 discount)."
+      }
     },
     {
       "id": "MATH-APP-204",
@@ -219,7 +240,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-205",
@@ -275,7 +303,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-206",
@@ -365,7 +400,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-207",
@@ -421,7 +463,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-208",
@@ -489,7 +538,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-209",
@@ -545,7 +601,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-210",
@@ -602,7 +665,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-211",
@@ -685,7 +755,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-212",
@@ -742,7 +819,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Common trap changed from B (13.2, self-eliminating) to C/D (subtracts only silver; stops at silver + black)."
+      }
     },
     {
       "id": "MATH-APP-213",
@@ -798,7 +882,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Rewritten for originality: first draft matched 2023-24 Form A Q74 (hiking boots, discount, extra coupon off sale price, tax, final cost). New setting, wording and target (savings with tax); checked against older forms and Fall 2026 A to D. Relabeled loose."
+      }
     },
     {
       "id": "MATH-APP-214",
@@ -854,7 +945,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Replaced weak $185 (adds $15) with $1,133.33 (170 ÷ 0.15); source moved from D 19 to C 30 (verified: part, whole and percent). Letters, tip and trap updated."
+      }
     },
     {
       "id": "MATH-APP-215",
@@ -902,7 +1000,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-216",
@@ -958,7 +1063,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-217",
@@ -1015,7 +1127,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-218",
@@ -1105,7 +1224,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-219",
@@ -1161,7 +1287,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-220",
@@ -1209,7 +1342,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-221",
@@ -1276,7 +1416,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     },
     {
       "id": "MATH-APP-222",
@@ -1333,7 +1480,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Replaced unrealistic 14 with 60 (one-printer time); tip updated. Scope cleared: D 25 verified as fixed-trip speed change, same inverse-rate reasoning."
+      }
     },
     {
       "id": "MATH-APP-223",
@@ -1390,7 +1544,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. Tag GEO-QUAD changed to GEO-ARV (area)."
+      }
     },
     {
       "id": "MATH-APP-224",
@@ -1438,7 +1599,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-15",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path (exact fractions), tags, module, Grade 8 scope, tutor tip, common trap, answer length, Pearson citation and originality checked. No issues."
+      }
     }
   ]
 }
