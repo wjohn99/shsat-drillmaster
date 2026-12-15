@@ -11,12 +11,21 @@ import { useQuestions } from "@/contexts/QuestionsContext";
 import { applyBookmarksToQuestions } from "@/lib/questionBookmarkService";
 import { useQuestionBookmarks } from "@/contexts/QuestionBookmarksContext";
 import { Grid3X3, List } from "lucide-react";
+import { Checkbox } from "@/components/ui/checkbox";
+import { JedBatchApproveBar } from "@/components/bank/JedBatchApproveBar";
+import { useAuth } from "@/contexts/AuthContext";
+import { canReviewQuestions, isJedReviewer } from "@/lib/questionReviewService";
+import { isProvisionalQuestion } from "@/lib/reviewStatus";
 
 const QuestionBank = () => {
   const { questions, getFilteredQuestions } = useQuestions();
   const { bookmarkedIds } = useQuestionBookmarks();
   const [filters, setFilters] = useState<Partial<FilterOptions>>({});
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid');
+  const { profile } = useAuth();
+  const isJed = canReviewQuestions(profile?.role) && isJedReviewer(profile?.email);
+  const [selecting, setSelecting] = useState(false);
+  const [selectedIds, setSelectedIds] = useState<Set<string>>(new Set());
 
   const questionsWithBookmarks = useMemo(
     () => applyBookmarksToQuestions(questions, bookmarkedIds),
@@ -26,6 +35,31 @@ const QuestionBank = () => {
   const filteredQuestions = useMemo(() => {
     return getFilteredQuestions(filters, questionsWithBookmarks);
   }, [filters, questionsWithBookmarks, getFilteredQuestions]);
+
+  const batchCandidateIds = useMemo(
+    () => (isJed ? filteredQuestions.filter(isProvisionalQuestion).map((q) => q.id) : []),
+    [filteredQuestions, isJed],
+  );
+  const batchCandidateSet = useMemo(() => new Set(batchCandidateIds), [batchCandidateIds]);
+
+  const toggleSelected = useCallback((id: string, checked: boolean) => {
+    setSelectedIds((prev) => {
+      const next = new Set(prev);
+      if (checked) next.add(id);
+      else next.delete(id);
+      return next;
+    });
+  }, []);
+
+  const batchBar = isJed ? (
+    <JedBatchApproveBar
+      candidateIds={batchCandidateIds}
+      selectedIds={selectedIds}
+      selecting={selecting}
+      onSelectingChange={setSelecting}
+      onSelectionChange={setSelectedIds}
+    />
+  ) : null;
 
   const subjectCounts = useMemo(
     () => ({
@@ -69,6 +103,7 @@ const QuestionBank = () => {
               </div>
               
               <div className="flex items-center gap-2">
+                {!selecting && batchBar}
                 <Button
                   variant={viewMode === 'grid' ? 'default' : 'outline'}
                   size="sm"
@@ -86,18 +121,31 @@ const QuestionBank = () => {
               </div>
             </div>
 
+            {selecting && batchBar}
+
             {filteredQuestions.length > 0 ? (
               <div className={
                 viewMode === 'grid' 
                   ? "grid grid-cols-1 lg:grid-cols-2 gap-6" 
                   : "space-y-4"
               }>
-                {filteredQuestions.map((question) => (
-                  <QuestionCard 
-                    key={question.id} 
-                    question={question}
-                  />
-                ))}
+                {filteredQuestions.map((question) =>
+                  selecting && batchCandidateSet.has(question.id) ? (
+                    <div key={question.id} className="relative">
+                      <QuestionCard question={question} />
+                      <label className="absolute right-3 top-3 z-10 flex cursor-pointer items-center gap-2 rounded-md border bg-background/95 px-2 py-1 text-xs shadow-sm">
+                        <Checkbox
+                          checked={selectedIds.has(question.id)}
+                          onCheckedChange={(checked) => toggleSelected(question.id, checked === true)}
+                          aria-label={`Select ${question.id} for approval`}
+                        />
+                        Select
+                      </label>
+                    </div>
+                  ) : (
+                    <QuestionCard key={question.id} question={question} />
+                  ),
+                )}
               </div>
             ) : (
               <Card>

@@ -732,7 +732,10 @@ service cloud.firestore {
       allow create: if isTutor()
         && request.resource.data.questionId == questionId
         && (
-          request.resource.data.jedApproved == false
+          (
+            request.resource.data.jedApproved == false
+            && !('jedApprovedFingerprint' in request.resource.data)
+          )
           || isJed()
         );
 
@@ -748,6 +751,8 @@ service cloud.firestore {
               == resource.data.get('jedApprovedByEmail', null)
             && request.resource.data.get('jedApprovedAtMs', null)
               == resource.data.get('jedApprovedAtMs', null)
+            && request.resource.data.get('jedApprovedFingerprint', null)
+              == resource.data.get('jedApprovedFingerprint', null)
           )
         );
 

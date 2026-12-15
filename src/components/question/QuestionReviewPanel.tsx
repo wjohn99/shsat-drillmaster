@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { MessageSquare, PencilLine, ShieldCheck } from "lucide-react";
+import { History, MessageSquare, PencilLine, RotateCcw, ShieldCheck } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useQuestionReviews } from "@/contexts/QuestionReviewContext";
 import { canReviewQuestions, isJedReviewer } from "@/lib/questionReviewService";
@@ -29,7 +29,8 @@ type QuestionReviewPanelProps = {
 
 export function QuestionReviewPanel({ question, className }: QuestionReviewPanelProps) {
   const { profile } = useAuth();
-  const { states, saveTutorReview, jedFinalApprove, watchQuestion } = useQuestionReviews();
+  const { states, saveTutorReview, jedFinalApprove, jedResetApprovals, watchQuestion } =
+    useQuestionReviews();
   const state = states.get(question.id);
   const canReview = canReviewQuestions(profile?.role);
   const isJed = isJedReviewer(profile?.email);
@@ -44,6 +45,7 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
   const [suggestedEdits, setSuggestedEdits] = useState("");
   const [saving, setSaving] = useState(false);
   const [approving, setApproving] = useState(false);
+  const [resetting, setResetting] = useState(false);
 
   useEffect(() => {
     if (!showPanel) return;
@@ -58,6 +60,7 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
   if (!showPanel || !profile) return null;
 
   const jedApproved = state?.jedApproved === true;
+  const approvalStale = state?.approvalStale === true;
   const reviewerCount = state?.reviewerUids.length ?? 0;
   const otherEntries = (state?.entries ?? []).slice().sort((a, b) => a.updatedAtMs - b.updatedAtMs);
 
@@ -103,6 +106,25 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
     }
   };
 
+  const handleJedReset = async () => {
+    setResetting(true);
+    try {
+      await jedResetApprovals([question.id]);
+      toast({
+        title: "Approval reset",
+        description: "This question is provisional again.",
+      });
+    } catch (err) {
+      toast({
+        title: "Could not reset approval",
+        description: err instanceof Error ? err.message : "Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setResetting(false);
+    }
+  };
+
   const statusBadge = jedApproved ? (
     <Badge variant="outline" className="shrink-0 whitespace-nowrap border-emerald-300 bg-emerald-50 text-emerald-900">
       Final
@@ -135,6 +157,16 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
         </div>
       </CardHeader>
       <CardContent className="space-y-4">
+        {approvalStale && (
+          <p className="flex items-start gap-2 rounded-xl border border-amber-300 bg-amber-50 px-3 py-2 text-sm text-amber-900">
+            <History className="mt-0.5 h-4 w-4 shrink-0" />
+            <span>
+              Changed since Jed approved it
+              {state?.jedApprovedAtMs ? ` on ${formatReviewDate(state.jedApprovedAtMs)}` : ""}.
+              The earlier approval no longer counts. Jed needs to approve this version.
+            </span>
+          </p>
+        )}
         {jedApproved ? (
           <p className="text-sm text-muted-foreground">
             Jed removed the provisional tag
@@ -180,6 +212,25 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
             </div>
             <Button onClick={() => void handleJedApprove()} disabled={approving} size="sm">
               {approving ? "Approving..." : "Remove provisional tag"}
+            </Button>
+          </div>
+        )}
+
+        {isJed && jedApproved && (
+          <div className="space-y-3 rounded-xl border px-3 py-3">
+            <div className="flex items-start gap-2">
+              <RotateCcw className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
+              <p className="text-sm text-muted-foreground">
+                Reset puts the provisional tag back. Tutor reviews are kept.
+              </p>
+            </div>
+            <Button
+              onClick={() => void handleJedReset()}
+              disabled={resetting}
+              size="sm"
+              variant="outline"
+            >
+              {resetting ? "Resetting..." : "Reset approval"}
             </Button>
           </div>
         )}

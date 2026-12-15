@@ -10,14 +10,23 @@ import {
 import { useAuth } from "@/contexts/AuthContext";
 import {
   approveQuestionAsJed,
+  approveQuestionsAsJed,
   canReviewQuestions,
   fetchAllQuestionReviewStates,
+  fetchQuestionReview,
+  resetJedApprovals,
   saveTutorQuestionReview,
   subscribeToQuestionReview,
 } from "@/lib/questionReviewService";
+import {
+  APPROVAL_BASELINE_FINGERPRINTS,
+  currentQuestionFingerprints,
+} from "@/data/approvalFingerprints";
+import { withStaleApprovalsWithdrawn } from "@/lib/reviewStatus";
 import type { QuestionReviewState } from "@/types/questionReview";
 
 interface QuestionReviewContextValue {
+  /** Effective states: an approval of content that has since changed reads as not approved. */
   states: Map<string, QuestionReviewState>;
   loading: boolean;
   refresh: () => Promise<void>;
@@ -27,6 +36,8 @@ interface QuestionReviewContextValue {
     suggestedEdits: string;
   }) => Promise<void>;
   jedFinalApprove: (questionId: string) => Promise<void>;
+  jedBatchApprove: (questionIds: string[]) => Promise<void>;
+  jedResetApprovals: (questionIds: string[]) => Promise<void>;
   watchQuestion: (questionId: string) => () => void;
 }
 
@@ -34,10 +45,22 @@ const QuestionReviewContext = createContext<QuestionReviewContextValue | undefin
 
 export function QuestionReviewProvider({ children }: { children: ReactNode }) {
   const { profile } = useAuth();
-  const [states, setStates] = useState<Map<string, QuestionReviewState>>(new Map());
+  const [storedStates, setStates] = useState<Map<string, QuestionReviewState>>(new Map());
   const [loading, setLoading] = useState(false);
 
   const canReview = canReviewQuestions(profile?.role);
+
+  const states = useMemo(
+    () =>
+      storedStates.size === 0
+        ? storedStates
+        : withStaleApprovalsWithdrawn(
+            storedStates,
+            currentQuestionFingerprints(),
+            APPROVAL_BASELINE_FINGERPRINTS,
+          ),
+    [storedStates],
+  );
 
   const refresh = useCallback(async () => {
     if (!canReview) {
@@ -99,10 +122,59 @@ export function QuestionReviewProvider({ children }: { children: ReactNode }) {
         questionId,
         jedUid: profile.uid,
         jedEmail: profile.email,
+        fingerprint: currentQuestionFingerprints().get(questionId),
       });
       mergeState(next);
     },
     [canReview, mergeState, profile],
+  );
+
+  const refetchStates = useCallback(
+    async (questionIds: string[]) => {
+      const fresh = await Promise.all(questionIds.map((id) => fetchQuestionReview(id)));
+      setStates((prev) => {
+        const next = new Map(prev);
+        for (const state of fresh) next.set(state.questionId, state);
+        return next;
+      });
+    },
+    [],
+  );
+
+  const jedBatchApprove = useCallback(
+    async (questionIds: string[]) => {
+      if (!profile || !canReview) {
+        throw new Error("Only Jed can remove the provisional tag.");
+      }
+      const fingerprints = currentQuestionFingerprints();
+      try {
+        await approveQuestionsAsJed({
+          approvals: questionIds.map((questionId) => ({
+            questionId,
+            fingerprint: fingerprints.get(questionId),
+          })),
+          jedUid: profile.uid,
+          jedEmail: profile.email,
+        });
+      } finally {
+        await refetchStates(questionIds);
+      }
+    },
+    [canReview, profile, refetchStates],
+  );
+
+  const jedResetApprovals = useCallback(
+    async (questionIds: string[]) => {
+      if (!profile || !canReview) {
+        throw new Error("Only Jed can reset an approval.");
+      }
+      try {
+        await resetJedApprovals({ questionIds, jedEmail: profile.email });
+      } finally {
+        await refetchStates(questionIds);
+      }
+    },
+    [canReview, profile, refetchStates],
   );
 
   const watchQuestion = useCallback(
@@ -120,9 +192,20 @@ export function QuestionReviewProvider({ children }: { children: ReactNode }) {
       refresh,
       saveTutorReview,
       jedFinalApprove,
+      jedBatchApprove,
+      jedResetApprovals,
       watchQuestion,
     }),
-    [jedFinalApprove, loading, refresh, saveTutorReview, states, watchQuestion],
+    [
+      jedBatchApprove,
+      jedFinalApprove,
+      jedResetApprovals,
+      loading,
+      refresh,
+      saveTutorReview,
+      states,
+      watchQuestion,
+    ],
   );
 
   return (

@@ -19,6 +19,13 @@ export interface QuestionReviewState {
   jedApprovedAtMs?: number;
   jedApprovedByUid?: string;
   jedApprovedByEmail?: string;
+  /** Content fingerprint of the version Jed approved. Missing on approvals saved before tracking. */
+  jedApprovedFingerprint?: string;
+  /**
+   * Set on the effective state when Jed approved an earlier version and the content has changed
+   * since. Such a question counts as not approved and is back in Jed's queue.
+   */
+  approvalStale?: boolean;
   entries: QuestionReviewEntry[];
   updatedAtMs: number;
 }

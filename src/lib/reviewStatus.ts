@@ -44,3 +44,40 @@ export function needsTutorReview(
 ): boolean {
   return isProvisionalQuestion(question) && !needsJedApproval(question, state);
 }
+
+/**
+ * Whether Jed's approval still covers the question's current content.
+ * - Stored fingerprint: must equal the current one.
+ * - No stored fingerprint (approved before tracking): must equal the baseline snapshot, when
+ *   the snapshot has the question. With neither to compare, the approval stands.
+ */
+export function isApprovalCurrent(
+  state: QuestionReviewState,
+  currentFingerprint: string | undefined,
+  baselineFingerprint: string | undefined,
+): boolean {
+  if (!state.jedApproved) return false;
+  if (!currentFingerprint) return true;
+  const approved = state.jedApprovedFingerprint ?? baselineFingerprint;
+  return !approved || approved === currentFingerprint;
+}
+
+/**
+ * Review states as the app should treat them. An approval of an earlier version is withdrawn:
+ * the question is provisional again and waits on Jed, marked `approvalStale`.
+ */
+export function withStaleApprovalsWithdrawn(
+  states: Map<string, QuestionReviewState>,
+  currentFingerprints: Map<string, string>,
+  baselineFingerprints: Readonly<Record<string, string>>,
+): Map<string, QuestionReviewState> {
+  let changed = false;
+  const next = new Map(states);
+  for (const [id, state] of states) {
+    if (!state.jedApproved) continue;
+    if (isApprovalCurrent(state, currentFingerprints.get(id), baselineFingerprints[id])) continue;
+    changed = true;
+    next.set(id, { ...state, jedApproved: false, approvalStale: true, awaitingJedApproval: true });
+  }
+  return changed ? next : states;
+}
