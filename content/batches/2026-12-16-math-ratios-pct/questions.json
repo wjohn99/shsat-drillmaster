@@ -1,6 +1,6 @@
 {
   "batch": "2026-12-16-math-ratios-pct",
-  "description": "24 new original SHSAT Math items in ratios, rates, proportions and percent (percent change, percent of a whole and finding the whole, successive discounts and tax, unit rates and better buys, rate, time and distance, proportional relationships and scale, ratio tables and part-to-part versus part-to-whole ratios, mixtures, unit conversion with rates, and pay). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 12 Module 1 and 12 Module 2; 15 MC4, 2 INDY-CGT, 4 INDY-EE, 2 INDY-MS, 1 INDY-DND; 20 loose and 4 close. All items are Provisional until independent review and a second team member's review.",
+  "description": "24 new original SHSAT Math items in ratios, rates, proportions and percent (percent change, percent of a whole and finding the whole, successive discounts and tax, unit rates and better buys, rate, time and distance, proportional relationships and scale, ratio tables and part-to-part versus part-to-whole ratios, mixtures, unit conversion with rates, and pay). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 12 Module 1 and 12 Module 2; 15 MC4, 2 INDY-CGT, 4 INDY-EE, 2 INDY-MS, 1 INDY-DND; 21 loose and 3 close. All items are Provisional until independent review and a second team member's review.",
   "reviewStatusValues": {
     "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
     "final": "Also reviewed by a second team member. Badge removed."
@@ -82,16 +82,16 @@
         {
           "id": "MATH-APP-202-b",
           "label": "B",
-          "text": "22.32",
+          "text": "57",
           "isCorrect": false,
-          "explanation": "This adds 24% of 18 to 18: 18 + 4.32 = 22.32, as if the orchestra were 24% larger than the violin section. 18 is 24% of the orchestra, so 0.24 × n = 18."
+          "explanation": "This is the number of students who do not play the violin, 75 − 18 = 57. The question asks for the number of students in the whole orchestra."
         },
         {
           "id": "MATH-APP-202-c",
           "label": "C",
-          "text": "57",
+          "text": "72",
           "isCorrect": false,
-          "explanation": "This is the number of students who do not play the violin, 75 − 18 = 57. The question asks for the number of students in the whole orchestra."
+          "explanation": "This treats 24% as 25%, or 1/4, so the orchestra would be 4 × 18 = 72. 24% is a little less than 1/4, so the orchestra is a little more than 72: 18 ÷ 0.24 = 75."
         },
         {
           "id": "MATH-APP-202-d",
@@ -101,7 +101,7 @@
           "explanation": "Correct. 18 ÷ 0.24 = 75, and 24% of 75 is 18."
         }
       ],
-      "solutionExplanation": "The 18 violin players are 24% of the whole orchestra. If n is the number of students in the orchestra, then 0.24 × n = 18, so n = 18 ÷ 0.24 = 75. Check: 24% of 75 is 0.24 × 75 = 18.\n\nTutor tip: If the student chose A or B, have them say which number is the part and which is the whole; if C, have them reread what the question asks for.",
+      "solutionExplanation": "The 18 violin players are 24% of the whole orchestra. If n is the number of students in the orchestra, then 0.24 × n = 18, so n = 18 ÷ 0.24 = 75. Check: 24% of 75 is 0.24 × 75 = 18.\n\nTutor tip: If the student chose A, have them say which number is the part and which is the whole; if B, have them reread what the question asks for; if C, have them check what 24% of 72 is (17.28, not 18).",
       "commonTrap": "Students see a percent and a number and multiply, finding 24% of 18, which is 4.32 (choice A). Here 18 is the part, so it is 24% of the unknown whole.",
       "pearsonSource": {
         "form": "C",
@@ -158,7 +158,7 @@
         }
       ],
       "solutionExplanation": "At Store A, the discount is 25% of $48: 0.25 × 48 = $12, so the price is 48 − 12 = $36. At Store B, the price is 48 − 8 = $40. The game costs 40 − 36 = $4.00 more at Store B.\n\nTutor tip: If the student chose B, have them write the price at each store before comparing; if C, have them say what 25% of $48 is in dollars; if D, have them check that each store gives only one discount.",
-      "commonTrap": "Students compare the percent with the dollar amount directly, 25 − 8 = 17 (choice C). Turn 25% of $48 into dollars, $12, before comparing.",
+      "commonTrap": "Students find Store A's discount, 25% of $48 = $12, and stop (choice B). The question compares the two final prices: $40 − $36 = $4.00.",
       "pearsonSource": {
         "form": "B",
         "item": "Math Item 20",
@@ -728,7 +728,7 @@
         }
       ],
       "solutionExplanation": "Silver cars: 45% of 60 = 0.45 × 60 = 27. Black cars: 1/3 of 60 = 20. Other colors: 60 − 27 − 20 = 13.\n\nTutor tip: If the student chose B, have them find 1/3 of 60 as a fraction instead of rounding it to a percent; if C, have them list every group the lot holds; if D, have them reread which cars the question asks about.",
-      "commonTrap": "Students turn 1/3 into 33% to work only in percents. That leaves 22% for other colors and 13.2 cars (choice B), which cannot be a count of cars. 1/3 of 60 is exactly 20.",
+      "commonTrap": "Students subtract only the silver cars, 60 − 27 = 33 (choice C), or stop at the silver and black total, 47 (choice D). Both groups must be subtracted from 60: 60 − 27 − 20 = 13.",
       "pearsonSource": {
         "form": "A",
         "item": "Math Item 22",
@@ -752,46 +752,46 @@
       "tags": [
         "APP-PCT"
       ],
-      "stem": "A pair of hiking boots has a regular price of $64.00. The boots are on sale for 25% off the regular price. At checkout, Marco uses a coupon for an additional 10% off the sale price. Then a 5% sales tax is added. How much does Marco pay for the boots?",
+      "stem": "A tent has a regular price of $64.00. The store lowers the price by 25%, and Priya's coupon takes 10% off that lower price. A 5% sales tax is charged on whatever price is paid. Including tax, how much less does Priya pay than she would pay at the regular price?",
       "choices": [
         {
           "id": "MATH-APP-213-a",
           "label": "A",
-          "text": "$43.20",
+          "text": "$18.64",
           "isCorrect": false,
-          "explanation": "This is the price after both discounts, 48.00 × 0.90 = 43.20, without the sales tax. With 5% tax, Marco pays 43.20 × 1.05 = 45.36."
+          "explanation": "This compares the taxed price Priya pays, $45.36, with the regular price before tax: 64.00 − 45.36 = 18.64. Both prices must include tax: 64.00 × 1.05 = 67.20, and 67.20 − 45.36 = 21.84."
         },
         {
           "id": "MATH-APP-213-b",
           "label": "B",
-          "text": "$43.68",
+          "text": "$20.80",
           "isCorrect": false,
-          "explanation": "This adds the discounts to get 35% off the regular price: 64 × 0.65 = 41.60, and 41.60 × 1.05 = 43.68. The 10% coupon is taken off the sale price of $48.00, not off $64.00."
+          "explanation": "This leaves out the tax: 64.00 − 43.20 = 20.80. The question says to include tax, which adds 5% to both prices: 67.20 − 45.36 = 21.84."
         },
         {
           "id": "MATH-APP-213-c",
           "label": "C",
-          "text": "$44.80",
-          "isCorrect": false,
-          "explanation": "This combines all three percents into one change, −25% − 10% + 5% = −30%, and finds 64 × 0.70 = 44.80. Each percent applies to a different price, so they cannot be combined this way."
+          "text": "$21.84",
+          "isCorrect": true,
+          "explanation": "Correct. With tax, the regular price would be 64.00 × 1.05 = 67.20. Priya pays 64.00 × 0.75 × 0.90 × 1.05 = 45.36, and 67.20 − 45.36 = 21.84."
         },
         {
           "id": "MATH-APP-213-d",
           "label": "D",
-          "text": "$45.36",
-          "isCorrect": true,
-          "explanation": "Correct. 64 × 0.75 = 48.00, 48.00 × 0.90 = 43.20, and 43.20 × 1.05 = 45.36."
+          "text": "$23.52",
+          "isCorrect": false,
+          "explanation": "This adds the discounts to get 35% off: 64.00 × 0.65 × 1.05 = 43.68, and 67.20 − 43.68 = 23.52. The coupon takes 10% off the lowered price of $48.00, not off $64.00."
         }
       ],
-      "solutionExplanation": "Sale price: 25% off $64.00 is 64 × 0.75 = $48.00. Coupon: 10% off $48.00 is 48 × 0.90 = $43.20. Tax: 43.20 × 1.05 = $45.36. Each percent applies to the price from the step before it.\n\nTutor tip: If the student chose B or C, have them write the price after each step before moving to the next; if A, have them reread the last sentence of the question.",
-      "commonTrap": "Students add the two discounts and take 35% off $64.00, which gives $41.60 and $43.68 with tax (choice B). The 10% coupon applies to the sale price, $48.00, not to the regular price.",
+      "solutionExplanation": "At the regular price, Priya would pay 64.00 × 1.05 = $67.20 with tax. The store's 25% reduction gives 64.00 × 0.75 = $48.00, and the coupon takes 10% off that: 48.00 × 0.90 = $43.20. With tax, she pays 43.20 × 1.05 = $45.36. She pays 67.20 − 45.36 = $21.84 less. Another way: the savings before tax are 64.00 − 43.20 = $20.80, and the tax adds 5% to that difference: 20.80 × 1.05 = $21.84.\n\nTutor tip: If the student chose B, have them reread the words Including tax; if A, have them check that both prices they compared include the tax; if D, have them write the price after each discount before moving to the next.",
+      "commonTrap": "Students add the two discounts and take 35% off $64.00 (choice D). The coupon applies to the lowered price, $48.00, so together the two discounts take off 32.5% of the regular price, not 35%.",
       "pearsonSource": {
         "form": "D",
         "item": "Math Item 19",
         "skill": "Apply successive percent changes, including a sales tax."
       },
-      "matchType": "close",
-      "originalityNote": "D 19 applies a markup to a cost and then adds sales tax. This item applies two discounts in a row and then a sales tax, with a new setting and new numbers. It keeps the successive-percent structure, so it is labeled close.",
+      "matchType": "loose",
+      "originalityNote": "D 19 applies a markup and then a sales tax and asks for the final price. This item applies two discounts and a tax and asks how much less is paid than the taxed regular price, so the steps and question target differ. Rewritten after review: the first draft matched an older official item (2023-24 Form A, Q74) on setting, structure and target.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -820,34 +820,34 @@
         {
           "id": "MATH-APP-214-b",
           "label": "B",
-          "text": "$185.00",
-          "isCorrect": false,
-          "explanation": "This adds 15 dollars instead of 15 percent: 170 + 15 = 185. The sale price is 85% of the original, so the original is 170 ÷ 0.85 = 200."
-        },
-        {
-          "id": "MATH-APP-214-c",
-          "label": "C",
           "text": "$195.50",
           "isCorrect": false,
           "explanation": "This adds 15% of $170 back on: 170 × 1.15 = 195.50. Check: 15% off $195.50 is about $166.18, not $170."
         },
         {
-          "id": "MATH-APP-214-d",
-          "label": "D",
+          "id": "MATH-APP-214-c",
+          "label": "C",
           "text": "$200.00",
           "isCorrect": true,
           "explanation": "Correct. 170 ÷ 0.85 = 200, and 15% off $200 is 200 − 30 = $170."
+        },
+        {
+          "id": "MATH-APP-214-d",
+          "label": "D",
+          "text": "$1,133.33",
+          "isCorrect": false,
+          "explanation": "This divides by the discount instead of by the percent paid: 170 ÷ 0.15 = 1,133.33. The $170 is the 85% that is paid, not the 15% taken off, so 170 ÷ 0.85 = 200."
         }
       ],
-      "solutionExplanation": "A 15% discount means the sale price is 100% − 15% = 85% of the original price. If p is the original price, 0.85 × p = 170, so p = 170 ÷ 0.85 = $200.00. Check: 15% of $200 is $30, and 200 − 30 = 170.\n\nTutor tip: If the student chose C, have them take 15% off $195.50 and compare the result with $170.00; if A, have them say whether the original price is more or less than the sale price; if B, have them say what 15% of a price means in dollars.",
-      "commonTrap": "Students add 15% of the sale price back on: 170 × 1.15 = $195.50 (choice C). The 15% was taken from the original price, not from $170, so the sale price is 85% of the original.",
+      "solutionExplanation": "A 15% discount means the sale price is 100% − 15% = 85% of the original price. If p is the original price, 0.85 × p = 170, so p = 170 ÷ 0.85 = $200.00. Check: 15% of $200 is $30, and 200 − 30 = 170.\n\nTutor tip: If the student chose B, have them take 15% off $195.50 and compare the result with $170.00; if A, have them say whether the original price is more or less than the sale price; if D, have them say what percent of the original price the $170 is.",
+      "commonTrap": "Students add 15% of the sale price back on: 170 × 1.15 = $195.50 (choice B). The 15% was taken from the original price, not from $170, so the sale price is 85% of the original.",
       "pearsonSource": {
-        "form": "D",
-        "item": "Math Item 19",
-        "skill": "Work with a price before and after a percent change."
+        "form": "C",
+        "item": "Math Item 30",
+        "skill": "Use a part and a percent to find the whole."
       },
       "matchType": "loose",
-      "originalityNote": "D 19 applies a percent increase and a sales tax to a known cost to find a final price. This item works backward from a sale price to the original price, so the direction and question target differ. The setting and numbers also differ.",
+      "originalityNote": "C 30 gives a part and a whole and asks what percent the part is. This item gives a sale price that is a percent of an unknown original price and asks for the original, so the structure and question target differ. The setting and numbers also differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -1299,26 +1299,26 @@
         {
           "id": "MATH-APP-222-b",
           "label": "B",
-          "text": "14",
-          "isCorrect": false,
-          "explanation": "This adds 1 minute for each printer removed: 5 − 3 = 2 fewer printers, so 12 + 2 = 14. The work is 5 × 12 = 60 printer-minutes, and 60 ÷ 3 = 20."
-        },
-        {
-          "id": "MATH-APP-222-c",
-          "label": "C",
           "text": "20",
           "isCorrect": true,
           "explanation": "Correct. The job is 5 × 12 = 60 printer-minutes, and 60 ÷ 3 = 20 minutes."
         },
         {
-          "id": "MATH-APP-222-d",
-          "label": "D",
+          "id": "MATH-APP-222-c",
+          "label": "C",
           "text": "36",
           "isCorrect": false,
           "explanation": "This multiplies 12 minutes by 3 printers: 12 × 3 = 36. One printer would take 5 × 12 = 60 minutes, so 3 printers take 60 ÷ 3 = 20 minutes."
+        },
+        {
+          "id": "MATH-APP-222-d",
+          "label": "D",
+          "text": "60",
+          "isCorrect": false,
+          "explanation": "This is the time 1 printer would take alone, 5 × 12 = 60 minutes. The 3 printers share that work: 60 ÷ 3 = 20."
         }
       ],
-      "solutionExplanation": "The job takes 5 × 12 = 60 printer-minutes of work: 5 printers each working 12 minutes. With 3 printers sharing the same 60 printer-minutes, each must work 60 ÷ 3 = 20 minutes. Fewer printers need more time, so the answer should be more than 12 minutes.\n\nTutor tip: If the student chose A, have them say whether fewer printers should take more or less time; if B or D, have them find how many minutes 1 printer would take alone, then share that work among 3 printers.",
+      "solutionExplanation": "The job takes 5 × 12 = 60 printer-minutes of work: 5 printers each working 12 minutes. With 3 printers sharing the same 60 printer-minutes, each must work 60 ÷ 3 = 20 minutes. Fewer printers need more time, so the answer should be more than 12 minutes.\n\nTutor tip: If the student chose A, have them say whether fewer printers should take more or less time; if D, have them share the one-printer time among 3 printers; if C, have them find the one-printer time first.",
       "commonTrap": "Students set up a direct proportion, 5/12 = 3/t or 12 × 3/5, and get 7.2 minutes (choice A). Fewer printers take longer, so the time must go up, not down.",
       "pearsonSource": {
         "form": "D",
@@ -1342,7 +1342,7 @@
       "subtype": "MC4_A-D",
       "tags": [
         "NUM-RAT",
-        "GEO-QUAD"
+        "GEO-ARV"
       ],
       "stem": "A scale drawing of a rectangular patio uses the scale 1 inch = 3 feet. On the drawing, the patio is 2.5 inches wide and 4 inches long. What is the area of the actual patio?",
       "choices": [
