@@ -15,6 +15,8 @@ import {
   saveTutorQuestionReview,
   subscribeToQuestionReview,
 } from "@/lib/questionReviewService";
+import { questionContentFingerprint } from "@/lib/questionFingerprint";
+import type { Question } from "@/types";
 import type { QuestionReviewState } from "@/types/questionReview";
 
 interface QuestionReviewContextValue {
@@ -26,7 +28,8 @@ interface QuestionReviewContextValue {
     comment: string;
     suggestedEdits: string;
   }) => Promise<void>;
-  jedFinalApprove: (questionId: string) => Promise<void>;
+  /** Approves exactly the served content of this question (its fingerprint). */
+  jedFinalApprove: (question: Question) => Promise<void>;
   watchQuestion: (questionId: string) => () => void;
 }
 
@@ -91,12 +94,13 @@ export function QuestionReviewProvider({ children }: { children: ReactNode }) {
   );
 
   const jedFinalApprove = useCallback(
-    async (questionId: string) => {
+    async (question: Question) => {
       if (!profile || !canReview) {
         throw new Error("Only Jed can remove the provisional tag.");
       }
       const next = await approveQuestionAsJed({
-        questionId,
+        questionId: question.id,
+        fingerprint: questionContentFingerprint(question),
         jedUid: profile.uid,
         jedEmail: profile.email,
       });
