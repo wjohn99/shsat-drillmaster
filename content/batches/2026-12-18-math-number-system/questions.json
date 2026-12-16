@@ -1,6 +1,6 @@
 {
   "batch": "2026-12-18-math-number-system",
-  "description": "24 new original SHSAT Math items in the number system (operations with signed integers and fractions, order of operations with exponents and negative numbers, absolute value, comparing and ordering rationals, number lines and midpoints, prime factorization, GCF and LCM, divisibility, remainders and repeating decimals). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note naming its nearest official and bank neighbors. Mix: 12 Module 1 and 12 Module 2; 16 MC4, 1 INDY-CGT, 4 INDY-EE, 2 INDY-MS, 1 INDY-DND; 21 loose and 3 close. All items are Provisional until independent review and a second team member's review.",
+  "description": "24 new original SHSAT Math items in the number system (operations with signed integers and fractions, order of operations with exponents and negative numbers, absolute value, comparing and ordering rationals, number lines and midpoints, prime factorization, GCF and LCM, divisibility, remainders and repeating decimals). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note naming its nearest official and bank neighbors. Mix: 12 Module 1 and 12 Module 2; 16 MC4, 1 INDY-CGT, 4 INDY-EE, 2 INDY-MS, 1 INDY-DND; 19 loose and 5 close. All items are Provisional until independent review and a second team member's review.",
   "reviewStatusValues": {
     "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
     "final": "Also reviewed by a second team member. Badge removed."
@@ -282,36 +282,37 @@
       "tags": [
         "NUM-FAC"
       ],
-      "stem": "The four-digit number 5,3□6 is divisible by 9. What digit belongs in the box?",
+      "stem": "What is the greatest three-digit number that is divisible by 9 and has 4 as its tens digit?",
       "ee": {
-        "instruction": "Enter your answer as a single digit.",
+        "instruction": "Enter your answer as a whole number.",
         "acceptableAnswers": [
-          "4"
+          "945",
+          "945.0"
         ]
       },
       "commonWrongAnswers": [
         {
-          "answer": "1",
-          "explanation": "This makes the digit sum 5 + 3 + 1 + 6 = 15, which is divisible by 3 but not by 9, so 5,316 is divisible by 3 but not by 9. A number is divisible by 9 when its digit sum is divisible by 9: 14 + 4 = 18."
+          "answer": "948",
+          "explanation": "This is the greatest three-digit number with a tens digit of 4 that is divisible by 3. Its digit sum, 9 + 4 + 8 = 21, is divisible by 3 but not by 9. For divisibility by 9, the digit sum must be a multiple of 9: 9 + 4 + 5 = 18."
         },
         {
-          "answer": "3",
-          "explanation": "This makes the last two digits 36, which is divisible by 9. Looking at the last two digits works for divisibility by 4, not by 9: 5,336 ÷ 9 = 592 remainder 8."
+          "answer": "954",
+          "explanation": "This puts the 4 in the ones place instead of the tens place. 954 is divisible by 9, because 9 + 5 + 4 = 18, but its tens digit is 5. With 4 as the tens digit, the number is 945."
         },
         {
-          "answer": "7",
-          "explanation": "This makes the digit sum 5 + 3 + 7 + 6 = 21, which is divisible by 3 but not by 9. The digit sum must be a multiple of 9, so it must be 18."
+          "answer": "999",
+          "explanation": "This is the greatest three-digit multiple of 9, but its tens digit is 9, not 4. Keep 9 as the hundreds digit and 4 as the tens digit, then choose the ones digit that makes the digit sum a multiple of 9: 9 + 4 + 5 = 18."
         }
       ],
-      "solutionExplanation": "A whole number is divisible by 9 exactly when the sum of its digits is divisible by 9. The known digits add to 5 + 3 + 6 = 14. The next multiple of 9 is 18, so the missing digit is 18 − 14 = 4. The multiple after that, 27, would need a missing digit of 13, which is not a digit. Check: 5,346 ÷ 9 = 594.\n\nTutor tip: If the student entered 1 or 7, have them say which digit-sum test is for 3 and which is for 9; if 3, have them divide 5,336 by 9 to see that the last two digits do not decide divisibility by 9.",
-      "commonTrap": "Students use the divisibility test for 3 and stop at a digit sum of 15, which gives 1. A digit sum of 15 is divisible by 3 but not by 9, so 5,316 is not divisible by 9.",
+      "solutionExplanation": "A whole number is divisible by 9 exactly when the sum of its digits is divisible by 9. To make the number as great as possible, use 9 as the hundreds digit. The tens digit is 4, so these two digits add to 9 + 4 = 13. The next multiple of 9 is 18, so the ones digit is 18 − 13 = 5. A digit sum of 27 would need a ones digit of 14, which is not a digit. The number is 945. Check: 945 ÷ 9 = 105.\n\nTutor tip: If the student entered 948, have them say which digit-sum test is for 3 and which is for 9; if 954, have them name the tens digit of their answer; if 999, have them reread every condition in the question.",
+      "commonTrap": "Students use the digit-sum test for 3 instead of 9 and get 948, because 9 + 4 + 8 = 21 is divisible by 3. For divisibility by 9, the digit sum must be 18, so the number is 945.",
       "pearsonSource": {
         "form": "D",
         "item": "Math Item 37",
-        "skill": "Use divisibility rules to find a number with a given property."
+        "skill": "Find a three-digit number with a given divisibility property."
       },
-      "matchType": "loose",
-      "originalityNote": "D 37 asks for a 3-digit number in a given range that is divisible by both 5 and 8. This item fixes three digits of a number and asks for the missing digit that makes it divisible by 9, using the digit-sum test. The structure, numbers and divisor differ. No bank item uses digit sums.",
+      "matchType": "close",
+      "originalityNote": "D 37 asks for a 3-digit number in a given range that is divisible by both 5 and 8. This item keeps the target of a 3-digit number with a divisibility property, but it fixes the tens digit, asks for the greatest such number, and uses the digit-sum test for 9 instead of a common multiple. Labeled close because the structure matches. An older official item (2022-23 Form A, item 93) asks for a missing digit that makes a number divisible by 3 and by 4; this item has no missing digit. No bank item uses digit sums.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -797,7 +798,7 @@
         }
       },
       "solutionExplanation": "Find each value. −3² + 1 = −9 + 1 = −8. |−3| − |−9| = 3 − 9 = −6. −|4 − 9| = −|−5| = −5. (−2)³ + 5 = −8 + 5 = −3. From least to greatest the values are −8, −6, −5, −3, so the order is −3² + 1, |−3| − |−9|, −|4 − 9|, (−2)³ + 5.\n\nTutor tip: If the student put −3² + 1 or (−2)³ + 5 in the wrong box, have them write each power as repeated multiplication and keep track of the signs; if −|4 − 9| was out of place, have them say whether its negative sign is inside or outside the bars; if |−3| − |−9| was out of place, have them find each absolute value before subtracting.",
-      "commonTrap": "Students read −3² as (−3)² = 9, get −3² + 1 = 10, and put it last. Without parentheses, −3² = −9, so −3² + 1 = −8 is the least value.",
+      "commonTrap": "Students treat −|4 − 9| as positive because of the absolute value bars and put it last. The negative sign is outside the bars, so −|4 − 9| = −5.",
       "pearsonSource": {
         "form": "A",
         "item": "Math Item 17",
@@ -870,8 +871,8 @@
         "item": "Math Item 9",
         "skill": "Determine the sign of expressions with a negative and a positive number."
       },
-      "matchType": "loose",
-      "originalityNote": "D 9 has students pick the three expressions that must be positive for a negative integer and a positive integer. This item adds a condition on distance from 0, so the sign of the sum depends on which number is farther from 0, and asks for the two expressions that must be negative. The condition, choices and question target differ. Nearest bank item, MATH-ALG-018, counts expressions equal to ab for positive a and b.",
+      "matchType": "close",
+      "originalityNote": "D 9 has students pick the three expressions that must be positive for a negative integer and a positive integer. This item keeps that structure but adds a condition on distance from 0, so the sign of the sum depends on which number is farther from 0. It adds an absolute value choice and asks for the two expressions that must be negative. Labeled close because the format and structure match; the condition, choices and target sign are new. Nearest bank item, MATH-ALG-018, counts expressions equal to ab for positive a and b.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -1001,7 +1002,7 @@
         "NUM-INT",
         "NUM-FR"
       ],
-      "stem": "On a number line, point P is at −1.4 and point Q is at 2.6. Four points are placed between P and Q so that segment PQ is divided into 5 equal parts. Of these four points, what is the location of the one closest to Q?",
+      "stem": "On a number line, point P is at −1.4 and point Q is at 2.6. Four points are placed between P and Q so that all six points are equally spaced. Of these four points, what is the location of the one closest to Q?",
       "choices": [
         {
           "id": "MATH-NUM-218-a",
@@ -1032,7 +1033,7 @@
           "explanation": "This finds the length of PQ as 2.6 − 1.4 = 1.2, treating −1.4 as 1.4. Each part would then be 1.2 ÷ 5 = 0.24, giving 2.6 − 0.24 = 2.36. The length is 2.6 − (−1.4) = 4."
         }
       ],
-      "solutionExplanation": "The length of PQ is 2.6 − (−1.4) = 2.6 + 1.4 = 4. Five equal parts are each 4 ÷ 5 = 0.8 long, so the four points are at −0.6, 0.2, 1, and 1.8. The one closest to Q is 1.8.\n\nTutor tip: If the student chose B, have them draw 4 points between two endpoints and count the spaces; if D, have them find the distance from −1.4 to 2.6 by counting through 0; if A, have them reread which endpoint the point should be closest to.",
+      "solutionExplanation": "The length of PQ is 2.6 − (−1.4) = 2.6 + 1.4 = 4. Four points between P and Q split PQ into 5 equal parts, each 4 ÷ 5 = 0.8 long, so the four points are at −0.6, 0.2, 1, and 1.8. The one closest to Q is 1.8.\n\nTutor tip: If the student chose B, have them draw 4 points between two endpoints and count the spaces; if D, have them find the distance from −1.4 to 2.6 by counting through 0; if A, have them reread which endpoint the point should be closest to.",
       "commonTrap": "Students divide by the number of points, 4, instead of the number of parts, 5, and get 1.6 (choice B).",
       "pearsonSource": {
         "form": "B",
@@ -1091,12 +1092,12 @@
       "solutionExplanation": "If a number has a remainder of 1 when it is divided by 6, 8 and 10, then 1 less than the number is divisible by all three. Since 6 = 2 × 3, 8 = 2 × 2 × 2 and 10 = 2 × 5, the least common multiple needs three factors of 2, one 3 and one 5: 2 × 2 × 2 × 3 × 5 = 120. So the number is 120 + 1 = 121. Check: 121 = 6 × 20 + 1 = 8 × 15 + 1 = 10 × 12 + 1.\n\nTutor tip: If the student chose C, have them divide 120 by 8 and say the remainder; if B, have them divide 61 by 8; if A, have them check their answer against every divisor in the question.",
       "commonTrap": "Students stop at the least common multiple, 120 (choice C). A common multiple of 6, 8 and 10 has a remainder of 0; the number with a remainder of 1 is 121.",
       "pearsonSource": {
-        "form": "C",
-        "item": "Math Item 1",
-        "skill": "Use prime factorizations to find a least common multiple."
+        "form": "D",
+        "item": "Math Item 37",
+        "skill": "Find a number that is a common multiple of given numbers."
       },
       "matchType": "loose",
-      "originalityNote": "C 1 asks for the prime factorization of a number. This item uses prime factorizations to find the least common multiple of 6, 8 and 10 and then adds the remainder, with the plain least common multiple, a product with too few factors of 2, and a number that skips one divisor as distractors. Nearest older official item (the least integer divisible by the first 8 positive integers, given the answer for the first 6) asks for a plain least common multiple; nearest bank item, MATH-NUM-118 (a club split evenly into groups of 4, 6 or 9 with between 40 and 100 students), has no remainder and asks for a multiple in a range.",
+      "originalityNote": "D 37 asks for a 3-digit number in a given range that is divisible by both 5 and 8, a common multiple. This item finds the least common multiple of 6, 8 and 10 from their prime factorizations and then adds the remainder of 1, with the plain least common multiple, a product with too few factors of 2, and a number that skips one divisor as distractors. Nearest older official item (the least integer divisible by the first 8 positive integers, given the answer for the first 6) asks for a plain least common multiple; nearest bank item, MATH-NUM-118 (a club split evenly into groups of 4, 6 or 9 with between 40 and 100 students), has no remainder and asks for a multiple in a range.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -1244,9 +1245,9 @@
         {
           "id": "MATH-NUM-222-d",
           "label": "D",
-          "text": "(−1/2) ÷ (2/3)",
+          "text": "(−9/8) ÷ (3/2)",
           "isCorrect": true,
-          "explanation": "Correct. (−1/2) ÷ (2/3) = (−1/2) × (3/2) = −3/4."
+          "explanation": "Correct. (−9/8) ÷ (3/2) = (−9/8) × (2/3) = −18/24 = −3/4."
         },
         {
           "id": "MATH-NUM-222-e",
@@ -1260,7 +1261,7 @@
         "selectCount": 2,
         "instruction": "Select two answers."
       },
-      "solutionExplanation": "Evaluate each expression. A: −1 1/2 + 3/4 = −6/4 + 3/4 = −3/4. B: −1/4 − (−1/2) = −1/4 + 1/2 = 1/4. C: (−3/8) ÷ (−1/2) = (−3/8) × (−2) = 6/8 = 3/4. D: (−1/2) ÷ (2/3) = (−1/2) × (3/2) = −3/4. E: −1/2 + 1/4 = −2/4 + 1/4 = −1/4. Only A and D have a value of −3/4.\n\nTutor tip: If the student chose B, have them rewrite the subtraction as adding the opposite; if C, have them state the sign rule for dividing two negative numbers; if E, have them start at −1/2 on a number line and move 1/4 to the right.",
+      "solutionExplanation": "Evaluate each expression. A: −1 1/2 + 3/4 = −6/4 + 3/4 = −3/4. B: −1/4 − (−1/2) = −1/4 + 1/2 = 1/4. C: (−3/8) ÷ (−1/2) = (−3/8) × (−2) = 6/8 = 3/4. D: (−9/8) ÷ (3/2) = (−9/8) × (2/3) = −18/24 = −3/4. E: −1/2 + 1/4 = −2/4 + 1/4 = −1/4. Only A and D have a value of −3/4.\n\nTutor tip: If the student chose B, have them rewrite the subtraction as adding the opposite; if C, have them state the sign rule for dividing two negative numbers; if E, have them start at −1/2 on a number line and move 1/4 to the right.",
       "commonTrap": "Students treat −1/4 − (−1/2) as −1/4 − 1/2 and get −3/4 (choice B). Subtracting −1/2 means adding 1/2, so the value is 1/4.",
       "pearsonSource": {
         "form": "C",
@@ -1291,9 +1292,9 @@
         {
           "id": "MATH-NUM-223-a",
           "label": "A",
-          "text": "x",
+          "text": "x²",
           "isCorrect": false,
-          "explanation": "x is negative, so it is less than the positive value x². For example, if x = −1/2, then x = −0.5 and x² = 0.25. This choice comes from thinking that raising a number between −1 and 0 to a power always makes it smaller."
+          "explanation": "x² is positive, but it is less than −x. For example, if x = −1/2, then x² = 1/4, which is less than −x = 1/2. This choice comes from deciding that x² is the only positive expression, reading −x as negative because of its minus sign. Squaring a number between 0 and 1 in size gives a smaller number."
         },
         {
           "id": "MATH-NUM-223-b",
@@ -1312,20 +1313,20 @@
         {
           "id": "MATH-NUM-223-d",
           "label": "D",
-          "text": "x²",
+          "text": "−x",
           "isCorrect": true,
-          "explanation": "Correct. x² is the product of two negative factors, so it is positive. x, 1/x and x³ are all negative, so x² is the greatest. For example, with x = −1/2: x² = 1/4, x³ = −1/8, x = −1/2 and 1/x = −2."
+          "explanation": "Correct. Since x is negative, −x is positive; it is the distance from x to 0. x² is that distance multiplied by itself, and multiplying a number between 0 and 1 by itself gives a smaller number, so x² is less than −x. For example, if x = −1/2, then −x = 1/2 and x² = 1/4."
         }
       ],
-      "solutionExplanation": "Decide the sign of each expression. x is negative. x² = x × x has two negative factors, so it is positive. x³ has three negative factors, so it is negative. 1/x is 1 divided by a negative number, so it is negative. The only positive expression is x², so it has the greatest value. Check with x = −1/2: x² = 1/4, x³ = −1/8, x = −1/2 and 1/x = −2.\n\nTutor tip: If the student chose C, have them count the negative factors in x³; if B, have them find 1 ÷ (−1/2); if A, have them test x = −1/2 in each choice.",
-      "commonTrap": "Students think a higher power gives a greater value and choose x³ (choice C). For a negative x, x³ is negative, while x² is positive.",
+      "solutionExplanation": "Decide the sign of each expression first. Since x is negative, −x is positive. x² has two negative factors, so it is positive. x³ has three negative factors, so it is negative, and 1/x is 1 divided by a negative number, so it is negative. That leaves −x and x², which are both between 0 and 1. The value of −x is the distance from x to 0, and x² is that distance multiplied by itself. Multiplying a number between 0 and 1 by itself gives a smaller number, so x² is less than −x. The greatest value is −x. Check with x = −1/2: −x = 1/2, x² = 1/4, x³ = −1/8 and 1/x = −2.\n\nTutor tip: If the student chose A, have them compare −x and x² with x = −1/2; if C, have them count the negative factors in x³; if B, have them find 1 ÷ (−1/2).",
+      "commonTrap": "Students decide x² is the only positive expression and choose it (choice A), reading −x as negative because of its minus sign. Since x is negative, −x is positive, and it is greater than x².",
       "pearsonSource": {
         "form": "C",
         "item": "Math Item 18",
         "skill": "Determine the sign of powers and products of signed numbers."
       },
       "matchType": "loose",
-      "originalityNote": "C 18 has a positive integer and a negative integer and asks which expressions with powers must be positive. This item uses one number between −1 and 0 and compares x, 1/x, x³ and x², so students combine sign rules with the size of a fraction. The structure, kind of number and question target differ.",
+      "originalityNote": "C 18 has a positive integer and a negative integer and asks which expressions with powers must be positive. This item uses one number between −1 and 0 and compares x², 1/x, x³ and −x, so students combine sign rules with the size of a fraction: two choices are positive, and the student must compare their sizes. The structure, kind of number and question target differ.",
       "reviewStatus": "provisional",
       "originalAuthor": "Claude",
       "revisedBy": [
@@ -1343,7 +1344,7 @@
         "NUM-INT",
         "NUM-FR"
       ],
-      "stem": "A diver is 18 meters below the surface of a lake. She rises 3/4 of the way to the surface. Then she swims down 5 meters. Positions below the surface are written as negative numbers. What is the diver's position now, in meters?",
+      "stem": "A diver is 18 meters below the surface of a lake. Positions below the surface are written as negative numbers. She rises 3/4 of the way to the surface. Then she swims down 5 meters. What is the diver's position now, in meters?",
       "choices": [
         {
           "id": "MATH-NUM-224-a",
