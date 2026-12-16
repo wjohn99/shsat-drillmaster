@@ -60,7 +60,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-202",
@@ -117,7 +124,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-203",
@@ -173,7 +187,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-204",
@@ -216,7 +237,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-205",
@@ -272,7 +300,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-206",
@@ -319,7 +354,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Round 1: the missing-digit item matched the structure of an older official item (2022-23 Form A, item 93); replaced with a new item (greatest three-digit multiple of 9 with tens digit 4), relabeled close to D 37. Re-solved (945) and every wrong answer recomputed. Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-207",
@@ -376,7 +418,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-208",
@@ -433,7 +482,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-209",
@@ -490,7 +546,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-210",
@@ -546,7 +609,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-211",
@@ -589,7 +659,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-212",
@@ -679,7 +756,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-213",
@@ -736,7 +820,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-214",
@@ -812,7 +903,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Order unique, no ties (−8, −6, −5, −3). Optional change applied: the common trap now uses the absolute-value misreading, so the −a² trap is not the common trap in three items. Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-215",
@@ -879,7 +977,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Round 1: structure matches D 9 (negative and positive letters, select the expressions with a sign that must hold), so the label was changed from loose to close and the originality note rewritten. Exactly A and C must be negative (checked by script). Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-216",
@@ -935,7 +1040,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-217",
@@ -991,7 +1103,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-218",
@@ -1048,7 +1167,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Round 1: the stem stated '5 equal parts', which gave away the points-versus-parts trap (choice B); the stem now says all six points are equally spaced, and the solution explains the 5 parts. Re-solved (1.8). Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-219",
@@ -1104,7 +1230,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Round 1: cited C 1 (prime factorization only) for a least-common-multiple skill; citation changed to D 37, the common-multiple item on Forms A to D, and the originality note updated. Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-220",
@@ -1151,7 +1284,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-221",
@@ -1208,7 +1348,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. No issues."
+      }
     },
     {
       "id": "MATH-NUM-222",
@@ -1276,7 +1423,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Exactly A and D equal −3/4. Optional change applied: choice D is now (−9/8) ÷ (3/2) so it does not repeat item 202's divisor; re-solved and the solution updated. The negative mixed number renders as a stacked fraction. Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-223",
@@ -1333,7 +1487,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Round 1: x squared was the only positive choice, so a sign check alone found the key, too easy for Module 2. Choice x replaced with −x and choices reordered (key D, −x); explanations, solution, common trap and originality note rewritten. Re-solved; −x is greatest for every x between −1 and 0 (checked by script). Re-checked: pass."
+      }
     },
     {
       "id": "MATH-NUM-224",
@@ -1390,7 +1551,14 @@
         "Claude (writer)"
       ],
       "revisionNotes": "New item.",
-      "createdAt": "2026-12-16T12:00:00Z"
+      "createdAt": "2026-12-16T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every wrong-answer path recomputed with exact fractions by script, distractor explanations, tags, module, Grade 8 scope, tutor tip, common trap, answer length, dashes, Pearson citation and originality (Forms A to D, 2017 to 2026 official forms, bank) checked. Optional change applied: the sentence defining negative positions now comes before the diver's moves. Re-checked: pass."
+      }
     }
   ]
 }
