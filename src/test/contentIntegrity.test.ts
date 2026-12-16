@@ -28,7 +28,7 @@ function correctRaw(q: Question): string | undefined {
 
 describe.each(tracks)("$track content", ({ track, questions, passages }) => {
   it("has the expected record count", () => {
-    expect(questions.length).toBe(track === "bank" ? 416 : 100);
+    expect(questions.length).toBe(track === "bank" ? 442 : 100);
   });
 
   it("has unique IDs", () => {

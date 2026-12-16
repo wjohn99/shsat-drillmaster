@@ -1,0 +1,1753 @@
+{
+  "batch": "2026-12-17-ela-informational",
+  "description": "26 new SHSAT ELA reading items on four original informational passages written for this batch: lichens as a partnership of organisms (science), the railroads' adoption of standard time in 1883 (history), Elinor Ostrom's research on shared resources (social science), and the invention of the barcode (technology). Passages RC-P401 to RC-P404, items ELA-RC-401 to ELA-RC-426. Written by Claude to content/AUTHORING.md and content/triage/RULES.md to grow the informational share toward the 41.5% of ELA in content/triage/PEARSON-COVERAGE.md. Question types follow the official informational items on Forms A to D: central idea, summary, sequence, evidence, word and phrase meaning in context, author's purpose for details, paragraph role and structure, point of view, and 'most likely agree'. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note. Mix: 13 Module 1 and 13 Module 2; 24 MC4, 2 INDY-MS. Sets run in file order (7, 7, 6, 6). All items are Provisional until independent review and a second team member's review.",
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "factCheck": [
+    "Checked 2026-12-16 by the writer (Claude). All four passages are original DrillMaster passages written for this batch; no sentence is taken from any source. Sources were first checked by the writer and then checked live by the independent reviewer during review (2026-12-16); the reviewer's corrections are applied. Only well-established facts are used; specific figures that could not be pinned to a standard reference were cut or hedged ('about', 'around', 'more than'). No passage quotes any real person.",
+    "RC-P401 Two Lives in One (lichens, 640 words). Simon Schwendener proposed the dual (fungus plus alga) nature of lichens in 1867 and met long resistance from lichenologists (standard history in lichen biology texts; British Lichen Society 'What is a lichen?'). Fungus forms most of the thallus; photosynthetic partner is a green alga or a cyanobacterium; the term symbiosis entered biology in the late 1870s (A. B. Frank 1877, A. de Bary 1879) with lichens as a main example (Encyclopaedia Britannica, 'lichen' and 'symbiosis'). Lichens grow on bare rock, desert soil, Arctic and Antarctic; tolerate drying (poikilohydric) and resume growth when wet; some crustose species grow under 1 mm per year (Britannica 'lichen'; US Forest Service 'Lichens'). Weathering of rock and soil formation; reindeer and caribou winter forage (US Forest Service; Britannica). No roots, uptake from rain and air, sensitivity to sulfur dioxide, loss from British industrial cities in the 19th and 20th centuries and recolonization after the Clean Air Acts (from 1956), use as air-quality indicators (British Lichen Society; UK Natural History Museum 'lichens and air quality'). 2016 report of a basidiomycete yeast in many macrolichens, proposed as a third partner: Spribille et al., Science 353 (2016), 488-492. That proposal is disputed (Oberwinkler 2017; Lendemer et al. 2019, which found the yeast in about 2.7% of 339 lichens sampled; Mark et al.), so paragraph 7 says the researchers 'proposed' a third partner and that 'Other scientists are still testing that idea.' 'Largely right' is used because Schwendener described the fungus as a master and the alga as a slave, a view later revised.",
+    "RC-P402 The Day of Two Noons (standard time, 640 words). Local solar time; Boston about 12 minutes ahead of New York and Philadelphia about 5 minutes behind New York, computed from longitudes (Boston 71.06 W, New York 74.01 W, Philadelphia 75.17 W; 4 minutes per degree). Railroads keeping many different times and stations with several clocks; Charles F. Dowd (principal of a women's seminary in Saratoga Springs) proposing national time bands in about 1869 to 1870; Sandford Fleming promoting worldwide standard time; William F. Allen (editor of the Official Railway Guide, secretary of the General Time Convention) drafting the adopted plan; four US zones; adoption on Sunday, November 18, 1883 (weekday checked by script); telegraphed time signals; 'day of two noons' as the later popular name (Library of Congress 'Today in History: November 18'; Smithsonian National Museum of American History 'On Time' exhibit; Britannica 'standard time'). Not a law in 1883; some cities held out; 'railroad time' as a term of the period; Standard Time Act of March 19, 1918 (Library of Congress; US Department of Transportation 'Time zones' history). International Meridian Conference, Washington, D.C., October 1884, 25 nations, chose the Greenwich meridian (Britannica; Royal Museums Greenwich). Zone names are hedged as 'came to be called'.",
+    "RC-P403 What Everyone Shares (commons, 639 words). Garrett Hardin, 'The Tragedy of the Commons,' Science 162 (1968), 1243-1248: the herders' pasture scenario and the remedies of private property or government regulation, paraphrased without quotation. Elinor Ostrom, Indiana University political scientist; Governing the Commons (Cambridge University Press, 1990), whose cases include Torbel, Switzerland (alpine meadows; rule that no one may send more cows to the summer pasture than the family can feed through the winter), the huertas of Valencia (Tribunal de las Aguas, which meets weekly, every Thursday, outside the cathedral and is on UNESCO's intangible heritage list since 2009), Japanese mountain villages (Hirano, Nagaike, Yamanoka), and the inshore fishery at Alanya, Turkey; her design principles (clear boundaries, rules fitting local conditions, collective-choice arrangements, monitoring, graduated sanctions, conflict-resolution mechanisms) and her warning against panaceas. 2009 Nobel Memorial Prize in Economic Sciences, shared with Oliver Williamson, first woman to receive it (NobelPrize.org press release and facts page). 'Widely read and discussed' is used instead of a citation-count claim.",
+    "RC-P404 Lines in the Sand (barcode, 659 words). Bernard Silver and Norman Joseph Woodland at Drexel Institute of Technology, Philadelphia, late 1940s; Silver overhearing a food chain executive ask a dean for an automatic checkout system, and the dean declining; Woodland's account of drawing Morse-code-like lines in the sand at Miami Beach, Woodland learned Morse code as a Boy Scout; the 1949 patent shows both straight-line and circular (bull's-eye) versions, so paragraph 3 says they 'worked out several versions, including a circular design'; patent filed October 1949, granted October 7, 1952 (US 2,612,994); early reader using a very bright (500-watt) bulb; patent sold (to Philco, 1952); Silver died in 1963 (Smithsonian Magazine and National Museum of American History barcode histories; Drexel University; New York Times obituary of Woodland, December 2012). First laser 1960 (Maiman). Grocery industry committee selected IBM's Universal Product Code in 1973; Woodland was at IBM (IBM History 'The UPC'). First retail UPC scan June 26, 1974, Marsh Supermarket, Troy, Ohio, a 10-pack of Wrigley's Juicy Fruit gum (GS1 US; Smithsonian). Slow early adoption because stores and manufacturers waited on each other (GS1 US history; IBM). UPC holds a product number, not a price, which the store's system looks up (GS1 US). Exception: random-weight items packed in the store (meat, deli, produce) can carry a price-embedded code, so paragraph 7 says the bars 'usually' do not contain the price and hold only a product number 'In most cases.' QR code invented by Denso Wave, Japan, 1994 (Denso Wave). Barcodes on boarding passes and patient wristbands are common current uses.",
+    "Originality check (topic, setting and structure, not only word runs) against the NYC SHSAT Fall 2026 Grade 8 Practice Tests Forms A to D, the 2017-18 to 2025-26 official forms (2021-22 and 2022-23 OCR'd from page images for this check), and the DrillMaster bank (dm-corpus, 24 passages) plus all batches in content/batches. No form or bank passage is about lichens, standard time or time zones, the commons or Ostrom, or barcodes (keyword search for lichen, fungus, symbiosis, time zone, standard time, Greenwich, Ostrom, commons, barcode, scanner, checkout, product code: zero hits). Nearest matches: RC-P404 and the Form C Set 1 / 2018-19 B / 2024-25 B passages on Samuel Morse and the telegraph (inventor's idea that took years to reach the public; RC-P404 mentions Morse code in one sentence but is about a different invention, with a different structure and different questions); RC-P402 and the same telegraph passages (19th-century communication and time signals are mentioned once); RC-P401 and Form B Set 1 (bristlecone pines: a slow-growing organism that survives harsh places; RC-P401 is about a partnership of organisms and a scientific debate); RC-P403 and Form B Set 5 (prairie management with fire and grazing bison; RC-P403 is about who makes rules for shared resources). Bank: RC-P101 (sea otters, an ecology discovery story) is the nearest bank passage for RC-P401. RC-P106 'Too Many Choices?' is the nearest bank passage for RC-P403 by structure: both open with 'Imagine...', present a famous claim, then show its limits (the topics differ: consumer choice versus shared resources). Nothing in the bank is near RC-P402 or RC-P404."
+  ],
+  "passages": [
+    {
+      "id": "RC-P401",
+      "title": "Two Lives in One",
+      "sourceMeta": "Original DrillMaster passage (informational), written by Claude for this batch. Facts and sources are listed in this batch's factCheck notes.",
+      "body": "1 Walk past an old stone wall, a gravestone, or the trunk of a tree, and you may notice crusty patches of gray, green, orange, or yellow. Some lie flat like spilled paint, while others curl up like tiny leaves or hang from branches in pale, stringy clumps. Many people assume these patches are a kind of moss. They are lichens, and for most of the history of science, nobody understood what they really were.\n\n2 For centuries, naturalists classified each lichen as a single kind of living thing, much as they classified ferns or mushrooms. Then, in 1867, the Swiss botanist Simon Schwendener proposed a startling idea. After studying lichens under a microscope, he argued that each one was not one organism at all but two: a fungus and an alga living together. Many experts who had spent their careers describing lichens rejected the idea. To them, the claim that two different organisms could form what looked like one seemed far-fetched. The debate continued for decades before Schwendener's view was widely accepted.\n\n3 Today scientists know that he was largely right. In a lichen, the fungus builds most of the body. Its threadlike strands form a tough outer layer and anchor the lichen to rock or bark. Tucked inside are the cells of the partner, usually a green alga or a cyanobacterium (a tiny organism that, like a plant, can make food from sunlight). The partner uses sunlight to produce sugars, and the fungus takes a share of that food. In return, the fungus shelters its partner from harsh light and from drying out. Neither partner, on its own, could survive in many of the places where lichens thrive. The word \"symbiosis,\" built from Greek words meaning \"living together,\" came into scientific use in the late 1800s in part to describe this kind of relationship.\n\n4 The partnership allows lichens to live where few other organisms can. They grow on bare rock, on desert soil, and in the Arctic and Antarctica. When conditions turn harsh, many lichens simply dry out and stop growing, then resume when rain returns. This toughness comes at a price, however. Many lichens grow extremely slowly; some species spread less than a millimeter a year.\n\n5 Slow as they are, lichens do important work. Over long periods, acids they produce help break down rock, and bits of dead lichen mix with rock grains to begin forming soil in which mosses and other plants can later take root. In the far north, lichens are a major winter food for reindeer and caribou, which dig through the snow to reach them.\n\n6 Lichens also serve as a warning system. Because they have no roots, they absorb water and nutrients directly from rain and from the air around them, along with whatever pollution the air contains. Many species are especially sensitive to sulfur dioxide, a gas released by burning coal. During the 1800s and 1900s, lichens disappeared from trees in and around many industrial cities in Britain. After laws reduced coal smoke in the second half of the twentieth century, lichens began to return. Today scientists survey which lichens grow in an area to help judge the quality of its air.\n\n7 The lichen's story is still being written. In 2016, a team of researchers reported that many common lichens also contain a yeast, a kind of single-celled fungus that had gone unnoticed for well over a century, and they proposed that it is a third partner. Other scientists are still testing that idea. Either way, the report surprised scientists who thought the lichen's secret had been solved long ago. It also offered a reminder of the mistake Schwendener's critics had made: they assumed that what looks like one thing must be one thing. The humble patch on a stone wall turned out to be a small community, and it may hold more surprises yet."
+    },
+    {
+      "id": "RC-P402",
+      "title": "The Day of Two Noons",
+      "sourceMeta": "Original DrillMaster passage (informational), written by Claude for this batch. Facts and sources are listed in this batch's factCheck notes.",
+      "body": "1 For most of human history, telling time meant watching the sun. When the sun reached its highest point in the sky, it was noon, and people set their clocks accordingly. Because Earth turns from west to east, however, the sun reaches that point at slightly different moments in different places. In the United States of the mid-1800s, noon in Boston arrived about twelve minutes before noon in New York, and noon in Philadelphia arrived a few minutes after New York's. Each city kept its own \"local time,\" and for centuries the differences hardly mattered. A traveler on horseback moved so slowly that a few minutes here or there went unnoticed.\n\n2 The railroad changed that. By the 1870s, trains could carry passengers hundreds of miles in a single day, and every railroad needed a timetable. Most railroads ran on the local time of a major city along their routes, often the city where the company had its headquarters. As a result, a large station might display several clocks, each showing a different railroad's time. A passenger changing trains had to figure out which time each schedule used, and a mistake could mean a missed connection. For the railroads themselves, the confusion was more than an inconvenience. Two trains running in opposite directions on a single track depended on accurate schedules to avoid meeting head-on.\n\n3 Several people proposed solutions. Around 1870, Charles F. Dowd, the head of a school for young women in Saratoga Springs, New York, suggested dividing the country into broad bands, each keeping a single standard time. In Canada, the engineer Sandford Fleming promoted a similar system for the entire world. The plan that was finally adopted, however, came from the railroads themselves. William F. Allen, the editor of a guide to railroad schedules and the secretary of an association of railroad managers, drew up a set of time zones that the railroads could put into practice.\n\n4 Under Allen's plan, the United States would have four main time zones, which came to be called Eastern, Central, Mountain, and Pacific. Every railroad clock within a zone would show the same time, and the time in each zone would differ from the next by exactly one hour. The railroads agreed to make the change on Sunday, November 18, 1883.\n\n5 On that day, telegraph signals carried the exact time of noon under the new standard to many cities, and railroad workers reset their clocks. For places on the eastern side of a zone, the change meant turning clocks back by several minutes. In such places, the clocks struck twelve under the old local time and then, some minutes later, struck twelve again under the new standard time. The occasion has since become known as \"the day of two noons.\"\n\n6 Not everyone welcomed the change. The new system was an agreement among private railroad companies, not a law, and some cities kept their own local time for years. Critics complained that businesses had no right to decide what time it was, and some dismissed the new standard as mere \"railroad time.\" Yet the convenience of a shared standard proved hard to resist. One by one, cities and towns adopted the time of their zone, and in 1918 Congress passed a law that made standard time zones official across the nation.\n\n7 The world soon followed a similar path. In 1884, delegates from more than twenty countries met in Washington, D.C., and chose the line passing through Greenwich, England, as the starting point for measuring longitude around the globe. Time zones based on that line eventually spread across the world. Today, a traveler can fly from New York to London and find that her phone has already set itself to the local time. Few travelers stop to think that the system began with a railroad problem and a day when the clock struck noon twice."
+    },
+    {
+      "id": "RC-P403",
+      "title": "What Everyone Shares",
+      "sourceMeta": "Original DrillMaster passage (informational), written by Claude for this batch. Facts and sources are listed in this batch's factCheck notes.",
+      "body": "1 Imagine a green pasture that belongs to no one in particular and is open to every herder in a village. Each herder earns money by raising cattle, so each has a reason to add one more animal to the pasture. The extra animal brings its owner the full profit, while the damage it does to the grass is shared by everyone. If every herder reasons the same way, the pasture will eventually be stripped bare, and the whole village will suffer.\n\n2 This scenario was made famous in 1968 by the biologist Garrett Hardin in an essay called \"The Tragedy of the Commons.\" A commons is any resource that many people use but no single person owns, such as a pasture, a forest, a fishing ground, or an underground supply of water. Hardin argued that people who share such a resource will tend to overuse it until it is ruined. To prevent that outcome, he suggested, a commons must either be divided into private property or be controlled by government rules enforced from above. His essay was widely read and discussed, and for years many experts treated its conclusion as settled.\n\n3 Elinor Ostrom, a political scientist at Indiana University, was not so sure. Rather than starting with an imagined pasture, she and her colleagues gathered studies of real communities that had shared resources over long periods. In a village in the Swiss Alps, families had grazed cattle on common summer meadows for hundreds of years. Village rules limited how many cows each family could send up to the high pastures: no more than the family could feed through the winter. In Valencia, Spain, farmers have shared water from irrigation canals for centuries, and a court made up of farmers still meets each week to settle disputes over water. Ostrom found similar arrangements in mountain villages in Japan and in a fishing ground off the coast of Turkey.\n\n4 In many of these places, the resource had not been destroyed. Instead, the people who depended on it had worked out their own rules and found ways to enforce them. Ostrom described the shared features of the communities that succeeded. The boundaries of the resource, and the list of people allowed to use it, were clearly defined. The rules fit local conditions, and the people who followed them had a voice in making and changing them. Users watched one another, so cheating was likely to be noticed. Penalties for breaking the rules usually started small and grew more serious for repeat offenders. And when arguments broke out, there were quick and inexpensive ways to settle them.\n\n5 Ostrom did not claim that every commons would be managed well. She documented failures as well as successes, and she warned against assuming that any single solution, whether private ownership, government control, or community management, would work everywhere. Her point was that Hardin's tragedy was a possibility, not a certainty. People were not simply trapped by their own self-interest; under the right conditions, they could build systems of rules that protected what they shared.\n\n6 Ostrom published her findings in 1990 in a book titled Governing the Commons. In 2009, she was awarded the Nobel Memorial Prize in Economic Sciences, becoming the first woman to receive that award. The prize recognized her research on how ordinary people manage shared resources, research that challenged a conclusion many economists had accepted.\n\n7 Her work matters well beyond pastures and fishing grounds. Many of the hardest problems people face today, from protecting groundwater to keeping oceans healthy, involve resources that many people use and no one fully owns. Ostrom's research does not offer an easy answer to those problems. It does suggest that the people closest to a resource are sometimes the ones best able to care for it, if they are given the chance to make and enforce their own rules."
+    },
+    {
+      "id": "RC-P404",
+      "title": "Lines in the Sand",
+      "sourceMeta": "Original DrillMaster passage (informational), written by Claude for this batch. Facts and sources are listed in this batch's factCheck notes.",
+      "body": "1 Pick up almost any package in a store, and you will find a small block of black and white stripes printed somewhere on it. At the checkout, the stripes pass over a scanner, a beep sounds, and the item's name and price appear on a screen. The barcode is so common that it is easy to forget that someone had to invent it, or that the invention spent more than twenty years waiting for the world to catch up.\n\n2 The story began in the late 1940s in Philadelphia. Bernard Silver, a graduate student at the Drexel Institute of Technology, overheard the president of a local food chain asking one of the school's deans for help. The executive wanted a way to record product information automatically at the checkout. The dean was not interested, but Silver mentioned the problem to his friend Norman Joseph Woodland, who also studied at Drexel, and the two began to look for a solution.\n\n3 Woodland worked on the problem for months. According to the account he gave years later, the breakthrough came while he was sitting on a beach in Florida. As a Boy Scout, he had learned Morse code, the system of dots and dashes once used to send messages by telegraph. Thinking about the code, he pushed his fingers into the sand and pulled them toward himself, drawing a set of lines. Thin lines could stand for dots and thick lines for dashes, he realized, and a pattern of lines could carry information that a machine might read. Woodland and Silver worked out several versions, including a circular design of rings, like a bull's-eye, which could be read from any direction. They applied for a patent in 1949, and it was granted in 1952.\n\n4 The patent showed that the idea could work in principle, but the technology of the time could not make it practical. Reading the code required a strong beam of light, and the inventors' early test device depended on an extremely bright bulb that gave off a great deal of heat. Stores would also need computers to look up the information each code stood for, and in the early 1950s computers were enormous and costly. The two inventors eventually sold their patent. Silver died in 1963, years before barcodes reached a store.\n\n5 Two later developments changed the picture. The first laser was built in 1960, and lasers would eventually provide a narrow, steady beam that could sweep across a code in an instant. During the same years, computers became smaller and less expensive. In the early 1970s, a committee representing the grocery industry set out to choose one standard code that every manufacturer and store could use. In 1973 it selected a design developed at IBM, where Woodland was then working, and the code became known as the Universal Product Code. Instead of rings, the new code used straight bars.\n\n6 On June 26, 1974, a cashier at a supermarket in Troy, Ohio, scanned a ten-pack of chewing gum, the first product sold in a store using the new code. Even then, the change came slowly. Stores were reluctant to buy expensive scanners until most products carried codes, and manufacturers were reluctant to print codes until most stores had scanners. Only after enough companies took the first step did barcodes spread through the grocery business and then far beyond it.\n\n7 Today barcodes track packages, library books, hospital patients, and airline boarding passes. One feature of the system often surprises people: the bars on a grocery item usually do not contain its price. In most cases they hold only a number that identifies the product, and the store's computer looks up the price, which the store can change without reprinting a single label. Newer square codes, such as the QR code invented in Japan in 1994, can hold far more information. Yet these newer codes, like the barcode itself, can trace their history back to a few lines drawn in the sand."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ELA-RC-401",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI"
+      ],
+      "passageId": "RC-P401",
+      "stem": "Which statement best expresses a central idea of the passage?",
+      "solutionExplanation": "The passage opens by saying that \"nobody understood what they really were\" (paragraph 1). Paragraph 2 explains Schwendener's idea that a lichen is \"a fungus and an alga living together,\" paragraphs 3 through 6 show what the partnership allows lichens to do, and paragraph 7 reports a possible third partner, a finding that \"surprised scientists.\" A central idea is that a lichen is a partnership of organisms whose makeup has surprised scientists more than once.\n\nTutor tip: Have the student say in one sentence what paragraphs 2 and 7 have in common, then find the choice that covers both.",
+      "commonTrap": "Students pick the air pollution choice because paragraph 6 gives a memorable, practical use for lichens. It is one detail, and the passage never ranks lichens against other ways of measuring pollution.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 6 Item 2",
+        "skill": "Identify a central idea of an informational passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 6-2 asks about a central idea of a history passage on a mill town. This item asks for the central idea of a new science passage about lichens; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-401-a",
+          "label": "A",
+          "text": "Lichens are mosses that can survive in harsh places where most plants would die.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This repeats the belief the passage corrects. Paragraph 1 says many people assume the patches \"are a kind of moss\" and then says, \"They are lichens.\" A student who stops after the first few sentences of paragraph 1 may take the common belief as the passage's claim."
+        },
+        {
+          "id": "ELA-RC-401-b",
+          "label": "B",
+          "text": "A lichen is a partnership of organisms, and its makeup has surprised scientists more than once.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 2 describes Schwendener's \"startling idea\" that a lichen is two organisms, and paragraph 7 describes a second surprise, a possible third partner reported in 2016. Paragraphs 3 through 6 explain how the partnership works and what it lets lichens do."
+        },
+        {
+          "id": "ELA-RC-401-c",
+          "label": "C",
+          "text": "Lichens are the most reliable tool that scientists have for measuring air pollution in cities.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says scientists survey lichens \"to help judge the quality of its air,\" but it never calls lichens the most reliable tool. This choice turns one paragraph's detail into the main idea and adds a claim the passage does not make."
+        },
+        {
+          "id": "ELA-RC-401-d",
+          "label": "D",
+          "text": "Scientists rejected Schwendener's idea because their microscopes were not strong enough to test it.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says the experts rejected the idea because it \"seemed far-fetched\" to them. The passage never says their microscopes were too weak; this choice invents a cause."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: after the passage 7 hedge, B's explanation and the solution now say 'possible third partner'. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-402",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P401",
+      "stem": "How does paragraph 2 fit into the overall structure of the passage?",
+      "solutionExplanation": "Paragraph 2 tells the story of Schwendener's 1867 idea and the experts who \"rejected the idea.\" Paragraph 3 confirms that \"he was largely right,\" and paragraph 7 comes back to the same debate: the 2016 report is \"a reminder of the mistake Schwendener's critics had made.\" Paragraph 2 sets up a debate that the ending returns to.\n\nTutor tip: Ask the student to find the other paragraph that names Schwendener's critics. In this passage, the debate in paragraph 2 comes back at the end.",
+      "commonTrap": "Students pick the choice that calls Schwendener's idea an error because paragraph 7 mentions a mistake. The mistake belonged to his critics, who assumed that \"what looks like one thing must be one thing.\"",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 2 Item 4",
+        "skill": "Explain how a paragraph fits into the overall structure of a passage and develops its ideas."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as A 2-4 (how one paragraph fits the structure), on a new passage about lichens. The key links an early debate to the ending rather than to a later experiment; the stem wording and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-402-a",
+          "label": "A",
+          "text": "It explains how the fungus and the alga share food, which paragraph 3 shows is harmful to the alga.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Food sharing is explained in paragraph 3, not paragraph 2, and paragraph 3 says the fungus \"shelters its partner,\" so the arrangement is not described as harmful. This choice mixes up the two paragraphs."
+        },
+        {
+          "id": "ELA-RC-402-b",
+          "label": "B",
+          "text": "It introduces the view that lichens are a type of moss, which the rest of the passage supports.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The moss belief appears in paragraph 1, and the passage rejects it: \"They are lichens.\" Paragraph 2 is about whether a lichen is one organism or two. This choice confuses the common belief with the passage's claim."
+        },
+        {
+          "id": "ELA-RC-402-c",
+          "label": "C",
+          "text": "It presents Schwendener's idea as an error that scientists finally corrected in 2016.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says Schwendener was \"largely right,\" and paragraph 7 says the mistake belonged to \"Schwendener's critics.\" This choice reverses who was wrong."
+        },
+        {
+          "id": "ELA-RC-402-d",
+          "label": "D",
+          "text": "It describes an early debate over what lichens are, which the final paragraph returns to.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 2 tells how experts rejected the idea that a lichen is two organisms. Paragraph 7 returns to that debate, calling the critics' view \"the mistake Schwendener's critics had made\" after a possible third partner is reported."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 3,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: D explanation and solution updated for the hedged paragraph 7 ('reported', 'report'); tutor-tip folklore replaced. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-403",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P401",
+      "stem": "In paragraph 4, the phrase \"comes at a price\" mainly conveys that",
+      "solutionExplanation": "Paragraph 4 describes how lichens survive harsh places: they \"dry out and stop growing, then resume when rain returns.\" The author then says, \"This toughness comes at a price, however,\" and names the price in the next sentence: \"Many lichens grow extremely slowly.\" The phrase tells the reader that the toughness has a drawback.\n\nTutor tip: When a phrase like this appears, have the student read the very next sentence; here the author names the price in that sentence.",
+      "commonTrap": "Students pick the money choice because \"price\" usually means money. Here it is figurative, and the next sentence says what the price is.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 4",
+        "skill": "Explain why an author uses a particular word or phrase in an informational passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 3-4 asks why the author uses a single word in a science passage. This item asks what a figurative phrase conveys in a new passage on lichens; the phrase, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-403-a",
+          "label": "A",
+          "text": "the toughness that lets lichens survive has a drawback, slow growth.",
+          "isCorrect": true,
+          "explanation": "Correct. The phrase comes right after the description of lichens drying out and waiting for rain, and the next sentence names the drawback: \"Many lichens grow extremely slowly.\""
+        },
+        {
+          "id": "ELA-RC-403-b",
+          "label": "B",
+          "text": "lichens must use up much of their stored food in order to survive in the Arctic.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage never mentions stored food or an energy cost. This choice reads \"price\" as a cost in food and ignores the next sentence, which names the actual drawback."
+        },
+        {
+          "id": "ELA-RC-403-c",
+          "label": "C",
+          "text": "scientists must spend large amounts of money to study lichens in faraway places.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"price\" literally, as money. The paragraph is about how lichens live, and it says nothing about what research costs."
+        },
+        {
+          "id": "ELA-RC-403-d",
+          "label": "D",
+          "text": "lichens are badly damaged each time they dry out and need months to recover.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 4 says lichens \"simply dry out and stop growing, then resume when rain returns.\" Nothing says drying out damages them, so this choice contradicts the paragraph."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: tutor-tip folklore ('the author usually names the price') replaced with a passage-specific tip. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-404",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV"
+      ],
+      "passageId": "RC-P401",
+      "stem": "Which sentence from the passage best supports the idea that lichens respond when the air in an area becomes cleaner?",
+      "solutionExplanation": "The claim has two parts: the air becomes cleaner, and lichens respond. Paragraph 6 gives both in one sentence: \"After laws reduced coal smoke in the second half of the twentieth century, lichens began to return.\" The other sentences explain how lichens take in pollution, how they respond to rain, or how scientists use them, but none shows lichens responding to cleaner air.\n\nTutor tip: Have the student split the claim into its two parts and check each choice for both.",
+      "commonTrap": "Students pick the sentence about absorbing pollution because it mentions pollution. It explains why lichens are sensitive, not what happens when the air gets cleaner.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 5",
+        "skill": "Choose the sentence that best supports a stated idea."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as D 3-5 (which sentence best supports an idea), on a new passage about lichens. The claim, quoted sentences and distractors are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-404-a",
+          "label": "A",
+          "text": "\"Because they have no roots, they absorb water and nutrients directly from rain and from the air around them, along with whatever pollution the air contains.\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence explains how pollution gets into lichens, but it does not show what happens when the air becomes cleaner. A student who matches the word \"pollution\" may pick it."
+        },
+        {
+          "id": "ELA-RC-404-b",
+          "label": "B",
+          "text": "\"When conditions turn harsh, many lichens simply dry out and stop growing, then resume when rain returns.\" (paragraph 4)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows lichens responding to a change, but the change is in rain, not in the air. It matches the idea of a response but not the cause the stem names."
+        },
+        {
+          "id": "ELA-RC-404-c",
+          "label": "C",
+          "text": "\"After laws reduced coal smoke in the second half of the twentieth century, lichens began to return.\" (paragraph 6)",
+          "isCorrect": true,
+          "explanation": "Correct. The air became cleaner when \"laws reduced coal smoke,\" and the lichens responded: they \"began to return.\" This is the only choice that shows both the cleaner air and the lichens' response."
+        },
+        {
+          "id": "ELA-RC-404-d",
+          "label": "D",
+          "text": "\"Today scientists survey which lichens grow in an area to help judge the quality of its air.\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows that lichens can be used to judge air quality at one time. It says nothing about air becoming cleaner or about lichens responding to that change."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: commonTrap no longer gives length as a reason to choose A. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-405",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P401",
+      "stem": "Based on paragraph 6, which conclusion can most reasonably be drawn about a city where many kinds of lichens grow on trees today?",
+      "solutionExplanation": "Paragraph 6 explains that lichens absorb \"whatever pollution the air contains,\" that many are \"especially sensitive to sulfur dioxide,\" and that they vanished from polluted cities and came back after \"laws reduced coal smoke.\" It ends by saying scientists use lichens \"to help judge the quality of its air.\" A city with many kinds of lichens probably has fairly clean air.\n\nTutor tip: Ask the student what made lichens disappear and what made them return. The answer to the question follows from those two facts.",
+      "commonTrap": "Students choose the coal choice because coal is named in paragraph 6. The paragraph links coal smoke to lichens disappearing, so the choice runs the relationship backward.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 1 Item 4",
+        "skill": "Choose the claim best supported by the details in one paragraph."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as B 1-4 (a claim supported by one paragraph's details), but on a new passage and applied to a new situation the student must reason about. The stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-405-a",
+          "label": "A",
+          "text": "Its air probably contains little of the pollution that many lichens cannot tolerate.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 6 says many lichens are \"especially sensitive to sulfur dioxide\" and that they disappeared from polluted cities and returned when coal smoke was reduced. Many kinds of lichens growing there suggests the air is fairly clean."
+        },
+        {
+          "id": "ELA-RC-405-b",
+          "label": "B",
+          "text": "Its trees are probably unhealthy because the lichens are taking nutrients away from them.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says lichens take water and nutrients \"directly from rain and from the air,\" not from the trees. This choice assumes lichens feed on trees, which the passage does not say."
+        },
+        {
+          "id": "ELA-RC-405-c",
+          "label": "C",
+          "text": "Its residents probably burn more coal than people in industrial cities did in the 1800s.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reverses the relationship in paragraph 6. Lichens disappeared where coal smoke filled the air and returned when it was reduced, so many lichens point to less coal smoke, not more."
+        },
+        {
+          "id": "ELA-RC-405-d",
+          "label": "D",
+          "text": "Its lichens probably arrived only recently, since lichens spread quickly into clean areas.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 4 says \"Many lichens grow extremely slowly; some species spread less than a millimeter a year.\" The claim that lichens spread quickly contradicts the passage."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-406",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-TXT"
+      ],
+      "passageId": "RC-P401",
+      "stem": "Paragraph 7 adds to a central idea of the passage mainly by",
+      "solutionExplanation": "Paragraph 7 reports that in 2016 researchers reported a possible third partner, a finding that \"surprised scientists who thought the lichen's secret had been solved long ago.\" Like the 1867 idea in paragraph 2, this report challenged what scientists thought a lichen was. The paragraph shows that the understanding of lichens has kept changing, and \"it may hold more surprises yet.\"\n\nTutor tip: Have the student compare paragraph 7 with paragraph 2 and name what happened in both.",
+      "commonTrap": "Students pick the critics choice because paragraph 7 names Schwendener's critics. The paragraph mentions them to point out their mistake, not to agree with them.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 4 Item 5",
+        "skill": "Explain how a paragraph contributes to the development of a central idea."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as A 4-5 (how a late paragraph develops a central idea), on a new passage. The paragraph, stem and choices are new and the key concerns a scientific discovery rather than an athlete.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-406-a",
+          "label": "A",
+          "text": "proving that Schwendener's critics were right to doubt that two organisms could form a single lichen.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 7 says the critics made a \"mistake\": \"they assumed that what looks like one thing must be one thing.\" The 2016 report suggests a lichen may be even more than two organisms, so this choice reverses the paragraph's point."
+        },
+        {
+          "id": "ELA-RC-406-b",
+          "label": "B",
+          "text": "explaining that the yeast, rather than the fungus, builds most of the body of a lichen.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says \"the fungus builds most of the body,\" and paragraph 7 says nothing about what the yeast does. This choice adds a role for the yeast that the passage never gives."
+        },
+        {
+          "id": "ELA-RC-406-c",
+          "label": "C",
+          "text": "showing that scientists' understanding of lichens kept changing even after it seemed settled.",
+          "isCorrect": true,
+          "explanation": "Correct. The 2016 report \"surprised scientists who thought the lichen's secret had been solved long ago.\" Paragraph 7 extends the passage's idea that what lichens are has surprised scientists more than once."
+        },
+        {
+          "id": "ELA-RC-406-d",
+          "label": "D",
+          "text": "suggesting that lichens are vanishing too quickly for scientists to finish studying them.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This misreads \"The lichen's story is still being written\" as a warning that lichens are disappearing. The phrase means that scientists are still learning about lichens."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 4,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: stem copied Pearson A 4-5 verbatim, reworded; A and C explanations and solution updated for the hedged paragraph 7. Re-solved against revised text: key C. Pass."
+      }
+    },
+    {
+      "id": "ELA-RC-407",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "INDY-MS",
+      "tags": [
+        "RC-EV",
+        "RC-INF"
+      ],
+      "passageId": "RC-P401",
+      "stem": "Which two statements about the fungus and its partner in a lichen are supported by paragraph 3? Select two answers.",
+      "solutionExplanation": "Paragraph 3 describes a trade. The partner \"uses sunlight to produce sugars, and the fungus takes a share of that food.\" In return, \"the fungus shelters its partner from harsh light and from drying out.\" The other choices swap the roles of the two partners or contradict the statement that \"Neither partner, on its own, could survive\" in many of those places.\n\nTutor tip: Have the student make a two-column list, one for what the fungus does and one for what the partner does, before reading the choices.",
+      "commonTrap": "Students choose the statement that the fungus makes food because the fungus is named first and does most of the building. Paragraph 3 gives the food-making job to the partner.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 6 Item 5",
+        "skill": "Select two pieces of text evidence that support an idea."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 6-5 asks for two sentences that support an idea about astronauts. This item asks for two statements about a relationship that one paragraph supports; the passage, stem and statements are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-407-a",
+          "label": "A",
+          "text": "The fungus makes food from sunlight and shares that food with its partner.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reverses the roles. Paragraph 3 says \"The partner uses sunlight to produce sugars, and the fungus takes a share of that food.\""
+        },
+        {
+          "id": "ELA-RC-407-b",
+          "label": "B",
+          "text": "The partner makes food from sunlight, and the fungus receives some of that food.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 3 says \"The partner uses sunlight to produce sugars, and the fungus takes a share of that food.\""
+        },
+        {
+          "id": "ELA-RC-407-c",
+          "label": "C",
+          "text": "The partner forms the tough outer layer that attaches the lichen to rock or bark.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says the fungus does this: \"Its threadlike strands form a tough outer layer and anchor the lichen to rock or bark.\" This choice swaps the partners' roles."
+        },
+        {
+          "id": "ELA-RC-407-d",
+          "label": "D",
+          "text": "The fungus protects its partner from strong light and from drying out.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 3 says \"the fungus shelters its partner from harsh light and from drying out.\""
+        },
+        {
+          "id": "ELA-RC-407-e",
+          "label": "E",
+          "text": "Each partner could live well on its own in the places where lichens grow.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says the opposite: \"Neither partner, on its own, could survive in many of the places where lichens thrive.\""
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers.",
+        "solutionExplanation": "Paragraph 3 describes a trade. The partner \"uses sunlight to produce sugars, and the fungus takes a share of that food.\" In return, \"the fungus shelters its partner from harsh light and from drying out.\" The other choices swap the roles of the two partners or contradict the statement that \"Neither partner, on its own, could survive\" in many of those places.\n\nTutor tip: Have the student make a two-column list, one for what the fungus does and one for what the partner does, before reading the choices."
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-408",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-SEQ"
+      ],
+      "passageId": "RC-P402",
+      "stem": "Which statement is the best summary of the passage?",
+      "solutionExplanation": "Paragraphs 1 and 2 explain the problem: each city kept its own \"local time,\" and railroads made the differences matter. Paragraphs 3 through 5 describe the railroads' time zones, adopted on November 18, 1883. Paragraphs 6 and 7 show the system becoming law in 1918 and spreading worldwide. The best summary includes the problem, the railroads' solution and its spread.\n\nTutor tip: A summary choice has to cover the beginning, middle and end. Have the student check each choice against all three.",
+      "commonTrap": "Students choose the Dowd choice because Dowd is the first person named with a plan. Paragraph 3 says the plan that was adopted came from the railroads, not from Dowd.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 1 Item 6",
+        "skill": "Choose the best summary of an informational passage."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as B 1-6 (best summary), on a new history passage about standard time. The passage, stem wording and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-408-a",
+          "label": "A",
+          "text": "Charles F. Dowd invented time zones, but the railroads ignored his plan until Congress forced them to use it in 1918.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says the adopted plan \"came from the railroads themselves,\" drawn up by William F. Allen, and the railroads made the change in 1883 (paragraph 4). This choice gives Dowd's suggestion the role of Allen's plan."
+        },
+        {
+          "id": "ELA-RC-408-b",
+          "label": "B",
+          "text": "Cities refused to accept railroad time, so the railroads returned to local time until the law changed in 1918.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says \"some cities kept their own local time for years,\" but it also says \"One by one, cities and towns adopted the time of their zone.\" Nothing says the railroads went back to local time."
+        },
+        {
+          "id": "ELA-RC-408-c",
+          "label": "C",
+          "text": "Travelers in the 1800s missed many trains because the clocks in railroad stations could not be set accurately.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says stations showed several clocks with different railroads' times. The problem was too many standards, not clocks that could not be set accurately."
+        },
+        {
+          "id": "ELA-RC-408-d",
+          "label": "D",
+          "text": "Railroads created time zones to end the confusion of many local times, and the system later spread across the world.",
+          "isCorrect": true,
+          "explanation": "Correct. This covers the problem (paragraphs 1 and 2), the railroads' solution (paragraphs 3 through 5), and its spread to the nation and the world (paragraphs 6 and 7)."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-409",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-SEQ",
+        "RC-INF"
+      ],
+      "passageId": "RC-P402",
+      "stem": "Which choice lists events from the passage in the order in which they happened?",
+      "solutionExplanation": "Use the dates in the passage. Dowd made his suggestion \"Around 1870\" (paragraph 3). The railroads switched to Allen's zones on \"Sunday, November 18, 1883\" (paragraph 4). The meeting that chose Greenwich was \"In 1884\" (paragraph 7). Congress passed its law \"in 1918\" (paragraph 6). The order is Dowd, railroads, Greenwich, Congress.\n\nTutor tip: Have the student write the year next to each event before comparing the choices. The passage is not in strict time order: paragraph 6 jumps to 1918 before paragraph 7 goes back to 1884.",
+      "commonTrap": "Students put the Greenwich meeting before the railroads' change because the passage says time zones were \"based on that line.\" The dates show the meeting came a year after the railroads acted.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 4 Item 7",
+        "skill": "Summarize the order of steps or events described in a passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 4-7 asks for a summary of the steps a person took to prepare. This item asks the student to order four dated events that the passage does not present in strict time order; the passage, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-409-a",
+          "label": "A",
+          "text": "Railroads adopt Allen's zones; Dowd suggests time bands; a meeting chooses Greenwich; Congress makes zones official.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Dowd made his suggestion \"Around 1870\" (paragraph 3), before the railroads changed their clocks in 1883 (paragraph 4). This choice assumes the adopted plan came first because it is the one the passage discusses most."
+        },
+        {
+          "id": "ELA-RC-409-b",
+          "label": "B",
+          "text": "Dowd suggests time bands; railroads adopt Allen's zones; a meeting chooses Greenwich; Congress makes zones official.",
+          "isCorrect": true,
+          "explanation": "Correct. Dowd's suggestion came around 1870, the railroads switched on November 18, 1883, the meeting in Washington, D.C., was in 1884, and Congress acted in 1918."
+        },
+        {
+          "id": "ELA-RC-409-c",
+          "label": "C",
+          "text": "Dowd suggests time bands; Congress makes zones official; railroads adopt Allen's zones; a meeting chooses Greenwich.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says the railroads' system was \"not a law\" when it began and that Congress acted in 1918. This choice assumes a law had to come before the change."
+        },
+        {
+          "id": "ELA-RC-409-d",
+          "label": "D",
+          "text": "Dowd suggests time bands; a meeting chooses Greenwich; railroads adopt Allen's zones; Congress makes zones official.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The meeting that chose Greenwich was in 1884 (paragraph 7), a year after the railroads' change in 1883. This choice assumes the starting line had to be chosen before any time zones could begin."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: stem 'these events' had no antecedent; reworded. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-410",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P402",
+      "stem": "Why does the author include the detail about a \"traveler on horseback\" in paragraph 1?",
+      "solutionExplanation": "Paragraph 1 says each city kept its own local time and \"for centuries the differences hardly mattered.\" The next sentence explains why: \"A traveler on horseback moved so slowly that a few minutes here or there went unnoticed.\" Paragraph 2 then opens with \"The railroad changed that,\" so the detail sets up the contrast between slow and fast travel.\n\nTutor tip: Ask the student what idea the sentence before the detail states, and what the first sentence of paragraph 2 says. The detail connects them.",
+      "commonTrap": "Students choose the Boston choice because it is the other main detail in paragraph 1. That difference comes from Earth's rotation, while the traveler explains why it did not matter.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 2",
+        "skill": "Explain why an author includes particular details in an informational passage."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as D 3-2 (why an author includes certain details), on a new passage. The detail, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-410-a",
+          "label": "A",
+          "text": "to show that traveling on horseback was more dependable than traveling by train",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage never compares how dependable horses and trains were. The detail is about speed, not dependability."
+        },
+        {
+          "id": "ELA-RC-410-b",
+          "label": "B",
+          "text": "to suggest that people before the 1800s did not care about knowing the correct time",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 1 says people \"set their clocks\" by the sun, so they did care about the time. The detail explains why small differences between places did not matter."
+        },
+        {
+          "id": "ELA-RC-410-c",
+          "label": "C",
+          "text": "to explain why local time differences caused few problems before railroads",
+          "isCorrect": true,
+          "explanation": "Correct. The traveler \"moved so slowly that a few minutes here or there went unnoticed.\" The detail explains why \"for centuries the differences hardly mattered\" and sets up paragraph 2: \"The railroad changed that.\""
+        },
+        {
+          "id": "ELA-RC-410-d",
+          "label": "D",
+          "text": "to explain why noon arrived in Boston about twelve minutes before it did in New York",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 1 says the difference exists \"Because Earth turns from west to east.\" The traveler detail explains why the difference did not matter, not why it exists."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-411",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV",
+        "RC-INF"
+      ],
+      "passageId": "RC-P402",
+      "stem": "Which sentence from the passage best supports the idea that many communities chose to use standard time before any law required it?",
+      "solutionExplanation": "The idea has two parts: communities chose standard time, and they did so before a law required it. The sentence that begins \"One by one, cities and towns adopted the time of their zone\" shows the choosing, and it places the law afterward, \"in 1918.\" The sentence about the system being \"not a law\" supports only the second part and describes cities that held out.\n\nTutor tip: Have the student check each choice for both parts of the idea: who chose standard time, and when the law came.",
+      "commonTrap": "Students choose the \"not a law\" sentence because it is the only one that says plainly that no law was involved. It describes cities that kept local time, not cities that chose standard time.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 2 Item 3",
+        "skill": "Choose the sentence that best supports a stated idea."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as B 2-3 (which sentence best supports an idea), on a new history passage. The idea, the sentences and the distractor errors are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-411-a",
+          "label": "A",
+          "text": "\"One by one, cities and towns adopted the time of their zone, and in 1918 Congress passed a law that made standard time zones official across the nation.\" (paragraph 6)",
+          "isCorrect": true,
+          "explanation": "Correct. Cities and towns adopted zone time \"One by one,\" and only after that, in 1918, did Congress make the zones official. The sentence shows communities choosing standard time before a law required it."
+        },
+        {
+          "id": "ELA-RC-411-b",
+          "label": "B",
+          "text": "\"The new system was an agreement among private railroad companies, not a law, and some cities kept their own local time for years.\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows that no law required standard time at first, but the cities it mentions kept local time. It supports only half of the idea and gives an example of not choosing standard time."
+        },
+        {
+          "id": "ELA-RC-411-c",
+          "label": "C",
+          "text": "\"Critics complained that businesses had no right to decide what time it was, and some dismissed the new standard as mere 'railroad time.'\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence describes people who objected to standard time, not communities that chose to use it."
+        },
+        {
+          "id": "ELA-RC-411-d",
+          "label": "D",
+          "text": "\"The railroads agreed to make the change on Sunday, November 18, 1883.\" (paragraph 4)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows the railroads choosing standard time, but the idea is about cities and towns. A student who treats the railroads and the communities as the same group may pick it."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: nested double quotes in choice C changed to single quotes. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-412",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-INF"
+      ],
+      "passageId": "RC-P402",
+      "stem": "In paragraph 6, the author says that some critics dismissed the new standard as mere \"railroad time.\" The word \"mere\" suggests that these critics",
+      "solutionExplanation": "\"Mere\" means \"nothing more than,\" and it makes what follows sound unimportant. Calling the standard mere \"railroad time\" suggests it was only the railroads' business. The same sentence explains the critics' view: \"businesses had no right to decide what time it was.\" So the critics believed the new time served the railroads and had no real authority.\n\nTutor tip: Ask the student to read the whole sentence the phrase sits in. The first half of the sentence explains what the critics meant.",
+      "commonTrap": "Students choose the slower trains choice because the critics were unhappy and trains are the passage's subject. The sentence says the complaint was about authority, not speed.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 3 Item 2",
+        "skill": "Explain what a word or phrase suggests in context."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 3-2 asks what a figurative comparison suggests in a memoir. This item asks what one word suggests about a group's attitude in a new history passage; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-412-a",
+          "label": "A",
+          "text": "admired how simple and exact the railroads' new schedules had become",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Dismissed\" and \"mere\" show disapproval, and the same sentence says critics \"complained.\" This choice reverses the critics' attitude."
+        },
+        {
+          "id": "ELA-RC-412-b",
+          "label": "B",
+          "text": "worried that trains would run more slowly under the new system",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage never says anyone worried about train speed. The critics' complaint was about who had the right to decide the time."
+        },
+        {
+          "id": "ELA-RC-412-c",
+          "label": "C",
+          "text": "thought the railroads should have created more than four zones for the country",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage does not say the critics wanted more zones. Their objection, in the same sentence, was that \"businesses had no right to decide what time it was.\""
+        },
+        {
+          "id": "ELA-RC-412-d",
+          "label": "D",
+          "text": "believed the new time served only the railroads and lacked real authority",
+          "isCorrect": true,
+          "explanation": "Correct. \"Mere\" makes \"railroad time\" sound small and limited, as if it were only the railroads' time. That fits the critics' complaint that \"businesses had no right to decide what time it was.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-413",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-SEQ"
+      ],
+      "passageId": "RC-P402",
+      "stem": "How does the mostly chronological structure of the passage contribute to the development of ideas?",
+      "solutionExplanation": "The passage follows time: local time before railroads (paragraph 1), the confusion railroads caused by the 1870s (paragraph 2), proposals around 1870 and the 1883 change (paragraphs 3 through 5), the 1918 law (paragraph 6), and the 1884 meeting and today's world (paragraph 7). This order shows how faster travel created a problem, how the railroads solved it, and how the solution spread.\n\nTutor tip: Have the student label each paragraph with a time (before 1870, 1870s, 1883, 1918, today) and say what changed from one to the next.",
+      "commonTrap": "Students choose the comparison choice because paragraph 3 names three people with plans. The paragraph presents them in turn and never ranks them.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 2 Item 7",
+        "skill": "Explain how a chronological structure contributes to the development of ideas."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as D 2-7 (how chronological structure develops ideas), on a new passage about standard time. The stem wording and all choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-413-a",
+          "label": "A",
+          "text": "It shows that every proposal for standard time was rejected until the 1884 meeting in Washington, D.C.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The railroads put Allen's plan into practice in 1883 (paragraph 4), before the 1884 meeting. This choice ignores the dates in paragraphs 4 and 7."
+        },
+        {
+          "id": "ELA-RC-413-b",
+          "label": "B",
+          "text": "It traces how a problem created by faster travel led to a solution that spread beyond the railroads.",
+          "isCorrect": true,
+          "explanation": "Correct. The passage moves from local time before trains (paragraph 1), to the railroads' problem (paragraph 2), to the 1883 solution (paragraphs 3 through 5), to its spread to the nation and the world (paragraphs 6 and 7)."
+        },
+        {
+          "id": "ELA-RC-413-c",
+          "label": "C",
+          "text": "It shows that the problem of local time grew steadily worse every year from 1883 until 1918.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says cities adopted zone time \"One by one\" after 1883, so the problem was easing, not growing worse. This choice misreads the gap between 1883 and 1918."
+        },
+        {
+          "id": "ELA-RC-413-d",
+          "label": "D",
+          "text": "It compares the plans of Dowd, Fleming, and Allen in order to show which one was the most scientific.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 names the three men in turn but never judges whose plan was most scientific. This choice mistakes a list of proposals for a comparison."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-414",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-MI"
+      ],
+      "passageId": "RC-P402",
+      "stem": "Based on the passage, which statement would the author most likely agree with?",
+      "solutionExplanation": "The author links the need for standard time to the speed of travel. Slow travel made differences in local time unimportant (paragraph 1), but \"The railroad changed that\" (paragraph 2). The passage ends by saying the system \"began with a railroad problem.\" The author would agree that a change in travel created the need for a new way of keeping time.\n\nTutor tip: For \"most likely agree\" questions, have the student find the author's own statements, not the views of people the author describes, such as the critics in paragraph 6.",
+      "commonTrap": "Students choose the Congress choice because paragraph 6 reports objections to the railroads' change. Those are the critics' views; the author calls the shared standard a convenience.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 1 Item 6",
+        "skill": "Infer which statement the author would most likely agree with."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as C 1-6 (author would most likely agree), on a new history passage. The statements are new and test the author's view against views the author only reports.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-414-a",
+          "label": "A",
+          "text": "A change in how people traveled created the need for a new way of keeping time.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 1 says local time differences \"hardly mattered\" for slow travelers, and paragraph 2 begins, \"The railroad changed that.\" The final sentence says the system \"began with a railroad problem.\""
+        },
+        {
+          "id": "ELA-RC-414-b",
+          "label": "B",
+          "text": "Standard time was adopted mainly because scientists proved that local time was not accurate.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Local time matched the sun in each place, and the passage never says scientists proved it inaccurate. Paragraph 6 says standard time spread because of \"the convenience of a shared standard.\""
+        },
+        {
+          "id": "ELA-RC-414-c",
+          "label": "C",
+          "text": "The railroads were wrong to change the time without first getting permission from Congress.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The author reports the critics' complaints in paragraph 6 but does not share them. The author says \"the convenience of a shared standard proved hard to resist,\" which presents the change favorably."
+        },
+        {
+          "id": "ELA-RC-414-d",
+          "label": "D",
+          "text": "Most travelers today understand clearly that time zones began as a railroad solution.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 7 suggests otherwise: \"Few travelers stop to think that the system began with a railroad problem.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: stem was a verbatim Pearson stem, reworded; D explanation overstated ('says the opposite'), softened. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-415",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI"
+      ],
+      "passageId": "RC-P403",
+      "stem": "Which statement best expresses a central idea of the passage?",
+      "solutionExplanation": "The passage presents Hardin's claim that people who share a resource \"will tend to overuse it until it is ruined\" (paragraph 2), then shows how Ostrom's study of real communities challenged it. In many places, \"the people who depended on it had worked out their own rules and found ways to enforce them\" (paragraph 4). The central idea is that users can sometimes protect a shared resource themselves.\n\nTutor tip: Ask the student whose view the author spends more paragraphs on, and how the passage treats the other view.",
+      "commonTrap": "Students pick the government choice because Hardin's argument is laid out clearly in paragraphs 1 and 2. The rest of the passage challenges that argument.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 6 Item 2",
+        "skill": "Identify a central idea of an informational passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 6-2 asks about a central idea of a passage on a mill town. This item asks for the central idea of a new social science passage that sets one thinker's view against another's; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-415-a",
+          "label": "A",
+          "text": "Shared resources are always ruined unless a government takes control of them.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This is close to Hardin's view in paragraph 2, which the passage presents and then challenges. Paragraph 5 says that for Ostrom, \"Hardin's tragedy was a possibility, not a certainty.\""
+        },
+        {
+          "id": "ELA-RC-415-b",
+          "label": "B",
+          "text": "Ostrom proved that community rules work better than private ownership in every case.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 5 says Ostrom \"warned against assuming that any single solution\" would \"work everywhere.\" This choice overstates her findings and contradicts the passage."
+        },
+        {
+          "id": "ELA-RC-415-c",
+          "label": "C",
+          "text": "Ostrom showed that people who share a resource can sometimes protect it themselves.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 4 says that in many places \"the people who depended on it had worked out their own rules,\" and paragraph 7 says those closest to a resource \"are sometimes the ones best able to care for it.\""
+        },
+        {
+          "id": "ELA-RC-415-d",
+          "label": "D",
+          "text": "Hardin's essay was largely ignored by experts until Ostrom brought it to wider attention.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says Hardin's essay \"was widely read and discussed\" and that experts \"treated its conclusion as settled.\" This choice contradicts the passage."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-416",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P403",
+      "stem": "How does paragraph 1 introduce the problem discussed in the passage?",
+      "solutionExplanation": "Paragraph 1 asks the reader to \"Imagine a green pasture\" open to every herder. Adding an animal brings its owner \"the full profit, while the damage it does to the grass is shared by everyone.\" If every herder makes the same choice, \"the whole village will suffer.\" Paragraph 2 then names this scenario \"The Tragedy of the Commons,\" the problem the rest of the passage examines.\n\nTutor tip: Have the student find the word that shows whether paragraph 1 describes a real place or an imagined one.",
+      "commonTrap": "Students choose the Swiss village choice because both paragraph 1 and paragraph 3 involve cattle on a pasture. Paragraph 1 is imagined, and the real village comes later as evidence against Hardin.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 2 Item 1",
+        "skill": "Explain how an opening paragraph introduces an idea in a passage."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as D 2-1 (how paragraph 1 introduces an idea), on a new social science passage that opens with a thought experiment. The stem wording and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-416-a",
+          "label": "A",
+          "text": "It describes a real Swiss village that Ostrom studied in order to support Hardin's argument.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 1 begins \"Imagine,\" so the pasture is imagined, and the Swiss village appears in paragraph 3 as evidence against Hardin's conclusion. This choice mixes up paragraphs 1 and 3."
+        },
+        {
+          "id": "ELA-RC-416-b",
+          "label": "B",
+          "text": "It uses an imagined case to show how each person's sensible choice can add up to harm for all.",
+          "isCorrect": true,
+          "explanation": "Correct. Each herder gains \"the full profit\" from one more animal while the damage \"is shared by everyone,\" so if every herder reasons the same way, \"the whole village will suffer.\""
+        },
+        {
+          "id": "ELA-RC-416-c",
+          "label": "C",
+          "text": "It explains why the herders in one village limited the number of cows sent to the high pastures.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The limit on cows is described in paragraph 3. Paragraph 1 describes herders adding animals with no limit at all."
+        },
+        {
+          "id": "ELA-RC-416-d",
+          "label": "D",
+          "text": "It argues that raising cattle earns less money than other ways that a pasture could be used.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 1 says each herder \"earns money by raising cattle\" and gets \"the full profit\" from each added animal. It never compares cattle with other uses of the land."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-417",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV"
+      ],
+      "passageId": "RC-P403",
+      "stem": "Which sentence from paragraph 3 best supports the idea that some communities limited how much of a shared resource each user could take?",
+      "solutionExplanation": "The idea is about a limit on each user. Paragraph 3 says, \"Village rules limited how many cows each family could send up to the high pastures: no more than the family could feed through the winter.\" That rule sets a cap for each family. The other sentences show that resources were shared or studied, but they do not name a limit.\n\nTutor tip: Have the student underline the word in the stem that each choice must show (\"limited\"), then look for it or its meaning in the choices.",
+      "commonTrap": "Students choose the sentence about Swiss families grazing for hundreds of years because it names the same village. It shows long sharing, not a limit; the limit is in the sentence that follows.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 6 Item 3",
+        "skill": "Choose the sentence from a paragraph that best supports an idea."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as A 6-3 (which sentence from a named paragraph best supports an idea), on a new passage about shared resources. The idea, sentences and distractor errors are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-417-a",
+          "label": "A",
+          "text": "\"Rather than starting with an imagined pasture, she and her colleagues gathered studies of real communities that had shared resources over long periods.\"",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence describes how Ostrom did her research. It says the communities shared resources, but it says nothing about limits on each user."
+        },
+        {
+          "id": "ELA-RC-417-b",
+          "label": "B",
+          "text": "\"In a village in the Swiss Alps, families had grazed cattle on common summer meadows for hundreds of years.\"",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows that the meadows were shared for a long time, but it does not mention any limit. The limit is in the next sentence."
+        },
+        {
+          "id": "ELA-RC-417-c",
+          "label": "C",
+          "text": "\"Ostrom found similar arrangements in mountain villages in Japan and in a fishing ground off the coast of Turkey.\"",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Similar arrangements\" is too general to show a limit on each user. A student would need another sentence to know what the arrangements were."
+        },
+        {
+          "id": "ELA-RC-417-d",
+          "label": "D",
+          "text": "\"Village rules limited how many cows each family could send up to the high pastures: no more than the family could feed through the winter.\"",
+          "isCorrect": true,
+          "explanation": "Correct. The sentence names a rule that capped each family's use of the shared pasture: no more cows \"than the family could feed through the winter.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-418",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P403",
+      "stem": "How does the author distinguish Ostrom's approach from Hardin's?",
+      "solutionExplanation": "Paragraphs 1 and 2 present Hardin's argument through an imagined pasture (\"Imagine a green pasture\"). Paragraph 3 draws the contrast directly: \"Rather than starting with an imagined pasture, she and her colleagues gathered studies of real communities.\" The author distinguishes the two by method: Hardin reasoned from an imagined case, and Ostrom looked at evidence from real places.\n\nTutor tip: Ask the student to find the sentence where the author uses a contrast phrase (\"Rather than\") to compare the two thinkers.",
+      "commonTrap": "Students choose the reversed positions choice because both thinkers are linked to rules and ownership. Paragraph 2 gives Hardin's actual remedies, private property or government rules, and paragraph 5 shows Ostrom rejected any single answer.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 3 Item 6",
+        "skill": "Explain how an author distinguishes one point of view from another."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 3-6 asks how a memoir writer distinguishes her view from her mother's. This item asks how an informational author distinguishes two researchers' methods; the passage, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-418-a",
+          "label": "A",
+          "text": "Hardin reasoned from an imagined case, while Ostrom studied what real communities had done.",
+          "isCorrect": true,
+          "explanation": "Correct. The pasture in paragraphs 1 and 2 is imagined, and paragraph 3 says that \"Rather than starting with an imagined pasture,\" Ostrom \"gathered studies of real communities.\""
+        },
+        {
+          "id": "ELA-RC-418-b",
+          "label": "B",
+          "text": "Hardin studied herders in many countries, while Ostrom focused only on farmers in Switzerland.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage never says Hardin studied real herders, and paragraph 3 says Ostrom's studies covered Switzerland, Spain, Japan and Turkey. This choice reverses the two approaches."
+        },
+        {
+          "id": "ELA-RC-418-c",
+          "label": "C",
+          "text": "Hardin favored rules made by communities, while Ostrom argued that only private property works.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says Hardin favored private property or government rules, and paragraph 5 says Ostrom warned against any single solution. This choice misassigns their positions."
+        },
+        {
+          "id": "ELA-RC-418-d",
+          "label": "D",
+          "text": "Hardin wrote mainly for other scientists, while Ostrom wrote mainly for the people she studied.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage says nothing about whom either author wrote for. This choice invents a difference the passage does not describe."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: C explanation 'reverses' changed to 'misassigns'. Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-419",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P403",
+      "stem": "In paragraph 5, the phrase \"a possibility, not a certainty\" conveys that Ostrom believed",
+      "solutionExplanation": "Hardin's \"tragedy\" is the ruin of a shared resource. Calling it \"a possibility, not a certainty\" means the ruin can happen but does not have to. The paragraph supports this both ways: Ostrom \"documented failures as well as successes,\" and \"under the right conditions\" people could protect what they shared.\n\nTutor tip: Have the student restate each half of the phrase in plain words (\"it can happen\" and \"it does not have to happen\") and look for a choice that keeps both.",
+      "commonTrap": "Students choose the choice that says communities are certain to succeed because it sounds like the opposite of Hardin. The paragraph rules out that certainty too.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 2 Item 1",
+        "skill": "Explain what particular words or phrases convey about an idea."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 2-1 asks what several words in a sports passage convey. This item asks what one contrasting phrase conveys about a researcher's view in a new passage; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-419-a",
+          "label": "A",
+          "text": "Hardin's essay relied on facts that no one had ever been able to check",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrase is about whether ruin must happen, not about Hardin's facts. The passage never says his facts could not be checked."
+        },
+        {
+          "id": "ELA-RC-419-b",
+          "label": "B",
+          "text": "every commons will eventually be ruined, though perhaps more slowly",
+          "isCorrect": false,
+          "explanation": "Incorrect. This treats the ruin as certain, which is the opposite of \"not a certainty.\""
+        },
+        {
+          "id": "ELA-RC-419-c",
+          "label": "C",
+          "text": "the overuse of a commons can happen but is not bound to happen",
+          "isCorrect": true,
+          "explanation": "Correct. A \"possibility\" can happen, and \"not a certainty\" means it does not have to. The next sentence says that \"under the right conditions\" people can protect what they share."
+        },
+        {
+          "id": "ELA-RC-419-d",
+          "label": "D",
+          "text": "a community left alone is certain to manage its commons well",
+          "isCorrect": false,
+          "explanation": "Incorrect. This swaps one certainty for another. The same paragraph says Ostrom \"did not claim that every commons would be managed well\" and \"documented failures as well as successes.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-420",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "RC-INF",
+        "RC-MI"
+      ],
+      "passageId": "RC-P403",
+      "stem": "Based on the passage, which two statements would Ostrom most likely agree with? Select two answers.",
+      "solutionExplanation": "Paragraph 4 lists features of communities that managed shared resources well, including rules that \"fit local conditions\" and users who \"had a voice in making and changing them.\" Paragraph 5 adds that Ostrom warned against expecting any single solution to \"work everywhere,\" and paragraph 7 says people close to a resource may care for it best if they can \"make and enforce their own rules.\" Ostrom would agree that rules depend on place and that rules work better when users help make them.\n\nTutor tip: For each choice, have the student find the feature in paragraph 4 that it agrees with or reverses.",
+      "commonTrap": "Students choose the statement about arguments because paragraph 4 describes communities that succeeded. Having ways to settle arguments means arguments happened.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 5 Item 6",
+        "skill": "Infer which statement a person in the passage or the author would most likely agree with."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 5-6 is a single-answer \"most likely agree\" item on a prairie passage. This item asks the student to select two statements a researcher described in a new passage would accept; the format, passage and statements are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-420-a",
+          "label": "A",
+          "text": "A rule that works well in one place may not work well in another.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 4 says successful rules \"fit local conditions,\" and paragraph 5 says Ostrom warned against assuming that any single solution \"would work everywhere.\""
+        },
+        {
+          "id": "ELA-RC-420-b",
+          "label": "B",
+          "text": "Government control is the only dependable way to protect a resource.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This is close to one of Hardin's remedies in paragraph 2. Paragraph 5 says Ostrom warned against assuming that any single solution, including \"government control,\" would work everywhere."
+        },
+        {
+          "id": "ELA-RC-420-c",
+          "label": "C",
+          "text": "Penalties for a first broken rule should be as harsh as possible.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 4 says penalties in successful communities \"usually started small and grew more serious for repeat offenders.\" This choice reverses that pattern."
+        },
+        {
+          "id": "ELA-RC-420-d",
+          "label": "D",
+          "text": "Rules work better when the users help make them.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 4 says that in the communities that succeeded, the people who followed the rules \"had a voice in making and changing them,\" and paragraph 7 says people close to a resource may care for it best if they can \"make and enforce their own rules.\""
+        },
+        {
+          "id": "ELA-RC-420-e",
+          "label": "E",
+          "text": "Communities that share a resource seldom argue about how to use it.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 4 says successful communities had \"quick and inexpensive ways to settle\" arguments, which shows arguments did happen. The passage does not say they were rare."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers.",
+        "solutionExplanation": "Paragraph 4 lists features of communities that managed shared resources well, including rules that \"fit local conditions\" and users who \"had a voice in making and changing them.\" Paragraph 5 adds that Ostrom warned against expecting any single solution to \"work everywhere,\" and paragraph 7 says people close to a resource may care for it best if they can \"make and enforce their own rules.\" Ostrom would agree that rules depend on place and that rules work better when users help make them.\n\nTutor tip: For each choice, have the student find the feature in paragraph 4 that it agrees with or reverses."
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: choice D was a universal 'should' arguable against Ostrom's warning about single solutions; reworded to 'Rules work better when the users help make them.' with explanation and nested solution updated. Re-solved: exactly A and D. Pass."
+      }
+    },
+    {
+      "id": "ELA-RC-421",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI"
+      ],
+      "passageId": "RC-P404",
+      "stem": "Which statement best expresses a central idea of the passage?",
+      "solutionExplanation": "Paragraph 1 says the barcode \"spent more than twenty years waiting for the world to catch up.\" The patent was granted in 1952 (paragraph 3), but the technology \"could not make it practical\" (paragraph 4) until lasers and cheaper computers arrived (paragraph 5), and the first store scan came in 1974 (paragraph 6). A central idea is that the invention came long before the tools to use it widely.\n\nTutor tip: Have the student look at the dates in paragraphs 3 and 6 and say in one sentence what happened between them.",
+      "commonTrap": "Students choose the circular design choice because paragraph 3 describes it in detail. Paragraph 5 says the code that reached stores used straight bars.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 1 Item 1",
+        "skill": "Identify a central idea conveyed by details in an informational passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 1-1 asks how one section's details convey a central idea of a passage about an inventor. This item asks directly for the central idea of a new passage about a different invention; the stem and choices are new. Nearest topic match on the forms (an inventor's idea that took years to reach the public); the structure, facts and key are different.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-421-a",
+          "label": "A",
+          "text": "The barcode was invented by a grocery executive who wanted a faster way to check out.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says the executive asked for help; Woodland and Silver invented the code. This choice confuses the person with the problem and the people who solved it."
+        },
+        {
+          "id": "ELA-RC-421-b",
+          "label": "B",
+          "text": "The barcode succeeded mainly because its circular design could be read from any direction.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 5 says the standard code chosen in 1973 used \"straight bars\" instead of rings. The circular design was not the one that reached stores."
+        },
+        {
+          "id": "ELA-RC-421-c",
+          "label": "C",
+          "text": "The barcode was accepted by stores quickly once the first product was scanned in 1974.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says \"Even then, the change came slowly.\" This choice contradicts the passage."
+        },
+        {
+          "id": "ELA-RC-421-d",
+          "label": "D",
+          "text": "The barcode was invented long before the tools needed to use it widely became available.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 1 says the invention spent \"more than twenty years waiting for the world to catch up,\" and paragraphs 4 and 5 explain that lasers and smaller, cheaper computers came later."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-422",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-INF"
+      ],
+      "passageId": "RC-P404",
+      "stem": "Which choice best summarizes the reasons barcodes did not appear in stores until the 1970s?",
+      "solutionExplanation": "Paragraph 4 explains that the first test device needed \"an extremely bright bulb that gave off a great deal of heat\" and that computers \"were enormous and costly.\" Paragraph 5 says the laser, built in 1960, and smaller, cheaper computers changed this, and that the grocery industry chose \"one standard code that every manufacturer and store could use\" in 1973. A summary needs the missing technology and the need for one standard code.\n\nTutor tip: Have the student list each obstacle in paragraphs 4 and 5, then check which choice covers them.",
+      "commonTrap": "Students choose the IBM choice because IBM is named in 1973, close to the first store scan. The passage says the inventors sold their patent, but not to whom, and the obstacle was technology, not secrecy.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 1 Item 2",
+        "skill": "Choose the best summary of a process or explanation in a passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 1-2 asks for a summary of how an inventor obtained funding. This item asks for a summary of the obstacles that delayed a different invention; the passage, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-422-a",
+          "label": "A",
+          "text": "The inventors kept their patent secret until IBM bought it and announced the idea in 1973.",
+          "isCorrect": false,
+          "explanation": "Incorrect. A patent was granted in 1952, and the passage says only that the inventors \"eventually sold their patent,\" not that IBM bought it. Paragraph 5 says the 1973 code was \"a design developed at IBM.\""
+        },
+        {
+          "id": "ELA-RC-422-b",
+          "label": "B",
+          "text": "Practical readers and cheap computers came later, and stores also needed one shared code.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 4 says the technology \"could not make it practical,\" paragraph 5 describes the laser and cheaper computers, and the industry chose \"one standard code\" in 1973."
+        },
+        {
+          "id": "ELA-RC-422-c",
+          "label": "C",
+          "text": "Stores would not use barcodes until a new law required them on all grocery products.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage mentions no law. Paragraph 5 says a committee \"representing the grocery industry\" chose the code, so the industry acted on its own."
+        },
+        {
+          "id": "ELA-RC-422-d",
+          "label": "D",
+          "text": "Woodland could not find a way to turn Morse code into lines until he began working at IBM.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says Woodland had the idea on a beach in Florida, and the patent was granted in 1952. He was at IBM in the 1970s (paragraph 5), long after the idea."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: stem frame echoed Pearson C 1-2 on the nearest-topic set, reworded; tags changed from RC-SEQ to RC-MI. Re-solved: key B. Pass."
+      }
+    },
+    {
+      "id": "ELA-RC-423",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-INF"
+      ],
+      "passageId": "RC-P404",
+      "stem": "In paragraph 1, the phrase \"waiting for the world to catch up\" suggests that",
+      "solutionExplanation": "To \"catch up\" is to reach someone who is ahead. The phrase says the invention was ahead and \"the world\" was behind. The rest of the passage shows this: the patent came in 1952, but the technology \"could not make it practical\" (paragraph 4) until lasers and cheaper computers arrived, and stores and manufacturers held back even after 1974 (paragraph 6).\n\nTutor tip: Ask the student who is ahead and who is behind in the phrase \"catch up,\" then find where the passage shows it.",
+      "commonTrap": "Students choose the slow inventors choice because the passage covers more than twenty years. The phrase puts the delay on the world, not the inventors.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 1 Item 5",
+        "skill": "Explain what particular phrases are used to convey in an informational passage."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 1-5 asks what descriptive phrases about a tree highlight. This item asks what a figurative phrase suggests about an invention's delay in a new passage; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-423-a",
+          "label": "A",
+          "text": "the idea was ready before the tools and businesses needed to use it were ready",
+          "isCorrect": true,
+          "explanation": "Correct. The invention was finished, but the world was behind it. Paragraphs 4 through 6 describe what had to catch up: lasers, cheaper computers, a standard code and stores willing to buy scanners."
+        },
+        {
+          "id": "ELA-RC-423-b",
+          "label": "B",
+          "text": "the inventors worked too slowly to finish their design until the 1970s",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reverses who was behind. Paragraph 3 says the patent was granted in 1952, so the inventors finished long before the world was ready."
+        },
+        {
+          "id": "ELA-RC-423-c",
+          "label": "C",
+          "text": "shoppers around the world were eager to see barcodes used in their stores",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"waiting\" as eagerness on the part of the public. The phrase describes the invention waiting, and the passage never says shoppers wanted barcodes."
+        },
+        {
+          "id": "ELA-RC-423-d",
+          "label": "D",
+          "text": "the barcode was used in other countries before it came to the United States",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"the world\" literally, as other countries. The passage does not say the barcode was used anywhere before the 1974 scan in Ohio."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-424",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P404",
+      "stem": "Based on paragraph 6, why did the use of barcodes spread slowly at first?",
+      "solutionExplanation": "Paragraph 6 says, \"Stores were reluctant to buy expensive scanners until most products carried codes, and manufacturers were reluctant to print codes until most stores had scanners.\" Each side needed the other to act first, so the change \"came slowly\" until \"enough companies took the first step.\"\n\nTutor tip: Have the student draw an arrow from what stores were waiting for to what manufacturers were waiting for. The arrows point at each other.",
+      "commonTrap": "Students choose the printing choice because paragraph 5 mentions the switch to straight bars just before. Paragraph 6 gives the actual reason, and it has nothing to do with printing.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 5 Item 1",
+        "skill": "Explain, using information in the passage, how one development led to another."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 5-1 asks how natural events prompted a practice on a prairie. This item asks the student to explain a two-sided delay in a new passage about barcodes; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-424-a",
+          "label": "A",
+          "text": "Cashiers found the new scanners harder to use than entering each price by hand.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage never describes cashiers' opinions of the scanners. This choice adds a reason the passage does not give."
+        },
+        {
+          "id": "ELA-RC-424-b",
+          "label": "B",
+          "text": "The first scan in Troy, Ohio, failed, and that failure made many stores doubt the system.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 6 says the cashier \"scanned a ten-pack of chewing gum, the first product sold in a store using the new code.\" Nothing says the scan failed."
+        },
+        {
+          "id": "ELA-RC-424-c",
+          "label": "C",
+          "text": "Stores and manufacturers each waited for the other to commit before making a costly change.",
+          "isCorrect": true,
+          "explanation": "Correct. Stores held back \"until most products carried codes,\" and manufacturers held back \"until most stores had scanners.\" Each side waited for the other."
+        },
+        {
+          "id": "ELA-RC-424-d",
+          "label": "D",
+          "text": "Manufacturers could not print straight bars clearly enough for the scanners to read them.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 5 says only that the new code \"used straight bars\" and says nothing about printing problems. Paragraph 6 gives a different reason: each side was waiting for the other."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. No issues."
+      }
+    },
+    {
+      "id": "ELA-RC-425",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P404",
+      "stem": "Why does the author include the information that \"the bars on a grocery item usually do not contain its price\" in paragraph 7?",
+      "solutionExplanation": "The author introduces the fact as something that \"often surprises people,\" so it corrects a common belief. The next sentence explains why the system works this way: the bars hold \"only a number that identifies the product,\" and the store's computer looks up the price, \"which the store can change without reprinting a single label.\"\n\nTutor tip: Ask the student what the words \"often surprises people\" tell the reader about why this fact is included.",
+      "commonTrap": "Students pick the QR code choice because the next sentence in paragraph 7 is about QR codes. That sentence is about how much information newer codes hold, not about prices.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 2",
+        "skill": "Explain why an author includes particular information in an informational passage."
+      },
+      "matchType": "close",
+      "originalityNote": "Same skill as D 3-2 (why the author includes certain details), on a new passage about barcodes. The detail, stem and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-425-a",
+          "label": "A",
+          "text": "to explain why barcodes spread so slowly through the grocery business",
+          "isCorrect": false,
+          "explanation": "Incorrect. The slow spread is explained in paragraph 6, by stores and manufacturers waiting on each other. Paragraph 7 is about how the system works today."
+        },
+        {
+          "id": "ELA-RC-425-b",
+          "label": "B",
+          "text": "to correct a common belief and show how a store can change prices easily",
+          "isCorrect": true,
+          "explanation": "Correct. The author says this feature \"often surprises people,\" then explains that the store's computer looks up the price, \"which the store can change without reprinting a single label.\""
+        },
+        {
+          "id": "ELA-RC-425-c",
+          "label": "C",
+          "text": "to show that the QR code was invented to hold prices that barcodes could not",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 7 says QR codes \"can hold far more information,\" but it never says they were made to hold prices. This choice links two separate sentences."
+        },
+        {
+          "id": "ELA-RC-425-d",
+          "label": "D",
+          "text": "to argue that stores should print the price of an item on every label",
+          "isCorrect": false,
+          "explanation": "Incorrect. The author presents the lookup system as an advantage, since prices can change \"without reprinting a single label.\" The passage never argues for printed prices."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: stem quotation updated to match the hedged paragraph 7 ('usually'). Re-checked: pass."
+      }
+    },
+    {
+      "id": "ELA-RC-426",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P404",
+      "stem": "How does the last sentence of the passage connect to the rest of the passage?",
+      "solutionExplanation": "The last sentence says that today's codes \"can trace their history back to a few lines drawn in the sand.\" Paragraph 3 describes that moment: Woodland \"pushed his fingers into the sand and pulled them toward himself, drawing a set of lines.\" The ending connects the many uses of barcodes today to the single idea described in paragraph 3.\n\nTutor tip: Have the student find the earlier paragraph that mentions sand. This ending returns to an image from paragraph 3.",
+      "commonTrap": "Students choose the QR code choice because QR codes are named in the sentence just before. The sand refers back to Woodland, not to the inventors of the QR code.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 2 Item 4",
+        "skill": "Explain how part of a passage fits into its overall structure and develops its ideas."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 2-4 asks how a middle paragraph fits the structure of a science passage. This item asks how a closing sentence connects to an earlier anecdote in a new passage; the stem, passage and choices are new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-426-a",
+          "label": "A",
+          "text": "It suggests that the inventors of QR codes also first drew their designs in the sand.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads the sentence too literally. The \"lines drawn in the sand\" are Woodland's from paragraph 3; the passage says nothing about how QR codes were first designed."
+        },
+        {
+          "id": "ELA-RC-426-b",
+          "label": "B",
+          "text": "It shows that the first circular design is still printed on most products today.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 5 says the standard code used \"straight bars\" instead of rings. The last sentence links today's codes to Woodland's idea, not to the circular design."
+        },
+        {
+          "id": "ELA-RC-426-c",
+          "label": "C",
+          "text": "It returns to the 1952 patent to show that the inventors still earn money from it.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 4 says the inventors \"eventually sold their patent,\" and Silver died in 1963. The last sentence refers to the beach, not the patent."
+        },
+        {
+          "id": "ELA-RC-426-d",
+          "label": "D",
+          "text": "It links today's codes to Woodland's idea on the beach, described in paragraph 3.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 3 says Woodland \"pushed his fingers into the sand and pulled them toward himself, drawing a set of lines.\" The last sentence returns to that moment to tie modern codes to their origin."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-16",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality checked; passage facts checked. Round 1: solution misstated where the passage began; tutor-tip folklore replaced. Re-checked: pass."
+      }
+    }
+  ]
+}
