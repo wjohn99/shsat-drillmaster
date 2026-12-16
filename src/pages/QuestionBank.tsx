@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { FilterPanel } from "@/components/bank/FilterPanel";
+import { JedBatchApproveDialog } from "@/components/bank/JedBatchApproveDialog";
 import { QuestionCard } from "@/components/question/QuestionCard";
 import { QuestionsStatus } from "@/components/questions/QuestionsStatus";
 import { useQuestions } from "@/contexts/QuestionsContext";
@@ -69,6 +70,7 @@ const QuestionBank = () => {
               </div>
               
               <div className="flex items-center gap-2">
+                <JedBatchApproveDialog />
                 <Button
                   variant={viewMode === 'grid' ? 'default' : 'outline'}
                   size="sm"

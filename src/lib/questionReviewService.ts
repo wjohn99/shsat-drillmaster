@@ -8,6 +8,7 @@ import {
   serverTimestamp,
   setDoc,
   updateDoc,
+  writeBatch,
   type DocumentData,
   type DocumentSnapshot,
   type Timestamp,
@@ -311,4 +312,62 @@ export async function approveQuestionAsJed(input: {
   );
 
   return fetchQuestionReview(input.questionId);
+}
+
+/** Firestore allows 500 writes per batch; stay well under it. */
+export const JED_BATCH_APPROVE_CHUNK_SIZE = 400;
+
+export type BatchApproveResult = {
+  approvedIds: string[];
+  failures: { questionId: string; error: string }[];
+};
+
+/**
+ * Approve many questions at once. `items` maps each question ID to the fingerprints of the served
+ * copies being approved (bank, diagnostic, or both). Writes go in batches of at most 400 docs; a
+ * failed batch reports its IDs and the rest still run.
+ */
+export async function batchApproveQuestionsAsJed(input: {
+  items: { questionId: string; fingerprints: string[] }[];
+  jedUid: string;
+  jedEmail: string;
+}): Promise<BatchApproveResult> {
+  if (!isJedReviewer(input.jedEmail)) {
+    throw new Error("Only Jed can remove the provisional tag.");
+  }
+  const result: BatchApproveResult = { approvedIds: [], failures: [] };
+  if (input.items.length === 0) return result;
+  if (!isFirebaseConfigured) {
+    throw new Error("Firebase is not configured.");
+  }
+
+  for (let start = 0; start < input.items.length; start += JED_BATCH_APPROVE_CHUNK_SIZE) {
+    const chunk = input.items.slice(start, start + JED_BATCH_APPROVE_CHUNK_SIZE);
+    try {
+      const snaps = await Promise.all(chunk.map((item) => getDoc(reviewDoc(item.questionId))));
+      const batch = writeBatch(getFirebaseDb());
+      const now = Date.now();
+      chunk.forEach((item, index) => {
+        const snap = snaps[index];
+        batch.set(
+          reviewDoc(item.questionId),
+          jedApprovalWrite({
+            questionId: item.questionId,
+            fingerprints: item.fingerprints,
+            existing: snap.exists() ? snap.data() : null,
+            jedUid: input.jedUid,
+            jedEmail: input.jedEmail,
+            now,
+          }),
+          { merge: true },
+        );
+      });
+      await batch.commit();
+      result.approvedIds.push(...chunk.map((item) => item.questionId));
+    } catch (err) {
+      const message = err instanceof Error ? err.message : "Write failed.";
+      result.failures.push(...chunk.map((item) => ({ questionId: item.questionId, error: message })));
+    }
+  }
+  return result;
 }
