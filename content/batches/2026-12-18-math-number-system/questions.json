@@ -1,0 +1,1395 @@
+{
+  "batch": "2026-12-18-math-number-system",
+  "description": "24 new original SHSAT Math items in the number system (operations with signed integers and fractions, order of operations with exponents and negative numbers, absolute value, comparing and ordering rationals, number lines and midpoints, prime factorization, GCF and LCM, divisibility, remainders and repeating decimals). Written by Claude to content/AUTHORING.md and content/triage/RULES.md. Every key and wrong-answer path was recomputed by script with exact fractions. Each item records its Pearson source (form and item number only), a close or loose label, and an originality note naming its nearest official and bank neighbors. Mix: 12 Module 1 and 12 Module 2; 16 MC4, 1 INDY-CGT, 4 INDY-EE, 2 INDY-MS, 1 INDY-DND; 21 loose and 3 close. All items are Provisional until independent review and a second team member's review.",
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "questions": [
+    {
+      "id": "MATH-NUM-201",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT"
+      ],
+      "stem": "In a trivia game, a player earns 4 points for each correct answer and loses 3 points for each incorrect answer. Every player starts with 0 points. Nadia answered 5 questions correctly and 7 questions incorrectly. What was Nadia's score at the end of the game?",
+      "choices": [
+        {
+          "id": "MATH-NUM-201-a",
+          "label": "A",
+          "text": "−13",
+          "isCorrect": false,
+          "explanation": "This switches the point values, using 3 points for each correct answer and 4 points for each incorrect one: 5 × 3 − 7 × 4 = 15 − 28 = −13. Correct answers earn 4 points and incorrect answers lose 3."
+        },
+        {
+          "id": "MATH-NUM-201-b",
+          "label": "B",
+          "text": "−1",
+          "isCorrect": true,
+          "explanation": "Correct. Nadia earned 5 × 4 = 20 points and lost 7 × 3 = 21 points, so her score was 20 + (−21) = −1."
+        },
+        {
+          "id": "MATH-NUM-201-c",
+          "label": "C",
+          "text": "1",
+          "isCorrect": false,
+          "explanation": "This subtracts in the wrong order, 21 − 20 = 1. Nadia lost more points than she earned, so her score is below 0: 20 − 21 = −1."
+        },
+        {
+          "id": "MATH-NUM-201-d",
+          "label": "D",
+          "text": "41",
+          "isCorrect": false,
+          "explanation": "This adds the 21 lost points instead of subtracting them: 20 + 21 = 41. Losing points makes the score go down: 20 − 21 = −1."
+        }
+      ],
+      "solutionExplanation": "Nadia earned 5 × 4 = 20 points for her correct answers. She lost 7 × 3 = 21 points for her incorrect answers, which is a change of −21. Her score is 0 + 20 + (−21) = −1.\n\nTutor tip: If the student chose D, have them say whether losing points makes a score go up or down; if C, have them say which is greater, the points earned or the points lost, before subtracting; if A, have them match each point value to its type of answer.",
+      "commonTrap": "Students subtract the smaller number from the larger, 21 − 20 = 1 (choice C), and lose the negative sign. Nadia lost more points than she earned, so her score is −1.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 21",
+        "skill": "Combine positive and negative amounts to find a final total."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 21 combines several borrowed amounts with one gift to find what is left or still owed. This item uses a game score with two rates (points gained per correct answer and lost per incorrect answer), so students multiply before combining, and the result is negative. The setting, numbers and structure differ. Nearest bank item, MATH-APP-019 (a temperature falling 4 degrees each hour), uses one repeated change with no gain.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-202",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR",
+        "NUM-INT"
+      ],
+      "stem": "What is the value of (−5/6) ÷ (2/3)?",
+      "choices": [
+        {
+          "id": "MATH-NUM-202-a",
+          "label": "A",
+          "text": "−5/4",
+          "isCorrect": true,
+          "explanation": "Correct. Multiply by the reciprocal of 2/3: (−5/6) × (3/2) = −15/12 = −5/4. A negative number divided by a positive number is negative."
+        },
+        {
+          "id": "MATH-NUM-202-b",
+          "label": "B",
+          "text": "−4/5",
+          "isCorrect": false,
+          "explanation": "This flips the first fraction instead of the divisor: (−6/5) × (2/3) = −12/15 = −4/5. To divide, multiply the first number by the reciprocal of the divisor, 2/3."
+        },
+        {
+          "id": "MATH-NUM-202-c",
+          "label": "C",
+          "text": "−5/9",
+          "isCorrect": false,
+          "explanation": "This multiplies the fractions without flipping the divisor: (−5/6) × (2/3) = −10/18 = −5/9. Dividing by 2/3 means multiplying by 3/2."
+        },
+        {
+          "id": "MATH-NUM-202-d",
+          "label": "D",
+          "text": "5/4",
+          "isCorrect": false,
+          "explanation": "This has the right size, 5/4, but the wrong sign. A negative number divided by a positive number is negative, so the value is −5/4."
+        }
+      ],
+      "solutionExplanation": "To divide by a fraction, multiply by its reciprocal: (−5/6) ÷ (2/3) = (−5/6) × (3/2) = −15/12 = −5/4. The signs are different (a negative number divided by a positive number), so the quotient is negative.\n\nTutor tip: If the student chose C, have them name the reciprocal of the divisor before multiplying; if B, have them say which number is the divisor; if D, have them state the sign rule for dividing a negative number by a positive number.",
+      "commonTrap": "Students multiply straight across without using the reciprocal of 2/3 and get −5/9 (choice C). Dividing by 2/3 means multiplying by 3/2.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 19",
+        "skill": "Multiply and divide signed fractions."
+      },
+      "matchType": "close",
+      "originalityNote": "C 19 multiplies two negative fractions. This item keeps the one-step signed fraction computation but changes the operation to dividing a negative fraction by a positive one, so the reciprocal step and the sign rule for unlike signs are both tested. The numbers are new. Labeled close because the bare-expression format and skill match.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-203",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR"
+      ],
+      "stem": "A hiking trail is 5 1/4 miles long. Ramon hiked 2 2/3 miles of the trail before lunch and 1 1/2 miles after lunch. How many miles of the trail does Ramon still have to hike?",
+      "choices": [
+        {
+          "id": "MATH-NUM-203-a",
+          "label": "A",
+          "text": "1 1/12 miles",
+          "isCorrect": true,
+          "explanation": "Correct. Ramon hiked 2 2/3 + 1 1/2 = 4 1/6 miles, and 5 1/4 − 4 1/6 = 63/12 − 50/12 = 13/12 = 1 1/12 miles."
+        },
+        {
+          "id": "MATH-NUM-203-b",
+          "label": "B",
+          "text": "1 13/20 miles",
+          "isCorrect": false,
+          "explanation": "This adds the fractions by adding the tops and the bottoms: 2/3 + 1/2 becomes 3/5, so the distance hiked becomes 3 3/5 miles and 5 1/4 − 3 3/5 = 1 13/20. Fractions need a common denominator: 2/3 + 1/2 = 4/6 + 3/6 = 7/6."
+        },
+        {
+          "id": "MATH-NUM-203-c",
+          "label": "C",
+          "text": "2 7/12 miles",
+          "isCorrect": false,
+          "explanation": "This subtracts only the miles hiked before lunch: 5 1/4 − 2 2/3 = 2 7/12. Ramon also hiked 1 1/2 miles after lunch, so 2 7/12 − 1 1/2 = 1 1/12 miles are left."
+        },
+        {
+          "id": "MATH-NUM-203-d",
+          "label": "D",
+          "text": "4 1/6 miles",
+          "isCorrect": false,
+          "explanation": "This is the distance Ramon has already hiked, 2 2/3 + 1 1/2 = 4 1/6 miles. The question asks for the distance left: 5 1/4 − 4 1/6 = 1 1/12 miles."
+        }
+      ],
+      "solutionExplanation": "Use the common denominator 12. Ramon hiked 2 2/3 + 1 1/2 = 2 8/12 + 1 6/12 = 3 14/12 = 4 2/12 = 4 1/6 miles. The distance left is 5 1/4 − 4 1/6 = 5 3/12 − 4 2/12 = 1 1/12 miles.\n\nTutor tip: If the student chose B, have them rewrite 2/3 and 1/2 with a common denominator before adding; if D, have them reread what the question asks for; if C, have them list every part of the trail Ramon hiked.",
+      "commonTrap": "Students stop after finding the distance Ramon hiked, 4 1/6 miles (choice D), instead of subtracting it from the length of the trail.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 22",
+        "skill": "Add and subtract mixed numbers in a context."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 22 adds amounts picked on two days and subtracts amounts eaten on three days. This item subtracts two mixed-number distances from a trail length, with unlike denominators (4, 3 and 2), and its wrong answers come from adding fractions without a common denominator, leaving out one part, and stopping at the distance hiked. The setting, numbers and structure differ. Nearest bank item, MATH-APP-029 (fractions of the remaining water in a tank), takes fractions of a whole rather than subtracting mixed numbers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-204",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "When 12 is written as a product of prime numbers, it is 2 × 2 × 3, which has 3 prime numbers in the product.\n\nWhen 1,260 is written as a product of prime numbers, how many prime numbers are in the product? Count a prime number each time it appears.",
+      "ee": {
+        "instruction": "Enter your answer as a whole number.",
+        "acceptableAnswers": [
+          "6",
+          "6.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "4",
+          "explanation": "This counts each different prime once: 2, 3, 5 and 7. The prime 2 appears twice and the prime 3 appears twice, so the product 2 × 2 × 3 × 3 × 5 × 7 has 6 primes."
+        },
+        {
+          "answer": "5",
+          "explanation": "This stops the factor tree at 9, as in 1,260 = 2 × 2 × 5 × 7 × 9, and counts 5 factors. But 9 is not prime: 9 = 3 × 3, so there are 6 primes."
+        }
+      ],
+      "solutionExplanation": "Divide by primes until every factor is prime: 1,260 = 2 × 630 = 2 × 2 × 315 = 2 × 2 × 3 × 105 = 2 × 2 × 3 × 3 × 35 = 2 × 2 × 3 × 3 × 5 × 7. The product has 6 prime numbers: 2, 2, 3, 3, 5 and 7. Check: 4 × 9 × 35 = 36 × 35 = 1,260.\n\nTutor tip: If the student entered 4, have them reread the rule about counting a prime each time it appears; if 5, have them check whether every number at the end of their factor tree is prime.",
+      "commonTrap": "Students stop their factor tree at a number that is not prime, such as 9, and count 2 × 2 × 5 × 7 × 9 as 5 factors. Every factor must be prime, and 9 = 3 × 3.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 1",
+        "skill": "Find the prime factorization of a whole number."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 1 and C 1 ask students to pick the prime factorization of a number from four products. This item has students build the factorization of a different number and enter how many primes it has, counting repeats, so a factor tree that stops at a composite number or a count of only the different primes gives a wrong number. The format, number and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-205",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "Ms. Ortiz has 36 pencils and 60 erasers. She wants to put all of them into gift bags so that each bag has the same number of pencils and the same number of erasers, with none left over. What is the greatest number of gift bags she can make?",
+      "choices": [
+        {
+          "id": "MATH-NUM-205-a",
+          "label": "A",
+          "text": "3",
+          "isCorrect": false,
+          "explanation": "This is the number of pencils in each bag when there are 12 bags, 36 ÷ 12 = 3. The question asks for the number of bags."
+        },
+        {
+          "id": "MATH-NUM-205-b",
+          "label": "B",
+          "text": "6",
+          "isCorrect": false,
+          "explanation": "6 is a common factor of 36 and 60, so 6 bags would work, but it is not the greatest common factor. 12 also divides both 36 and 60."
+        },
+        {
+          "id": "MATH-NUM-205-c",
+          "label": "C",
+          "text": "12",
+          "isCorrect": true,
+          "explanation": "Correct. The number of bags must divide both 36 and 60. The greatest common factor of 36 and 60 is 12, so she can make 12 bags, each with 3 pencils and 5 erasers."
+        },
+        {
+          "id": "MATH-NUM-205-d",
+          "label": "D",
+          "text": "180",
+          "isCorrect": false,
+          "explanation": "This is the least common multiple of 36 and 60. The number of bags has to be a factor of each number, not a multiple of each."
+        }
+      ],
+      "solutionExplanation": "Each bag gets the same number of pencils, so the number of bags must divide 36. Each bag also gets the same number of erasers, so the number of bags must divide 60. Since 36 = 2 × 2 × 3 × 3 and 60 = 2 × 2 × 3 × 5, the greatest common factor is 2 × 2 × 3 = 12. She can make 12 bags, each with 36 ÷ 12 = 3 pencils and 60 ÷ 12 = 5 erasers.\n\nTutor tip: If the student chose D, have them say whether the number of bags must divide 36 or be a multiple of 36; if B, have them test whether a greater number also divides both 36 and 60; if A, have them reread what the question asks for.",
+      "commonTrap": "Students use the least common multiple, 180 (choice D), because the problem has two numbers. The number of bags has to divide both 36 and 60, so it is a common factor.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 49",
+        "skill": "Use the greatest common factor to split two quantities into equal groups."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 49 cuts a rectangle of cloth into the largest equal squares, using the greatest common factor of two side lengths. This item splits two sets of objects into the greatest number of identical groups and asks for the number of groups, with the least common multiple, a smaller common factor and the per-bag count as distractors. The setting, numbers and question target differ. Nearest older official item (a stick length from the greatest common factor of 72 and 30) asks for a length, not a number of groups.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-206",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "The four-digit number 5,3□6 is divisible by 9. What digit belongs in the box?",
+      "ee": {
+        "instruction": "Enter your answer as a single digit.",
+        "acceptableAnswers": [
+          "4"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "1",
+          "explanation": "This makes the digit sum 5 + 3 + 1 + 6 = 15, which is divisible by 3 but not by 9, so 5,316 is divisible by 3 but not by 9. A number is divisible by 9 when its digit sum is divisible by 9: 14 + 4 = 18."
+        },
+        {
+          "answer": "3",
+          "explanation": "This makes the last two digits 36, which is divisible by 9. Looking at the last two digits works for divisibility by 4, not by 9: 5,336 ÷ 9 = 592 remainder 8."
+        },
+        {
+          "answer": "7",
+          "explanation": "This makes the digit sum 5 + 3 + 7 + 6 = 21, which is divisible by 3 but not by 9. The digit sum must be a multiple of 9, so it must be 18."
+        }
+      ],
+      "solutionExplanation": "A whole number is divisible by 9 exactly when the sum of its digits is divisible by 9. The known digits add to 5 + 3 + 6 = 14. The next multiple of 9 is 18, so the missing digit is 18 − 14 = 4. The multiple after that, 27, would need a missing digit of 13, which is not a digit. Check: 5,346 ÷ 9 = 594.\n\nTutor tip: If the student entered 1 or 7, have them say which digit-sum test is for 3 and which is for 9; if 3, have them divide 5,336 by 9 to see that the last two digits do not decide divisibility by 9.",
+      "commonTrap": "Students use the divisibility test for 3 and stop at a digit sum of 15, which gives 1. A digit sum of 15 is divisible by 3 but not by 9, so 5,316 is not divisible by 9.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 37",
+        "skill": "Use divisibility rules to find a number with a given property."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 37 asks for a 3-digit number in a given range that is divisible by both 5 and 8. This item fixes three digits of a number and asks for the missing digit that makes it divisible by 9, using the digit-sum test. The structure, numbers and divisor differ. No bank item uses digit sums.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-207",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR",
+        "NUM-INT"
+      ],
+      "stem": "Which number is between −1/3 and −1/4 on a number line?",
+      "choices": [
+        {
+          "id": "MATH-NUM-207-a",
+          "label": "A",
+          "text": "−0.35",
+          "isCorrect": false,
+          "explanation": "−1/3 = −0.333..., and −0.35 is less than that, so it is to the left of −1/3. This choice comes from thinking −0.35 is greater than −0.33 because 35 is greater than 33. For negative numbers, the one farther from 0 is less."
+        },
+        {
+          "id": "MATH-NUM-207-b",
+          "label": "B",
+          "text": "−0.3",
+          "isCorrect": true,
+          "explanation": "Correct. −1/3 = −0.333... and −1/4 = −0.25. Since −0.333... < −0.3 < −0.25, the number −0.3 is between them."
+        },
+        {
+          "id": "MATH-NUM-207-c",
+          "label": "C",
+          "text": "−0.2",
+          "isCorrect": false,
+          "explanation": "−0.2 is greater than −0.25, so it is to the right of −1/4. This choice comes from thinking −0.2 is less than −0.25 because 2 is less than 25. In hundredths, −0.20 is closer to 0 than −0.25."
+        },
+        {
+          "id": "MATH-NUM-207-d",
+          "label": "D",
+          "text": "0.3",
+          "isCorrect": false,
+          "explanation": "0.3 is between 1/4 and 1/3, but it is positive. Both given numbers are negative, so any number between them is negative too."
+        }
+      ],
+      "solutionExplanation": "Write both numbers as decimals: −1/3 = −0.333... and −1/4 = −0.25. On a number line, −0.333... is to the left of −0.25. A number between them must be greater than −0.333... and less than −0.25. Only −0.3 works: −0.333... < −0.3 < −0.25.\n\nTutor tip: If the student chose A or C, have them place −0.35, −0.3 and −0.2 on a number line from −1 to 0; if D, have them check the signs of the two given numbers.",
+      "commonTrap": "Students compare negative decimals as if they were positive and think −0.2 is less than −0.25 (choice C). The number closer to 0 is greater, so −0.2 is to the right of −1/4.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 31",
+        "skill": "Find a number between two given numbers on a number line."
+      },
+      "matchType": "close",
+      "originalityNote": "A 31 gives one point as a mixed number and a fractional distance to a second point, and asks which decimal could lie between them. This item gives two negative fractions directly and asks which decimal lies between them, so ordering negative numbers is the main step. The numbers and signs are new. Labeled close because the question target, a value between two points, matches.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-208",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-FR"
+      ],
+      "stem": "On a number line, point K is at −5. Point M is the midpoint of segment KL, and M is at 1.5. At what number is point L?",
+      "choices": [
+        {
+          "id": "MATH-NUM-208-a",
+          "label": "A",
+          "text": "−1.75",
+          "isCorrect": false,
+          "explanation": "This is the midpoint of K and M: (−5 + 1.5) ÷ 2 = −1.75. Point M is the midpoint of KL, so L is as far to the right of M as K is to the left of it."
+        },
+        {
+          "id": "MATH-NUM-208-b",
+          "label": "B",
+          "text": "5",
+          "isCorrect": false,
+          "explanation": "This finds the distance from K to M as 5 − 1.5 = 3.5, treating −5 as 5, and then adds 3.5 to M: 1.5 + 3.5 = 5. The distance is 1.5 − (−5) = 6.5."
+        },
+        {
+          "id": "MATH-NUM-208-c",
+          "label": "C",
+          "text": "6.5",
+          "isCorrect": false,
+          "explanation": "This is the distance from K to M, 1.5 − (−5) = 6.5. Point L is 6.5 units to the right of M, at 1.5 + 6.5 = 8."
+        },
+        {
+          "id": "MATH-NUM-208-d",
+          "label": "D",
+          "text": "8",
+          "isCorrect": true,
+          "explanation": "Correct. K is 1.5 − (−5) = 6.5 units to the left of M, so L is 6.5 units to the right of M: 1.5 + 6.5 = 8. Check: (−5 + 8) ÷ 2 = 1.5."
+        }
+      ],
+      "solutionExplanation": "A midpoint is the same distance from both endpoints. The distance from K to M is 1.5 − (−5) = 6.5 units. So L is 6.5 units to the right of M, at 1.5 + 6.5 = 8. Check: the midpoint of −5 and 8 is (−5 + 8) ÷ 2 = 3 ÷ 2 = 1.5.\n\nTutor tip: If the student chose A, have them say which point is the midpoint; if C, have them say whether 6.5 is a distance or a location; if B, have them find 1.5 − (−5) by counting units on a number line.",
+      "commonTrap": "Students average the two numbers they are given, (−5 + 1.5) ÷ 2 = −1.75 (choice A). M is already the midpoint; the missing number is an endpoint.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 35",
+        "skill": "Find and use midpoints on a number line."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 35 finds the distance between the midpoints of two segments with given endpoints. This item gives one endpoint and the midpoint and asks for the other endpoint, so students work backward from the midpoint, with a negative endpoint and a decimal midpoint. The structure and numbers differ. Nearest older official item (X is the midpoint of WY and Y is the midpoint of WZ) links two midpoints of points shown on a line.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-209",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-EXP",
+        "NUM-INT"
+      ],
+      "stem": "Which expression has the greatest value?",
+      "choices": [
+        {
+          "id": "MATH-NUM-209-a",
+          "label": "A",
+          "text": "(−2)⁴",
+          "isCorrect": true,
+          "explanation": "Correct. (−2)⁴ = (−2) × (−2) × (−2) × (−2) = 16. An even number of negative factors gives a positive product. The other values are −27, −25 and 12."
+        },
+        {
+          "id": "MATH-NUM-209-b",
+          "label": "B",
+          "text": "(−3)³",
+          "isCorrect": false,
+          "explanation": "(−3)³ = (−3) × (−3) × (−3) = −27, the least value here. This choice comes from thinking a power of a negative number is always positive; an odd number of negative factors gives a negative product."
+        },
+        {
+          "id": "MATH-NUM-209-c",
+          "label": "C",
+          "text": "−5²",
+          "isCorrect": false,
+          "explanation": "−5² means −(5²) = −25, because the exponent applies only to 5. This choice comes from reading −5² as (−5)² = 25."
+        },
+        {
+          "id": "MATH-NUM-209-d",
+          "label": "D",
+          "text": "(−1)⁷ × (−12)",
+          "isCorrect": false,
+          "explanation": "(−1)⁷ = −1, so (−1)⁷ × (−12) = 12. That is greater than every other choice except (−2)⁴ = 16. A student who thinks (−2)⁴ is negative would pick this choice."
+        }
+      ],
+      "solutionExplanation": "Evaluate each expression. (−2)⁴ = (−2) × (−2) × (−2) × (−2) = 16, because four negative factors give a positive product. (−3)³ = −27, because three negative factors give a negative product. −5² = −(5 × 5) = −25, because the exponent applies only to 5. (−1)⁷ × (−12) = (−1) × (−12) = 12. The greatest value is 16, from (−2)⁴.\n\nTutor tip: If the student chose B or C, have them write each power as repeated multiplication and count the negative factors; if D, have them recompute (−2)⁴ one factor at a time.",
+      "commonTrap": "Students read −5² as (−5)² = 25 (choice C), which would make it the greatest. Without parentheses, the exponent applies only to 5, so −5² = −25.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 14",
+        "skill": "Evaluate powers of negative numbers."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 14 substitutes x = −2 into absolute value expressions with powers. This item compares four separate powers and products, with traps for an odd power of a negative number, for −5² without parentheses, and for an even power of a negative number. The structure and question target differ. Nearest bank item, MATH-NUM-109 ((−3)² − 3²), tests the parentheses trap in one subtraction rather than a comparison.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-210",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR"
+      ],
+      "stem": "Which list shows the numbers 0.6, 5/8, 7/12 and 0.65 in order from least to greatest?",
+      "choices": [
+        {
+          "id": "MATH-NUM-210-a",
+          "label": "A",
+          "text": "5/8, 7/12, 0.6, 0.65",
+          "isCorrect": false,
+          "explanation": "This orders the fractions by their numerators, 5 before 7, and puts them before the decimals. As decimals, 5/8 = 0.625 and 7/12 = 0.583..., so 7/12 is less than 5/8 and also less than 0.6."
+        },
+        {
+          "id": "MATH-NUM-210-b",
+          "label": "B",
+          "text": "0.6, 5/8, 0.65, 7/12",
+          "isCorrect": false,
+          "explanation": "This treats 7/12 as about 0.7, as if the numerator 7 gave the tenths digit. Since 7 ÷ 12 = 0.583..., 7/12 is the least number, not the greatest."
+        },
+        {
+          "id": "MATH-NUM-210-c",
+          "label": "C",
+          "text": "7/12, 0.6, 0.65, 5/8",
+          "isCorrect": false,
+          "explanation": "This puts 0.65 before 5/8 = 0.625, from thinking 0.625 is greater because 625 is greater than 65. In thousandths, 0.625 is less than 0.650."
+        },
+        {
+          "id": "MATH-NUM-210-d",
+          "label": "D",
+          "text": "7/12, 0.6, 5/8, 0.65",
+          "isCorrect": true,
+          "explanation": "Correct. 7/12 = 0.583..., 0.6 = 0.600, 5/8 = 0.625 and 0.65 = 0.650, so the order is 7/12, 0.6, 5/8, 0.65."
+        }
+      ],
+      "solutionExplanation": "Write each number as a decimal to the thousandths: 0.6 = 0.600, 5/8 = 0.625, 7/12 = 0.583... (7 ÷ 12), and 0.65 = 0.650. From least to greatest: 0.583..., 0.600, 0.625, 0.650. That is 7/12, 0.6, 5/8, 0.65.\n\nTutor tip: If the student chose C, have them write 0.65 as 0.650 before comparing it with 0.625; if B, have them divide 7 by 12; if A, have them change each fraction to a decimal before ordering.",
+      "commonTrap": "Students compare 0.625 and 0.65 by the digits after the decimal point and think 0.625 is greater because 625 is greater than 65 (choice C). Written to the same number of places, 0.625 is less than 0.650.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 8",
+        "skill": "Write fractions and decimals in equivalent forms."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 8 asks which fractions are equal to a given decimal. This item has students change two fractions to decimals and order four numbers that are all between 0.58 and 0.65. The structure and question target differ. Nearest bank item, MATH-NUM-108 (which two forms equal 3/8), asks for equal forms, not order.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-211",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-INT"
+      ],
+      "stem": "A school is taking 247 students on a field trip. Each bus holds 36 students. The school will use the fewest buses that can carry all the students. When all the students are on the buses, how many seats will be empty?",
+      "ee": {
+        "instruction": "Enter your answer as a whole number.",
+        "acceptableAnswers": [
+          "5",
+          "5.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "31",
+          "explanation": "This is the remainder of 247 ÷ 36: 6 full buses and 31 students left over. Those 31 students ride a seventh bus, which has 36 − 31 = 5 empty seats."
+        },
+        {
+          "answer": "7",
+          "explanation": "This is the number of buses needed. The question asks for the empty seats: 7 × 36 − 247 = 252 − 247 = 5."
+        }
+      ],
+      "solutionExplanation": "247 ÷ 36 = 6 remainder 31, so 6 buses hold 6 × 36 = 216 students and 31 students are left. The school needs a seventh bus. Seven buses have 7 × 36 = 252 seats, so 252 − 247 = 5 seats are empty.\n\nTutor tip: If the student entered 31, have them say whether the 31 counts students or seats; if 7, have them reread what the question asks for.",
+      "commonTrap": "Students give the remainder, 31, as the answer. The remainder counts the students on the last bus; the empty seats on that bus are 36 − 31 = 5.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 11",
+        "skill": "Use division with a remainder in a context."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 11 moves a collection from one set of albums into albums of a different size and asks how many items are left over. This item rounds a quotient up to find the number of buses and then asks for the empty seats, so the remainder itself is a wrong answer. The setting, numbers and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-212",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "NUM-INT",
+        "NUM-FR",
+        "DAT-GR"
+      ],
+      "stem": "The table shows the change in the water level of a pond each day for five days. A negative number means the water level went down.\n\nWhat was the total change in the water level over the five days?",
+      "choices": [
+        {
+          "id": "MATH-NUM-212-a",
+          "label": "A",
+          "text": "−4.5 inches",
+          "isCorrect": true,
+          "explanation": "Correct. The rises total 1.75 + 0.5 = 2.25 inches and the drops total 2.5 + 3 + 1.25 = 6.75 inches, so the total change is 2.25 + (−6.75) = −4.5 inches."
+        },
+        {
+          "id": "MATH-NUM-212-b",
+          "label": "B",
+          "text": "2.25 inches",
+          "isCorrect": false,
+          "explanation": "This adds only the rises, 1.75 + 0.5 = 2.25 inches, and leaves out the three days the water went down."
+        },
+        {
+          "id": "MATH-NUM-212-c",
+          "label": "C",
+          "text": "4.5 inches",
+          "isCorrect": false,
+          "explanation": "This has the right size, 4.5 inches, but the wrong sign. The drops (6.75 inches) are greater than the rises (2.25 inches), so the water level went down overall."
+        },
+        {
+          "id": "MATH-NUM-212-d",
+          "label": "D",
+          "text": "9 inches",
+          "isCorrect": false,
+          "explanation": "This adds the sizes of all five changes, 2.5 + 1.75 + 3 + 0.5 + 1.25 = 9, ignoring the signs. The rises and drops partly cancel."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "caption": "Change in Pond Water Level",
+          "headers": [
+            "Day",
+            "Change (inches)"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "−2.5"
+            ],
+            [
+              "Tuesday",
+              "+1.75"
+            ],
+            [
+              "Wednesday",
+              "−3"
+            ],
+            [
+              "Thursday",
+              "+0.5"
+            ],
+            [
+              "Friday",
+              "−1.25"
+            ]
+          ]
+        }
+      },
+      "solutionExplanation": "Add the five changes: (−2.5) + 1.75 + (−3) + 0.5 + (−1.25). Group the rises and the drops: 1.75 + 0.5 = 2.25 and (−2.5) + (−3) + (−1.25) = −6.75. Then 2.25 + (−6.75) = −4.5. The water level went down 4.5 inches in all.\n\nTutor tip: If the student chose D, have them say what the negative signs in the table mean; if C, have them compare the total rise with the total drop; if B, have them check that every day is included.",
+      "commonTrap": "Students add the sizes of the changes and ignore the signs, getting 9 inches (choice D). Rises and drops partly cancel, so the total change is −4.5 inches.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 22",
+        "skill": "Add and subtract positive and negative numbers in a context."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 22 finds the difference between the highest and lowest of several elevations. This item adds five daily changes, positive and negative decimals read from a table, to find a net change. The setting, format and question target differ. Nearest bank item, MATH-DAT-105 (the range of five temperatures), asks for a range, not a sum.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-213",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-EXP",
+        "NUM-INT"
+      ],
+      "stem": "What is the value of −2⁴ + (−3)² × 2 − 6 ÷ (−3)?",
+      "choices": [
+        {
+          "id": "MATH-NUM-213-a",
+          "label": "A",
+          "text": "−12",
+          "isCorrect": false,
+          "explanation": "This adds before multiplying: (−16 + 9) × 2 = −14, and then −14 − (−2) = −12. Multiplication comes before addition, so (−3)² × 2 = 18 is found first."
+        },
+        {
+          "id": "MATH-NUM-213-b",
+          "label": "B",
+          "text": "0",
+          "isCorrect": false,
+          "explanation": "This takes 6 ÷ (−3) as 2 instead of −2 and subtracts it: −16 + 18 − 2 = 0. A positive number divided by a negative number is negative, and subtracting −2 adds 2."
+        },
+        {
+          "id": "MATH-NUM-213-c",
+          "label": "C",
+          "text": "4",
+          "isCorrect": true,
+          "explanation": "Correct. −2⁴ = −16, (−3)² × 2 = 9 × 2 = 18, and 6 ÷ (−3) = −2. So the value is −16 + 18 − (−2) = −16 + 18 + 2 = 4."
+        },
+        {
+          "id": "MATH-NUM-213-d",
+          "label": "D",
+          "text": "36",
+          "isCorrect": false,
+          "explanation": "This reads −2⁴ as (−2)⁴ = 16, giving 16 + 18 + 2 = 36. Without parentheses, the exponent applies only to 2, so −2⁴ = −16."
+        }
+      ],
+      "solutionExplanation": "Follow the order of operations. Exponents first: −2⁴ = −(2⁴) = −16 and (−3)² = 9. Then multiplication and division: 9 × 2 = 18 and 6 ÷ (−3) = −2. Then add and subtract from left to right: −16 + 18 − (−2) = 2 + 2 = 4.\n\nTutor tip: If the student chose D, have them say what the exponent in −2⁴ applies to; if A, have them list the order of operations before starting; if B, have them rewrite subtracting −2 as adding 2.",
+      "commonTrap": "Students read −2⁴ as (−2)⁴ = 16 and get 36 (choice D). Without parentheses, the exponent applies only to 2, so −2⁴ = −16.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 20",
+        "skill": "Use the order of operations with negative numbers and exponents."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 20 evaluates a fraction whose numerator holds a squared negative number, a product and a sum, divided by a negative number. This item is one line that puts −2⁴ (no parentheses) next to (−3)² and subtracts a quotient with a negative divisor, so each distractor comes from one of three different errors. The numbers and structure differ. Nearest bank items, MATH-NUM-101 (18 − 3 × (4 − 6)²) and MATH-NUM-109 ((−3)² − 3²), each test only one of these traps.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-214",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "NUM-INT",
+        "NUM-EXP"
+      ],
+      "stem": "Four expressions are shown.\n\nPut the expressions in order from least value to greatest value.",
+      "dnd": {
+        "instruction": "Move each expression to a box. Each expression is used once.",
+        "pool": [
+          {
+            "id": "p1",
+            "text": "−|4 − 9|",
+            "explanation": "Second-greatest value. 4 − 9 = −5, |−5| = 5, and the negative sign outside the bars gives −5. A student who thinks the bars make the whole expression positive gets 5 and puts it last."
+          },
+          {
+            "id": "p2",
+            "text": "(−2)³ + 5",
+            "explanation": "Greatest value. (−2)³ = −8, because three negative factors give a negative product, so (−2)³ + 5 = −3. Taking (−2)³ as 8 gives 13; it would still go last, but for the wrong reason."
+          },
+          {
+            "id": "p3",
+            "text": "−3² + 1",
+            "explanation": "Least value. −3² = −(3²) = −9, so −3² + 1 = −8. Reading −3² as (−3)² = 9 gives 10 and moves this expression to the greatest box."
+          },
+          {
+            "id": "p4",
+            "text": "|−3| − |−9|",
+            "explanation": "Second-least value. |−3| = 3 and |−9| = 9, so the value is 3 − 9 = −6. Dropping the bars and computing −3 − (−9) = 6 makes it look positive."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "Least value"
+          },
+          {
+            "id": "z2",
+            "prompt": "Second-least value"
+          },
+          {
+            "id": "z3",
+            "prompt": "Second-greatest value"
+          },
+          {
+            "id": "z4",
+            "prompt": "Greatest value"
+          }
+        ],
+        "correctMapping": {
+          "z1": "p3",
+          "z2": "p4",
+          "z3": "p1",
+          "z4": "p2"
+        }
+      },
+      "solutionExplanation": "Find each value. −3² + 1 = −9 + 1 = −8. |−3| − |−9| = 3 − 9 = −6. −|4 − 9| = −|−5| = −5. (−2)³ + 5 = −8 + 5 = −3. From least to greatest the values are −8, −6, −5, −3, so the order is −3² + 1, |−3| − |−9|, −|4 − 9|, (−2)³ + 5.\n\nTutor tip: If the student put −3² + 1 or (−2)³ + 5 in the wrong box, have them write each power as repeated multiplication and keep track of the signs; if −|4 − 9| was out of place, have them say whether its negative sign is inside or outside the bars; if |−3| − |−9| was out of place, have them find each absolute value before subtracting.",
+      "commonTrap": "Students read −3² as (−3)² = 9, get −3² + 1 = 10, and put it last. Without parentheses, −3² = −9, so −3² + 1 = −8 is the least value.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 17",
+        "skill": "Evaluate expressions with absolute value and integer operations."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 17 has students fill boxes to build an equivalent absolute value expression. This item has students order four expressions that combine absolute value, powers of negative numbers and integer addition, and the common misreading of three of the expressions makes them positive and moves them out of place. The format, numbers and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-215",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "NUM-INT"
+      ],
+      "stem": "On a number line, p is a negative number and q is a positive number. The distance from p to 0 is greater than the distance from q to 0.\n\nWhich two expressions must have a negative value? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-NUM-215-a",
+          "label": "A",
+          "text": "p + q",
+          "isCorrect": true,
+          "explanation": "Correct. p and q have different signs, so p + q has the sign of the number farther from 0. That number is p, so p + q is negative. For example, −5 + 2 = −3."
+        },
+        {
+          "id": "MATH-NUM-215-b",
+          "label": "B",
+          "text": "q − p",
+          "isCorrect": false,
+          "explanation": "q − p = q + (−p), and −p is positive, so q − p is the sum of two positive numbers and is positive. For example, 2 − (−5) = 7. This choice comes from thinking that subtracting a negative number gives a negative result."
+        },
+        {
+          "id": "MATH-NUM-215-c",
+          "label": "C",
+          "text": "p × q",
+          "isCorrect": true,
+          "explanation": "Correct. A negative number times a positive number is negative, so p × q is negative. For example, (−5) × 2 = −10."
+        },
+        {
+          "id": "MATH-NUM-215-d",
+          "label": "D",
+          "text": "−p − q",
+          "isCorrect": false,
+          "explanation": "−p − q is the opposite of p + q. Since p + q is negative, −p − q is positive. For example, −(−5) − 2 = 3. This choice comes from seeing two minus signs and assuming the value is negative."
+        },
+        {
+          "id": "MATH-NUM-215-e",
+          "label": "E",
+          "text": "|p| − |q|",
+          "isCorrect": false,
+          "explanation": "|p| and |q| are the distances from p and q to 0, and the distance for p is greater, so |p| − |q| is positive. For example, 5 − 2 = 3. This choice comes from reading |p| − |q| as p − q."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "Try numbers that fit: p = −5 and q = 2. Then p + q = −3, q − p = 7, p × q = −10, −p − q = 3 and |p| − |q| = 3. The same signs hold for any such p and q. The sum p + q has the sign of the number farther from 0, which is p, so it is negative, and a negative number times a positive number is negative. So p + q and p × q must be negative.\n\nTutor tip: If the student chose B or D, have them rewrite each subtraction as adding the opposite and test it with p = −5 and q = 2; if E, have them say what |p| means on a number line.",
+      "commonTrap": "Students see the minus signs in −p − q (choice D) and assume it is negative. It is the opposite of p + q, which is negative, so −p − q is positive.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 9",
+        "skill": "Determine the sign of expressions with a negative and a positive number."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 9 has students pick the three expressions that must be positive for a negative integer and a positive integer. This item adds a condition on distance from 0, so the sign of the sum depends on which number is farther from 0, and asks for the two expressions that must be negative. The condition, choices and question target differ. Nearest bank item, MATH-ALG-018, counts expressions equal to ab for positive a and b.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-216",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "Raffle tickets are numbered from 1 to 144. A ticket wins a hat if its number is a multiple of 9, and it wins a poster if its number is a multiple of 12. How many tickets win exactly one prize?",
+      "choices": [
+        {
+          "id": "MATH-NUM-216-a",
+          "label": "A",
+          "text": "20",
+          "isCorrect": true,
+          "explanation": "Correct. 16 tickets are multiples of 9 and 12 are multiples of 12. The multiples of both are the multiples of 36: 36, 72, 108 and 144, or 4 tickets. Exactly one prize: (16 − 4) + (12 − 4) = 12 + 8 = 20."
+        },
+        {
+          "id": "MATH-NUM-216-b",
+          "label": "B",
+          "text": "24",
+          "isCorrect": false,
+          "explanation": "This is the number of tickets that win at least one prize, 16 + 12 − 4 = 24. It includes the 4 tickets that win both prizes."
+        },
+        {
+          "id": "MATH-NUM-216-c",
+          "label": "C",
+          "text": "26",
+          "isCorrect": false,
+          "explanation": "This uses 9 × 12 = 108 as the only common multiple, so it finds just 1 ticket that wins both: (16 − 1) + (12 − 1) = 26. The least common multiple of 9 and 12 is 36, so 4 tickets win both."
+        },
+        {
+          "id": "MATH-NUM-216-d",
+          "label": "D",
+          "text": "28",
+          "isCorrect": false,
+          "explanation": "This adds the multiples of 9 and the multiples of 12, 16 + 12 = 28, so the 4 tickets that win both prizes are counted twice."
+        }
+      ],
+      "solutionExplanation": "Multiples of 9 from 1 to 144: 144 ÷ 9 = 16 tickets. Multiples of 12: 144 ÷ 12 = 12 tickets. A ticket wins both prizes when its number is a multiple of both 9 and 12, which means a multiple of their least common multiple, 36: 144 ÷ 36 = 4 tickets (36, 72, 108 and 144). Hat only: 16 − 4 = 12. Poster only: 12 − 4 = 8. Exactly one prize: 12 + 8 = 20.\n\nTutor tip: If the student chose C, have them list the multiples of 9 and of 12 up to 72 and find the first one they share; if B, have them reread the words exactly one; if D, have them check how many times the ticket numbered 36 was counted.",
+      "commonTrap": "Students find the tickets that win at least one prize, 24 (choice B), and forget that exactly one prize leaves out the 4 tickets that win both.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 35",
+        "skill": "Count multiples in a range when two sets of multiples overlap."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 35 counts the integers in a short range that are multiples of neither 2 nor 3, and gives the number that are multiples of both. This item makes students find the overlap themselves from the least common multiple, 36, and asks for tickets that meet exactly one of two conditions. Nearest older official item (multiples of 6 but not of 9 from 1 to 200) uses a different pair of numbers, range and target, and has no setting; the raffle setting is new.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-217",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR"
+      ],
+      "stem": "The fraction 4/27 is equal to the repeating decimal 0.148148148..., in which the block of digits 148 repeats without end. What is the sum of the first 40 digits after the decimal point?",
+      "choices": [
+        {
+          "id": "MATH-NUM-217-a",
+          "label": "A",
+          "text": "169",
+          "isCorrect": false,
+          "explanation": "This counts only the 13 complete blocks, 13 × 13 = 169, and leaves out the 40th digit. Thirteen blocks use 39 digits, so one more digit, a 1, must be added."
+        },
+        {
+          "id": "MATH-NUM-217-b",
+          "label": "B",
+          "text": "170",
+          "isCorrect": true,
+          "explanation": "Correct. Each block 148 has 3 digits with sum 1 + 4 + 8 = 13. The first 39 digits are 13 blocks, with sum 13 × 13 = 169. The 40th digit starts a new block, so it is 1, and the sum is 169 + 1 = 170."
+        },
+        {
+          "id": "MATH-NUM-217-c",
+          "label": "C",
+          "text": "177",
+          "isCorrect": false,
+          "explanation": "This takes the 40th digit to be 8, the last digit of the block, instead of the first: 169 + 8 = 177. The 40th digit is the first digit of the 14th block, which is 1."
+        },
+        {
+          "id": "MATH-NUM-217-d",
+          "label": "D",
+          "text": "182",
+          "isCorrect": false,
+          "explanation": "This rounds 40 ÷ 3 = 13 1/3 up to 14 complete blocks: 14 × 13 = 182. Fourteen blocks would be 42 digits; only the first digit of the 14th block is among the first 40."
+        }
+      ],
+      "solutionExplanation": "The repeating block 148 has 3 digits, and its digits add to 1 + 4 + 8 = 13. Since 40 = 3 × 13 + 1, the first 40 digits are 13 complete blocks followed by 1 more digit. The 13 blocks add to 13 × 13 = 169. The next digit is the first digit of a block, 1. The sum is 169 + 1 = 170.\n\nTutor tip: If the student chose D, have them say how many digits 14 blocks would use; if A, have them check that 13 blocks give only 39 digits; if C, have them write out the 37th through 40th digits.",
+      "commonTrap": "Students divide 40 by 3 and round up to 14 blocks, getting 14 × 13 = 182 (choice D). Only 39 digits fit in 13 complete blocks, and the 40th digit is the 1 that starts the next block.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 42",
+        "skill": "Use the repeating pattern of a decimal to answer a question about later digits."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 42 asks for the digit in one far-off place of a decimal with a 6-digit repeating block. This item uses a 3-digit block and asks for the sum of the first 40 digits, so students count complete blocks and then handle the leftover digit. The fraction, block length and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-218",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-FR"
+      ],
+      "stem": "On a number line, point P is at −1.4 and point Q is at 2.6. Four points are placed between P and Q so that segment PQ is divided into 5 equal parts. Of these four points, what is the location of the one closest to Q?",
+      "choices": [
+        {
+          "id": "MATH-NUM-218-a",
+          "label": "A",
+          "text": "−0.6",
+          "isCorrect": false,
+          "explanation": "This is the point closest to P: −1.4 + 0.8 = −0.6. The question asks for the point closest to Q, at 2.6 − 0.8 = 1.8."
+        },
+        {
+          "id": "MATH-NUM-218-b",
+          "label": "B",
+          "text": "1.6",
+          "isCorrect": false,
+          "explanation": "This divides PQ into 4 equal parts, one for each new point: 4 ÷ 4 = 1 and 2.6 − 1 = 1.6. Four points between P and Q make 5 equal parts, each 4 ÷ 5 = 0.8 long."
+        },
+        {
+          "id": "MATH-NUM-218-c",
+          "label": "C",
+          "text": "1.8",
+          "isCorrect": true,
+          "explanation": "Correct. PQ = 2.6 − (−1.4) = 4, so each of the 5 parts is 4 ÷ 5 = 0.8 long. The point closest to Q is 2.6 − 0.8 = 1.8."
+        },
+        {
+          "id": "MATH-NUM-218-d",
+          "label": "D",
+          "text": "2.36",
+          "isCorrect": false,
+          "explanation": "This finds the length of PQ as 2.6 − 1.4 = 1.2, treating −1.4 as 1.4. Each part would then be 1.2 ÷ 5 = 0.24, giving 2.6 − 0.24 = 2.36. The length is 2.6 − (−1.4) = 4."
+        }
+      ],
+      "solutionExplanation": "The length of PQ is 2.6 − (−1.4) = 2.6 + 1.4 = 4. Five equal parts are each 4 ÷ 5 = 0.8 long, so the four points are at −0.6, 0.2, 1, and 1.8. The one closest to Q is 1.8.\n\nTutor tip: If the student chose B, have them draw 4 points between two endpoints and count the spaces; if D, have them find the distance from −1.4 to 2.6 by counting through 0; if A, have them reread which endpoint the point should be closest to.",
+      "commonTrap": "Students divide by the number of points, 4, instead of the number of parts, 5, and get 1.6 (choice B).",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 37",
+        "skill": "Find a coordinate on a number line with evenly spaced points."
+      },
+      "matchType": "close",
+      "originalityNote": "B 37 shows a number line with evenly spaced hash marks between two fractions and asks for the coordinate of a marked point. This item keeps that structure but gives the endpoints in words as decimals, one of them negative, and names the point by its position, so students must turn 4 points into 5 equal parts. Labeled close because the core structure matches; the numbers and presentation are new. Nearest bank item, MATH-NUM-103 (the point 3/4 of the way from −8 to 12), finds one point a given fraction of the way along a segment rather than dividing it into equal parts.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-219",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "What is the least positive integer greater than 1 that has a remainder of 1 when it is divided by 6, when it is divided by 8, and when it is divided by 10?",
+      "choices": [
+        {
+          "id": "MATH-NUM-219-a",
+          "label": "A",
+          "text": "25",
+          "isCorrect": false,
+          "explanation": "25 is 1 more than 24, the least common multiple of 6 and 8, so it has a remainder of 1 when divided by 6 and by 8. It leaves out 10: 25 ÷ 10 = 2 remainder 5."
+        },
+        {
+          "id": "MATH-NUM-219-b",
+          "label": "B",
+          "text": "61",
+          "isCorrect": false,
+          "explanation": "This uses 2 × 2 × 3 × 5 = 60 as the least common multiple, with only two factors of 2, and adds 1. But 60 is not a multiple of 8, and 61 ÷ 8 = 7 remainder 5. Since 8 = 2 × 2 × 2, the least common multiple needs three factors of 2: 2 × 2 × 2 × 3 × 5 = 120."
+        },
+        {
+          "id": "MATH-NUM-219-c",
+          "label": "C",
+          "text": "120",
+          "isCorrect": false,
+          "explanation": "120 is the least common multiple of 6, 8 and 10, so it has a remainder of 0 for each divisor. The number needs a remainder of 1, so it is 120 + 1 = 121."
+        },
+        {
+          "id": "MATH-NUM-219-d",
+          "label": "D",
+          "text": "121",
+          "isCorrect": true,
+          "explanation": "Correct. If n has a remainder of 1 for each divisor, then n − 1 is a multiple of 6, 8 and 10. The least common multiple is 120, so n = 121. Check: 121 = 6 × 20 + 1 = 8 × 15 + 1 = 10 × 12 + 1."
+        }
+      ],
+      "solutionExplanation": "If a number has a remainder of 1 when it is divided by 6, 8 and 10, then 1 less than the number is divisible by all three. Since 6 = 2 × 3, 8 = 2 × 2 × 2 and 10 = 2 × 5, the least common multiple needs three factors of 2, one 3 and one 5: 2 × 2 × 2 × 3 × 5 = 120. So the number is 120 + 1 = 121. Check: 121 = 6 × 20 + 1 = 8 × 15 + 1 = 10 × 12 + 1.\n\nTutor tip: If the student chose C, have them divide 120 by 8 and say the remainder; if B, have them divide 61 by 8; if A, have them check their answer against every divisor in the question.",
+      "commonTrap": "Students stop at the least common multiple, 120 (choice C). A common multiple of 6, 8 and 10 has a remainder of 0; the number with a remainder of 1 is 121.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 1",
+        "skill": "Use prime factorizations to find a least common multiple."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 1 asks for the prime factorization of a number. This item uses prime factorizations to find the least common multiple of 6, 8 and 10 and then adds the remainder, with the plain least common multiple, a product with too few factors of 2, and a number that skips one divisor as distractors. Nearest older official item (the least integer divisible by the first 8 positive integers, given the answer for the first 6) asks for a plain least common multiple; nearest bank item, MATH-NUM-118 (a club split evenly into groups of 4, 6 or 9 with between 40 and 100 students), has no remainder and asks for a multiple in a range.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-220",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-FR"
+      ],
+      "stem": "A track is 3/8 mile around. Keisha wants to run at least 5 miles on the track. She has already run 2 1/4 miles. What is the least number of complete laps she still needs to run to reach her goal?",
+      "ee": {
+        "instruction": "Enter your answer as a whole number.",
+        "acceptableAnswers": [
+          "8",
+          "8.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "7",
+          "explanation": "This rounds 7 1/3 laps down. After 7 more laps Keisha has run 2 1/4 + 7 × 3/8 = 2 1/4 + 2 5/8 = 4 7/8 miles, which is less than 5, so she needs an 8th lap."
+        },
+        {
+          "answer": "14",
+          "explanation": "This divides the whole 5 miles by 3/8: 5 ÷ 3/8 = 13 1/3, rounded up to 14. Keisha has already run 2 1/4 miles, so only 2 3/4 miles, or 7 1/3 laps, remain."
+        },
+        {
+          "answer": "1",
+          "explanation": "This multiplies instead of dividing: 2 3/4 × 3/8 = 33/32, about 1. To find how many 3/8-mile laps are in 2 3/4 miles, divide: 2 3/4 ÷ 3/8 = 7 1/3, so she needs 8 laps."
+        }
+      ],
+      "solutionExplanation": "Keisha still needs 5 − 2 1/4 = 2 3/4 miles. The number of laps in 2 3/4 miles is 2 3/4 ÷ 3/8 = 11/4 × 8/3 = 88/12 = 7 1/3. Seven more laps are not enough, because 7 × 3/8 = 2 5/8 miles is less than 2 3/4 miles. So she needs 8 complete laps. Check: 2 1/4 + 8 × 3/8 = 2 1/4 + 3 = 5 1/4 miles, which is at least 5.\n\nTutor tip: If the student entered 7, have them find Keisha's total distance after 7 more laps; if 14, have them subtract the distance she already ran first; if 1, have them say whether to multiply or divide to find how many 3/8-mile laps fit in a distance.",
+      "commonTrap": "Students round 7 1/3 laps down to 7. Seven more laps bring Keisha to 2 1/4 + 2 5/8 = 4 7/8 miles, which is short of her goal, so she needs 8.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 14",
+        "skill": "Subtract a fractional amount from a total and work with the amount that remains."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 14 takes fractions of a reading assignment in two steps and asks how many pages are left. This item subtracts a mixed number from a goal, divides the rest by a fraction, and rounds up to a whole number of laps. The setting, operations and question target differ. Nearest older official item (a container that becomes 60% full and then 75% full) works with percents of a capacity, and nearest bank item, MATH-APP-027 (walking 2 2/3 miles at 4 miles per hour), divides a mixed number by a whole-number rate.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-221",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-FR"
+      ],
+      "stem": "How many integers are greater than −17/6 and less than 23/6?",
+      "choices": [
+        {
+          "id": "MATH-NUM-221-a",
+          "label": "A",
+          "text": "5",
+          "isCorrect": false,
+          "explanation": "This lists −2, −1, 1, 2 and 3 and leaves out 0. Zero is an integer, so there are 6 integers."
+        },
+        {
+          "id": "MATH-NUM-221-b",
+          "label": "B",
+          "text": "6",
+          "isCorrect": true,
+          "explanation": "Correct. −17/6 = −2 5/6 and 23/6 = 3 5/6. The integers between them are −2, −1, 0, 1, 2 and 3, which is 6 integers."
+        },
+        {
+          "id": "MATH-NUM-221-c",
+          "label": "C",
+          "text": "7",
+          "isCorrect": false,
+          "explanation": "This finds the distance between the two numbers, 23/6 − (−17/6) = 40/6 = 6 2/3, and rounds it to 7. The distance does not count the integers; listing them gives −2 through 3, which is 6."
+        },
+        {
+          "id": "MATH-NUM-221-d",
+          "label": "D",
+          "text": "8",
+          "isCorrect": false,
+          "explanation": "This rounds −2 5/6 to −3 and 3 5/6 to 4 and counts from −3 to 4. But −3 is less than −2 5/6 and 4 is greater than 3 5/6, so neither one is between the two numbers."
+        }
+      ],
+      "solutionExplanation": "Write each fraction as a mixed number: −17/6 = −2 5/6 and 23/6 = 3 5/6. The least integer greater than −2 5/6 is −2, and the greatest integer less than 3 5/6 is 3. The integers from −2 to 3 are −2, −1, 0, 1, 2 and 3, so there are 6.\n\nTutor tip: If the student chose D, have them mark −2 5/6 on a number line and say whether −3 is to its left or right; if C, have them list the integers instead of subtracting the endpoints; if A, have them say whether 0 is an integer.",
+      "commonTrap": "Students round the endpoints to the nearest integers, −3 and 4, and count from −3 to 4 (choice D). Neither −3 nor 4 is between −2 5/6 and 3 5/6.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 47",
+        "skill": "Locate fractions and mixed numbers on a number line."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 47 finds the position of a point from fractional distances on a number line. This item asks how many integers lie between a negative and a positive improper fraction, with distractors from rounding the endpoints, from subtracting them, and from leaving out 0. The structure and question target differ. Nearest older official item (between which two consecutive integers 29/7 lies) places one fraction; this item counts the integers across 0 between two fractions.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-222",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "NUM-FR",
+        "NUM-INT"
+      ],
+      "stem": "Which two expressions have a value of −3/4? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-NUM-222-a",
+          "label": "A",
+          "text": "−1 1/2 + 3/4",
+          "isCorrect": true,
+          "explanation": "Correct. −1 1/2 + 3/4 = −6/4 + 3/4 = −3/4."
+        },
+        {
+          "id": "MATH-NUM-222-b",
+          "label": "B",
+          "text": "−1/4 − (−1/2)",
+          "isCorrect": false,
+          "explanation": "−1/4 − (−1/2) = −1/4 + 1/2 = 1/4. This choice comes from treating − (−1/2) as − 1/2, which gives −1/4 − 1/2 = −3/4. Subtracting a negative number is the same as adding its opposite."
+        },
+        {
+          "id": "MATH-NUM-222-c",
+          "label": "C",
+          "text": "(−3/8) ÷ (−1/2)",
+          "isCorrect": false,
+          "explanation": "(−3/8) ÷ (−1/2) = (−3/8) × (−2) = 6/8 = 3/4, which is positive because both numbers are negative. This choice comes from keeping a negative sign in the quotient."
+        },
+        {
+          "id": "MATH-NUM-222-d",
+          "label": "D",
+          "text": "(−1/2) ÷ (2/3)",
+          "isCorrect": true,
+          "explanation": "Correct. (−1/2) ÷ (2/3) = (−1/2) × (3/2) = −3/4."
+        },
+        {
+          "id": "MATH-NUM-222-e",
+          "label": "E",
+          "text": "−1/2 + 1/4",
+          "isCorrect": false,
+          "explanation": "−1/2 + 1/4 = −2/4 + 1/4 = −1/4. This choice comes from adding the sizes, 1/2 + 1/4 = 3/4, and keeping the negative sign. When the signs are different, subtract the sizes: 2/4 − 1/4 = 1/4, and the sum is negative because 1/2 is farther from 0."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "Evaluate each expression. A: −1 1/2 + 3/4 = −6/4 + 3/4 = −3/4. B: −1/4 − (−1/2) = −1/4 + 1/2 = 1/4. C: (−3/8) ÷ (−1/2) = (−3/8) × (−2) = 6/8 = 3/4. D: (−1/2) ÷ (2/3) = (−1/2) × (3/2) = −3/4. E: −1/2 + 1/4 = −2/4 + 1/4 = −1/4. Only A and D have a value of −3/4.\n\nTutor tip: If the student chose B, have them rewrite the subtraction as adding the opposite; if C, have them state the sign rule for dividing two negative numbers; if E, have them start at −1/2 on a number line and move 1/4 to the right.",
+      "commonTrap": "Students treat −1/4 − (−1/2) as −1/4 − 1/2 and get −3/4 (choice B). Subtracting −1/2 means adding 1/2, so the value is 1/4.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 16",
+        "skill": "Add, subtract and divide signed numbers."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 16 evaluates one fraction whose top and bottom add and subtract a negative integer. This item has students evaluate five separate expressions with signed fractions and a mixed number and choose the two equal to −3/4, with wrong choices built on subtracting a negative number, dividing two negative numbers, and adding numbers with unlike signs. The format, numbers and question target differ. Nearest bank item, MATH-NUM-105 (2/3 + 1/4 ÷ 1/2), has no negative numbers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-223",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-EXP",
+        "NUM-INT"
+      ],
+      "stem": "If −1 < x < 0, which expression has the greatest value?",
+      "choices": [
+        {
+          "id": "MATH-NUM-223-a",
+          "label": "A",
+          "text": "x",
+          "isCorrect": false,
+          "explanation": "x is negative, so it is less than the positive value x². For example, if x = −1/2, then x = −0.5 and x² = 0.25. This choice comes from thinking that raising a number between −1 and 0 to a power always makes it smaller."
+        },
+        {
+          "id": "MATH-NUM-223-b",
+          "label": "B",
+          "text": "1/x",
+          "isCorrect": false,
+          "explanation": "Dividing 1 by a number between −1 and 0 gives a number less than −1. For example, if x = −1/2, then 1/x = −2. This choice comes from thinking the reciprocal of a fraction is always greater than the fraction."
+        },
+        {
+          "id": "MATH-NUM-223-c",
+          "label": "C",
+          "text": "x³",
+          "isCorrect": false,
+          "explanation": "x³ is a product of three negative factors, so it is negative. For example, if x = −1/2, then x³ = −1/8. This choice comes from thinking that a higher power gives a greater value."
+        },
+        {
+          "id": "MATH-NUM-223-d",
+          "label": "D",
+          "text": "x²",
+          "isCorrect": true,
+          "explanation": "Correct. x² is the product of two negative factors, so it is positive. x, 1/x and x³ are all negative, so x² is the greatest. For example, with x = −1/2: x² = 1/4, x³ = −1/8, x = −1/2 and 1/x = −2."
+        }
+      ],
+      "solutionExplanation": "Decide the sign of each expression. x is negative. x² = x × x has two negative factors, so it is positive. x³ has three negative factors, so it is negative. 1/x is 1 divided by a negative number, so it is negative. The only positive expression is x², so it has the greatest value. Check with x = −1/2: x² = 1/4, x³ = −1/8, x = −1/2 and 1/x = −2.\n\nTutor tip: If the student chose C, have them count the negative factors in x³; if B, have them find 1 ÷ (−1/2); if A, have them test x = −1/2 in each choice.",
+      "commonTrap": "Students think a higher power gives a greater value and choose x³ (choice C). For a negative x, x³ is negative, while x² is positive.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 18",
+        "skill": "Determine the sign of powers and products of signed numbers."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 18 has a positive integer and a negative integer and asks which expressions with powers must be positive. This item uses one number between −1 and 0 and compares x, 1/x, x³ and x², so students combine sign rules with the size of a fraction. The structure, kind of number and question target differ.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    },
+    {
+      "id": "MATH-NUM-224",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-FR"
+      ],
+      "stem": "A diver is 18 meters below the surface of a lake. She rises 3/4 of the way to the surface. Then she swims down 5 meters. Positions below the surface are written as negative numbers. What is the diver's position now, in meters?",
+      "choices": [
+        {
+          "id": "MATH-NUM-224-a",
+          "label": "A",
+          "text": "−36.5",
+          "isCorrect": false,
+          "explanation": "This moves the diver down instead of up: −18 − 13.5 − 5 = −36.5. Rising toward the surface makes the position greater: −18 + 13.5 = −4.5."
+        },
+        {
+          "id": "MATH-NUM-224-b",
+          "label": "B",
+          "text": "−18.5",
+          "isCorrect": false,
+          "explanation": "This places the diver at 3/4 of her starting depth, 3/4 × (−18) = −13.5, and then swims down 5: −13.5 − 5 = −18.5. Rising 3/4 of the way means moving 13.5 meters up, to −4.5."
+        },
+        {
+          "id": "MATH-NUM-224-c",
+          "label": "C",
+          "text": "−9.5",
+          "isCorrect": true,
+          "explanation": "Correct. Three fourths of the way to the surface is 3/4 × 18 = 13.5 meters up, so she reaches −18 + 13.5 = −4.5. Swimming down 5 meters gives −4.5 − 5 = −9.5."
+        },
+        {
+          "id": "MATH-NUM-224-d",
+          "label": "D",
+          "text": "0.5",
+          "isCorrect": false,
+          "explanation": "This adds the 5 meters instead of subtracting them: −4.5 + 5 = 0.5, which would be above the surface. Swimming down makes the position less: −4.5 − 5 = −9.5."
+        }
+      ],
+      "solutionExplanation": "The diver starts at −18. The distance to the surface is 18 meters, and 3/4 × 18 = 13.5, so she rises 13.5 meters to −18 + 13.5 = −4.5. Then she swims down 5 meters: −4.5 + (−5) = −9.5. She is 9.5 meters below the surface.\n\nTutor tip: If the student chose B, have them say how far below the surface the diver is after she rises; if A or D, have them say whether each move makes her position greater or less.",
+      "commonTrap": "Students find 3/4 of −18, which is −13.5, and treat it as her new position (choice B). Rising 3/4 of the way leaves only 1/4 of the depth, 4.5 meters.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 23",
+        "skill": "Represent rises and drops with positive and negative numbers."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 23 asks which situation has quantities that combine to zero. This item combines a fractional rise and a drop from a negative starting position, with distractors from moving the wrong way, adding the drop, and taking 3/4 of the position instead of 3/4 of the distance. The structure and question target differ. Nearest bank item, MATH-APP-019 (a temperature falling 4 degrees each hour), uses one repeated whole-number change.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-16T12:00:00Z"
+    }
+  ]
+}
