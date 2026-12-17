@@ -806,6 +806,13 @@
       "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
       "evidence": "Second audit sample, Dec 17, 2026: same skill as diagnostic MATH-GEO-001 (finding a triangle's altitude from two area expressions), which is cut",
       "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-ALG-008",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Strict skill re-check after the second audit sample, Dec 17, 2026; twin of 2023-24 Form A Item 101",
+      "clearedByContentVersion": 2
     }
   ]
 }

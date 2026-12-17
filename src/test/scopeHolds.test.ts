@@ -39,12 +39,12 @@ const COPY_HELD_DIAGNOSTIC_MATH = [
 ];
 
 describe("scope hold list", () => {
-  it("covers the 21 audience-held versions (18 unique IDs) and 77 too-close-to-Pearson holds", () => {
+  it("covers the 21 audience-held versions (18 unique IDs) and 78 too-close-to-Pearson holds", () => {
     const audience = GRADE8_SCOPE_HOLDS.filter((h) => !isCopyHold(h) && !isOffTestHold(h));
     expect(audience).toHaveLength(21);
     expect(new Set(audience.map((h) => h.id)).size).toBe(18);
     const copy = GRADE8_SCOPE_HOLDS.filter(isCopyHold);
-    expect(copy).toHaveLength(77);
+    expect(copy).toHaveLength(78);
     expect(copy.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
     for (const hold of copy) expect(hold.clearedByContentVersion).not.toBeNull();
     const offTest = GRADE8_SCOPE_HOLDS.filter(isOffTestHold);
