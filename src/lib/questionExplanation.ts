@@ -30,6 +30,16 @@ export function getQuestionSolutionExplanation(question: Question): string | und
   }
 }
 
+/** Separates a trailing "Tutor tip:" paragraph (tutor-facing) from the student solution. */
+export function splitTutorTip(text: string | undefined): { solution?: string; tutorTip?: string } {
+  if (!text) return {};
+  const match = text.match(/(?:^|\n\s*\n)\s*Tutor tip:\s*([\s\S]*)$/);
+  if (!match || match.index === undefined) return { solution: text };
+  const solution = text.slice(0, match.index).trim();
+  const tutorTip = match[1].trim();
+  return { solution: solution || undefined, tutorTip: tutorTip || undefined };
+}
+
 export function questionHasExplanationContent(question: Question): boolean {
   if (question.commonTrap?.trim()) return true;
   if (getQuestionSolutionExplanation(question)) return true;

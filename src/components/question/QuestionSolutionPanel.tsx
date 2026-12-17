@@ -9,6 +9,7 @@ import {
   formatChoiceLabels,
   getQuestionSolutionExplanation,
   getSkillTagsToImprove,
+  splitTutorTip,
   questionHasExplanationContent,
 } from "@/lib/questionExplanation";
 import type { Choice, Question, Tag } from "@/types";
@@ -45,7 +46,8 @@ function SkillWorksheetPicker({
   returnTo?: string;
   skills: Tag[];
 }) {
-  const [selectedCodes, setSelectedCodes] = useState<string[]>([]);
+  // Every skill starts selected, so Build worksheet is one tap.
+  const [selectedCodes, setSelectedCodes] = useState<string[]>(() => skills.map((skill) => skill.code));
 
   const toggle = (code: string) => {
     setSelectedCodes((current) =>
@@ -173,10 +175,15 @@ export function QuestionSolutionPanel({
   unmatchedAnswer,
   className = "",
 }: QuestionSolutionPanelProps) {
-  const solutionText = getQuestionSolutionExplanation(question);
+  const { solution: solutionText, tutorTip } = splitTutorTip(
+    getQuestionSolutionExplanation(question),
+  );
+  // Tutor tips and skills are tutor-facing; students never see them.
+  const showTutorTip = showSkillToImprove && Boolean(tutorTip);
   const commonTrap = question.commonTrap?.trim();
   const skills = getSkillTagsToImprove(question);
-  const showSkills = showSkillToImprove && skills.length > 0;
+  // Skill to improve is for a missed question, so it is hidden after a correct answer.
+  const showSkills = showSkillToImprove && skills.length > 0 && isCorrect !== true;
   const choices = question.choices ?? [];
   const correctChoices = choices.filter((choice) => choice.isCorrect);
   const incorrectChoices = choices.filter((choice) => !choice.isCorrect);
@@ -270,6 +277,15 @@ export function QuestionSolutionPanel({
       ) : null}
 
       {commonTrap ? <CommonTrapCallout commonTrap={commonTrap} /> : null}
+
+      {showTutorTip ? (
+        <section data-tour="tutor-tip" className="space-y-2">
+          <h5 className="text-sm font-semibold">Tutor tip</h5>
+          <p className="whitespace-pre-wrap text-sm leading-relaxed text-foreground/90">
+            <MathText text={tutorTip!} />
+          </p>
+        </section>
+      ) : null}
 
       {showSkills ? (
         <section data-tour="skill-to-improve" className="space-y-2">

@@ -76,7 +76,7 @@ export const DEMO_TUTORIAL_STEPS: DemoTutorialStep[] = [
     search: "",
     target: "why-wrong",
     title: "Why the other choices are wrong",
-    body: "Each incorrect choice says what a student might have thought, and why that reading does not hold. Their pick is marked.",
+    body: "Each wrong choice gets one line on why it does not work. The student's pick is marked.",
   },
   {
     id: "common-trap",
@@ -92,7 +92,7 @@ export const DEMO_TUTORIAL_STEPS: DemoTutorialStep[] = [
     search: "",
     target: "skill-to-improve",
     title: "Topics for the next session",
-    body: "Skill to improve is for tutors. It is the topic to practice next. Students do not see it while they are answering.",
+    body: "After a missed question, tutors see the skill to practice next. Tap Build worksheet and the builder opens with that skill already chosen. Students never see this.",
   },
   {
     id: "question-notes",

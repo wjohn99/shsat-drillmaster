@@ -81,9 +81,31 @@ describe("QuestionSolutionPanel skills", () => {
       </MemoryRouter>,
     );
     expect(screen.getByText("Select one or more skills, then build a worksheet on them.")).toBeTruthy();
-    expect(screen.getByRole("button", { name: "Build worksheet" }).hasAttribute("disabled")).toBe(true);
-    fireEvent.click(screen.getByRole("button", { name: "Linear equations" }));
+    // The skill starts selected, so Build worksheet is one tap.
     expect(screen.getByRole("link", { name: "Build worksheet" }).getAttribute("href")).toBe("/worksheets");
+    fireEvent.click(screen.getByRole("button", { name: "Linear equations" }));
+    expect(screen.getByRole("button", { name: "Build worksheet" }).hasAttribute("disabled")).toBe(true);
+  });
+
+  it("hides the skill after a correct answer", () => {
+    render(<QuestionSolutionPanel question={skillQuestion} isCorrect showSkillToImprove />);
+    expect(screen.queryByText("Skill to improve")).toBeNull();
+  });
+
+  it("shows the tutor tip to tutors only, apart from the solution", () => {
+    const tipped = {
+      ...skillQuestion,
+      solutionExplanation: "Subtract 3 from both sides, then divide by 2.\n\nTutor tip: If the student chose C, check the sign.",
+    };
+    render(<QuestionSolutionPanel question={tipped} isCorrect={false} showSkillToImprove />);
+    expect(screen.getByText("Subtract 3 from both sides, then divide by 2.")).toBeTruthy();
+    expect(screen.getByText("Tutor tip")).toBeTruthy();
+    expect(screen.getByText("If the student chose C, check the sign.")).toBeTruthy();
+    cleanup();
+    render(<QuestionSolutionPanel question={tipped} isCorrect={false} />);
+    expect(screen.getByText("Subtract 3 from both sides, then divide by 2.")).toBeTruthy();
+    expect(screen.queryByText("Tutor tip")).toBeNull();
+    expect(screen.queryByText(/check the sign/)).toBeNull();
   });
 
   it("keeps the plain skill list when worksheet tools are off", () => {
