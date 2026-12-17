@@ -687,6 +687,118 @@
       "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
       "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
       "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-008",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-119",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-121",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-130",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-132",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-133",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-134",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-143",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-147",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-148",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-ALG-004",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-ALG-106",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-APP-009",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-APP-114",
+      "track": "bank",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-009",
+      "track": "diagnostic",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-GEO-001",
+      "track": "diagnostic",
+      "reason": "Skill not on any of the 20 official SHSAT tests (Fall 2026 Forms A to D and the 2017-18 to 2025-26 forms). Hidden at Jed's direction; cleared only by a reviewed rewrite to an on-test skill.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026 (tests searched are listed in the Pearson map v2)",
+      "clearedByContentVersion": 3
     }
   ]
 }
