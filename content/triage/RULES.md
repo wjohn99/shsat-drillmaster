@@ -15,7 +15,7 @@ Nothing goes to John until Jed has reviewed it.
 
 - Every question records an actual Pearson source: the form (A, B, C or D) and the item number, from the NYC SHSAT Fall 2026 Grade 8 Practice Tests.
 - Every question's topic must be verified on Forms A to D, with the form and item recorded. A topic that does not appear on any form is not written. See `PEARSON-COVERAGE.md`.
-- Every question is labeled close or loose. Close: stays near the Pearson item's structure, with new numbers and a new setting. Loose: same skill, different structure. Jed spot checks loose matches hardest.
+- Every question is labeled close or loose. Close: keeps the Pearson item's structure, with new numbers, a new setting and new wording. Loose: every step is the same, but the presentation differs (how the given information is shown, how the question is framed, or the set of traps). Neither label allows an added, dropped or reversed step. Jed spot checks loose matches hardest.
 - Every rewrite must be different enough from its Pearson item to count as original, and still test the same skill.
 - No Pearson text goes into this repository. Refer to Pearson items by form and number only.
 
@@ -36,7 +36,7 @@ Nothing goes to John until Jed has reviewed it.
 
 ## The five batch rules
 
-1. Never copy a Pearson stem. Change the wording, the setting, and at least one step or the question target.
+1. Never copy a Pearson stem. Change the wording, the setting, the numbers and the wrong answers, but keep every step the same. Same skill wins: do not change a step or the question target to make an item look different (Jed, Dec 17, 2026, replacing the Dec 12 wording "and at least one step or the question target"). Originality comes from the copy check against all 20 tests: no shared setup, distinctive numbers, stem order or wrong-answer pattern.
 2. Keep Pearson's twist. Module 2 questions need more than one step.
 3. ELA sentences run 18 to 30 words. In Module 2, the correct sentences contain look alike constructions, so the error can't be found by scanning.
 4. Precise language questions mark one phrase, and every option is concrete.
@@ -53,5 +53,5 @@ Nothing goes to John until Jed has reviewed it.
 - Half ELA, half math: about 340 new ELA and 330 new math.
 - ELA is mostly reading comprehension. Follow the content mix targets in `PEARSON-COVERAGE.md` (poems 15%, literary prose 22%, almost no new standalone revising or geometry).
 - Half Module 1, half Module 2.
-- Two labels only, close and loose. The mix leans mostly loose, with wide ranges and no exact percentages. About 70 percent loose is a guide, not a quota.
+- Two labels only, close and loose, and each item is labeled honestly. There is no target mix: same skill always comes first, so many items will be close (Jed, Dec 17, 2026, replacing the guide of about 70 percent loose).
 - Math uses the term TEIs (technology enhanced items), not grid ins. The TEI split is proposed in `PEARSON-COVERAGE.md` for Jed to review.
