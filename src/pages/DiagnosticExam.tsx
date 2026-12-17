@@ -889,7 +889,7 @@ export default function DiagnosticExam() {
                 {exam.ela.heldIds.length > 0 ? (
                   <p className="text-xs text-destructive mt-1">
                     {exam.ela.heldIds.length} slot
-                    {exam.ela.heldIds.length === 1 ? "" : "s"} held for Grade 8 scope review
+                    {exam.ela.heldIds.length === 1 ? "" : "s"} held for review
                   </p>
                 ) : null}
               </div>
@@ -907,7 +907,7 @@ export default function DiagnosticExam() {
                 {exam.math.heldIds.length > 0 ? (
                   <p className="text-xs text-destructive mt-1">
                     {exam.math.heldIds.length} slot
-                    {exam.math.heldIds.length === 1 ? "" : "s"} held for Grade 8 scope review
+                    {exam.math.heldIds.length === 1 ? "" : "s"} held for review
                   </p>
                 ) : null}
               </div>
