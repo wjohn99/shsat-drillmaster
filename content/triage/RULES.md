@@ -37,6 +37,7 @@ Nothing goes to John until Jed has reviewed it.
 ## The five batch rules
 
 1. Never copy a Pearson stem. Change the wording, the setting, the numbers and the wrong answers, but keep every step the same. Same skill wins: do not change a step or the question target to make an item look different (Jed, Dec 17, 2026, replacing the Dec 12 wording "and at least one step or the question target"). Originality comes from the copy check against all 20 tests: no shared setup, distinctive numbers, stem order or wrong-answer pattern.
+   Wrong answers come from real misreadings of our own passage or real math errors on our own numbers, never from the cited item's choices turned into new content one for one. Stems are written in our own words; do not reuse an official stem's wording, and do not mirror the source's key position or the key's relative length (added Dec 17, 2026, after the review of the first Diagnostic 1 reading sets found choice-for-choice copies).
 2. Keep Pearson's twist. Module 2 questions need more than one step.
 3. ELA sentences run 18 to 30 words. In Module 2, the correct sentences contain look alike constructions, so the error can't be found by scanning.
 4. Precise language questions mark one phrase, and every option is concrete.
