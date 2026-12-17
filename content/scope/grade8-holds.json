@@ -386,6 +386,307 @@
       "reason": "Too close to an official Pearson item: a near-twin of an older official item. Hidden until a reviewed rewrite replaces it.",
       "evidence": "Independent audit sample, Dec 17, 2026; hidden at Jed's direction",
       "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-RC-172",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-005",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-142",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-015",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-016",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-017",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-018",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-020",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-021",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-024",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-027",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-103",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-111",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-012",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-021",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-022",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-024",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-025",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-027",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-028",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-029",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-030",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-001",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-002",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-DAT-003",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-101",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-DAT-105",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-107",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-DAT-109",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-110",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-115",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-119",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-GEO-014",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-GEO-021",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-NUM-011",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-NUM-107",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-020",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-ALG-024",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-APP-008",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-012",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-DAT-003",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-DAT-DX07",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-NUM-004",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Group re-check after the independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 3
     }
   ]
 }

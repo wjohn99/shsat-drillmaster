@@ -22,19 +22,26 @@ const isCopyHold = (h: { reason: string }) => h.reason.startsWith("Too close to 
 const COPY_HELD_DIAGNOSTIC_MATH = [
   "MATH-ALG-014",
   "MATH-ALG-016",
+  "MATH-ALG-020",
+  "MATH-ALG-024",
   "MATH-APP-001",
+  "MATH-APP-008",
+  "MATH-APP-012",
+  "MATH-DAT-003",
   "MATH-DAT-DX05",
+  "MATH-DAT-DX07",
   "MATH-DAT-DX08",
   "MATH-NUM-002",
+  "MATH-NUM-004",
 ];
 
 describe("scope hold list", () => {
-  it("covers the 21 audience-held versions (18 unique IDs) and 32 too-close-to-Pearson holds", () => {
+  it("covers the 21 audience-held versions (18 unique IDs) and 77 too-close-to-Pearson holds", () => {
     const audience = GRADE8_SCOPE_HOLDS.filter((h) => !isCopyHold(h));
     expect(audience).toHaveLength(21);
     expect(new Set(audience.map((h) => h.id)).size).toBe(18);
     const copy = GRADE8_SCOPE_HOLDS.filter(isCopyHold);
-    expect(copy).toHaveLength(34);
+    expect(copy).toHaveLength(77);
     expect(copy.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
     for (const hold of copy) expect(hold.clearedByContentVersion).not.toBeNull();
   });
@@ -127,9 +134,9 @@ describe("diagnostic form safety", () => {
     );
   });
 
-  it("blocks only the six too-close math slots until their reviewed rewrites land", () => {
-    // Dec 17, 2026: six diagnostic math versions are hidden as too close to official items.
-    // The form serves 50 ELA + 44 math until reviewed rewrites (higher contentVersion) clear them.
+  it("blocks only the too-close math slots until their reviewed rewrites land", () => {
+    // Dec 17, 2026: thirteen diagnostic math versions are hidden (6, then 7 more after the group re-check) as too close to official items.
+    // The form serves 50 ELA + 37 math until reviewed rewrites (higher contentVersion) clear them.
     expect(exam.ela.heldIds).toEqual([]);
     expect([...exam.math.heldIds].sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
     expect(exam.isComplete).toBe(false);
