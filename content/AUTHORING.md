@@ -50,6 +50,9 @@ The audit's most common defect was explanations that teach something false, even
 - **No test-taking folklore** ("on the SHSAT, similes almost always..."). Teach this passage.
 - Keep nested explanations (`ms.solutionExplanation`, `wp.solutionExplanation`) identical to the top-level one.
 - Use × for multiplication; never print a false equality chain like "264 = 64".
+- **Say each thing once.** The solution, the correct choice's explanation and the trap must not repeat each other. Keep the solution short, give each wrong choice one line on why it fails, and give the trap one line on the tempting mistake. Tutor-only advice goes in a final "Tutor tip:" paragraph of `solutionExplanation`; the app shows it to tutors only.
+- **Under a wrong choice, never write "Sentence 2 is correct".** Under the heading "Why the other choices are wrong" it reads as a mistake. Write "Sentence 2 has no error."
+- **Don't write "flag"** for what a student does with a choice. Write "choose" or "mark".
 
 ## Required on every item
 
