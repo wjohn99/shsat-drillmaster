@@ -165,9 +165,7 @@ describe("SessionItemReview", () => {
     expect(
       screen.getByText("Select one or more skills, then build a worksheet for this student."),
     ).toBeTruthy();
-    expect(screen.getByRole("button", { name: "Build worksheet" })).toHaveProperty("disabled", true);
-    fireEvent.click(screen.getByRole("button", { name: "Linear equations" }));
-    fireEvent.click(screen.getByRole("button", { name: "Word problems" }));
+    // Both skills start selected, so Build worksheet is one tap.
     fireEvent.click(screen.getByRole("link", { name: "Build worksheet" }));
     expect(screen.getByText(/"assignToStudentUid":"student-1"/)).toBeTruthy();
     expect(screen.getByText(/"suggestedTagCodes":\["ALG-LIN","ALG-WP"\]/)).toBeTruthy();
