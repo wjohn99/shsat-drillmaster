@@ -1,0 +1,1175 @@
+{
+  "batch": "2026-12-21-diagnostic1-ela-sets-1-2",
+  "description": "Diagnostic 1 (SHSAT, Grade 8 students seeking Grade 9 entry), ELA reading sets E1 and E2, blueprint slots 1 to 14, written as the ELA pilot of the December 17, 2026 rules (reading level and length, same skill, copy and topic rules, difficulty lean). Two original passages: RC-P601 'Counting the Invisible' (informational, history of science: Charles David Keeling's carbon dioxide measurements, with one table of Mauna Loa yearly averages that adds information the text does not state) and RC-P602 'Juno' (original literary fiction, third person, period voice: a girl calms her father's escaped menagerie elephant in an English town in the 1880s while a constable stands ready to shoot). Items ELA-RC-601 to ELA-RC-614 in diagnostic order. Each item cites the slot's primary official source (Fall 2026 form and item, with Kenny Tan's older printing) and carries an honest close or loose label under RULES.md (close: keeps the source item's structure; loose: same steps, new presentation and trap set): 3 close (604, 605, 610) and 11 loose. Round 2 (after independent review 1) rebuilt 602, 603, 609, 612 and 614, fixed 601, 605, 606, 607, 608, 610, 611 and 613, rewrote RC-P601 paragraphs 1 to 7 (reading level, two facts) and cut four untested similes from RC-P602; every distractor is now a misreading of our own passage. Mix per blueprint: 2 medium, 8 hard, 4 very hard; 13 MC4 and 1 INDY-MS (select two of six, slot 4). Written by Claude (writer only). Provisional until independent review, Jed's spot check and a second team member's review. Not committed.",
+  "diagnostic": {
+    "form": "Diagnostic 1",
+    "subject": "ELA",
+    "slots": "1-14",
+    "sets": [
+      "E1",
+      "E2"
+    ],
+    "blueprint": "scratchpad blueprint/blueprint.md sections 3 and 6; slots.json slots 1 to 14",
+    "idNote": "IDs ELA-RC-601 to 614 and passages RC-P601, RC-P602 were unused in content/batches and src/data on 2026-12-17. Writers of later sets should start at ELA-RC-615 / RC-P603 or coordinate."
+  },
+  "passageMetrics": {
+    "method": "Word counts and Flesch-Kincaid grade measured by script (textstat 0.7.3, pyphen syllables; cross-checked with the vowel-group syllable heuristic used in the blueprint's levels.py), on the numbered paragraphs only, with paragraph numbers removed; the title, intro note, table and caption are excluded. Official comparators were measured the same way from the older printings of the same passages (Kenny Tan's map), taken from the official 2018-19 to 2024-25 PDF text.",
+    "RC_P601": {
+      "target": "850-950 words, FK grade 10-11 on the numbered paragraphs (blueprint section 6, decision 4; coordinator: FK 10 or higher on paragraphs only)",
+      "numberedParagraphWords": 899,
+      "allWordsInclTitleIntroTableCaption": 946,
+      "fkTextstat": 11.1,
+      "fkHeuristic": 12.6,
+      "sentences": 39,
+      "paragraphs": 8
+    },
+    "RC_P602": {
+      "target": "900-1,000 words, FK grade 9-10",
+      "numberedParagraphWords": 926,
+      "allWordsInclTitleIntroTableCaption": 973,
+      "fkTextstat": 9.8,
+      "fkHeuristic": 10.2,
+      "sentences": 36,
+      "paragraphs": 15
+    },
+    "officialComparison": {
+      "informational": [
+        {
+          "passage": "Fall D Set 1 (A Memory Revolution; older printing 2019-20 Form B), informational with diagram",
+          "numberedParagraphWords": 729,
+          "allWordsInclTitleIntroTableCaption": 806,
+          "fkTextstat": 12.8,
+          "fkHeuristic": 14.5,
+          "sentences": 34,
+          "paragraphs": 7
+        },
+        {
+          "passage": "Fall A Set 4 (Champion of the Channel; older printing 2024-25 Form A), informational with table",
+          "numberedParagraphWords": 756,
+          "allWordsInclTitleIntroTableCaption": 824,
+          "fkTextstat": 8.7,
+          "fkHeuristic": 10.3,
+          "sentences": 45,
+          "paragraphs": 9
+        }
+      ],
+      "story": [
+        {
+          "passage": "Fall A Set 3 (A Voice in the Wilderness excerpt; older printing 2018-19 Form B), third-person period story",
+          "numberedParagraphWords": 956,
+          "allWordsInclTitleIntroTableCaption": 982,
+          "fkTextstat": 8.6,
+          "fkHeuristic": 9.0,
+          "sentences": 42,
+          "paragraphs": 15
+        },
+        {
+          "passage": "Fall B Set 3 (In Search of the Unknown excerpt; older printing 2019-20 Form A), period story",
+          "numberedParagraphWords": 1033,
+          "allWordsInclTitleIntroTableCaption": 1082,
+          "fkTextstat": 8.3,
+          "fkHeuristic": 9.2,
+          "sentences": 55,
+          "paragraphs": 38
+        }
+      ],
+      "summary": "Measured on the numbered paragraphs only (title, intro, table and caption excluded), as the reviewer measured. E1: 899 words in 8 paragraphs (946 with title, table and caption), FK 11.1 textstat, 12.6 heuristic; above Champion of the Channel (8.7/10.3), below Memory Revolution (12.8/14.5), and inside the blueprint target of grade 10 to 11 at its top. E2: 926 words in 15 paragraphs (973 with intro and title), FK 9.8 textstat, 10.2 heuristic; as long as the official stories and about one grade above them (A Set 3 8.6/9.0, B Set 3 8.3/9.2). The writer's round-1 figure for E1 (10.6) wrongly included the table title and caption; the reviewer measured 9.4 on the paragraphs, so paragraphs 1 to 7 were rewritten."
+    },
+    "tableNote": "RC-P601's table is plain text inside the passage body (rows separated by single line breaks, 'Year | Average level'), the same way the current diagnostic's Kemp's ridley table is stored, because the Passage type has no table field. A rendered table component would be better before launch."
+  },
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "factCheck": [
+    "Checked 2026-12-17 by the writer (Claude) with live web searches (summaries; direct page fetches of noaa.gov, scrippsco2.ucsd.edu and files.hawaii.gov were blocked by this session's network). The independent reviewer must re-check each claim live. Both passages are original DrillMaster writing; no sentence is taken from any source, and no real person is quoted.",
+    "RC-P601 Counting the Invisible. Keeling, a young researcher at Caltech (postdoctoral fellow in geochemistry), sampled air at Big Sur in 1955 and, in 1955 and 1956, at other western sites including rain forests on Washington's Olympic Peninsula and high mountain forests in Arizona (named in the sources; the passage says 'rain forests in Washington and mountain forests in Arizona'); readings were higher at night near vegetation and settled at about 310 ppm in the well-mixed afternoon air (Scripps CO2 Program, 'The Early Keeling Curve', scrippsco2.ucsd.edu/history-and-legacy/the-early-keeling-curve; ACS National Historic Chemical Landmark 'The Keeling Curve' and its 2015 booklet; APS News, 'March 1958: Charles Keeling begins long-term measurements of atmospheric CO2 on Mauna Loa', 2025). His instruments at Mauna Loa were infrared gas analyzers bought with International Geophysical Year (1957 to 1958) funds through the Weather Bureau, by which time he was at Scripps (same sources). First Mauna Loa reading 313 ppm on March 29, 1958 (APS News; History.com 'This Day in History, March 29'). Seasonal cycle: rise in spring, peak in May, minimum in October (Scripps 'The Early Keeling Curve'; ACS landmark). The Northern Hemisphere holds most of Earth's land (standard reference). Early yearly rise under 1 ppm per year (NOAA annual means: 1960 316.91, 1961 317.64; difference about 0.7). Callendar, an English steam engineer, argued in 1938 that the artificial production of carbon dioxide by burning fossil fuels (coal and other fuels, as the passage now says) was adding to the atmosphere, using selected older measurements (ASME 'The Engineer Who Discovered Global Warming'; Wikipedia 'Guy Stewart Callendar'; Nautilus). Nineteenth-century readings disagreed widely (ACS landmark booklet; Keeling, 'Rewards and Penalties of Monitoring the Earth', Annual Review of Energy and the Environment 23, 1998, as summarized in secondary sources). Funding: monitoring went in and out of favor with agencies; budget cuts ended the South Pole program in the 1960s and a 1964 funding shortfall caused a brief gap in the Mauna Loa record (Keeling 1998 as summarized; Nature 450:789, 2007, Nisbet commentary; scrippsco2 'Keeling Curve History'). The passage says only that 'a shortage of funds briefly interrupted the work at Mauna Loa' in the 1960s and does not name Antarctica's program end. Keeling directed the Scripps program until his death in 2005; his son Ralph Keeling leads it now; NOAA also measures at Mauna Loa (keelingcurve.ucsd.edu, 'The History of the Keeling Curve', 2013; NOAA GML). 'Roughly three molecules in every ten thousand' = about 300 ppm (arithmetic). Ocean and forest uptake as open research questions: general, hedged.",
+    "RC-P601 table: NOAA Global Monitoring Laboratory, co2_annmean_mlo.txt (Mauna Loa annual means), rounded: 1960 316.91 -> 317; 1970 325.68 -> 326; 1980 338.76 -> 339; 1990 354.45 -> 354; 2000 369.71 -> 370; 2010 about 389.9 to 390.1 depending on data version -> 390; 2020 414.21 (414.24 in an older version) -> 414. 1960, 1980, 2000 and 2020 confirmed in search summaries citing the Hawaii State Data Book and NOAA; 1970 and 1990 confirmed in a third-party archive of the NOAA file; 2010 rounds to 390 under either version. Ten-year changes on the rounded values: 9, 13, 15, 16, 20, 24. On unrounded values the 1990s change (15.3) is slightly smaller than the 1980s (15.7), so no item claims the increase grew every decade; item ELA-RC-606 claims only that every later decade's increase exceeded the 1960s increase (true on both rounded and unrounded values).",
+    "RC-P602 Juno: invented story; the town of Brackenford, the menagerie, Nell, her father, Constable Pruett and all events are fictional. Background only: traveling menageries with elephants toured English towns in the 1800s (e.g., Wombwell's Travelling Menagerie, standard reference); no specific fact is claimed in the text."
+  ],
+  "passages": [
+    {
+      "id": "RC-P601",
+      "title": "Counting the Invisible",
+      "sourceMeta": "Original DrillMaster passage (informational, history of science, with one table), written by Claude for Diagnostic 1 Set E1. Table values are NOAA Global Monitoring Laboratory Mauna Loa annual means, rounded. Real-world facts and sources are in this batch's factCheck notes.",
+      "body": "1 In the early 1950s, few scientists believed that the amount of carbon dioxide in the air was worth measuring with great care. The gas made up only a tiny fraction of the atmosphere, and earlier attempts to determine that fraction had produced a bewildering scatter of numbers. To many researchers, the search for a single dependable value seemed a fool's errand, rather like trying to weigh smoke, because the air, they assumed, was simply too restless to hold still long enough to be measured. Within a few years, one patient program of measurement would overturn that assumption.\n\n2 The scatter had a long history. Throughout the nineteenth century, chemists collected samples of air from city rooftops, farm fields, ships, and mountainsides, and their published readings disagreed with one another by wide margins. In 1938 an English steam engineer named Guy Callendar sifted through the old records, retained the readings he judged most trustworthy, and argued that the burning of coal and other fuels was adding carbon dioxide to the atmosphere. His argument rested, however, on numbers gathered by different investigators, with different equipment, in very different locations. Without a consistent method, no one could say with confidence whether the concentration of the gas was increasing, decreasing, or holding steady.\n\n3 Charles David Keeling, a young researcher at the California Institute of Technology in the mid-1950s, constructed an unusually precise instrument for measuring the carbon dioxide in a flask of air. In 1955 he carried his equipment to the forested coast of Big Sur and collected samples every few hours, day and night. At night the readings climbed, as nearby vegetation and soil released the gas into the motionless air. In the afternoon, however, when sunlight and breezes stirred the lower atmosphere, the readings settled at nearly the same value, about 310 parts per million. Afternoon samples from rain forests in Washington and mountain forests in Arizona agreed closely as well. The dramatic fluctuations in the older data, Keeling concluded, came largely from local contamination rather than from the atmosphere as a whole. Beneath that local noise lay a remarkably stable background concentration.\n\n4 That discovery transformed Keeling's understanding of what a measurement could accomplish. If the background concentration was so stable, then even a small change in it could be detected, provided that the air was clean and thoroughly mixed and that identical, careful methods were maintained for long enough. With funds from the International Geophysical Year, a worldwide research effort of 1957 and 1958, Keeling, now at the Scripps Institution of Oceanography, bought infrared gas analyzers, which could record the gas continuously. One was installed at a new observatory high on the slope of Mauna Loa, a volcano on the island of Hawaii, where air arriving across thousands of miles of open Pacific Ocean carried few traces of cities or forests. On March 29, 1958, the Mauna Loa analyzer recorded its first reading: 313 parts per million.\n\n5 Within a year, the record revealed a pattern that no one had observed so clearly. The level at Mauna Loa climbed throughout the spring, peaked in May, and then declined steadily until October before beginning to climb again. Keeling recognized the pattern as a kind of seasonal breathing by the Northern Hemisphere, which contains most of the planet's land: as forests and fields leaf out in spring and summer, they absorb carbon dioxide from the air, and as leaves fall and decay in autumn, much of it returns to the atmosphere.\n\n6 A second, more gradual pattern required longer to emerge. When Keeling compared each month with the same month a year earlier, the newer reading was slightly higher. The difference amounted to less than one part per million per year, a change so small that it would have vanished into the scatter of the nineteenth-century data. Only a record kept in one place, with one method and constant attention to the accuracy of the instruments, could reveal it. By the 1960s, Keeling was confident that the background level of carbon dioxide was rising and that the rise was consistent with the amount of coal, oil, and gas that people were burning.\n\n7 Sustaining the record proved more difficult than establishing it. To some officials who controlled research budgets, measuring the same quantity in the same place year after year looked like routine bookkeeping rather than discovery. In the 1960s, a shortage of funds briefly interrupted the work at Mauna Loa. Keeling maintained that a record of this kind derived its value precisely from its continuity. A gap of even a few months makes it harder to separate a real long-term change from the ordinary rise and fall of the seasons. For decades he devoted much of his energy to persuading one agency after another to finance an investigation that, by its very nature, could never be completed.\n\n8 Keeling directed the program until his death in 2005, and the measurements continue today, carried on by Scripps scientists, including his son Ralph, and by the National Oceanic and Atmospheric Administration. Yet the record, now known as the Keeling Curve, answers only part of the question it raised. It shows how much carbon dioxide is in the air, but not where all the carbon from burning fuel goes or how long the oceans and forests can keep absorbing part of it. Keeling and his colleagues later took up such questions, and they remain the subject of active research.\n\nAverage Carbon Dioxide Level at Mauna Loa, Hawaii\n\nYear | Average level (parts per million)\n1960 | 317\n1970 | 326\n1980 | 339\n1990 | 354\n2000 | 370\n2010 | 390\n2020 | 414\n\nYearly averages, rounded. Source: NOAA Global Monitoring Laboratory."
+    },
+    {
+      "id": "RC-P602",
+      "title": "Juno",
+      "sourceMeta": "Original DrillMaster passage (literary fiction, third person, period voice), written by Claude for Diagnostic 1 Set E2. The town, characters and events are invented.",
+      "body": "This story is set in an English market town in the 1880s. Nell Tarrant, who is thirteen, is the daughter of the elephant keeper in a traveling menagerie, or animal show.\n\nJuno\n\n1 The storm broke over Brackenford a little after midnight, and by the time it had rolled away eastward over the downs, Juno was gone. Nell discovered the empty picket at first light: the iron stake wrenched out of the turf, and a furrow in the sodden grass where the chain had dragged behind the elephant like a pen scratching across a page. Her father lay in the wagon with his arm splinted and bandaged, still feverish from a fall, and he could not so much as lift his head.\n\n2 \"If there are people about,\" he said, when Nell told him, \"you mustn't run at her; walk, and talk to her the way I do, low and steady, and let her come to you, because she'll not be hurried when she's frightened.\" His voice was thin and cracked, but he made her repeat the instructions before letting her go.\n\n3 Nell found the way easily enough, for Juno had left a trail that no child could have missed: a gatepost leaning drunkenly into a hedge, a row of flattened cabbages, and, at the bottom of Mercy Lane, where the churchyard met the road, a stretch of ancient wall slumped outward into a heap of rubble. Beyond the gap, among the leaning gravestones, stood Juno. She looked like an enormous gray boulder that a flood had carried down from the hills and abandoned in the wrong valley. Her ears were pressed flat against her head, and her trunk swung slowly back and forth, back and forth, like the pendulum of a clock that has forgotten the hour, so that Nell thought she had never seen any creature so utterly lost.\n\n4 Half of Brackenford had gathered in the road to watch, and the same townsfolk who had paid a penny apiece only yesterday afternoon to feed Juno buns through the railings of the menagerie now gripped pitchforks and fire irons. Nell could not make the two crowds fit together in her mind. They stood at a cautious distance from the broken wall, murmuring and shifting their weight, and in front of them all, with an antiquated fowling piece in his hands, stood Constable Pruett.\n\n5 Nell shouldered her way between coats and elbows toward the front. When the butcher caught her sleeve, she twisted free without looking back, and a woman cried out that the child would certainly be trampled. Fear set her heart pounding so violently that it shook her whole body, but she did not slow down until she reached the rubble, where the constable's arm descended in front of her like a tollgate.\n\n6 \"That's far enough, miss,\" said Pruett. \"That beast has gone wild in the night, and you can see what she's done to the churchyard wall.\"\n\n7 \"She didn't do it deliberately,\" Nell protested. \"She leans against things when she's frightened, and she leaned against the wall, and it gave way.\"\n\n8 \"Leaned!\" The constable gave a short, incredulous laugh. \"That wall has stood for two hundred years, and her bellowing was fit to wake the dead in their graves.\"\n\n9 \"She was calling for my father, as she always does after thunder.\"\n\n10 Pruett stared at her for a long moment without speaking. Then, more quietly, as if embarrassed by the question, he said, \"And which end of her is a man meant to watch?\" Before Nell could answer, he set his jaw and adjusted his grip on the gun. \"I have my duty to this town, miss, and if that animal takes a single step toward the road, I shall fire without stopping to inquire into her reasons.\"\n\n11 As if she had understood him, Juno raised her trunk and released a long, rising blast that rattled the windows of the vicarage, and the crowd swayed backward all at once, like wheat beneath a gust of wind. Somewhere a dog began to bark, sharp and furious, and Juno's ears flared out as wide as sails. She took one ponderous step toward the gap, and then another, while the rubble shifted beneath her foot with a sound like grinding teeth, and Nell heard the small, dry click of the constable drawing back the hammer of his gun.\n\n12 Every part of her wanted to run to Juno, and every other part wanted to run away, and so, for one long moment, she did neither, until she remembered her father's voice in the darkness of the wagon. She ducked beneath Pruett's arm, stepped onto the rubble, and stopped; she did not wave or call out, but stood with her arms loose at her sides, as her father always stood, and began to talk, low and even, about nothing in particular: the rain, the wagon, the apples they would have at supper.\n\n13 For a while nothing changed: Juno's trunk hung in the air like an unanswered question; the dog barked on, the crowd held its breath, and the gun barrel remained where it was, just past Nell's shoulder, black and patient. Then, gradually, the great ears folded back, and the trunk descended, swung once, and reached across the rubble until its tip discovered Nell's shoulder and rested there, warm and heavy and smelling of damp hay.\n\n14 Behind her, Nell heard the constable ease the hammer down, slowly and with great care. \"Well, I'll be,\" Pruett said at last, to no one in particular.\n\n15 Nell took hold of the trailing chain and turned toward the fairground, and Juno followed her through the gap and up Mercy Lane, while the crowd parted before them without a word, as silently as water opening for a boat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ELA-RC-601",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-INF"
+      ],
+      "passageId": "RC-P601",
+      "stem": "How do the details about the nineteenth-century measurements in paragraph 2 help develop a central idea of the passage?",
+      "solutionExplanation": "The question asks how paragraph 2's details support a central idea. Across the passage, Keeling's careful, consistent record reveals a rise in carbon dioxide that earlier, scattered readings could not show. Paragraph 2 sets up that idea: nineteenth-century readings \"disagreed with one another by wide margins,\" Callendar's argument \"rested, however, on numbers gathered by different investigators, with different equipment, in very different locations,\" and \"Without a consistent method, no one could say with confidence whether the concentration of the gas was increasing, decreasing, or holding steady.\" The details show why a consistent method was needed.\n\nTutor tip: Have the student state the central idea of the whole passage first, then underline the last sentence of paragraph 2 and explain how it points toward Keeling's method.",
+      "commonTrap": "Students pick the Callendar choice because Keeling's later finding that the rise was \"consistent with\" fuel burning seems to agree with Callendar. Paragraph 2 itself only reports Callendar's argument and its weak data; it does not say anything was confirmed.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 1 Item 1",
+        "skill": "Explain how the details in one paragraph (an earlier way of handling information compared with a newer one) convey a central idea of an informational passage.",
+        "olderPrinting": "2019-2020 Form B Item 36"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 1-1 (a passage on how the Internet changes memory) asks how one paragraph's historical details convey a central idea. Same skill and steps on a new passage (Keeling's carbon dioxide record). Loose: the stem is reworded as a question, choices are full statements with their own logic, and every distractor is a misreading of our passage (blame, a link imported from paragraph 6, a ranking of sample sites read back from paragraph 3), not a reskin of the source's choices.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 1,
+        "set": "E1",
+        "position": 1,
+        "difficulty": "hard",
+        "blueprintSkill": "R-CI-PART: how a paragraph, section, set of details or lines conveys or develops a central idea"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): stem reworded as a question; choices rewritten as statements; choice D replaced (a ranking of sample sites read back from paragraph 3); choice C now says 'burning fuel' to match the passage fix.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-601-a",
+          "label": "A",
+          "text": "They show why no one could tell whether carbon dioxide was changing until the gas was measured in a consistent way.",
+          "isCorrect": true,
+          "explanation": "Correct. A central idea of the passage is that careful, consistent measurement revealed a change that scattered readings could not. Paragraph 2 says the old readings \"disagreed with one another by wide margins\" because they were gathered \"by different investigators, with different equipment, in very different locations,\" so that \"no one could say with confidence whether the concentration of the gas was increasing, decreasing, or holding steady.\""
+        },
+        {
+          "id": "ELA-RC-601-b",
+          "label": "B",
+          "text": "They suggest that earlier chemists were too careless to produce readings that anyone could use.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 never calls the chemists careless, and Callendar was able to keep \"the readings he judged most trustworthy.\" The problem the paragraph describes is the lack of \"a consistent method.\" This choice overstates the criticism."
+        },
+        {
+          "id": "ELA-RC-601-c",
+          "label": "C",
+          "text": "They explain how Callendar's conclusion about burning fuel was later confirmed by Keeling's measurements at Mauna Loa.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says only that Callendar \"argued\" that burning coal and other fuels was adding carbon dioxide and that his argument \"rested, however,\" on mixed data. Keeling's findings come later, in paragraph 6, and paragraph 2 says nothing about confirmation. This choice takes a link from another part of the passage."
+        },
+        {
+          "id": "ELA-RC-601-d",
+          "label": "D",
+          "text": "They argue that measurements taken on ships and mountainsides were more reliable than those taken in cities.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 lists \"city rooftops, farm fields, ships, and mountainsides\" only as places where samples were taken. It never ranks them. A reader who remembers paragraph 3's point about local contamination may read that idea back into paragraph 2, but paragraph 2 does not make it."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Round 1: choice D mirrored the source's D; choice C updated for the Callendar wording fix. Rewritten in round 2. Same skill as D Set 1 Item 1; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-602",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-THE"
+      ],
+      "passageId": "RC-P601",
+      "stem": "How do the phrases \"a bewildering scatter,\" \"a fool's errand,\" and \"too restless to hold still\" shape the tone of paragraph 1?",
+      "solutionExplanation": "All three phrases describe the measurement as confusing or impossible: the earlier numbers were \"a bewildering scatter,\" the search seemed \"a fool's errand,\" and the air seemed \"too restless to hold still long enough to be measured.\" They give the paragraph a doubtful tone and show that, to \"many researchers,\" a dependable value seemed nearly impossible to find. The final sentence then announces that this assumption would be overturned.\n\nTutor tip: Ask the student whose opinion the three phrases express, then what the three have in common, before looking at the choices.",
+      "commonTrap": "Students choose the critical tone because \"a fool's errand\" sounds like an insult. It describes how the task looked to many researchers, not a judgment of any chemist or of Keeling.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 2 Item 1",
+        "skill": "Explain how a set of words or phrases in an informational passage's opening paragraph affects its tone by emphasizing how unattainable a goal seemed.",
+        "olderPrinting": "2019-2020 Form A Item 10"
+      },
+      "matchType": "loose",
+      "originalityNote": "B 2-1 (a passage on a famous running record) asks how three words in the opening paragraph affect its tone. Same skill (effect of three phrases on tone) on a new passage. Loose: new stem wording, the key in a different position, and distractors built on misreadings of our phrases (scorn aimed at Keeling, 'restless' read as a coming change, 'scatter' read as blame). Paragraph 1 was also rewritten so it no longer introduces the main figure the way the source passage does.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 2,
+        "set": "E1",
+        "position": 2,
+        "difficulty": "medium",
+        "blueprintSkill": "R-WORD-EFFECT: effect of specific words or phrases on tone, mood or meaning"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): rebuilt: new stem wording, key moved to D, distractors rebuilt from misreadings of our phrases; paragraph 1 rewritten so it no longer introduces Keeling the way the source passage introduces its runner.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-602-a",
+          "label": "A",
+          "text": "They create a mocking tone aimed at Keeling for attempting a measurement that others avoided.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrases describe what \"many researchers\" assumed before Keeling's work, and Keeling is not named until paragraph 3. Nothing in paragraph 1 mocks the person who later made the measurement; the paragraph says the assumption was overturned."
+        },
+        {
+          "id": "ELA-RC-602-b",
+          "label": "B",
+          "text": "They create a suspenseful tone that hints the amount of the gas was about to change suddenly.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrase \"too restless to hold still\" describes how researchers thought the air behaved while they tried to measure it, not a coming change in the gas. The passage later describes a slow rise, not a sudden one."
+        },
+        {
+          "id": "ELA-RC-602-c",
+          "label": "C",
+          "text": "They create a critical tone toward the chemists who had published careless results.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrase \"a bewildering scatter\" describes confusing numbers, not careless chemists. Paragraph 2 explains the scatter as the result of different methods and places, and no one in paragraph 1 is blamed."
+        },
+        {
+          "id": "ELA-RC-602-d",
+          "label": "D",
+          "text": "They create a doubtful tone that makes a dependable measurement seem nearly impossible.",
+          "isCorrect": true,
+          "explanation": "Correct. The phrase \"a bewildering scatter\" describes confusing earlier results, \"a fool's errand\" calls the search pointless, and \"too restless to hold still\" suggests the air could never be pinned down. Together they make a dependable value seem out of reach, which sets up the last sentence of the paragraph."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Round 1: choice-for-choice reskin of B Set 2 Item 1, and paragraph 1 copied the source's opening move. Rebuilt in round 2 with new stem, distractors from our phrases, key moved to D. Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-603",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-MI"
+      ],
+      "passageId": "RC-P601",
+      "stem": "Which statement best describes the role of paragraph 8 in the passage as a whole?",
+      "solutionExplanation": "Paragraph 8 is the passage's conclusion. It finishes the account of the record (Keeling led it until 2005, and \"the measurements continue today\") and then adds a limit: the record \"answers only part of the question it raised.\" It shows how much carbon dioxide is in the air, \"but not where all the carbon from burning fuel goes or how long the oceans and forests can keep absorbing part of it,\" and these questions \"remain the subject of active research.\" Its role is to bring the story to the present while making clear what the record alone cannot show.\n\nTutor tip: Have the student label each paragraph in a few words, then say what the last label adds that none of the others does.",
+      "commonTrap": "Students pick the doubt choice because \"answers only part of the question\" sounds like the record failed. The paragraph means the record measures how much gas there is but cannot trace where the carbon goes; it does not doubt the rise.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 2 Item 4",
+        "skill": "Explain how a final paragraph about a scientific study fits the passage's structure: it concludes the account while noting that further research is needed.",
+        "olderPrinting": "2019-2020 Form B Item 16"
+      },
+      "matchType": "loose",
+      "originalityNote": "A 2-4 (a passage on a study of planning in birds) asks how a final paragraph fits the structure. Same skill (role of the concluding paragraph in the whole) on a new passage. Loose: new stem wording, a key that states our paragraph's own role (brings the record to the present and states its limits), and distractors from misreadings of our paragraph 8 (summary that is not there, a reversal of 'not where the carbon goes', 'only part of the question' read as doubt).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 3,
+        "set": "E1",
+        "position": 3,
+        "difficulty": "hard",
+        "blueprintSkill": "R-SENT-FUNC: how a quoted sentence or paragraph fits the structure and develops ideas"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): rebuilt: new stem ('role of paragraph 8 in the passage as a whole'), new key wording, distractors from misreadings of our paragraph 8.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-603-a",
+          "label": "A",
+          "text": "It summarizes how the seasonal pattern and the yearly rise were discovered, so that readers can review the passage's main findings.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 8 does not mention the seasonal pattern or how the rise was found. A conclusion does not have to be a summary, and this one looks forward instead of back."
+        },
+        {
+          "id": "ELA-RC-603-b",
+          "label": "B",
+          "text": "It brings the story of the record up to the present while making clear what the record by itself cannot show.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraph 8 carries the account to the present (\"the measurements continue today\") and then names the record's limits: it shows how much carbon dioxide is in the air \"but not where all the carbon from burning fuel goes,\" and such questions \"remain the subject of active research.\""
+        },
+        {
+          "id": "ELA-RC-603-c",
+          "label": "C",
+          "text": "It answers the question raised in paragraph 6 by explaining where the carbon from burning fuel has gone.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 8 says the opposite: the record does \"not\" show \"where all the carbon from burning fuel goes.\" This choice reverses the paragraph's point."
+        },
+        {
+          "id": "ELA-RC-603-d",
+          "label": "D",
+          "text": "It returns to the doubts described in paragraph 1, suggesting that the record has not settled whether the level is rising.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 8 says the record \"answers only part of the question it raised,\" but the part it does answer is how much carbon dioxide is in the air. The doubts in paragraph 1 were about whether the gas could be measured at all, and the passage shows they were overturned."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Round 1: stem and all four choices mirrored A Set 2 Item 4. Rebuilt in round 2 (role of paragraph 8, distractors from misreadings of our paragraph). Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-604",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "RC-EV",
+        "RC-INF"
+      ],
+      "passageId": "RC-P601",
+      "stem": "Which two sentences from paragraphs 6 and 7 best support the idea that a long-term record of measurements is useful only if it is kept consistently? Select two answers.",
+      "solutionExplanation": "The idea to support is that a long-term record is useful only if it is kept consistently. Two sentences state why. In paragraph 6, the tiny yearly rise could be revealed \"Only\" by \"a record kept in one place, with one method and constant attention to the accuracy of the instruments.\" In paragraph 7, \"A gap of even a few months makes it harder to separate a real long-term change from the ordinary rise and fall of the seasons.\" The other sentences are true details from the same paragraphs, but they report a finding, a conclusion, an opinion Keeling opposed, or an event, without explaining why consistency matters.\n\nTutor tip: For each option, have the student ask, \"Does this sentence explain why the record must be kept the same way, or does it just report something that happened?\"",
+      "commonTrap": "Students pick the sentence about officials because it contains \"the same quantity in the same place year after year,\" which sounds like consistency. That sentence gives the officials' dismissive view, not support for the idea that consistency makes the record useful.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 6 Item 5",
+        "skill": "Select the two sentences from a stated paragraph range of an informational passage that best support a stated idea (select-two technology-enhanced item).",
+        "olderPrinting": "New Question (no older printing)"
+      },
+      "matchType": "close",
+      "originalityNote": "C 6-5 (a passage on growing food in space) is a select-two item asking for two sentences from a paragraph range that support a stated idea. Close: same structure (two of a set of quoted sentences from a stated range), new passage, new idea and six new sentence options.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 4,
+        "set": "E1",
+        "position": 4,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-EVID: pick the sentence, detail or lines that best support a stated idea or claim"
+      },
+      "timeToSolve": 180,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): label changed to close (keeps the select-two structure); no other change.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-604-a",
+          "label": "A",
+          "text": "\"When Keeling compared each month with the same month a year earlier, the newer reading was slightly higher.\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence describes how Keeling noticed the rise. It reports a result; it does not say anything about why the record had to be kept the same way over time."
+        },
+        {
+          "id": "ELA-RC-604-b",
+          "label": "B",
+          "text": "\"Only a record kept in one place, with one method and constant attention to the accuracy of the instruments, could reveal it.\" (paragraph 6)",
+          "isCorrect": true,
+          "explanation": "Correct. The sentence states that the small yearly rise could be seen \"Only\" in a record kept in one place with one method, which is the idea that the record's usefulness depends on consistency."
+        },
+        {
+          "id": "ELA-RC-604-c",
+          "label": "C",
+          "text": "\"By the 1960s, Keeling was confident that the background level of carbon dioxide was rising and that the rise was consistent with the amount of coal, oil, and gas that people were burning.\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence gives Keeling's conclusion from the record. The word \"consistent\" here means \"in agreement with,\" not \"kept the same way,\" so it does not support the idea about keeping a record consistently."
+        },
+        {
+          "id": "ELA-RC-604-d",
+          "label": "D",
+          "text": "\"To some officials who controlled research budgets, measuring the same quantity in the same place year after year looked like routine bookkeeping rather than discovery.\" (paragraph 7)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence describes the officials' opinion that repeated measurement was dull, which is the view Keeling argued against. It mentions measuring \"the same quantity in the same place\" but does not show why doing so is necessary."
+        },
+        {
+          "id": "ELA-RC-604-e",
+          "label": "E",
+          "text": "\"In the 1960s, a shortage of funds briefly interrupted the work at Mauna Loa.\" (paragraph 7)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence reports that the record was interrupted, but by itself it does not explain what an interruption costs. The next sentences make that point."
+        },
+        {
+          "id": "ELA-RC-604-f",
+          "label": "F",
+          "text": "\"A gap of even a few months makes it harder to separate a real long-term change from the ordinary rise and fall of the seasons.\" (paragraph 7)",
+          "isCorrect": true,
+          "explanation": "Correct. The sentence explains what is lost when a record is not kept continuously: a gap makes a real long-term change harder to tell apart from the seasonal cycle."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers.",
+        "solutionExplanation": "The idea to support is that a long-term record is useful only if it is kept consistently. Two sentences state why. In paragraph 6, the tiny yearly rise could be revealed \"Only\" by \"a record kept in one place, with one method and constant attention to the accuracy of the instruments.\" In paragraph 7, \"A gap of even a few months makes it harder to separate a real long-term change from the ordinary rise and fall of the seasons.\" The other sentences are true details from the same paragraphs, but they report a finding, a conclusion, an opinion Keeling opposed, or an event, without explaining why consistency matters.\n\nTutor tip: For each option, have the student ask, \"Does this sentence explain why the record must be kept the same way, or does it just report something that happened?\""
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "No defects found. Select-two evidence item with true-but-off distractors from paragraphs 6 and 7. Same skill as C Set 6 Item 5; labeled close; standard evidence stem ruled a test convention."
+      }
+    },
+    {
+      "id": "ELA-RC-605",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P601",
+      "stem": "Keeling's measurements at Big Sur and other sites in the western United States influenced his ideas about carbon dioxide in the air by",
+      "solutionExplanation": "Paragraph 3 describes Keeling's samples: readings climbed at night near vegetation and soil, but in the well-mixed afternoon air they settled at about 310 parts per million, at Big Sur and in forests in Washington and Arizona. He concluded that the old fluctuations came \"largely from local contamination\" and that a \"remarkably stable background concentration\" lay beneath it. Paragraph 4 shows the effect on his thinking: \"That discovery transformed Keeling's understanding of what a measurement could accomplish,\" since in clean, well-mixed air even a small change could be detected.\n\nTutor tip: Have the student find what Keeling \"concluded\" in paragraph 3 and what paragraph 4 says the discovery changed, then put the two together in one sentence.",
+      "commonTrap": "Students pick the rising-level choice because the rise is the passage's biggest finding. That finding comes years later from Mauna Loa; the early samples showed a steady background value.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 1 Item 4",
+        "skill": "Explain how a study described in an informational passage influenced researchers' ideas (identify the shift in thinking that the findings produced).",
+        "olderPrinting": "2019-2020 Form B Item 38"
+      },
+      "matchType": "close",
+      "originalityNote": "D 1-4 (Internet and memory passage) asks, as a sentence completion, how a study influenced researchers' ideas. Close: keeps the completion structure ('influenced ... by'); new passage, and the key is paraphrased so it must be built from paragraphs 3 and 4 together. Distractors are misreadings of our paragraph 3 (a later finding, an invented comparison, a misread cause).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 5,
+        "set": "E1",
+        "position": 5,
+        "difficulty": "hard",
+        "blueprintSkill": "R-CAUSE: cause and effect between events or ideas (how X influenced Y)"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): key paraphrased so it needs paragraphs 3 and 4 together; explanations updated to the rewritten paragraph 3; labeled close (keeps the completion structure).",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-605-a",
+          "label": "A",
+          "text": "confirming that the amount of carbon dioxide in the air was rising slightly from one year to the next.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The yearly rise was found later, in the Mauna Loa record (paragraph 6). The samples in paragraph 3 showed a steady afternoon value, not a change from year to year."
+        },
+        {
+          "id": "ELA-RC-605-b",
+          "label": "B",
+          "text": "proving that nearby vegetation releases more carbon dioxide at night than whole cities release during the day.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says the readings climbed at night as \"nearby vegetation and soil released the gas,\" but it never compares plants with cities. This choice builds a comparison the passage does not make."
+        },
+        {
+          "id": "ELA-RC-605-c",
+          "label": "C",
+          "text": "showing that his afternoon samples were more accurate because sunlight improved the way his instrument performed.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 3 says that in the afternoon \"sunlight and breezes stirred the lower atmosphere.\" Sunlight mixed the air; nothing suggests it changed how the instrument worked. This choice misreads the cause."
+        },
+        {
+          "id": "ELA-RC-605-d",
+          "label": "D",
+          "text": "suggesting that a steady background level could be detected if the effects of nearby sources were avoided.",
+          "isCorrect": true,
+          "explanation": "Correct. Keeling concluded that the old \"fluctuations\" came \"largely from local contamination rather than from the atmosphere as a whole\" and that beneath it lay \"a remarkably stable background concentration\" (paragraph 3). Paragraph 4 says this \"transformed Keeling's understanding of what a measurement could accomplish\": in clean, well-mixed air, even a small change could be detected."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Round 1: the key restated paragraph 3 almost word for word (played medium); paraphrased in round 2 so it needs paragraphs 3 and 4. Same skill as D Set 1 Item 4; labeled close."
+      }
+    },
+    {
+      "id": "ELA-RC-606",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-TXT"
+      ],
+      "passageId": "RC-P601",
+      "stem": "What does the table add to the information in the passage?",
+      "solutionExplanation": "The text describes the first readings (313 parts per million in 1958) and an early yearly rise of \"less than one part per million per year,\" but it never says what happened to the level after the 1960s. The table supplies that information. It shows the Mauna Loa average climbing in every decade, from 317 in 1960 to 414 in 2020. The ten-year increases are 9, 13, 15, 16, 20 and 24, so every later decade's increase is larger than the first. The table therefore shows that the rise continued for decades and grew larger than it was at first.\n\nTutor tip: Have the student write the difference between each pair of rows in the margin, then compare the first difference with the rest.",
+      "commonTrap": "Students choose the ocean-and-forest choice because the table follows paragraph 8, which raises that question. The table answers a different question: how the level at Mauna Loa changed over time.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 4 Item 9",
+        "skill": "Explain how a table builds on an informational passage by adding information the text does not state (what happened after the events the text describes).",
+        "olderPrinting": "2024-2025 Form A Item 34"
+      },
+      "matchType": "loose",
+      "originalityNote": "A 4-9 (a passage on a record-setting swim, with a table) asks what a table adds to the passage. Same skill and steps on a new table of Mauna Loa yearly averages. Loose: reworded stem, statement choices, and traps from our passage (a seasonal pattern a yearly table cannot show, a funding gap it cannot show, and paragraph 8's open question that it does not answer).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 6,
+        "set": "E1",
+        "position": 6,
+        "difficulty": "hard",
+        "blueprintSkill": "R-GRAPHIC: how a table, graph, diagram or photograph supports the text"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): stem reworded; choice D replaced with the open question from paragraph 8 that the table cannot answer; statement-form choices.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-606-a",
+          "label": "A",
+          "text": "It shows that the seasonal rise and fall described in paragraph 5 appeared in every single year of the record.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The table gives one average for each year, so it cannot show the rise and fall within a year. The seasonal pattern appears only in the text."
+        },
+        {
+          "id": "ELA-RC-606-b",
+          "label": "B",
+          "text": "It suggests that the shortage of funds described in paragraph 7 left gaps in the record.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The table lists one value every ten years and shows no missing years. Nothing in it connects to the funding problems in paragraph 7."
+        },
+        {
+          "id": "ELA-RC-606-c",
+          "label": "C",
+          "text": "It reveals that the rise continued for decades, with larger increases in later decades than in the 1960s.",
+          "isCorrect": true,
+          "explanation": "Correct. The passage reports only an early rise of \"less than one part per million per year.\" The table adds what happened later: the average went up in every decade, from 317 in 1960 to 414 in 2020, and each later ten-year increase (13 or more) was larger than the 9 from 1960 to 1970."
+        },
+        {
+          "id": "ELA-RC-606-d",
+          "label": "D",
+          "text": "It shows how much of the carbon from burning fuel the oceans and forests absorbed in each decade.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The table gives only the average level of carbon dioxide at Mauna Loa. Paragraph 8 says the record does not show \"where all the carbon from burning fuel goes,\" and the table does not either."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Round 1: stem copied A Set 4 Item 9 word for word and choice D mirrored the source's D; both replaced in round 2. Table values confirmed against NOAA annual means. Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-607",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-MI"
+      ],
+      "passageId": "RC-P601",
+      "stem": "Based on the passage as a whole, which statement would the author most likely support?",
+      "solutionExplanation": "The author shows that nineteenth-century readings were scattered, that Keeling's consistent method found a stable background level, and that his unbroken record revealed a yearly rise \"so small that it would have vanished into the scatter of the nineteenth-century data.\" Paragraph 6 states that \"Only a record kept in one place, with one method and constant attention to the accuracy of the instruments, could reveal it.\" The author would support the statement that careful, consistent measurement over many years can reveal changes too small to notice otherwise. Each other choice stretches a real detail: taking up questions is not explaining them, an argument that \"rested, however,\" on mixed data is not therefore mistaken, and night readings near plants are not a rule against measuring near plants.\n\nTutor tip: For each wrong choice, have the student find the sentence it comes from and say exactly how far the choice goes beyond that sentence.",
+      "commonTrap": "Students pick the choice about Keeling's later work because paragraph 8 says he \"later took up such questions.\" The same sentence says the questions \"remain the subject of active research,\" so they have not been answered.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 1 Item 6",
+        "skill": "Identify the statement the author of an informational passage would most likely agree with, using the passage's overall development rather than one detail.",
+        "olderPrinting": "2018-2019 Form B Item 57"
+      },
+      "matchType": "loose",
+      "originalityNote": "C 1-6 (a passage on an early communication invention) asks which statement the author would most likely agree with. Same skill on a new passage. Loose: reworded stem and a trap set of small overreaches from single sentences of our passage ('took up' read as 'explained', 'rested on mixed data' read as 'mistaken', night readings near plants turned into a rule).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 7,
+        "set": "E1",
+        "position": 7,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-AUTH-AGREE: statement the author would most likely agree with"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): stem reworded; two distractors replaced with subtler overreaches ('took up' read as 'explained'; a rule against measuring near plants, contradicted by the forest sites); Callendar choice updated to 'burning fuel'.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-607-a",
+          "label": "A",
+          "text": "Keeling's later work explained how much of the carbon from burning fuel the oceans and forests absorb.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 8 says only that Keeling and his colleagues \"later took up such questions\" and that the questions \"remain the subject of active research.\" Taking up a question is not answering it, so the author would not claim it was explained."
+        },
+        {
+          "id": "ELA-RC-607-b",
+          "label": "B",
+          "text": "Careful, consistent measurement over many years can reveal changes too small to notice in scattered observations.",
+          "isCorrect": true,
+          "explanation": "Correct. The author says the yearly rise was \"a change so small that it would have vanished into the scatter of the nineteenth-century data\" and that \"Only a record kept in one place, with one method\" could reveal it (paragraph 6). The whole passage traces how a patient, consistent method uncovered what earlier readings hid."
+        },
+        {
+          "id": "ELA-RC-607-c",
+          "label": "C",
+          "text": "Callendar's argument about burning fuel was mistaken because he relied on readings that others had gathered.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 2 says Callendar's argument \"rested\" on mixed data, which made it uncertain, not wrong. Paragraph 6 reports that the rise Keeling found was \"consistent with\" fuel burning, so the author does not suggest Callendar was mistaken."
+        },
+        {
+          "id": "ELA-RC-607-d",
+          "label": "D",
+          "text": "Measurements of carbon dioxide can be trusted only when they are taken far from any plants or soil.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This overgeneralizes paragraph 3. Keeling's trustworthy afternoon samples came from forests (the \"forested coast of Big Sur\" and \"rain forests in Washington and mountain forests in Arizona\"). What mattered was well-mixed air, not the absence of plants."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 3,
+        "notes": "Round 1: below very-hard difficulty, choice B echoed C Set 1 Item 6 choice A, choice C needed the Callendar wording fix. Round 2 added subtler overreach distractors. Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-608",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-THE",
+        "RC-VOC"
+      ],
+      "passageId": "RC-P602",
+      "stem": "What does the phrase \"who had paid a penny apiece only yesterday afternoon to feed Juno buns\" contribute to paragraph 4?",
+      "solutionExplanation": "The phrase sets yesterday beside today: the townsfolk who \"paid a penny apiece only yesterday afternoon to feed Juno buns\" now \"gripped pitchforks and fire irons.\" The words \"only yesterday\" stress how quickly they changed. The contrast gives the scene an uneasy, ironic edge, and the next sentence names Nell's bewildered reaction: she \"could not make the two crowds fit together in her mind.\"\n\nTutor tip: Ask the student which two pictures of the townspeople the paragraph puts side by side, and how Nell reacts to that contrast.",
+      "commonTrap": "Students pick the money choice because the phrase begins with paying a penny. The point is not the price but how fast the same people went from feeding Juno to arming themselves against her.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 3 Item 1",
+        "skill": "Explain how a quoted phrase in a story affects the tone of the opening section by showing a character's reaction to people's inconsistent behavior.",
+        "olderPrinting": "2018-2019 Form B Item 16"
+      },
+      "matchType": "loose",
+      "originalityNote": "A 3-1 (a story excerpt about a traveler left beside a train at night) asks how a phrase affects tone. Same skill (what a phrase contributes to a paragraph's tone) on a new story. Loose: reworded stem, choices that do not use the source's 'creates a ___ tone by' frame, a key naming an uneasy, ironic contrast, and distractors built on single words of our phrase (penny, railings, menagerie).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 8,
+        "set": "E2",
+        "position": 8,
+        "difficulty": "medium",
+        "blueprintSkill": "R-WORD-EFFECT: effect of specific words or phrases on tone, mood or meaning"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): stem reworded; choices no longer use the 'creates a ___ tone by' frame; key now names an uneasy, ironic edge; distractors built on single words of our phrase.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-608-a",
+          "label": "A",
+          "text": "By setting the crowd's delight in Juno a day earlier beside its weapons now, it gives the scene an uneasy, ironic edge.",
+          "isCorrect": true,
+          "explanation": "Correct. The same people who fed Juno buns \"only yesterday afternoon\" now \"gripped pitchforks and fire irons.\" The contrast is ironic and unsettling, and the next sentence shows Nell's bewilderment: she \"could not make the two crowds fit together in her mind.\""
+        },
+        {
+          "id": "ELA-RC-608-b",
+          "label": "B",
+          "text": "By pointing out that the townspeople paid to see Juno, it suggests they care more about money than about the animal.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The penny is the price of feeding Juno, not a sign of greed. Nothing in the paragraph says the townspeople are thinking about money now; they are frightened and armed."
+        },
+        {
+          "id": "ELA-RC-608-c",
+          "label": "C",
+          "text": "By showing that Juno was fed through the railings, it hints that the menagerie had been treating her poorly.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Feeding through railings describes how visitors reached the elephant, and nothing in the story suggests mistreatment. Nell and her father clearly care for Juno."
+        },
+        {
+          "id": "ELA-RC-608-d",
+          "label": "D",
+          "text": "By recalling the menagerie's visit, it suggests that the town had never wanted the show to come there at all.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The phrase shows the opposite: townspeople paid to feed Juno the day before, so the show was welcomed. The change in the crowd came after the night's damage."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Round 1: stem and choice frame followed A Set 3 Item 1 and the key reused the source key's reasoning; 'disbelieving' fit weakly. Rewritten in round 2 (uneasy, ironic edge). Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-609",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-THE"
+      ],
+      "passageId": "RC-P602",
+      "stem": "Read this sentence from paragraph 3.\n\nShe looked like an enormous gray boulder that a flood had carried down from the hills and abandoned in the wrong valley.\n\nWhat does the comparison of Juno to a boulder suggest about how Nell sees her?",
+      "solutionExplanation": "The comparison says Juno looks like a boulder that a flood \"carried down from the hills and abandoned in the wrong valley.\" The boulder was moved by forces it could not control and left where it does not belong. The rest of the paragraph supports that reading: Juno's ears are \"pressed flat,\" her trunk swings \"like the pendulum of a clock that has forgotten the hour,\" and Nell \"had never seen any creature so utterly lost.\" Nell sees Juno as stranded and helpless, not as a threat.\n\nTutor tip: Have the student say who or what plays each part in the comparison (the boulder, the flood, the valley), then match the parts to Juno's situation.",
+      "commonTrap": "Students pick the destructive-force choice because the paragraph opens with a trail of damage and the comparison mentions a flood. In the comparison Juno is the boulder that was moved, not the flood that moved it.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 3 Item 3",
+        "skill": "Explain how a simile in a story affects the tone of a paragraph by emphasizing a character's feeling about the scene (isolation).",
+        "olderPrinting": "2018-2019 Form B Item 19"
+      },
+      "matchType": "loose",
+      "originalityNote": "A 3-3 (same story as A 3-1) asks how a simile affects tone. Same skill (what a simile shows about how a character sees something) on a new simile. Loose: reworded stem asking what the comparison suggests about how Nell sees Juno, choices that do not use the source's 'feeling of / sense of' frame, and distractors that each misread one part of our comparison (boulder, flood, abandoned).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 9,
+        "set": "E2",
+        "position": 9,
+        "difficulty": "hard",
+        "blueprintSkill": "R-FIG: meaning or effect of a comparison, simile, personification or image"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): rebuilt: new stem (what the comparison suggests about how Nell sees Juno), key moved to C, distractors that each misread one part of the comparison.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-609-a",
+          "label": "A",
+          "text": "Nell sees Juno as stubborn and immovable, and she fears that the elephant will refuse to leave the churchyard.",
+          "isCorrect": false,
+          "explanation": "Incorrect. A boulder is heavy, but the comparison stresses that it was carried off and left behind. Nothing suggests Nell expects Juno to refuse to move; her father's advice is to \"let her come to you.\""
+        },
+        {
+          "id": "ELA-RC-609-b",
+          "label": "B",
+          "text": "Nell sees Juno as a destructive force, like a flood, and she blames the elephant for the damage to the town.",
+          "isCorrect": false,
+          "explanation": "Incorrect. In the comparison, the flood is what moved the boulder; Juno is the boulder, not the flood. Nell later defends Juno: \"She didn't do it deliberately\" (paragraph 7)."
+        },
+        {
+          "id": "ELA-RC-609-c",
+          "label": "C",
+          "text": "Nell sees Juno as something carried off by forces beyond her control and left where she does not belong.",
+          "isCorrect": true,
+          "explanation": "Correct. A boulder that a flood \"carried down\" and \"abandoned in the wrong valley\" did not choose to be there and cannot get home. The paragraph ends by stating Nell's view directly: she \"had never seen any creature so utterly lost.\""
+        },
+        {
+          "id": "ELA-RC-609-d",
+          "label": "D",
+          "text": "Nell sees Juno as abandoned, and she feels guilty for having left the elephant alone during the storm.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The word \"abandoned\" is in the comparison, but nothing in the story says Nell left Juno or feels guilty. Juno pulled her stake loose during the night while the family slept."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Round 1: stem nearly word for word and all four choice frames mirrored A Set 3 Item 3. Rebuilt in round 2 (what the boulder comparison shows about how Nell sees Juno). Same skill (R-FIG); not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-610",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P602",
+      "stem": "Which sentence from the story best supports the idea that Constable Pruett has little experience with elephants?",
+      "solutionExplanation": "The idea is that Pruett has little experience with elephants. The clearest evidence is his quiet question in paragraph 10, \"And which end of her is a man meant to watch?\" He asks it \"as if embarrassed by the question,\" so he knows he should not have to ask. The other sentences show his alarm at the damage, his disbelief in Nell, and his sense of duty, which are true about him but do not show a lack of experience.\n\nTutor tip: Have the student restate the idea in the stem in their own words, then test each sentence by asking, \"Would this sentence still make sense if Pruett had handled elephants many times?\"",
+      "commonTrap": "Students pick the \"Leaned!\" sentence because Pruett seems not to understand Juno. His laugh shows disbelief in Nell's explanation, not that he has never dealt with an elephant.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 3 Item 2",
+        "skill": "Choose the sentence from a story that best supports a stated idea that a character is unfamiliar with or unaccustomed to a situation.",
+        "olderPrinting": "2020-2021 Form A Item 42"
+      },
+      "matchType": "close",
+      "originalityNote": "A 3-2 (same story) asks which sentence best supports the idea that a character is unaccustomed to something. Close: keeps the evidence structure (four quoted sentences, one stated idea) with a new story, a new idea about a different character, and new quotations.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 10,
+        "set": "E2",
+        "position": 10,
+        "difficulty": "hard",
+        "blueprintSkill": "R-EVID: pick the sentence, detail or lines that best support a stated idea or claim"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): round 3: choices B and C swapped so the key (now B) does not sit where the source key does; round 2: choice B replaced because the 'clock that had just struck thirteen' sentence was cut from the story; labeled close.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-610-a",
+          "label": "A",
+          "text": "\"That wall has stood for two hundred years, and her bellowing was fit to wake the dead in their graves.\" (paragraph 8)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows that Pruett is upset by the damage and the noise. It does not show that he knows little about elephants; anyone might be alarmed by a fallen wall."
+        },
+        {
+          "id": "ELA-RC-610-b",
+          "label": "B",
+          "text": "\"Then, more quietly, as if embarrassed by the question, he said, 'And which end of her is a man meant to watch?'\" (paragraph 10)",
+          "isCorrect": true,
+          "explanation": "Correct. Pruett has to ask a child which part of the elephant to watch, and he is \"embarrassed by the question.\" This shows that he does not know how to handle an elephant."
+        },
+        {
+          "id": "ELA-RC-610-c",
+          "label": "C",
+          "text": "\"'Leaned!' The constable gave a short, incredulous laugh.\" (paragraph 8)",
+          "isCorrect": false,
+          "explanation": "Incorrect. Pruett's laugh shows that he does not believe Nell's explanation of the fallen wall. It shows disbelief in her, not a lack of experience with elephants; someone who knew elephants well might doubt her too."
+        },
+        {
+          "id": "ELA-RC-610-d",
+          "label": "D",
+          "text": "\"I have my duty to this town, miss, and if that animal takes a single step toward the road, I shall fire without stopping to inquire into her reasons.\" (paragraph 10)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows Pruett's sense of duty and his readiness to act. It shows what he will do, not what he does or does not know about elephants."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Round 2: key sat in the source's key position (C); choices B and C swapped in round 3 (key now B). Choice B replaced in round 2 after a story sentence was cut. Same skill as A Set 3 Item 2; labeled close."
+      }
+    },
+    {
+      "id": "ELA-RC-611",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-SEQ",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P602",
+      "stem": "Which statement best explains how the father's instructions in paragraph 2 shape the outcome of the story?",
+      "solutionExplanation": "In paragraph 2, Nell's father tells her not to \"run at\" Juno but to walk, talk \"low and steady,\" and \"let her come to you,\" and he makes her repeat the instructions. At the story's most dangerous moment, after Juno trumpets and steps toward the gap, Nell is torn between running to Juno and running away \"until she remembered her father's voice in the darkness of the wagon.\" She stops on the rubble, stands still and talks, and Juno calms and comes to her. The instructions decide how the climax turns out.\n\nTutor tip: Have the student underline each instruction in paragraph 2 and find where Nell carries it out in paragraphs 12 and 13.",
+      "commonTrap": "Students pick the choice about convincing Pruett because Nell's explanations in paragraphs 7 and 9 sound like inside knowledge from her father. The father's instructions are about how to approach Juno; Nell's explanations come from her own knowledge, and they do not convince Pruett.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 3 Item 4",
+        "skill": "Explain how a character's earlier interactions with others affect the plot (what the character does later because of them).",
+        "olderPrinting": "2020-2021 Form A Item 44"
+      },
+      "matchType": "loose",
+      "originalityNote": "A 3-4 (same story) asks how a character's earlier interactions affect the plot. Same skill (how an earlier exchange shapes later events) on a new story. Loose: reworded stem about the father's instructions and the outcome, full-statement choices, and traps from our story (a true event credited to the wrong source, a reversal of 'walk', a half-reading of 'let her come to you').",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 11,
+        "set": "E2",
+        "position": 11,
+        "difficulty": "hard",
+        "blueprintSkill": "R-PLOT: how a paragraph, interaction or event affects the plot or builds tension"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): round 3: choices A and C swapped so the key (now C) does not sit where the source key does; round 2: stem reworded around the father's instructions and the outcome; key paraphrased away from 'low and steady'; new distractor that credits a true event to the wrong source.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-611-a",
+          "label": "A",
+          "text": "They make Nell hurry to the churchyard so that she can reach Juno before the constable arrives.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The instructions tell her to walk, not hurry, and they are about approaching Juno, not about the constable. When Nell arrives, Pruett is already standing in front of the crowd (paragraph 4)."
+        },
+        {
+          "id": "ELA-RC-611-b",
+          "label": "B",
+          "text": "They give Nell the knowledge she later uses to try to convince Pruett that Juno was calling for her father.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nell does tell Pruett that Juno \"was calling for my father\" (paragraph 9), but the father's instructions say nothing about Juno calling. That knowledge is Nell's own, and Pruett is not convinced by it."
+        },
+        {
+          "id": "ELA-RC-611-c",
+          "label": "C",
+          "text": "Remembering them at the critical moment, Nell stands still and lets Juno come to her, and Juno calms.",
+          "isCorrect": true,
+          "explanation": "Correct. Her father told her not to \"run at\" Juno but to walk, talk \"low and steady,\" and \"let her come to you\" (paragraph 2). When Juno trumpets and steps toward the gap, Nell \"remembered her father's voice,\" stops on the rubble, and talks (paragraph 12). Juno's ears fold back and her trunk comes to rest on Nell's shoulder (paragraph 13)."
+        },
+        {
+          "id": "ELA-RC-611-d",
+          "label": "D",
+          "text": "They persuade Nell to keep her distance and wait for Juno to find her own way back to the wagon later.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This half-reads \"let her come to you.\" The father tells Nell to go to Juno and talk to her, and Nell does step onto the rubble and lead Juno home (paragraph 15)."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 3,
+        "notes": "Round 1: stem and choice verbs followed A Set 3 Item 4 and the item played below hard. Rewritten in round 2. Round 2: key sat in the source's key position (A); swapped to C in round 3. Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-612",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P602",
+      "stem": "What does Nell's response to the butcher and the woman in paragraph 5 show about her?",
+      "solutionExplanation": "When the butcher grabs Nell's sleeve, she \"twisted free without looking back,\" and she keeps going after a woman cries out that she will be trampled. The paragraph also says \"Fear set her heart pounding so violently that it shook her whole body,\" yet she \"did not slow down until she reached the rubble.\" Her response shows that her fear does not stop her from pressing on toward Juno.\n\nTutor tip: Have the student list what Nell does and what she feels in paragraph 5, then pick the choice that fits both lists.",
+      "commonTrap": "Students pick \"too frightened to notice\" because the paragraph stresses her fear. But she twists free of the butcher, so she notices him; she ignores the warnings because she is set on reaching Juno.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 5 Item 3",
+        "skill": "Infer what a character's actions in one paragraph reveal about the character (determination to reach something despite risk).",
+        "olderPrinting": "2024-2025 Form A Item 45"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 5-3 (a first-person story about a collector on tidal flats) asks what a character's actions in one paragraph reveal. Same skill (inferring a trait from actions in one paragraph) on a new story. Loose: reworded stem about Nell's response to two people, full-statement choices of near-equal length, and traps from our story (resentment read in from paragraph 4, a wrong goal, a reversal of the evidence).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 12,
+        "set": "E2",
+        "position": 12,
+        "difficulty": "hard",
+        "blueprintSkill": "R-CHAR: what lines or actions reveal about a character or speaker"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): rebuilt: new stem (Nell's response to the butcher and the woman), key moved to B, choices within about 15% of one another in length, distractors from our story.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-612-a",
+          "label": "A",
+          "text": "She resents the townspeople for arming themselves against Juno.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 4 says Nell is bewildered by the armed crowd, but paragraph 5 shows no resentment. She pulls free of the butcher \"without looking back\" because she is intent on reaching Juno, not because she is angry."
+        },
+        {
+          "id": "ELA-RC-612-b",
+          "label": "B",
+          "text": "Her fear does not keep her from pressing on toward Juno.",
+          "isCorrect": true,
+          "explanation": "Correct. Nell twists free of the butcher's grip \"without looking back\" and ignores the woman's warning. The same paragraph says \"Fear set her heart pounding so violently that it shook her whole body,\" yet she \"did not slow down until she reached the rubble.\""
+        },
+        {
+          "id": "ELA-RC-612-c",
+          "label": "C",
+          "text": "She means to reach the constable and stop him from firing.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nell heads for the rubble at the gap, where Juno is, and Pruett's arm stops her there. He has not yet threatened to fire; that comes in paragraph 10."
+        },
+        {
+          "id": "ELA-RC-612-d",
+          "label": "D",
+          "text": "She is too frightened to notice what people around her say.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Fear does shake her, but she clearly notices the butcher, since she \"twisted free\" of him. She pays no attention to the warnings because her mind is on Juno, not because she cannot take them in."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Round 1: stem word for word (even the paragraph number) and choices mapped onto D Set 5 Item 3; key was shortest by length. Rebuilt in round 2. Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-613",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P602",
+      "stem": "Which central idea of the story is developed by what Nell does in paragraph 12?",
+      "solutionExplanation": "In paragraph 12, Nell is torn between running to Juno and running away until she remembers her father's voice. She then ducks under Pruett's arm, steps onto the rubble and stops. She does not \"wave or call out\"; she stands with her arms loose \"as her father always stood\" and talks \"low and even\" about ordinary things. In paragraph 13 Juno's ears fold back and her trunk rests on Nell's shoulder. The townspeople meet Juno with pitchforks and a gun, and Pruett's threat and the barking dog only agitate her (\"As if she had understood him, Juno raised her trunk,\" paragraph 11). Nell meets her with patience and knowledge of what frightens her, and that calms her. Her actions develop the idea that patient understanding can calm a frightened creature that threats only make worse.\n\nTutor tip: Ask the student how Juno reacts to Pruett's threat and the dog in paragraph 11 and how she reacts to Nell in paragraph 13, then match that contrast to a choice.",
+      "commonTrap": "Students pick the choice about fear keeping a loyal person from helping because paragraph 12 opens with Nell frozen \"for one long moment.\" The pause ends, and the rest of the paragraph shows what she does next.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 5 Item 6",
+        "skill": "Explain how a character's actions in a quoted sentence and its paragraph develop a central idea of a story.",
+        "olderPrinting": "2024-2025 Form A Item 48"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 5-6 (same story as D 5-3) asks how a character's actions develop a central idea. Same skill on a new story. Loose: no quoted sentence, a reworded stem, choices stated as central ideas, and traps from our story (the pause made the point, an overgeneral rule about young people, and a view of courage the paragraph contradicts); the key contrasts patient understanding with threats, which paragraph 11 shows making Juno worse.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 13,
+        "set": "E2",
+        "position": 13,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-CI-PART: how a paragraph, section, set of details or lines conveys or develops a central idea"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): round 3: choice C replaced with a view of courage the paragraph contradicts, and the key reworded to patient understanding versus threats (paragraph 11); round 2: quotation dropped; stem reworded; choices stated as central ideas; new distractor built on Nell ducking under the constable's arm.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-613-a",
+          "label": "A",
+          "text": "Fear can keep even a loyal person from helping someone she cares about.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nell does freeze \"for one long moment,\" but the pause ends and she steps onto the rubble. In paragraph 12 her fear does not keep her from helping Juno."
+        },
+        {
+          "id": "ELA-RC-613-b",
+          "label": "B",
+          "text": "Young people often see a frightening situation more clearly than adults do.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nell understands Juno better than Pruett, but because her father keeps the elephant, not because she is young. The story makes no general claim about young people and adults."
+        },
+        {
+          "id": "ELA-RC-613-c",
+          "label": "C",
+          "text": "Real courage means acting without feeling any fear at all.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 12 opens with part of Nell wanting \"to run away,\" and paragraph 5 says fear shook \"her whole body.\" She acts while afraid, so the paragraph does not show courage as the absence of fear."
+        },
+        {
+          "id": "ELA-RC-613-d",
+          "label": "D",
+          "text": "Patient understanding can calm a frightened creature that threats only make worse.",
+          "isCorrect": true,
+          "explanation": "Correct. Instead of rushing or shouting, Nell stops, stands \"with her arms loose at her sides, as her father always stood,\" and talks \"low and even\" about ordinary things, and Juno calms in paragraph 13. Threats had the opposite effect: right after Pruett threatens to fire, \"As if she had understood him, Juno raised her trunk\" and trumpeted, and the barking dog made her ears flare (paragraph 11)."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 3,
+        "notes": "Round 1: quoted-sentence setup and choice frame followed D Set 5 Item 6. Round 2: choice C was defensible (defying authority) and the key claimed force fails though no force is used; round 3 replaced C and reworded the key to threats making Juno worse (paragraph 11). Same skill; not a twin."
+      }
+    },
+    {
+      "id": "ELA-RC-614",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-TXT"
+      ],
+      "passageId": "RC-P602",
+      "stem": "Which statement best describes how the author shows that Nell and Constable Pruett see Juno differently?",
+      "solutionExplanation": "The author shows the two views of Juno through the argument in paragraphs 6 to 9. Pruett says Juno \"has gone wild\" and points to the wall; Nell answers that Juno \"leans against things when she's frightened.\" Pruett laughs (\"Leaned!\") and points to the bellowing; Nell answers that Juno \"was calling for my father, as she always does after thunder.\" Each time, the same event gets two opposite explanations.\n\nTutor tip: Have the student make two columns, \"What Pruett says Juno did\" and \"How Nell explains it,\" using paragraphs 6 to 9.",
+      "commonTrap": "Students pick the final-words choice because Pruett lowers the gun and says \"Well, I'll be.\" That shows surprise at what Juno did, not that he had believed Nell all along.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 3 Item 9",
+        "skill": "Explain how an author develops the contrast between two characters' points of view (through a conversation that shows their different reactions to the same thing).",
+        "olderPrinting": "2019-2020 Form A Item 45"
+      },
+      "matchType": "loose",
+      "originalityNote": "B 3-9 (a story about a young assistant and his superior) asks how the author develops the contrast between two characters' points of view. Same skill on a new story. Loose: reworded stem, choices that describe our scene rather than the source's technique list, and traps from our story (a change of mind it contradicts, a contrast built from true details that reaches a wrong conclusion about fear, an overreading of Pruett's last words).",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 14,
+        "set": "E2",
+        "position": 14,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-POV-CONTRAST: how the author develops a contrast between two points of view"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item. Round 2 (after independent review 1): round 3: choice C replaced with a subtler distractor built from true details (her quiet speech, his threats) that reaches a wrong conclusion about fear; round 2 rebuilt: new stem, key moved to A and stated as what happens in our scene, distractors from our story.",
+      "createdAt": "2026-12-21T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-614-a",
+          "label": "A",
+          "text": "Nell answers each charge Pruett makes against Juno with a different explanation of the same event.",
+          "isCorrect": true,
+          "explanation": "Correct. In paragraphs 6 to 9, Pruett points to the fallen wall and Nell answers that Juno \"leans against things when she's frightened\"; he points to the bellowing and she answers that Juno \"was calling for my father.\" Each event gets two readings."
+        },
+        {
+          "id": "ELA-RC-614-b",
+          "label": "B",
+          "text": "Nell's confidence wavers as Pruett lists the damage, until she privately agrees that Juno may be dangerous.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nell answers every charge, and nothing shows her agreeing with Pruett. Her fear in paragraphs 5 and 12 is fear of the moment, not a change in how she sees Juno."
+        },
+        {
+          "id": "ELA-RC-614-c",
+          "label": "C",
+          "text": "Nell's low, steady speech is set against Pruett's loud threats to show that she is less afraid of Juno than he is.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nell does speak quietly and Pruett does threaten to fire, but the story says fear shook \"her whole body\" (paragraph 5) and part of her \"wanted to run away\" (paragraph 12). The two differ in how they explain what Juno did, not in how afraid they are."
+        },
+        {
+          "id": "ELA-RC-614-d",
+          "label": "D",
+          "text": "The constable's final words reveal that he had believed Nell's explanations all along.",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Well, I'll be\" (paragraph 14) shows surprise at what he has just seen. Earlier he laughed at Nell's explanation and drew back the hammer, so he had not believed her."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-1",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Round 1: choice-for-choice reskin of B Set 3 Item 9; rebuilt. Round 2: below very-hard difficulty; round 3 added a subtler distractor (quiet speech versus threats read as a difference in fear). Same skill; not a twin."
+      }
+    }
+  ]
+}
