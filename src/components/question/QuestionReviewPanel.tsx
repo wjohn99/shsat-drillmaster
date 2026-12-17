@@ -3,7 +3,12 @@ import { MessageSquare, PencilLine, ShieldCheck } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useQuestionReviews } from "@/contexts/QuestionReviewContext";
 import { canReviewQuestions, isJedReviewer } from "@/lib/questionReviewService";
-import { isProvisionalQuestion } from "@/lib/reviewStatus";
+import {
+  isJedApprovalStale,
+  isJedApprovalValid,
+  isProvisionalQuestion,
+  needsJedApproval,
+} from "@/lib/reviewStatus";
 import { toast } from "@/hooks/use-toast";
 import type { Question } from "@/types";
 import { Badge } from "@/components/ui/badge";
@@ -57,8 +62,9 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
 
   if (!showPanel || !profile) return null;
 
-  const jedApproved = state?.jedApproved === true;
-  const reviewerCount = state?.reviewerUids.length ?? 0;
+  const jedApproved = isJedApprovalValid(question, state);
+  const approvalStale = isJedApprovalStale(question, state);
+  const awaitingJed = needsJedApproval(question, state);
   const otherEntries = (state?.entries ?? []).slice().sort((a, b) => a.updatedAtMs - b.updatedAtMs);
 
   const handleSave = async () => {
@@ -87,7 +93,7 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
   const handleJedApprove = async () => {
     setApproving(true);
     try {
-      await jedFinalApprove(question.id);
+      await jedFinalApprove(question);
       toast({
         title: "Provisional tag removed",
         description: "This question is now marked final.",
@@ -107,7 +113,7 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
     <Badge variant="outline" className="shrink-0 whitespace-nowrap border-emerald-300 bg-emerald-50 text-emerald-900">
       Final
     </Badge>
-  ) : reviewerCount > 0 ? (
+  ) : awaitingJed ? (
     <Badge
       variant="outline"
       className="shrink-0 whitespace-nowrap border-amber-400/80 bg-amber-50 text-amber-900"
@@ -135,6 +141,17 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
         </div>
       </CardHeader>
       <CardContent className="space-y-4">
+        {approvalStale && (
+          <p
+            className="rounded-xl border border-amber-400/80 bg-amber-50 px-3 py-3 text-sm text-amber-900"
+            role="status"
+          >
+            This question changed since Jed approved it
+            {state?.jedApprovedAtMs ? ` on ${formatReviewDate(state.jedApprovedAtMs)}` : ""}. The
+            approval covered the earlier version, so this version is provisional again until Jed
+            approves it.
+          </p>
+        )}
         {jedApproved ? (
           <p className="text-sm text-muted-foreground">
             Jed removed the provisional tag
@@ -174,12 +191,17 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
             <div className="flex items-start gap-2">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground" />
               <p className="text-sm text-muted-foreground">
-                Jed final approval removes the provisional tag. You can do this even if no other
-                tutor has reviewed the question yet.
+                {approvalStale
+                  ? "Approving again covers this version of the question, as shown here."
+                  : "Jed final approval removes the provisional tag. You can do this even if no other tutor has reviewed the question yet."}
               </p>
             </div>
             <Button onClick={() => void handleJedApprove()} disabled={approving} size="sm">
-              {approving ? "Approving..." : "Remove provisional tag"}
+              {approving
+                ? "Approving..."
+                : approvalStale
+                  ? "Approve this version"
+                  : "Remove provisional tag"}
             </Button>
           </div>
         )}

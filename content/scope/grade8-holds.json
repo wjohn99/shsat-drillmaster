@@ -1,6 +1,6 @@
 {
   "audience": "grade8",
-  "description": "Versions held from the current Grade 8 (Grade 9 entry) product by the 2026-10-17 content audit. Held versions are valid content kept in source for a possible future Grade 9 test-taker product; they are excluded from every current pool. A hold clears only for a fully reviewed in-scope revision at or above clearedByContentVersion, or with documented current official Grade 8 evidence for the required skill. Tags alone never clear a hold.",
+  "description": "Versions held from the current Grade 8 (Grade 9 entry) product by the 2026-10-17 content audit. Held versions are valid content kept in source for a possible future Grade 9 test-taker product; they are excluded from every current pool. A hold clears only for a fully reviewed in-scope revision at or above clearedByContentVersion, or with documented current official Grade 8 evidence for the required skill. Tags alone never clear a hold. Since Dec 17, 2026 this file also hides versions that are too close to an official Pearson item, until a reviewed rewrite at or above clearedByContentVersion replaces them.",
   "holds": [
     {
       "id": "MATH-ALG-001",
@@ -147,6 +147,230 @@
       "track": "bank",
       "reason": "Geometric sequence. Not on Forms A to D, which test only repeating patterns (A 42). Held by Jed, Dec 13, 2026, until the pending repeating-pattern rewrite (version 2) is approved.",
       "evidence": "content/triage/PEARSON-COVERAGE.md (Sequences row); content/triage/2026-12-12-rewrites-pending-jed/topic.json",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-009",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-010",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-011",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-012",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-013",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-014",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-019",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-025",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-026",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-028",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-029",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-030",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-031",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-001",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-APP-015",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-016",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-017",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-018",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-019",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-020",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-023",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-APP-105",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-GEO-020",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-NUM-002",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-NUM-004",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-146",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-ALG-014",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-ALG-016",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-APP-001",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "MATH-DAT-DX05",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-DAT-DX08",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-NUM-002",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
       "clearedByContentVersion": 2
     }
   ]

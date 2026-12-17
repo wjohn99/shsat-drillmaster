@@ -17,11 +17,26 @@ import type { Question } from "@/types";
 import type { UserRole } from "@/types/auth";
 
 const heldBankIds = GRADE8_SCOPE_HOLDS.filter((h) => h.track === "bank").map((h) => h.id);
+/** Holds added Dec 17, 2026 for versions too close to an official Pearson item (not audience scope). */
+const isCopyHold = (h: { reason: string }) => h.reason.startsWith("Too close to an official Pearson item");
+const COPY_HELD_DIAGNOSTIC_MATH = [
+  "MATH-ALG-014",
+  "MATH-ALG-016",
+  "MATH-APP-001",
+  "MATH-DAT-DX05",
+  "MATH-DAT-DX08",
+  "MATH-NUM-002",
+];
 
 describe("scope hold list", () => {
-  it("covers the 21 held versions (18 unique IDs)", () => {
-    expect(GRADE8_SCOPE_HOLDS).toHaveLength(21);
-    expect(new Set(GRADE8_SCOPE_HOLDS.map((h) => h.id)).size).toBe(18);
+  it("covers the 21 audience-held versions (18 unique IDs) and 32 too-close-to-Pearson holds", () => {
+    const audience = GRADE8_SCOPE_HOLDS.filter((h) => !isCopyHold(h));
+    expect(audience).toHaveLength(21);
+    expect(new Set(audience.map((h) => h.id)).size).toBe(18);
+    const copy = GRADE8_SCOPE_HOLDS.filter(isCopyHold);
+    expect(copy).toHaveLength(32);
+    expect(copy.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
+    for (const hold of copy) expect(hold.clearedByContentVersion).not.toBeNull();
   });
 
   it("names records that exist in their track", () => {
@@ -80,10 +95,11 @@ describe("current pools exclude held versions", () => {
 
   it("keeps every held original in the archive with its hold attached", () => {
     const archive = loadHeldAdvancedArchive();
-    expect(archive).toHaveLength(21);
-    for (const { question } of archive) {
+    expect(archive).toHaveLength(GRADE8_SCOPE_HOLDS.length);
+    for (const { track, question } of archive) {
       expect(question.scopeHold?.audience).toBe("grade8");
-      expect(question.contentVersion ?? 1).toBe(1);
+      const hold = GRADE8_SCOPE_HOLDS.find((h) => h.id === question.id && h.track === track)!;
+      if (!isCopyHold(hold)) expect(question.contentVersion ?? 1).toBe(1);
     }
     expect(archive.filter((a) => a.track === "bank").map((a) => a.question.id).sort()).toEqual(
       [...heldBankIds].sort(),
@@ -111,9 +127,11 @@ describe("diagnostic form safety", () => {
     );
   });
 
-  it("is complete at 50 + 50 once in-scope replacements exist for every held slot", () => {
+  it("blocks only the six too-close math slots until their reviewed rewrites land", () => {
+    // Dec 17, 2026: six diagnostic math versions are hidden as too close to official items.
+    // The form serves 50 ELA + 44 math until reviewed rewrites (higher contentVersion) clear them.
     expect(exam.ela.heldIds).toEqual([]);
-    expect(exam.math.heldIds).toEqual([]);
-    expect(exam.isComplete).toBe(true);
+    expect([...exam.math.heldIds].sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
+    expect(exam.isComplete).toBe(false);
   });
 });

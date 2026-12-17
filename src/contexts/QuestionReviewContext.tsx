@@ -10,12 +10,16 @@ import {
 import { useAuth } from "@/contexts/AuthContext";
 import {
   approveQuestionAsJed,
+  batchApproveQuestionsAsJed,
   canReviewQuestions,
   fetchAllQuestionReviewStates,
   saveTutorQuestionReview,
   subscribeToQuestionReview,
 } from "@/lib/questionReviewService";
+import { questionContentFingerprint } from "@/lib/questionFingerprint";
+import type { Question } from "@/types";
 import type { QuestionReviewState } from "@/types/questionReview";
+import type { BatchApproveResult } from "@/lib/questionReviewService";
 
 interface QuestionReviewContextValue {
   states: Map<string, QuestionReviewState>;
@@ -26,7 +30,12 @@ interface QuestionReviewContextValue {
     comment: string;
     suggestedEdits: string;
   }) => Promise<void>;
-  jedFinalApprove: (questionId: string) => Promise<void>;
+  /** Approves exactly the served content of this question (its fingerprint). */
+  jedFinalApprove: (question: Question) => Promise<void>;
+  /** Approves many served copies at once, then reloads every review state. */
+  jedBatchApprove: (
+    items: { questionId: string; fingerprints: string[] }[],
+  ) => Promise<BatchApproveResult>;
   watchQuestion: (questionId: string) => () => void;
 }
 
@@ -91,18 +100,37 @@ export function QuestionReviewProvider({ children }: { children: ReactNode }) {
   );
 
   const jedFinalApprove = useCallback(
-    async (questionId: string) => {
+    async (question: Question) => {
       if (!profile || !canReview) {
         throw new Error("Only Jed can remove the provisional tag.");
       }
       const next = await approveQuestionAsJed({
-        questionId,
+        questionId: question.id,
+        fingerprint: questionContentFingerprint(question),
         jedUid: profile.uid,
         jedEmail: profile.email,
       });
       mergeState(next);
     },
     [canReview, mergeState, profile],
+  );
+
+  const jedBatchApprove = useCallback(
+    async (items: { questionId: string; fingerprints: string[] }[]) => {
+      if (!profile || !canReview) {
+        throw new Error("Only Jed can remove the provisional tag.");
+      }
+      try {
+        return await batchApproveQuestionsAsJed({
+          items,
+          jedUid: profile.uid,
+          jedEmail: profile.email,
+        });
+      } finally {
+        await refresh();
+      }
+    },
+    [canReview, profile, refresh],
   );
 
   const watchQuestion = useCallback(
@@ -120,9 +148,10 @@ export function QuestionReviewProvider({ children }: { children: ReactNode }) {
       refresh,
       saveTutorReview,
       jedFinalApprove,
+      jedBatchApprove,
       watchQuestion,
     }),
-    [jedFinalApprove, loading, refresh, saveTutorReview, states, watchQuestion],
+    [jedBatchApprove, jedFinalApprove, loading, refresh, saveTutorReview, states, watchQuestion],
   );
 
   return (

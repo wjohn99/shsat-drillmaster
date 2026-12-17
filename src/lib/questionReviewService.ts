@@ -8,6 +8,8 @@ import {
   serverTimestamp,
   setDoc,
   updateDoc,
+  writeBatch,
+  type DocumentData,
   type DocumentSnapshot,
   type Timestamp,
 } from "firebase/firestore";
@@ -83,14 +85,20 @@ function parseSummary(
 ): QuestionReviewState {
   const data = snap.data() ?? {};
   const reviewerUids = asStringList(data.reviewerUids);
+  const jedApproved = data.jedApproved === true;
   return {
     questionId: asString(data.questionId) || snap.id,
     reviewerUids,
-    awaitingJedApproval: data.awaitingJedApproval === true || reviewerUids.length > 0,
-    jedApproved: data.jedApproved === true,
+    // Once Jed has approved, only the stored flag counts: reviews before the approval were of the
+    // approved content. A tutor review saved after it sets the flag again.
+    awaitingJedApproval:
+      data.awaitingJedApproval === true || (!jedApproved && reviewerUids.length > 0),
+    jedApproved,
     jedApprovedAtMs: toMs(data.jedApprovedAtMs) || undefined,
     jedApprovedByUid: asString(data.jedApprovedByUid) || undefined,
     jedApprovedByEmail: asString(data.jedApprovedByEmail) || undefined,
+    jedApprovedFingerprints: asStringList(data.jedApprovedFingerprints),
+    jedLegacyApprovedAtMs: toMs(data.jedLegacyApprovedAtMs) || undefined,
     entries,
     updatedAtMs: toMs(data.updatedAtMs) || toMs(data.updatedAt),
   };
@@ -102,6 +110,7 @@ function emptyState(questionId: string): QuestionReviewState {
     reviewerUids: [],
     awaitingJedApproval: false,
     jedApproved: false,
+    jedApprovedFingerprints: [],
     entries: [],
     updatedAtMs: 0,
   };
@@ -226,9 +235,13 @@ export async function saveTutorQuestionReview(input: {
       updatedAt: serverTimestamp(),
     });
   } else {
+    // Jed approved some version before. The panel only takes a review when that approval no longer
+    // covers the served content, so this review sends the new content back to Jed. Jed's fields,
+    // including jedApprovedFingerprints, are left as they are.
     await updateDoc(summaryRef, {
       questionId: input.questionId,
       reviewerUids: arrayUnion(input.tutorUid),
+      awaitingJedApproval: true,
       updatedAtMs: now,
       updatedAt: serverTimestamp(),
     });
@@ -237,8 +250,44 @@ export async function saveTutorQuestionReview(input: {
   return fetchQuestionReview(input.questionId);
 }
 
+/**
+ * Fields Jed writes to approve content. Fingerprints are appended, never replaced, so approving the
+ * bank copy and the diagnostic copy of one ID both stick. When the doc holds an approval from before
+ * fingerprints, its time is kept as jedLegacyApprovedAtMs so it still covers what it covered.
+ */
+export function jedApprovalWrite(input: {
+  questionId: string;
+  fingerprints: string[];
+  existing?: DocumentData | null;
+  jedUid: string;
+  jedEmail: string;
+  now: number;
+}): Record<string, unknown> {
+  const existing = input.existing ?? {};
+  const write: Record<string, unknown> = {
+    questionId: input.questionId,
+    reviewerUids: asStringList(existing.reviewerUids),
+    awaitingJedApproval: false,
+    jedApproved: true,
+    jedApprovedAtMs: input.now,
+    jedApprovedByUid: input.jedUid,
+    jedApprovedByEmail: normalizeReviewEmail(input.jedEmail),
+    jedApprovedFingerprints: arrayUnion(...input.fingerprints),
+    updatedAtMs: input.now,
+    updatedAt: serverTimestamp(),
+  };
+  const isLegacyApproval =
+    existing.jedApproved === true && asStringList(existing.jedApprovedFingerprints).length === 0;
+  if (isLegacyApproval && !toMs(existing.jedLegacyApprovedAtMs)) {
+    // 1 ms marks a legacy approval with no recorded time: it still covers originals only.
+    write.jedLegacyApprovedAtMs = toMs(existing.jedApprovedAtMs) || 1;
+  }
+  return write;
+}
+
 export async function approveQuestionAsJed(input: {
   questionId: string;
+  fingerprint: string;
   jedUid: string;
   jedEmail: string;
 }): Promise<QuestionReviewState> {
@@ -246,26 +295,79 @@ export async function approveQuestionAsJed(input: {
     throw new Error("Only Jed can remove the provisional tag.");
   }
 
-  const now = Date.now();
   const summaryRef = reviewDoc(input.questionId);
   const summarySnap = await getDoc(summaryRef);
-  const existing = summarySnap.exists() ? summarySnap.data() : {};
 
   await setDoc(
     summaryRef,
-    {
+    jedApprovalWrite({
       questionId: input.questionId,
-      reviewerUids: asStringList(existing?.reviewerUids),
-      awaitingJedApproval: false,
-      jedApproved: true,
-      jedApprovedAtMs: now,
-      jedApprovedByUid: input.jedUid,
-      jedApprovedByEmail: normalizeReviewEmail(input.jedEmail),
-      updatedAtMs: now,
-      updatedAt: serverTimestamp(),
-    },
+      fingerprints: [input.fingerprint],
+      existing: summarySnap.exists() ? summarySnap.data() : null,
+      jedUid: input.jedUid,
+      jedEmail: input.jedEmail,
+      now: Date.now(),
+    }),
     { merge: true },
   );
 
   return fetchQuestionReview(input.questionId);
+}
+
+/** Firestore allows 500 writes per batch; stay well under it. */
+export const JED_BATCH_APPROVE_CHUNK_SIZE = 400;
+
+export type BatchApproveResult = {
+  approvedIds: string[];
+  failures: { questionId: string; error: string }[];
+};
+
+/**
+ * Approve many questions at once. `items` maps each question ID to the fingerprints of the served
+ * copies being approved (bank, diagnostic, or both). Writes go in batches of at most 400 docs; a
+ * failed batch reports its IDs and the rest still run.
+ */
+export async function batchApproveQuestionsAsJed(input: {
+  items: { questionId: string; fingerprints: string[] }[];
+  jedUid: string;
+  jedEmail: string;
+}): Promise<BatchApproveResult> {
+  if (!isJedReviewer(input.jedEmail)) {
+    throw new Error("Only Jed can remove the provisional tag.");
+  }
+  const result: BatchApproveResult = { approvedIds: [], failures: [] };
+  if (input.items.length === 0) return result;
+  if (!isFirebaseConfigured) {
+    throw new Error("Firebase is not configured.");
+  }
+
+  for (let start = 0; start < input.items.length; start += JED_BATCH_APPROVE_CHUNK_SIZE) {
+    const chunk = input.items.slice(start, start + JED_BATCH_APPROVE_CHUNK_SIZE);
+    try {
+      const snaps = await Promise.all(chunk.map((item) => getDoc(reviewDoc(item.questionId))));
+      const batch = writeBatch(getFirebaseDb());
+      const now = Date.now();
+      chunk.forEach((item, index) => {
+        const snap = snaps[index];
+        batch.set(
+          reviewDoc(item.questionId),
+          jedApprovalWrite({
+            questionId: item.questionId,
+            fingerprints: item.fingerprints,
+            existing: snap.exists() ? snap.data() : null,
+            jedUid: input.jedUid,
+            jedEmail: input.jedEmail,
+            now,
+          }),
+          { merge: true },
+        );
+      });
+      await batch.commit();
+      result.approvedIds.push(...chunk.map((item) => item.questionId));
+    } catch (err) {
+      const message = err instanceof Error ? err.message : "Write failed.";
+      result.failures.push(...chunk.map((item) => ({ questionId: item.questionId, error: message })));
+    }
+  }
+  return result;
 }
