@@ -526,7 +526,7 @@
       "subtype": "MC4_A-D",
       "stem": "Which sentence of the paragraph should be revised to correct a vague pronoun?\n\n(1) Coach Rivera and the team captain met before the game to discuss their strategy. \n(2) The captain told the coach that he was worried the opposing team had studied their plays. \n(3) Both of them agreed that the team needed to stay focused and execute the game plan. \n(4) By halftime, the players had settled into a rhythm and were playing with confidence.",
       "solutionExplanation": "Sentence 1 does not contain a vague pronoun. The pronoun \"their\" clearly refers to Coach Rivera and the team captain together.  Sentence 2 contains a vague pronoun. The pronoun \"he\" is unclear; it could refer to either the captain or the coach. The sentence should be revised to identify who was worried, for example: \"The captain told the coach that the captain was worried the opposing team had studied their plays.\" A more natural revision is \"The captain expressed concern to the coach that the opposing team had studied their plays.\"  Sentence 3 does not contain a vague pronoun. \"Both of them\" clearly refers to the coach and the captain introduced in sentence 1.  Sentence 4 does not contain a vague pronoun. \"The players\" is a clear and specific noun.",
-      "commonTrap": "Sentence 1 uses \"their,\" which refers to both Coach Rivera and the team captain, two people clearly identified in the same sentence. Students may flag this, but it is not vague. The vagueness in sentence 2 is subtler because \"he\" has two possible antecedents, and both could be referred to as \"he.\"",
+      "commonTrap": "Sentence 1 uses \"their,\" which refers to both Coach Rivera and the team captain, two people clearly identified in the same sentence. Students may choose this, but it is not vague. The vagueness in sentence 2 is subtler because \"he\" has two possible antecedents, and both could be referred to as \"he.\"",
       "choices": [
         {
           "id": "ELA-REB-003-a",
@@ -564,7 +564,7 @@
       "auditFindings": [
         "RE:diagnostic:ELA-REB-003:1"
       ],
-      "revisionNotes": "Diagnostic version only (bank ELA-REB-003 is different content and is not touched). Fixed the comma splice \"The pronoun \"he\" is unclear, it could refer...\" with a semicolon, split the run-on revision examples into two sentences, and added the missing commas in the trap (\"their,\" which...; \"flag this, but\"). The trap no longer asserts the two people's gender, which the paragraph does not state; it says both could be referred to as \"he.\" Key B, all IDs, stem and choices unchanged."
+      "revisionNotes": "Diagnostic version only (bank ELA-REB-003 is different content and is not touched). Fixed the comma splice \"The pronoun \"he\" is unclear, it could refer...\" with a semicolon, split the run-on revision examples into two sentences, and added the missing commas in the trap (\"their,\" which...; \"flag this, but\"). The trap no longer asserts the two people's gender, which the paragraph does not state; it says both could be referred to as \"he.\" Key B, all IDs, stem and choices unchanged. Wording only, approved by Jed Dec 17: the trap says \"choose\" instead of \"flag\". Stem, choices and key unchanged."
     },
     {
       "id": "ELA-REB-005",

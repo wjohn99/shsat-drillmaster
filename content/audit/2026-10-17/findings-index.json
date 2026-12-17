@@ -1970,6 +1970,149 @@
    "severity": "low",
    "classification": "sourcing",
    "summary": "RE-P102 ancient-honey claim flagged for sourcing or replacement; not confirmed false by the audit."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-006:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-006"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: the trap says \"choose\" instead of \"flag\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-105:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-105"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-107:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-107"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-110:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-110"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"; the trap says \"choose\" instead of \"flag\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-112:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-112"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-114:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-114"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-115:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-115"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-117:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-117"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-126:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-126"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-128:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-128"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"; the trap says \"choose\" instead of \"flag\"."
+  },
+  {
+   "key": "WORD:bank:ELA-REB-140:1",
+   "source": "jed-approved-wording-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "ELA-REB-140"
+   ],
+   "recommendation": "revise",
+   "required": false,
+   "severity": "low",
+   "classification": "wording",
+   "summary": "Post-audit wording fix from the Dec 17 demo review: the trap says \"choose\" instead of \"flag\"."
   }
  ]
 }

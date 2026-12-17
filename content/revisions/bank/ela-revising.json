@@ -14,7 +14,7 @@
           "label": "A",
           "text": "sentence 1",
           "isCorrect": false,
-          "explanation": "Sentence 1 is correct. \"Traveled\" is past tense, which fits a trip that happened last summer."
+          "explanation": "Sentence 1 has no error. \"Traveled\" is past tense, which fits a trip that happened last summer."
         },
         {
           "id": "ELA-REB-004-b",
@@ -28,14 +28,14 @@
           "label": "C",
           "text": "sentence 3",
           "isCorrect": false,
-          "explanation": "Sentence 3 is correct. \"Photographed,\" \"kept,\" and \"observed\" are all past tense, like the rest of the paragraph."
+          "explanation": "Sentence 3 has no error. \"Photographed,\" \"kept,\" and \"observed\" are all past tense, like the rest of the paragraph."
         },
         {
           "id": "ELA-REB-004-d",
           "label": "D",
           "text": "sentence 4",
           "isCorrect": false,
-          "explanation": "Sentence 4 is correct. \"Had decided\" is the past perfect. It shows a decision that was complete by the end of the trip, which is still a time in the past, so it does not shift out of the past."
+          "explanation": "Sentence 4 has no error. \"Had decided\" is the past perfect. It shows a decision that was complete by the end of the trip, which is still a time in the past, so it does not shift out of the past."
         }
       ],
       "tags": [
@@ -51,7 +51,7 @@
         "RE:bank:ELA-REB-004:1",
         "RE:bank:ELA-REB-004:2"
       ],
-      "revisionNotes": "Bank version only. Restored the intended tense error in sentence 2 (\"woke\" -> \"wakes\"); the v1 paragraph had no tense error, so key B was unsupported. Every other sentence is unchanged and correct, so B (sentence 2) is now the one defensible answer and the repair is \"woke\". Choice texts and key are unchanged, so choice IDs are kept. Added solutionExplanation, commonTrap and an explanation for every choice. The diagnostic ELA-REB-004 is separate content and is not touched.",
+      "revisionNotes": "Bank version only. Restored the intended tense error in sentence 2 (\"woke\" -> \"wakes\"); the v1 paragraph had no tense error, so key B was unsupported. Every other sentence is unchanged and correct, so B (sentence 2) is now the one defensible answer and the repair is \"woke\". Choice texts and key are unchanged, so choice IDs are kept. Added solutionExplanation, commonTrap and an explanation for every choice. The diagnostic ELA-REB-004 is separate content and is not touched. Wording only, approved by Jed Dec 17: wrong-choice lines say \"has no error\" instead of \"is correct\". Stem, choices and key unchanged.",
       "reviewStatus": "provisional"
     },
     {
@@ -222,7 +222,7 @@
           "label": "A",
           "text": "sentence 1",
           "isCorrect": false,
-          "explanation": "Sentence 1 is correct. The comma before \"and\" joins two complete sentences, and there is no interrupting element that needs commas."
+          "explanation": "Sentence 1 has no error. The comma before \"and\" joins two complete sentences, and there is no interrupting element that needs commas."
         },
         {
           "id": "ELA-REB-124-b",
@@ -236,14 +236,14 @@
           "label": "C",
           "text": "sentence 3",
           "isCorrect": false,
-          "explanation": "Sentence 3 is correct. \"Which costs twenty dollars\" adds extra information about the one trip already identified, so commas are needed."
+          "explanation": "Sentence 3 has no error. \"Which costs twenty dollars\" adds extra information about the one trip already identified, so commas are needed."
         },
         {
           "id": "ELA-REB-124-d",
           "label": "D",
           "text": "sentence 4",
           "isCorrect": false,
-          "explanation": "Sentence 4 is correct. \"The trip coordinator\" is an appositive that renames Ms. Rivera, so it is set off by commas."
+          "explanation": "Sentence 4 has no error. \"The trip coordinator\" is an appositive that renames Ms. Rivera, so it is set off by commas."
         }
       ],
       "solutionExplanation": "Commas set off information that could be removed without changing the meaning of the sentence. Information that identifies which people or things are meant is not set off with commas. Sentence 1 tells the reader that most students have already returned their permission slips. So in sentence 2, \"who have not returned their permission slips\" picks out the smaller group of students who cannot board. Because the clause limits the meaning to those students, it must not be set off with commas.",
@@ -254,7 +254,7 @@
         "Jed Levine",
         "Claude"
       ],
-      "revisionNotes": "Sentence 1 now adds \", and most students have already returned their permission slips\", so the prompt itself rules out the all-students (nonrestrictive) reading of sentence 2. Only sentence 2 needs the restrictive-clause edit (remove the paired commas). Choice texts and key unchanged, so IDs kept. Choice A, choice B, solution and trap now cite the supplied premise instead of inventing it.",
+      "revisionNotes": "Sentence 1 now adds \", and most students have already returned their permission slips\", so the prompt itself rules out the all-students (nonrestrictive) reading of sentence 2. Only sentence 2 needs the restrictive-clause edit (remove the paired commas). Choice texts and key unchanged, so IDs kept. Choice A, choice B, solution and trap now cite the supplied premise instead of inventing it. Wording only, approved by Jed Dec 17: wrong-choice lines say \"has no error\" instead of \"is correct\". Stem, choices and key unchanged.",
       "createdAt": "2026-10-11T12:00:00Z",
       "contentVersion": 2,
       "changeType": "substantive",
@@ -346,21 +346,21 @@
           "label": "A",
           "text": "sentence 1",
           "isCorrect": false,
-          "explanation": "Sentence 1 is correct. \"The city council\" is the subject, \"voted\" is the verb, and \"to approve a new plan\" tells what the council voted to do."
+          "explanation": "Sentence 1 has no error. \"The city council\" is the subject, \"voted\" is the verb, and \"to approve a new plan\" tells what the council voted to do."
         },
         {
           "id": "ELA-REB-002-b",
           "label": "B",
           "text": "sentence 2",
           "isCorrect": false,
-          "explanation": "Sentence 2 is correct even though it begins with a modifier. \"Supported by years of traffic data and rider surveys\" describes the plan, and \"the plan\" comes right after the comma."
+          "explanation": "Sentence 2 has no error, even though it begins with a modifier. \"Supported by years of traffic data and rider surveys\" describes the plan, and \"the plan\" comes right after the comma."
         },
         {
           "id": "ELA-REB-002-c",
           "label": "C",
           "text": "sentence 3",
           "isCorrect": false,
-          "explanation": "Sentence 3 is correct. \"Several neighborhood groups\" is the subject of \"have raised,\" and the rest of the sentence tells what their concerns are."
+          "explanation": "Sentence 3 has no error. \"Several neighborhood groups\" is the subject of \"have raised,\" and the rest of the sentence tells what their concerns are."
         },
         {
           "id": "ELA-REB-002-d",
@@ -376,14 +376,14 @@
       "timeToSolve": 120,
       "createdAt": "2026-06-26T12:01:00Z",
       "solutionExplanation": "Check each sentence that begins with a modifying phrase. In sentence 2, \"Supported by years of traffic data and rider surveys\" is followed by \"the plan,\" and the plan really is supported by that data, so the sentence is correct. In sentence 4, \"Having studied the issue for nearly two years\" is followed by \"the final decision.\" The phrase describes someone who studied, and a decision cannot study anything. The sentence must name the people who did the studying, such as the council, right after the comma.",
-      "commonTrap": "Sentence 2 also begins with a long phrase and a comma, so students who flag every opening phrase may choose it. The test is not whether a sentence starts with a phrase but whether the phrase describes the noun right after the comma. The plan is supported by data, so sentence 2 works; the final decision did not study the issue, so sentence 4 does not.",
+      "commonTrap": "Sentence 2 also begins with a long phrase and a comma, so students who mark every opening phrase as an error may choose it. The test is not whether a sentence starts with a phrase but whether the phrase describes the noun right after the comma. The plan is supported by data, so sentence 2 works; the final decision did not study the issue, so sentence 4 does not.",
       "contentVersion": 2,
       "changeType": "feedback",
       "auditFindings": [
         "RE:bank:ELA-REB-002:1",
         "RE:bank:ELA-REB-002:2"
       ],
-      "revisionNotes": "Added solutionExplanation, commonTrap and per-choice explanations (v1 had none). Retagged RE-SEN/RE-APP to RE-MOD (primary) + RE-SEN: this is a misplaced-modifier item, not an apostrophe item. Stem, choices and key D unchanged.",
+      "revisionNotes": "Added solutionExplanation, commonTrap and per-choice explanations (v1 had none). Retagged RE-SEN/RE-APP to RE-MOD (primary) + RE-SEN: this is a misplaced-modifier item, not an apostrophe item. Stem, choices and key D unchanged. Wording only, approved by Jed Dec 17: wrong-choice lines say \"has no error\" instead of \"is correct\", and the trap says \"mark ... as an error\" instead of \"flag\". Stem, choices and key unchanged.",
       "reviewStatus": "provisional"
     },
     {
@@ -923,7 +923,7 @@
           "label": "A",
           "text": "sentence 1",
           "isCorrect": false,
-          "explanation": "Sentence 1 is correct. It has no punctuation inside the sentence that could be wrong."
+          "explanation": "Sentence 1 has no error. It has no punctuation inside the sentence that could be wrong."
         },
         {
           "id": "ELA-REB-129-b",
@@ -937,14 +937,14 @@
           "label": "C",
           "text": "sentence 3",
           "isCorrect": false,
-          "explanation": "Sentence 3 is correct. A comma follows the short introductory phrase \"Before that.\""
+          "explanation": "Sentence 3 has no error. A comma follows the short introductory phrase \"Before that.\""
         },
         {
           "id": "ELA-REB-129-d",
           "label": "D",
           "text": "sentence 4",
           "isCorrect": false,
-          "explanation": "Sentence 4 is correct. A comma follows the introductory word \"Today.\""
+          "explanation": "Sentence 4 has no error. A comma follows the introductory word \"Today.\""
         }
       ],
       "solutionExplanation": "When a semicolon is not separating items in a complex list, it works like a period: the words on each side must be able to stand alone as a sentence. In sentence 2, the words after the semicolon begin with \"hoping\" and have no subject or main verb. A comma should replace the semicolon.",
@@ -955,7 +955,7 @@
         "Jed Levine",
         "Claude"
       ],
-      "revisionNotes": "Semicolon rule limited to semicolons that join clauses; feedback acknowledges semicolons can separate complex list items (consistent with ELA-REB-130). Task and key unchanged.",
+      "revisionNotes": "Semicolon rule limited to semicolons that join clauses; feedback acknowledges semicolons can separate complex list items (consistent with ELA-REB-130). Task and key unchanged. Wording only, approved by Jed Dec 17: wrong-choice lines say \"has no error\" instead of \"is correct\". Stem, choices and key unchanged.",
       "createdAt": "2026-10-11T12:00:00Z",
       "contentVersion": 2,
       "changeType": "feedback",

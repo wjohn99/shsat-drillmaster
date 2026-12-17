@@ -1,0 +1,613 @@
+{
+  "track": "bank",
+  "description": "Wording-only fixes approved by Jed on Dec 17 (content/triage/2026-12-17-wording-fixes). Key, stem and choices unchanged.",
+  "questions": [
+    {
+      "id": "ELA-REB-006",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-PRO"
+      ],
+      "stem": "Which sentence of the paragraph should be revised to correct a vague pronoun?\n\n(1) After Elena interviewed Priya for the school newspaper, she realized that the article would need a stronger opening. (2) The first draft included several quotations about the robotics team's recent competition. (3) Elena decided to begin the article with a description of the final round. (4) This revision helped readers understand why the team's victory was so impressive.",
+      "choices": [
+        {
+          "id": "ELA-REB-006-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": true,
+          "explanation": "Correct. Two people, Elena and Priya, are named before \"she,\" so the reader cannot tell who realized the article needed a stronger opening. Revised: \"After Elena interviewed Priya for the school newspaper, Elena realized that the article would need a stronger opening.\""
+        },
+        {
+          "id": "ELA-REB-006-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no pronoun with an unclear referent. \"The robotics team's\" is a possessive noun, not a pronoun."
+        },
+        {
+          "id": "ELA-REB-006-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": false,
+          "explanation": "Sentence 3 names Elena directly and uses no pronoun."
+        },
+        {
+          "id": "ELA-REB-006-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "\"This revision\" clearly refers to Elena's decision in sentence 3 to rewrite the opening, so the reference is not vague."
+        }
+      ],
+      "solutionExplanation": "A pronoun is vague when the reader cannot tell which noun it replaces. In sentence 1, both Elena and Priya are named before the pronoun \"she,\" so \"she\" could refer to either person. Replacing \"she\" with \"Elena\" makes the sentence clear.",
+      "commonTrap": "Students often choose \"This revision\" in sentence 4 because they have learned to watch for \"this\" and \"that.\" But \"This revision\" points directly to the action in sentence 3. The error in sentence 1 is easy to miss because the sentence sounds natural. Two people named, then one pronoun, is the pattern to watch for.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "AS",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): the trap says \"choose\" instead of \"flag\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-006:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-105",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-MOD"
+      ],
+      "stem": "Which sentence contains an error in its construction and should be revised?\n\n(1) The High Line is a public park built on an old elevated railway on Manhattan's West Side. (2) Freight trains used the tracks until 1980, when the line was abandoned. (3) Covered in wildflowers and weeds, two local residents saw the abandoned tracks as a chance to create something new. (4) Their campaign to save the structure led to the park's opening in 2009.",
+      "choices": [
+        {
+          "id": "ELA-REB-105-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. \"Built on an old elevated railway\" sits right after \"a public park,\" which is what was built."
+        },
+        {
+          "id": "ELA-REB-105-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The clause \"when the line was abandoned\" clearly refers to the year 1980."
+        },
+        {
+          "id": "ELA-REB-105-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. The opening phrase \"Covered in wildflowers and weeds\" should describe the tracks, but the noun right after the comma is \"two local residents.\" The sentence says the residents were covered in weeds. Revised: \"Two local residents saw the abandoned tracks, which were covered in wildflowers and weeds, as a chance to create something new.\""
+        },
+        {
+          "id": "ELA-REB-105-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. \"Their\" clearly refers to the two residents in sentence 3."
+        }
+      ],
+      "solutionExplanation": "An introductory modifier describes the noun that comes right after the comma. In sentence 3, \"Covered in wildflowers and weeds\" is followed by \"two local residents,\" so the sentence illogically says the residents were covered in weeds. The phrase must be placed next to \"the abandoned tracks.\"",
+      "commonTrap": "Readers automatically connect \"covered in wildflowers and weeds\" to the tracks because that is what makes sense, so the sentence seems fine. Always check the noun right after an introductory phrase. Grammar follows position, not common sense.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-105:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-107",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-MOD"
+      ],
+      "stem": "Which sentence contains an error in its construction and should be revised?\n\n(1) In 1964, the World's Fair opened in Flushing Meadows Corona Park with exhibits from dozens of countries. (2) Visitors could ride a monorail, watch early computer demonstrations, and see a giant steel globe called the Unisphere. (3) After standing in the park for more than half a century, many New Yorkers now see the Unisphere as a symbol of Queens itself. (4) The globe, which is about twelve stories tall, remains one of the most photographed landmarks in the borough.",
+      "choices": [
+        {
+          "id": "ELA-REB-107-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. The phrase \"with exhibits from dozens of countries\" describes how the fair opened."
+        },
+        {
+          "id": "ELA-REB-107-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The three verbs in the list, \"ride,\" \"watch,\" and \"see,\" are parallel, and all follow \"could.\""
+        },
+        {
+          "id": "ELA-REB-107-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. \"After standing in the park for more than half a century\" should describe the Unisphere, but the noun after the comma is \"many New Yorkers.\" The sentence says the New Yorkers stood in the park for more than fifty years. Revised: \"After standing in the park for more than half a century, the Unisphere is now seen by many New Yorkers as a symbol of Queens itself.\""
+        },
+        {
+          "id": "ELA-REB-107-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. The clause \"which is about twelve stories tall\" is set off by commas and clearly describes \"The globe.\""
+        }
+      ],
+      "solutionExplanation": "An introductory phrase must describe the subject that follows the comma. In sentence 3, the subject is \"many New Yorkers,\" but it was the Unisphere that stood in the park all those years. Making \"the Unisphere\" the subject of the main clause fixes the dangling modifier.",
+      "commonTrap": "This error is hard to hear because the sentence mentions the Unisphere later, so the meaning feels clear. Students may instead pick sentence 4 because of its interrupting clause. Always test the noun directly after an opening -ing phrase: did the New Yorkers stand in the park for half a century? No, so the modifier dangles.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-107:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-110",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-TEN"
+      ],
+      "stem": "Which sentence should be revised to correct an inappropriate shift in verb tense?\n\n(1) Every fall, monarch butterflies leave the northeastern United States and begin a journey of up to 3,000 miles to central Mexico. (2) Scientists have learned that the butterflies use the position of the sun, along with an internal clock, to stay on course. (3) Along the way, the monarchs stopped to feed on nectar from goldenrod, asters, and other late-blooming flowers. (4) By the time they reach the mountain forests of Mexico, some have been traveling for more than two months.",
+      "choices": [
+        {
+          "id": "ELA-REB-110-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 uses the present tense \"leave\" and \"begin\" to describe something that happens \"every fall.\" This sets the tense for the paragraph."
+        },
+        {
+          "id": "ELA-REB-110-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The present perfect \"have learned\" describes knowledge scientists gained in the past that is still true, and \"use\" stays in the present."
+        },
+        {
+          "id": "ELA-REB-110-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. \"Stopped\" is past tense, but the paragraph describes a migration that happens every year, in the present tense. Revised: \"Along the way, the monarchs stop to feed on nectar from goldenrod, asters, and other late-blooming flowers.\""
+        },
+        {
+          "id": "ELA-REB-110-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. \"Reach\" is present tense, and \"have been traveling\" correctly shows an action that continues up to that moment."
+        }
+      ],
+      "solutionExplanation": "The paragraph describes a yearly event, so it uses the present tense: \"leave,\" \"begin,\" \"use,\" and \"reach.\" Sentence 3 shifts to the past tense \"stopped\" for no reason. Changing it to \"stop\" fixes the error. The perfect tenses in sentences 2 and 4 are not shifts, because they show how earlier actions connect to the present.",
+      "commonTrap": "Students often choose sentence 2 or sentence 4 because \"have learned\" and \"have been traveling\" look different from the simple present. But perfect tenses are allowed when they show time relationships. The real shift is the simple past \"stopped\" in a paragraph about something that happens every year.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"; the trap says \"choose\" instead of \"flag\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-110:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-112",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-RUN"
+      ],
+      "stem": "Which sentence contains an error in its construction and should be revised?\n\n(1) The Staten Island Ferry carries tens of thousands of passengers across New York Harbor every day. (2) The trip between St. George and Whitehall takes about twenty-five minutes. (3) The ride is free, many tourists take it just to see the Statue of Liberty from the water. (4) Commuters, on the other hand, often use the time to read or rest before work.",
+      "choices": [
+        {
+          "id": "ELA-REB-112-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 is a single complete sentence with the subject \"The Staten Island Ferry\" and the verb \"carries.\""
+        },
+        {
+          "id": "ELA-REB-112-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 is a single complete sentence with the subject \"The trip\" and the verb \"takes.\""
+        },
+        {
+          "id": "ELA-REB-112-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. \"The ride is free\" and \"many tourists take it just to see the Statue of Liberty from the water\" are both complete sentences, and only a comma joins them. Revised: \"Because the ride is free, many tourists take it just to see the Statue of Liberty from the water.\""
+        },
+        {
+          "id": "ELA-REB-112-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. \"On the other hand\" is an interrupting phrase set off by commas, and the sentence has one subject, \"Commuters,\" and one verb, \"use.\""
+        }
+      ],
+      "solutionExplanation": "A comma splice joins two complete sentences with only a comma. In sentence 3, \"The ride is free\" could stand alone, and so could \"many tourists take it....\" To fix the error, add a conjunction (\", so\"), use a semicolon, or make one clause dependent (\"Because the ride is free, ...\").",
+      "commonTrap": "Students may pick sentence 4 because it has two commas in the middle. But those commas set off a short phrase, not a second sentence. Test each part around a comma: if both sides could stand alone, the comma is not enough.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-112:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-114",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-RUN",
+        "RE-SEM"
+      ],
+      "stem": "Which sentence contains an error in its construction and should be revised?\n\n(1) Shirley Chisholm was born in Brooklyn but spent part of her childhood in Barbados, where she lived with her grandmother. (2) After graduating from Brooklyn College, she worked as a teacher and later directed a child care center. (3) In 1968, she became the first Black woman elected to the United States Congress. (4) She ran for president in 1972, however, she did not win the Democratic nomination.",
+      "choices": [
+        {
+          "id": "ELA-REB-114-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. \"But\" joins two verbs that share the subject \"Shirley Chisholm,\" and the \"where\" clause correctly describes Barbados."
+        },
+        {
+          "id": "ELA-REB-114-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The introductory phrase is followed by \"she,\" the person who graduated, and \"worked\" and \"directed\" are parallel verbs."
+        },
+        {
+          "id": "ELA-REB-114-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": false,
+          "explanation": "Sentence 3 is a single complete sentence with a short introductory phrase."
+        },
+        {
+          "id": "ELA-REB-114-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": true,
+          "explanation": "Correct. \"She ran for president in 1972\" and \"she did not win the Democratic nomination\" are complete sentences. \"However\" is not a conjunction, so commas cannot join the two. Revised: \"She ran for president in 1972; however, she did not win the Democratic nomination.\""
+        }
+      ],
+      "solutionExplanation": "Words such as \"however,\" \"therefore,\" and \"moreover\" are transition words, not conjunctions. When one of them begins a second complete sentence, the first sentence must end with a period or a semicolon. Sentence 4 uses only a comma before \"however,\" so it is a comma splice.",
+      "commonTrap": "Sentence 4 looks properly punctuated because \"however\" is often set off by commas when it interrupts a single sentence. Here, though, it sits between two complete sentences. Students who check only whether \"however\" has commas around it miss the splice.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-114:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-115",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-SVA"
+      ],
+      "stem": "Which sentence should be revised to correct an error in subject-verb agreement?\n\n(1) The Bronx Zoo is one of the largest city zoos in the United States. (2) Each year, millions of visitors walk its paths to see animals from around the world. (3) The zoo's gorillas lives in a rain forest exhibit called Congo Gorilla Forest. (4) Many visitors say that watching the gorillas is the highlight of their trip.",
+      "choices": [
+        {
+          "id": "ELA-REB-115-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. The singular subject \"The Bronx Zoo\" takes the singular verb \"is.\""
+        },
+        {
+          "id": "ELA-REB-115-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The plural subject \"millions of visitors\" takes the plural verb \"walk.\""
+        },
+        {
+          "id": "ELA-REB-115-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. The subject \"gorillas\" is plural, but \"lives\" is a singular verb. Revised: \"The zoo's gorillas live in a rain forest exhibit called Congo Gorilla Forest.\""
+        },
+        {
+          "id": "ELA-REB-115-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. The subject of \"is\" is \"watching the gorillas,\" an activity, which is singular. \"Many visitors\" correctly takes \"say.\""
+        }
+      ],
+      "solutionExplanation": "A verb must agree in number with its subject. In sentence 3, the subject is \"gorillas,\" which is plural, so the verb must be \"live,\" not \"lives.\" The word \"zoo's\" is a possessive that describes the gorillas. It is not the subject.",
+      "commonTrap": "Sentence 4 is tempting because \"gorillas is\" appears side by side. But the subject of \"is\" is the activity \"watching the gorillas,\" which is singular. Find the true subject before judging the verb.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-115:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-117",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-SVA"
+      ],
+      "stem": "Which sentence should be revised to correct an error in subject-verb agreement?\n\n(1) The collection of letters, photographs, and diaries donated to the library last year offers a rare look at life in nineteenth-century Brooklyn. (2) Among the most fascinating items is a journal kept by a young ferry captain. (3) Each of the journal's entries describe the weather, the passengers, and the condition of the East River. (4) Historians who have studied the collection say it is one of the most valuable gifts the library has ever received.",
+      "choices": [
+        {
+          "id": "ELA-REB-117-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. The subject is \"The collection,\" which is singular, so \"offers\" agrees with it. \"Letters, photographs, and diaries\" are inside a prepositional phrase and are not the subject."
+        },
+        {
+          "id": "ELA-REB-117-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The sentence is inverted: the subject \"a journal\" comes after the verb. \"A journal\" is singular, so \"is\" is correct."
+        },
+        {
+          "id": "ELA-REB-117-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. The subject is \"Each,\" which is always singular, so the verb must be \"describes.\" The plural word \"entries\" is part of the phrase \"of the journal's entries\" and is not the subject. Revised: \"Each of the journal's entries describes the weather, the passengers, and the condition of the East River.\""
+        },
+        {
+          "id": "ELA-REB-117-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. The plural subject \"Historians\" takes \"say,\" and \"the library has\" also agrees."
+        }
+      ],
+      "solutionExplanation": "To check agreement, cross out phrases that come between the subject and the verb. In sentence 3, removing \"of the journal's entries\" leaves \"Each describe,\" which is wrong because \"each\" is singular. The verb should be \"describes.\"",
+      "commonTrap": "Sentence 1 is the trap. A list of plural nouns sits right before \"offers,\" so the singular verb sounds wrong. But the subject is \"The collection.\" Sentence 2 is a second trap because its subject comes after the verb. In both, the verb agrees with the true subject.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-117:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-126",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-COLN"
+      ],
+      "stem": "Which sentence should be revised to correct an error in punctuation?\n\n(1) The Lunar New Year parade in Manhattan's Chinatown draws huge crowds each winter. (2) The parade includes: lion dancers, marching bands, and colorful floats. (3) Before the parade begins, firecrackers are set off to scare away bad luck. (4) Many families also visit relatives and share special meals during the holiday.",
+      "choices": [
+        {
+          "id": "ELA-REB-126-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. The apostrophe in \"Manhattan's\" shows possession, and the sentence needs no other punctuation."
+        },
+        {
+          "id": "ELA-REB-126-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": true,
+          "explanation": "Correct. A colon must follow a complete sentence. \"The parade includes\" is not complete, because \"includes\" needs an object. Revised: \"The parade includes lion dancers, marching bands, and colorful floats.\""
+        },
+        {
+          "id": "ELA-REB-126-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": false,
+          "explanation": "Sentence 3 has no error. A comma follows the introductory clause \"Before the parade begins.\""
+        },
+        {
+          "id": "ELA-REB-126-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no error. \"Visit\" and \"share\" are joined by \"and,\" and no punctuation is needed."
+        }
+      ],
+      "solutionExplanation": "A colon can introduce a list only after a complete sentence. In sentence 2, the colon comes right after the verb \"includes,\" splitting the verb from its objects. Removing the colon fixes the error. Another fix would be \"The parade includes several attractions: lion dancers, marching bands, and colorful floats.\"",
+      "commonTrap": "Students often think a colon belongs before every list. A colon is correct only when the words before it could stand alone as a sentence.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-126:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-128",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-COLN"
+      ],
+      "stem": "Which sentence should be revised to correct an error in punctuation?\n\n(1) The Holland Tunnel, which opened in 1927, was the first tunnel under the Hudson River built for cars. (2) Its engineers faced a serious problem: exhaust from thousands of cars could poison the drivers inside. (3) To solve it, they designed huge ventilation buildings with fans that could replace the air every ninety seconds. (4) The tunnel's design was so successful that it became a model for: tunnels in other cities around the world.",
+      "choices": [
+        {
+          "id": "ELA-REB-128-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no error. The clause \"which opened in 1927\" adds extra information and is set off by commas on both sides."
+        },
+        {
+          "id": "ELA-REB-128-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no error. The words before the colon form a complete sentence, and the words after it explain what the problem was."
+        },
+        {
+          "id": "ELA-REB-128-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": false,
+          "explanation": "Sentence 3 has no error. A comma follows the introductory phrase \"To solve it,\" and \"it\" clearly refers to the problem in sentence 2."
+        },
+        {
+          "id": "ELA-REB-128-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": true,
+          "explanation": "Correct. The colon comes after the preposition \"for,\" splitting it from its object. \"It became a model for\" is not a complete sentence. Revised: \"The tunnel's design was so successful that it became a model for tunnels in other cities around the world.\""
+        }
+      ],
+      "solutionExplanation": "A colon must follow a complete sentence. In sentence 2, \"Its engineers faced a serious problem\" can stand alone, so the colon correctly introduces an explanation. In sentence 4, the colon comes after \"for,\" and the words before it cannot stand alone. Removing the colon fixes the error.",
+      "commonTrap": "Sentence 2 is the trap. Students who think colons are rare or only for lists may choose it. But a colon can introduce an explanation as long as a complete sentence comes before it, as it does in sentence 2.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): wrong-choice lines that began \"Sentence N is correct\" now say \"has no error\"; the trap says \"choose\" instead of \"flag\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-128:1"
+      ]
+    },
+    {
+      "id": "ELA-REB-140",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-CL"
+      ],
+      "stem": "Which sentence should be revised to eliminate unnecessary words?\n\n(1) Every year, the Village Halloween Parade winds up Sixth Avenue in Manhattan. (2) Thousands of marchers in costume walk beside enormous puppets operated by teams of volunteers. (3) The parade first began in 1974 as a small walk organized by a puppet maker for his children and neighbors. (4) Today, it attracts as many as two million spectators.",
+      "choices": [
+        {
+          "id": "ELA-REB-140-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no unnecessary words. \"Every year\" tells how often the parade happens, and \"Sixth Avenue in Manhattan\" tells where."
+        },
+        {
+          "id": "ELA-REB-140-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": false,
+          "explanation": "Sentence 2 has no unnecessary words. Each phrase adds a new detail about the marchers or the puppets."
+        },
+        {
+          "id": "ELA-REB-140-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": true,
+          "explanation": "Correct. \"Began\" already means \"started for the first time,\" so \"first\" repeats the idea. Revised: \"The parade began in 1974 as a small walk organized by a puppet maker for his children and neighbors.\""
+        },
+        {
+          "id": "ELA-REB-140-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no unnecessary words. \"Today\" sets up a contrast with the parade's small beginning, and \"as many as two million\" gives the size of the crowd."
+        }
+      ],
+      "solutionExplanation": "A redundancy uses two words that mean the same thing. In sentence 3, \"first began\" is redundant, because anything that began did so for the first time. Deleting \"first\" makes the sentence concise without losing meaning.",
+      "commonTrap": "\"First began\" is so common in speech that it sounds natural, so students skip over it. Students may instead choose sentence 2 because it is long. Length is not the problem. Repeated meaning is.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Wording only, approved by Jed Dec 17 (Claude chat demo review): the trap says \"choose\" instead of \"flag\". Stem, choices, key and choice IDs unchanged.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:bank:ELA-REB-140:1"
+      ]
+    }
+  ]
+}
