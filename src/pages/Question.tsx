@@ -625,6 +625,10 @@ export default function Question() {
                     isCorrect={isAnswerCorrect()}
                     selectedChoiceIds={getSelectedChoiceIds(question, getUserAnswer())}
                     showSkillToImprove={!viewAs && showsSkillToImprove(profile?.role)}
+                    skillWorksheetBuilder={
+                      !viewAs && (profile?.role === "tutor" || profile?.role === "demo")
+                    }
+                    skillWorksheetReturnTo={`/question/${question.id}`}
                   />
                 )}
 

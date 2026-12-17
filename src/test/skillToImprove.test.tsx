@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { MemoryRouter } from "react-router-dom";
 import type { Question } from "@/types";
 import { showsSkillToImprove } from "@/lib/questionExplanation";
 import { QuestionSolutionPanel } from "@/components/question/QuestionSolutionPanel";
@@ -71,6 +72,23 @@ describe("QuestionSolutionPanel skills", () => {
     render(<QuestionSolutionPanel question={skillQuestion} showSkillToImprove />);
     expect(screen.getByText("Skill to improve")).toBeTruthy();
     expect(screen.getByText("Linear equations")).toBeTruthy();
+  });
+
+  it("lets a tutor build a worksheet from the skill with no student picked", () => {
+    render(
+      <MemoryRouter>
+        <QuestionSolutionPanel question={skillQuestion} showSkillToImprove skillWorksheetBuilder />
+      </MemoryRouter>,
+    );
+    expect(screen.getByText("Select one or more skills, then build a worksheet on them.")).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Build worksheet" }).hasAttribute("disabled")).toBe(true);
+    fireEvent.click(screen.getByRole("button", { name: "Linear equations" }));
+    expect(screen.getByRole("link", { name: "Build worksheet" }).getAttribute("href")).toBe("/worksheets");
+  });
+
+  it("keeps the plain skill list when worksheet tools are off", () => {
+    render(<QuestionSolutionPanel question={skillQuestion} showSkillToImprove />);
+    expect(screen.queryByText("Build worksheet")).toBeNull();
   });
 });
 

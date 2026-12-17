@@ -453,7 +453,8 @@ export async function ensureDemoSandbox(ownerUid: string): Promise<WorkspaceBoar
     }
   }
 
-  await ensureDemoSampleHomework(ownerUid, tutorName);
+  // The sample homework link is optional; never block the demo class on it.
+  await ensureDemoSampleHomework(ownerUid, tutorName).catch(() => undefined);
 
   return fetchDemoOwnedBoards(ownerUid);
 }
@@ -527,8 +528,14 @@ async function ensureDemoSampleHomework(ownerUid: string, uploaderName: string):
     "attachments",
     DEMO_SAMPLE_HOMEWORK_ATTACHMENT_ID,
   );
-  const attachmentSnap = await getDoc(attachmentRef);
-  if (attachmentSnap.exists()) return;
+  // The rules deny a read of a missing attachment (resource is null), so treat a denial as missing.
+  let attachmentExists = false;
+  try {
+    attachmentExists = (await getDoc(attachmentRef)).exists();
+  } catch {
+    attachmentExists = false;
+  }
+  if (attachmentExists) return;
 
   const user = getFirebaseAuth().currentUser;
   if (!user) return;
