@@ -372,6 +372,20 @@
       "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
       "evidence": "Pearson map audit, Dec 16-17, 2026; hidden at Jed's direction Dec 17, 2026",
       "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-123",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item: topic and facts taken from an official Pearson passage. Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "MATH-GEO-101",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item: a near-twin of an older official item. Hidden until a reviewed rewrite replaces it.",
+      "evidence": "Independent audit sample, Dec 17, 2026; hidden at Jed's direction",
+      "clearedByContentVersion": 2
     }
   ]
 }
