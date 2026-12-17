@@ -26,6 +26,8 @@ type QuestionSolutionPanelProps = {
   showSkillToImprove?: boolean;
   /** When set, selected skills open a custom worksheet for this student. */
   skillWorksheetStudentUid?: string;
+  /** Tutor tools: selected skills open the worksheet builder even with no student picked yet. */
+  skillWorksheetBuilder?: boolean;
   skillWorksheetReturnTo?: string;
   chosenAnswerLead?: string;
   selectedChoiceLabel?: string;
@@ -39,7 +41,7 @@ function SkillWorksheetPicker({
   returnTo,
   skills,
 }: {
-  studentUid: string;
+  studentUid?: string;
   returnTo?: string;
   skills: Tag[];
 }) {
@@ -54,7 +56,9 @@ function SkillWorksheetPicker({
   return (
     <>
       <p className="text-sm text-muted-foreground">
-        Select one or more skills, then build a worksheet for this student.
+        {studentUid
+          ? "Select one or more skills, then build a worksheet for this student."
+          : "Select one or more skills, then build a worksheet on them."}
       </p>
       <div className="flex flex-wrap gap-2">
         {skills.map((skill) => {
@@ -162,6 +166,7 @@ export function QuestionSolutionPanel({
   selectedChoiceIds = [],
   showSkillToImprove = false,
   skillWorksheetStudentUid,
+  skillWorksheetBuilder = false,
   skillWorksheetReturnTo,
   chosenAnswerLead = "You chose",
   selectedChoiceLabel = "Your answer",
@@ -272,7 +277,7 @@ export function QuestionSolutionPanel({
             <Target className="h-4 w-4 text-primary" aria-hidden />
             Skill to improve
           </h5>
-          {skillWorksheetStudentUid ? (
+          {skillWorksheetStudentUid || skillWorksheetBuilder ? (
             <SkillWorksheetPicker
               key={question.id}
               studentUid={skillWorksheetStudentUid}
