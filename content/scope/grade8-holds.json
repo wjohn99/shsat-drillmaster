@@ -813,6 +813,41 @@
       "reason": "Too close to an official Pearson item (setup and steps match with only names or numbers changed). Hidden until a reviewed rewrite replaces it.",
       "evidence": "Strict skill re-check after the second audit sample, Dec 17, 2026; twin of 2023-24 Form A Item 101",
       "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-RE-113",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (the wrong answers rebuild the official item's wrong answers one for one, with its setup or key position). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "ELA mirror check, Dec 17, 2026; Form D Passage Set 6 Item 1: all three wrong answers mirror the official ones and the key sits in the same position",
+      "clearedByContentVersion": 2
+    },
+    {
+      "id": "ELA-REB-003",
+      "track": "bank",
+      "reason": "Too close to an official Pearson item (the wrong answers rebuild the official item's wrong answers one for one, with its setup or key position). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "ELA mirror check, Dec 17, 2026; Form A Standalone Item 1: copies the official paragraph layout and two of its distractor sentences",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-003",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (the wrong answers rebuild the official item's wrong answers one for one, with its setup or key position). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "ELA mirror check, Dec 17, 2026; Form A Standalone Item 1: copies the official paragraph layout and two of its distractor sentences",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "ELA-REB-005",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (the wrong answers rebuild the official item's wrong answers one for one, with its setup or key position). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "ELA mirror check, Dec 17, 2026; Form B Standalone Item 2: two wrong answers reuse the official item's exact traps",
+      "clearedByContentVersion": 3
+    },
+    {
+      "id": "RE-DX-P1-Q5",
+      "track": "diagnostic",
+      "reason": "Too close to an official Pearson item (the wrong answers rebuild the official item's wrong answers one for one, with its setup or key position). Hidden until a reviewed rewrite replaces it.",
+      "evidence": "ELA mirror check, Dec 17, 2026; Form D Passage Set 6 Item 2: copies the official setup, and two wrong answers fail for the official reasons",
+      "clearedByContentVersion": 2
     }
   ]
 }
