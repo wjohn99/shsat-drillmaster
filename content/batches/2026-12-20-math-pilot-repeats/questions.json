@@ -53,7 +53,7 @@
     "skill": "Use a three-part ratio and the known count for one part to find the combined count of the other two parts."
    },
    "matchType": "close",
-   "originalityNote": "C 24 (an exact reprint of 2022-23 Form A, Item 88) gives a three-part ratio for the kinds of works in an art show, the count for the middle term, and asks for the combined count of the other two kinds. This item keeps that skill and those two steps (find one part, then multiply by the sum of the two other parts) with a bake sale setting, the ratio 4:9:2, and a known count of 72, stated before the ratio. No numbers are shared. The older three-part ratio items on the 2017-18 to 2021-22 forms (a coin alloy by weight, paper clip colors, and segments on a number line) were checked and use different settings and numbers. Labeled close because it keeps the source's structure. Nearest bank items, MATH-NUM-009 and MATH-APP-204, use two-part ratios, and MATH-NUM-115 combines two ratios that share a term.",
+   "originalityNote": "C 24 (exact reprint of 2022-23 Form A, Item 88): three-part ratio with the count for one part known; find the value of one part, then the combined count of the other two parts. This item keeps that skill and those two steps with a bake sale setting, the ratio 4:9:2, and a known count of 72, stated before the ratio. The other three-part ratio items on the 2017-18 to 2021-22 forms were checked and differ in setting and numbers. Labeled close because it keeps the source's structure. Nearest bank items, MATH-NUM-009 and MATH-APP-204, use two-part ratios, and MATH-NUM-115 combines two ratios that share a term.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -117,7 +117,7 @@
     "skill": "Find how many are in both of two overlapping groups from the group sizes and the total, then write that number as a fraction of the total."
    },
    "matchType": "loose",
-   "originalityNote": "D 17 (an exact reprint of 2022-23 Form B, Item 76) gives the total of a school's members of two overlapping groups and the size of each group, and asks what fraction of the total belongs to both. This item keeps that skill and both steps (find the overlap by adding the groups and subtracting the total, then divide by the total) with park cleanup volunteers and new numbers (72, 40, and 50; overlap 18). The choices use different mistakes from the source's (exactly one site, only one site, and a fraction of one group). Labeled loose because the trap set differs: only the overlap divided by one group (9/25) is shared with the source; exactly one site (3/4) and river only (11/36) are new. Nearest bank item, MATH-DAT-220 (campers in canoeing and archery), gives a neither count and asks how many are in exactly one activity.",
+   "originalityNote": "D 17 (exact reprint of 2022-23 Form B, Item 76): two overlapping groups with the total and each group's size given; find the overlap by adding the groups and subtracting the total, then write it as a fraction of the total. This item keeps that skill and both steps with park cleanup volunteers and the numbers 72, 40, and 50 (overlap 18). Labeled loose because the trap set differs: only dividing the overlap by one group instead of the total (9/25) is a source trap type; exactly one site (3/4) and one site only (11/36) are new. Nearest bank item, MATH-DAT-220 (campers in canoeing and archery), gives a neither count and asks how many are in exactly one activity.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -171,7 +171,7 @@
     "skill": "Find the total of a survey group from the sizes of two overlapping groups, the overlap, and the number in neither group."
    },
    "matchType": "close",
-   "originalityNote": "A 4 (Kenny Tan's map: 2018-19 Form A, Item 61; the same item is also in the 2017-18 and 2021-22 Form A text) surveys students about two kinds of pets and gives each count, the overlap, and the number with neither, then asks for the total surveyed. This item keeps the skill, the grid-in format and the same steps (add the two groups, subtract the overlap, and add the neither group) with a hiking club and two trails, and new numbers (31, 26, 12, and 8; total 53). The counts are given in one sentence rather than a list. Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-218 (a music school), gives the total and asks for the neither group, which reverses the steps.",
+   "originalityNote": "A 4 (Kenny Tan's map: 2018-19 Form A, Item 61; the same item is also in the 2017-18 and 2021-22 Form A text): two overlapping groups with each count, the overlap, and the number in neither given; find the total by adding the two groups, subtracting the overlap, and adding the neither group. This item keeps the skill, the grid-in format and those steps with a hiking club and two trails, and the numbers 31, 26, 12, and 8 (total 53), with the counts given in one sentence. Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-218 (a music school), gives the total and asks for the neither group, which reverses the steps.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -234,7 +234,7 @@
     "skill": "Count the unordered pairs that can be chosen from a set of distinct objects."
    },
    "matchType": "loose",
-   "originalityNote": "A 29 (Kenny Tan's map: 2018-19 Form A, Item 91; also in the 2017-18 and 2021-22 Form A text) asks how many pairs can be chosen from a small set of different foods. This item keeps that skill and its steps (ordered count, then divide by 2) with science fair projects, identical ribbons, and a set of 8 (answer 28). Labeled loose because the trap set differs: only the ordered-count trap (56) is shared with the source; the other two traps (one project's partners only, adding instead of multiplying) are new, and the key letter differs. The older 2017-18 Form B pizza item, which counts 2 of 7 toppings with 3 sizes, was checked: this item has no sizes, no food, and a different set size. Nearest bank item, MATH-DAT-215, chooses groups of 3 clubs from 5.",
+   "originalityNote": "A 29 (Kenny Tan's map: 2018-19 Form A, Item 91; the same item is also in the 2017-18 and 2021-22 Form A text): count the unordered pairs that can be chosen from a set of distinct objects (ordered count, then divide by 2). This item keeps that skill and those steps with science fair projects, identical ribbons, and a set of 8 (answer 28). Labeled loose because the trap set differs: only forgetting to divide by 2 (56) is a source trap type; counting one object's partners only and adding instead of multiplying are new, and the key letter differs. A 2017-18 Form B same-skill item was also checked; it has a different structure and numbers. Nearest bank item, MATH-DAT-215, chooses groups of 3 clubs from 5.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -298,7 +298,7 @@
     "skill": "Use a random sample to predict how many items in the rest of a population (not counting the sample) have a trait, when the sample gives the count without the trait."
    },
    "matchType": "loose",
-   "originalityNote": "C 39 (an exact reprint of 2022-23 Form A, Item 105) gives the size of a shipment, a random sample with a count of damaged items, and asks for the predicted number of undamaged items outside the sample. This item keeps that skill and every step (complement count in the sample, size of the rest of the population, and multiply by the sample rate) with bread loaves checked for weight and new numbers (330, 30, and 4; answer 260). Labeled loose because the stem opens with the sample rather than the population, and the trap set differs: only one source trap (the defect count outside the sample) is kept; the other two are new errors in removing the sample (subtracting it twice, or subtracting all 30 loaves from the whole-population prediction). The older 2019-20 Form A essay item, which predicts for a whole grade from a table, was checked and differs. Nearest bank item, MATH-DAT-222 (eighth graders who bike), predicts for the whole population, including the sample.",
+   "originalityNote": "C 39 (exact reprint of 2022-23 Form A, Item 105): random sample with the count lacking a trait given; predict how many in the rest of the population (not counting the sample) have the trait, using the complement count in the sample, the size of the rest of the population, and the sample rate. This item keeps that skill and every step with bread loaves checked for weight and the numbers 330, 30, and 4 (answer 260). Labeled loose because the stem opens with the sample rather than the population, and the trap set differs: only one source trap type (predicting the count lacking the trait) is kept; the other two are new errors in removing the sample (subtracting it twice, or subtracting all 30 loaves from the whole-population prediction). A 2019-20 Form A same-skill item was also checked and differs. Nearest bank item, MATH-DAT-222 (eighth graders who bike), predicts for the whole population, including the sample.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -362,7 +362,7 @@
     "skill": "Choose the calculation that converts a rate to new units of amount and time."
    },
    "matchType": "loose",
-   "originalityNote": "A 2 (Kenny Tan's map: 2018-19 Form A, Item 86; also in the 2017-18 and 2021-22 Form A text) asks which calculation converts a vehicle's speed in miles per hour to feet per second. This item keeps that skill, the format (pick the expression that does both unit changes), and a two-stage time change, with a glacier, feet to inches, and days to minutes (24 × 60 = 1,440, not 3,600). Labeled loose because the trap set differs: only the divide-by-60 trap is shared with the source; the other traps (dividing by 24 only, multiplying by 1,440) are new, and the key letter differs. Nearest bank items, MATH-APP-220 (a snail's speed in inches per hour) and MATH-APP-210 and MATH-APP-016 (leaky faucets), ask for a number, not an expression.",
+   "originalityNote": "A 2 (Kenny Tan's map: 2018-19 Form A, Item 86; the same item is also in the 2017-18 and 2021-22 Form A text): choose the calculation that converts a rate to new units of amount and time, with a two-stage time change. This item keeps that skill and format with a glacier, feet to inches, and days to minutes (24 × 60 = 1,440). Labeled loose because the trap set differs: only dividing by 60 alone is a source trap type; dividing by 24 only and multiplying by 1,440 are new, and the key letter differs. Nearest bank items, MATH-APP-220 (a snail's speed in inches per hour) and MATH-APP-210 and MATH-APP-016 (leaky faucets), ask for a number, not an expression.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -425,7 +425,7 @@
     "skill": "Use the greatest common factor of two lengths to find the largest equal squares that fill a rectangle exactly."
    },
    "matchType": "close",
-   "originalityNote": "D 49 (an exact reprint of 2022-23 Form B, Item 111) has a rectangle of cloth cut into equal squares with nothing left over and asks for the largest possible side. This item keeps that skill and its steps (factor both lengths, take the greatest common factor) with a wall covered by tiles and new lengths (84 and 126; answer 42). The older 2020-21 and 2024-25 Form B kitchen floor item, which counts tiles of a given size, was checked and tests a different skill. Labeled close because it keeps the source's structure. Nearest bank item, MATH-NUM-205 (pencils and erasers in gift bags), uses the GCF to count equal groups, not to size a square.",
+   "originalityNote": "D 49 (exact reprint of 2022-23 Form B, Item 111): use the greatest common factor of two lengths to find the largest equal squares that fill a rectangle exactly (factor both lengths, take the GCF). This item keeps that skill and those steps with a wall covered by tiles and the lengths 84 and 126 (answer 42). A 2020-21 and 2024-25 Form B item was also checked; it tests a different skill. Labeled close because it keeps the source's structure. Nearest bank item, MATH-NUM-205 (pencils and erasers in gift bags), uses the GCF to count equal groups, not to size a square.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -479,7 +479,7 @@
     "skill": "Count the arrangements of a set of different symbols when each is used exactly once."
    },
    "matchType": "close",
-   "originalityNote": "B 5 (Kenny Tan's map: 2018-19 Form B, Item 58; also in the 2017-18 and 2021-22 Form B text) asks how many numbers can be made from a set of different digits with no digit repeated. This item keeps that skill, the grid-in format and the step (multiply the shrinking number of choices) with a password of 6 letters and digits (answer 720). Labeled close because it keeps the source's structure. No older official item uses a password or code with 6 characters. No bank item counts arrangements of a full set.",
+   "originalityNote": "B 5 (Kenny Tan's map: 2018-19 Form B, Item 58; the same item is also in the 2017-18 and 2021-22 Form B text): count the arrangements of a set of different symbols used once each (multiply the shrinking number of choices). This item keeps that skill, the grid-in format and that step with a password of 6 letters and digits (answer 720). Labeled close because it keeps the source's structure. The other 2017 to 2026 forms were checked and no official item uses this setting. No bank item counts arrangements of a full set.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -543,7 +543,7 @@
     "skill": "Use an experimental probability from earlier trials to predict a total count over the earlier and the new trials together."
    },
    "matchType": "close",
-   "originalityNote": "B 49 (Kenny Tan's map: 2018-19 Form B, Item 114; also in the 2017-18 and 2021-22 Form B text) reports a result over some tosses of an object as a percent and asks for the expected total over those tosses and a further set. This item keeps that skill and its steps (count from the first trials, expected count for the new trials, and add) with seeds sprouting and new numbers (80, 85%, and 120; answer 170). Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-224 (a spinner), finds experimental probabilities and a prediction for new spins only.",
+   "originalityNote": "B 49 (Kenny Tan's map: 2018-19 Form B, Item 114; the same item is also in the 2017-18 and 2021-22 Form B text): use an experimental rate from earlier trials to predict a total count over the earlier and new trials together (count from the first trials, expected count for the new trials, then add). This item keeps that skill and those steps with seeds sprouting and the numbers 80, 85%, and 120 (answer 170). Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-224 (a spinner), finds experimental probabilities and a prediction for new spins only.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -607,7 +607,7 @@
     "skill": "Use a scale drawing of a triangle with two equal sides to find the actual length of the third side."
    },
    "matchType": "loose",
-   "originalityNote": "A 23 (Kenny Tan's map: 2018-19 Form A, Item 83; also in the 2017-18 and 2021-22 Form A text) gives the side lengths of a scale drawing of a triangle with two equal sides and the actual length of the equal sides, and asks for the actual third side. This item keeps that skill and those steps (scale factor from the equal sides, then multiply) with a model barn and new lengths (6, 6, and 10 inches; 27 feet; answer 45 feet). The scale factor is 4.5, not a whole number. Labeled loose because the trap set differs: only the additive trap (31) is shared with the source; the mismatched proportion (16.2) and the trap that matches one barn side with both model sides (22.5) are new, and the model is in inches, not centimeters. The older scale drawing items on the 2019-20, 2020-21, 2023-24 and 2024-25 forms (rectangular gardens, a museum room, and a pool) were checked and use rectangles with a stated scale. No bank item uses a scale model of a triangle.",
+   "originalityNote": "A 23 (Kenny Tan's map: 2018-19 Form A, Item 83; the same item is also in the 2017-18 and 2021-22 Form A text): scale drawing of a triangle with two equal sides; find the scale factor from the equal sides, then multiply to get the actual third side. This item keeps that skill and those steps with a model barn and the lengths 6, 6, and 10 inches and 27 feet (answer 45 feet); the scale factor is 4.5, not a whole number. Labeled loose because the trap set differs: only adding instead of multiplying (31) is a source trap type; a mismatched proportion (16.2) and matching one barn side with both model sides (22.5) are new. The scale drawing items on the 2019-20, 2020-21, 2023-24 and 2024-25 forms were checked and use a different setup. No bank item uses a scale model of a triangle.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -670,7 +670,7 @@
     "skill": "Find the probability that two items chosen without replacement both fail to have a trait."
    },
    "matchType": "close",
-   "originalityNote": "A 19 (Kenny Tan's map: 2018-19 Form A, Item 78; also in the 2017-18 and 2021-22 Form A text) draws 2 cards from a small set of two colors without replacement and asks the probability that both are not the larger color. This item keeps that skill, the negative wording, and the steps (rewrite as both of the other kind, then multiply with the second count reduced) with tennis balls and new counts (14 balls, 6 new and 8 old; answer 15/91). The older 2017-18 and 2021-22 Form A candy item (three flavors, both not one flavor) was checked: its counts and setting differ. Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-211 (choosing 2 runners), asks for exactly one of a kind.",
+   "originalityNote": "A 19 (Kenny Tan's map: 2018-19 Form A, Item 78; the same item is also in the 2017-18 and 2021-22 Form A text): probability that two items chosen without replacement both lack a trait, worded negatively; rewrite as both of the other kind, then multiply with the second count reduced. This item keeps that skill, the negative wording, and those steps with tennis balls and the counts 14, 6 new, and 8 old (answer 15/91). Another 2017-18 and 2021-22 Form A same-skill item was checked; its setting and counts differ. Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-211 (choosing 2 runners), asks for exactly one of a kind.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -734,7 +734,7 @@
     "skill": "Use a probability and the number of items with a trait to find the number of items without it."
    },
    "matchType": "loose",
-   "originalityNote": "A 15 (Kenny Tan's map: 2018-19 Form A, Item 73; also in the 2017-18 and 2021-22 Form A text) gives the number of items of one color and the probability of choosing that color, and asks how many items are not that color. This item keeps that skill and both steps (find the total from the probability, subtract) with socks and new numbers (12 striped, probability 3/8; answer 20). Labeled loose because the trap set differs: only the total (stopping early) is shared with the source; the other traps (adding instead of subtracting, treating the count as one eighth) are new, and the key letter differs. Nearest bank item, MATH-DAT-208 (a raffle drum), gives the count without the trait and asks for the count with it.",
+   "originalityNote": "A 15 (Kenny Tan's map: 2018-19 Form A, Item 73; the same item is also in the 2017-18 and 2021-22 Form A text): use a probability and the count with a trait to find the total, then subtract to get the count without the trait. This item keeps that skill and both steps with socks and the numbers 12 striped and 3/8 (answer 20). Labeled loose because the trap set differs: only stopping at the total is a source trap type; adding instead of subtracting and treating the count as one eighth are new, and the key letter differs. Nearest bank item, MATH-DAT-208 (a raffle drum), gives the count without the trait and asks for the count with it.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -834,7 +834,7 @@
     "skill": "Add probabilities from a table of outcomes to find the probability of an outcome at or above a value."
    },
    "matchType": "loose",
-   "originalityNote": "D 39 (an exact reprint of 2022-23 Form B, Item 103) gives a table of probabilities for the number of goals a sports team scores and asks for the probability of three or more. This item keeps that skill, the table format, and the step (add the rows at or above the value) with customers at a bike repair shop and new probabilities (0.08, 0.19, 0.27, 0.22, 0.15, and 0.09; answer 0.46). Labeled loose because the trap set differs: only the more-than-3 trap is shared with the source; fewer than 3 (0.54) and at least 2 (0.73) are new. Nearest bank item, MATH-DAT-213 (text messages), has a missing probability that must be found first.",
+   "originalityNote": "D 39 (exact reprint of 2022-23 Form B, Item 103): table of probabilities for a count; add the rows at or above a value. This item keeps that skill, the table format, and that step with customers at a bike repair shop and the probabilities 0.08, 0.19, 0.27, 0.22, 0.15, and 0.09 (answer 0.46). Labeled loose because the trap set differs: only reading at least as more than is a source trap type; fewer than 3 (0.54) and at least 2 (0.73) are new. Nearest bank item, MATH-DAT-213 (text messages), has a missing probability that must be found first.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -888,7 +888,7 @@
     "skill": "Find the difference between the greatest and least values in a list of positive and negative numbers in context."
    },
    "matchType": "close",
-   "originalityNote": "C 22 (Kenny Tan's map links it to 2022-23 Form A, Item 60, which lists six winter daily low temperatures and asks the same question) lists elevations along a trail, some below 0, and asks for the difference between the highest and lowest. This item keeps that skill, the grid-in format and the step (greatest minus least across 0) with a food truck's daily profits and losses in dollars and new values (−47, 28, −63, 0, 51, and −19; answer 114). Labeled close because it keeps the source's structure. The bank's MATH-NUM-212 (pond water level changes) asks for a sum, and MATH-DAT-105 (the range of five temperatures) uses temperatures; this item uses money and six values.",
+   "originalityNote": "C 22 (Kenny Tan's map links it to 2022-23 Form A, Item 60): difference between the greatest and least values in a list of positive and negative numbers in context (greatest minus least across 0). This item keeps that skill, the grid-in format and that step with a food truck's daily profits and losses in dollars and the values −47, 28, −63, 0, 51, and −19 (answer 114). Labeled close because it keeps the source's structure. The bank's MATH-NUM-212 (pond water level changes) asks for a sum, and MATH-DAT-105 (the range of five temperatures) uses temperatures; this item uses money and six values.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -951,7 +951,7 @@
     "skill": "Find a final value after a steady hourly decrease that crosses below 0."
    },
    "matchType": "loose",
-   "originalityNote": "B 10 (Kenny Tan's map: 2018-19 Form B, Item 68; also in the 2017-18 and 2021-22 Form B text) gives an afternoon outdoor temperature above 0 that falls at a steady rate each hour and asks for the temperature some hours later. This item keeps that skill and those steps (find the hours by subtracting the clock times, multiply by the rate, and subtract from the start) with a new freezer cooling down and new numbers (9°C, 4 degrees per hour, and 6:00 a.m. to 11:00 a.m.; answer −11°C). The time span stays within the morning, as the source's stays within the afternoon. Labeled loose because the trap set differs: only the hour-miscount trap is shared with the source; the other traps (the drop given as a temperature, a sign error) are new. No choice matches a source choice. Nearest bank item, MATH-APP-019 (a diver rising), works backward from two positions to find a rate.",
+   "originalityNote": "B 10 (Kenny Tan's map: 2018-19 Form B, Item 68; the same item is also in the 2017-18 and 2021-22 Form B text): final value after a steady hourly decrease that crosses below 0; find the hours from the clock times, multiply by the rate, and subtract from the start. This item keeps that skill and those steps with a new freezer cooling down and the numbers 9°C, 4 degrees per hour, and 6:00 a.m. to 11:00 a.m. (answer −11°C). Labeled loose because the trap set differs: only miscounting the hours is a source trap type; giving the drop as the answer and a sign error are new. No choice matches a source choice. Nearest bank item, MATH-APP-019 (a diver rising), works backward from two positions to find a rate.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1014,7 +1014,7 @@
     "skill": "Find the second endpoint of a segment on a number line from a mixed-number endpoint and a fractional length, then pick a decimal between the endpoints."
    },
    "matchType": "loose",
-   "originalityNote": "A 31 (Kenny Tan's map: 2018-19 Form A, Item 93; also in the 2017-18 and 2021-22 Form A text) shows one point on a number line at a mixed number with sixteenths, gives the distance to a second point to the right as a fraction with a different denominator, and asks which decimal could lie between them. This item keeps that skill and its steps (rewrite the distance in sixteenths, find the second endpoint, convert both to decimals, and compare) with new numbers (6 9/16 and a distance of 1/4, so G = 6 13/16 = 6.8125). Labeled loose because the points are described in words rather than shown in a figure (the app cannot show it, and the words give the same facts), and the trap set differs: all three wrong choices are past G, each from a different decimal error (rounding F, writing 1/4 as 0.4, reading 9/16 as 0.9), while the source's traps include values to the left of its first point. The key is A, not C. Nearest bank item, MATH-NUM-207, picks a number between two given negative fractions.",
+   "originalityNote": "A 31 (Kenny Tan's map: 2018-19 Form A, Item 93; the same item is also in the 2017-18 and 2021-22 Form A text): find the second endpoint of a segment on a number line from a mixed-number endpoint and a fractional length, then pick a decimal between the endpoints (common denominator, second endpoint, convert both to decimals, compare). This item keeps that skill and those steps with the numbers 6 9/16 and a distance of 1/4, so G = 6 13/16 = 6.8125. Labeled loose because the points are described in words rather than shown in a figure (the app cannot show it, and the words give the same facts), and the trap set differs: all three wrong choices lie past G, each from a different decimal error (rounding F, writing 1/4 as 0.4, reading 9/16 as 0.9). The key is A, not C. Nearest bank item, MATH-NUM-207, picks a number between two given negative fractions.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1077,7 +1077,7 @@
     "skill": "Add mixed numbers and subtract a repeated fractional amount to find what is left."
    },
    "matchType": "loose",
-   "originalityNote": "D 22 (an exact reprint of 2022-23 Form B, Item 81) lists two amounts of a garden crop that are picked and an amount eaten on each of several named days, and asks how much is left. This item keeps that skill and its steps (add the amounts gained, multiply the repeated amount by the number of named days, and subtract) with birdseed bought and put in a feeder and new numbers (3 1/4, 2 1/2, and 2/3 on 4 named days; answer 3 1/12), where thirds and fourths need a common denominator of 12. Labeled loose because the facts are given in a narrative stem instead of a list, and the trap set differs (writing 4 × 2/3 as 4 2/3, giving the amount used, and adding). The older 2022-23 Form B birdseed item asks for a cost per ounce, a different skill. Nearest bank item, MATH-NUM-203 (a hiking trail), subtracts two single amounts with no repeated amount.",
+   "originalityNote": "D 22 (exact reprint of 2022-23 Form B, Item 81): add mixed numbers and subtract a repeated fractional amount to find what is left (add the amounts gained, multiply the repeated amount by the number of days, subtract). This item keeps that skill and those steps with birdseed bought and put in a feeder and the numbers 3 1/4, 2 1/2, and 2/3 on 4 named days (answer 3 1/12), where thirds and fourths need a common denominator of 12. Labeled loose because the facts are given in a narrative stem instead of a list, and the trap set differs (writing 4 × 2/3 as 4 2/3, giving the amount used, and adding). One other 2022-23 Form B item was checked; it tests a unit rate, a different skill. Nearest bank item, MATH-NUM-203 (a hiking trail), subtracts two single amounts with no repeated amount.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1140,7 +1140,7 @@
     "skill": "Find a constant of proportionality in given units from one pair of values."
    },
    "matchType": "close",
-   "originalityNote": "C 47 (an exact reprint of 2022-23 Form A, Item 112) gives the growth of a plant over some days and asks for the constant of proportionality in units of growth per day. This item keeps that skill and the step (divide the first quantity by the second in the named units) with the cost and weight of rice and new numbers (15 pounds, $12; answer 0.80). The older constant of proportionality items on the 2020-21, 2022-23 and 2024-25 forms (ice cream cost, an eagle's distance, a bread recipe, and a graph) were checked and use other settings and numbers. Labeled close because it keeps the source's structure. Nearest bank item, MATH-APP-208 (a car's gas mileage), asks students to choose true statements.",
+   "originalityNote": "C 47 (exact reprint of 2022-23 Form A, Item 112): constant of proportionality in named units from one pair of values (divide the first quantity by the second). This item keeps that skill and that step with the cost and weight of rice and the numbers 15 pounds and $12 (answer 0.80). The constant of proportionality items on the 2020-21, 2022-23 and 2024-25 forms were checked and differ in setting and numbers. Labeled close because it keeps the source's structure. Nearest bank item, MATH-APP-208 (a car's gas mileage), asks students to choose true statements.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1203,7 +1203,7 @@
     "skill": "Find a probability for a draw from what remains after a known group of items is removed."
    },
    "matchType": "loose",
-   "originalityNote": "C 36 (an exact reprint of 2022-23 Form A, Item 102) takes a set of playing cards out of a full deck, says how many of one suit were taken, and asks the probability that a card drawn from the rest is that suit. This item keeps that skill and its steps (subtract from the total and from the count with the trait, then divide) with books on a library cart and new numbers (45 books, 15 mysteries, 9 taken, and 4 mysteries taken; answer 11/36). The older 2020-21 and 2024-25 Form B paper clip item removes one of each color using a ratio, a different setup. Labeled loose because the trap set differs: none of the wrong choices (numerator adjusted only, denominator adjusted only, probability before removal) is a source trap type. Nearest bank item, MATH-DAT-212 (tea bags), asks for the items without the trait.",
+   "originalityNote": "C 36 (exact reprint of 2022-23 Form A, Item 102): probability for a draw from what remains after a known group is removed (subtract from the total and from the count with the trait, then divide). This item keeps that skill and those steps with books on a library cart and the numbers 45 books, 15 mysteries, 9 taken, and 4 mysteries taken (answer 11/36). A 2020-21 and 2024-25 Form B item was also checked and has a different setup. Labeled loose because the trap set differs: none of the wrong choices (numerator adjusted only, denominator adjusted only, probability before removal) is a source trap type. Nearest bank item, MATH-DAT-212 (tea bags), asks for the items without the trait.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1266,7 +1266,7 @@
     "skill": "Find the probability that a randomly chosen member of a group has neither of two overlapping traits, given each trait's count and the overlap."
    },
    "matchType": "loose",
-   "originalityNote": "B 39 (Kenny Tan's map: 2018-19 Form B, Item 103; also in the 2017-18 and 2021-22 Form B text) describes a sample of vehicles with counts for one color, for one feature, and for both, and asks the probability that a random one has neither. This item keeps that skill, the word-only format, and the steps (combine the groups, subtract the overlap, and take the rest as a fraction) with dogs at a shelter and new numbers (48, 8, 14, and 3; answer 29/48). Labeled loose because the trap set differs: the source's traps include lacking only one trait, while these come from errors with the overlap (giving the union, subtracting the overlap again, and forgetting it); no count or choice value is shared with the source. Nearest bank item, MATH-DAT-221 (bus riders and library cards), gives the data in a two-way table.",
+   "originalityNote": "B 39 (Kenny Tan's map: 2018-19 Form B, Item 103; the same item is also in the 2017-18 and 2021-22 Form B text): probability that a random member has neither of two overlapping traits, given each count and the overlap (combine the groups, subtract the overlap, take the rest as a fraction). This item keeps that skill, the word-only format, and those steps with dogs at a shelter and the numbers 48, 8, 14, and 3 (answer 29/48). Labeled loose because the trap set differs: these traps come from errors with the overlap (giving the union, subtracting the overlap again, and forgetting it), not the source's trap types, and no count or choice value is shared with the source. Nearest bank item, MATH-DAT-221 (bus riders and library cards), gives the data in a two-way table.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1330,7 +1330,7 @@
     "skill": "Find two average rates from distance-and-time (or amount-and-time) pairs and subtract them."
    },
    "matchType": "loose",
-   "originalityNote": "B 34 (Kenny Tan's map: 2018-19 Form B, Item 97; also in the 2017-18 and 2021-22 Form B text) gives two travelers' distances and times on a trip and asks how much less one mean speed is than the other. This item keeps that skill and its steps (two unit rates, then subtract) with two printers and new numbers (168 pages in 8 minutes and 207 pages in 9 minutes; answer 2). Labeled loose because the trap set differs: only the difference of totals (39) is shared with the source; 4 1/3 (dividing the difference by one time) and 21 (one rate only) are new. Nearest bank item, MATH-APP-216 (a round trip), asks for one average speed over two legs.",
+   "originalityNote": "B 34 (Kenny Tan's map: 2018-19 Form B, Item 97; the same item is also in the 2017-18 and 2021-22 Form B text): find two average rates from amount-and-time pairs and subtract them (two unit rates, then subtract). This item keeps that skill and those steps with two printers and the numbers 168 pages in 8 minutes and 207 pages in 9 minutes (answer 2). Labeled loose because the trap set differs: only subtracting the totals (39) is a source trap type; dividing the difference by one time (4 1/3) and giving one rate only (21) are new. Nearest bank item, MATH-APP-216 (a round trip), asks for one average speed over two legs.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1380,7 +1380,7 @@
     "skill": "Count the positive integers that satisfy a one-step linear inequality."
    },
    "matchType": "close",
-   "originalityNote": "B 17 (Kenny Tan's map links it to the 2025-26 Form B, Item 76 printing) asks how many positive integers satisfy a one-step inequality with an addition on the variable's side. This item keeps that skill, the grid-in format, the form of the inequality, and the steps (undo the addition, count the positive integers below the boundary) with new numbers (12 and 41; answer 28) and new wording. Labeled close because a one-line symbolic source can only be rewritten close to it. No bank item counts integer solutions of an inequality.",
+   "originalityNote": "B 17 (Kenny Tan's map links it to 2025-26 Form B, Item 76): count the positive integers that satisfy a one-step linear inequality (undo the operation, count the positive integers below a strict boundary). This item keeps that skill, the grid-in format, and those steps with the numbers 12 and 41 (answer 28) and new wording. Labeled close because a one-line symbolic source can only be rewritten close to it. No bank item counts integer solutions of an inequality.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1454,7 +1454,7 @@
     "skill": "Decide which expressions in a negative integer and a positive integer must be positive."
    },
    "matchType": "loose",
-   "originalityNote": "D 9 (Kenny Tan's map lists it as a new question) has students pick the three expressions in a negative and a positive integer that must be positive, from five choices whose signs are all fixed. This item keeps that skill, the select-three format, the target sign, and five fixed-sign choices. Labeled loose because the expressions differ: none is a source choice with the letters renamed, and the trap set centers on negated variables, such as (−w) × (−v), whose sign students misjudge by counting minus signs. Only v − w equals a source choice in value, and it is written as a different operation. The older 2019-20 Form B item (expressions equal to mn) and the 2020-21 and 2024-25 Form B item (conditions that make a product positive) were checked and test different questions. Nearest bank item, MATH-NUM-215, asks which two expressions must be negative when the negative number is farther from 0.",
+   "originalityNote": "D 9 (Kenny Tan's map lists it as a new question): decide which expressions in a negative integer and a positive integer must be positive, select three. This item keeps that skill, the select-three format, the target sign, and five fixed-sign choices. Labeled loose because the expressions differ: none is a source choice with the letters renamed, and the trap set centers on negated variables, such as (−w) × (−v), whose sign students misjudge by counting minus signs. A 2019-20 Form B item and a 2020-21 and 2024-25 Form B item on signs were checked and test different questions. Nearest bank item, MATH-NUM-215, asks which two expressions must be negative when the negative number is farther from 0.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1518,7 +1518,7 @@
     "skill": "Solve a one-variable inequality comparing a flat price with a per-item price and pick the greatest whole-number solution."
    },
    "matchType": "loose",
-   "originalityNote": "B 9 (Kenny Tan's map: 2018-19 Form B, Item 67; also in the 2017-18 and 2021-22 Form B text) compares a package price with a per-item price for paper and asks for the greatest number of items for which buying them one at a time is cheaper. This item keeps that skill and its steps (write the inequality, divide, and take the greatest whole number below an exact boundary) with a climbing gym pass and new numbers ($54 and $4.50; answer 11). Labeled loose because the trap set differs: only the equal-cost boundary (12) is shared with the source; 10 (rounding the price) and 13 (the least number for which the pass is cheaper) are new. Nearest bank item, MATH-APP-018 (a jacket at two stores), compares percent discounts and a coupon.",
+   "originalityNote": "B 9 (Kenny Tan's map: 2018-19 Form B, Item 67; the same item is also in the 2017-18 and 2021-22 Form B text): one-variable inequality comparing a flat price with a per-item price; write the inequality, divide, and take the greatest whole number below an exact boundary. This item keeps that skill and those steps with a climbing gym pass and the numbers $54 and $4.50 (answer 11). Labeled loose because the trap set differs: only choosing the equal-cost boundary (12) is a source trap type; rounding the price (10) and the least number for which the pass is cheaper (13) are new. Nearest bank item, MATH-APP-018 (a jacket at two stores), compares percent discounts and a coupon.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
@@ -1582,7 +1582,7 @@
     "skill": "Write and solve a one-step equation for a current amount from a change and a fraction of a capacity."
    },
    "matchType": "close",
-   "originalityNote": "B 48 (Kenny Tan's map: 2018-19 Form B, Item 113; also in the 2017-18 and 2021-22 Form B text) gives the capacity of a shelf, says that removing a few items would leave it half full, and asks for the current number of items. This item keeps that skill and its steps (find the fraction of the capacity, then undo the removal) with seats on a train car, a fraction of 2/3 instead of one half, and new numbers (48 seats and 7 passengers; answer 39). The older 2017-18 Form B container item, which uses two percents of an unknown capacity, was checked and differs. Labeled close because it keeps the source's structure. No bank item matches this setup.",
+   "originalityNote": "B 48 (Kenny Tan's map: 2018-19 Form B, Item 113; the same item is also in the 2017-18 and 2021-22 Form B text): write and solve a one-step equation for a current amount from a change and a fraction of a capacity (find the fraction of the capacity, then undo the change). This item keeps that skill and those steps with seats on a train car and the numbers 48 seats, 2/3, and 7 passengers (answer 39). A 2017-18 Form B same-skill item was also checked and has a different structure. Labeled close because it keeps the source's structure. No bank item matches this setup.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
