@@ -19,6 +19,9 @@ import type { UserRole } from "@/types/auth";
 const heldBankIds = GRADE8_SCOPE_HOLDS.filter((h) => h.track === "bank").map((h) => h.id);
 /** Holds added Dec 17, 2026 for versions too close to an official Pearson item (not audience scope). */
 const isCopyHold = (h: { reason: string }) => h.reason.startsWith("Too close to an official Pearson item");
+/** Holds added Dec 17, 2026 for live versions whose skill is on none of the 20 official tests. */
+const isOffTestHold = (h: { reason: string }) => h.reason.startsWith("Skill not on any of the 20 official SHSAT tests");
+const OFF_TEST_HELD_DIAGNOSTIC_MATH = ["MATH-APP-009", "MATH-GEO-001"];
 const COPY_HELD_DIAGNOSTIC_MATH = [
   "MATH-ALG-014",
   "MATH-ALG-016",
@@ -37,13 +40,16 @@ const COPY_HELD_DIAGNOSTIC_MATH = [
 
 describe("scope hold list", () => {
   it("covers the 21 audience-held versions (18 unique IDs) and 77 too-close-to-Pearson holds", () => {
-    const audience = GRADE8_SCOPE_HOLDS.filter((h) => !isCopyHold(h));
+    const audience = GRADE8_SCOPE_HOLDS.filter((h) => !isCopyHold(h) && !isOffTestHold(h));
     expect(audience).toHaveLength(21);
     expect(new Set(audience.map((h) => h.id)).size).toBe(18);
     const copy = GRADE8_SCOPE_HOLDS.filter(isCopyHold);
     expect(copy).toHaveLength(77);
     expect(copy.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
     for (const hold of copy) expect(hold.clearedByContentVersion).not.toBeNull();
+    const offTest = GRADE8_SCOPE_HOLDS.filter(isOffTestHold);
+    expect(offTest).toHaveLength(16);
+    expect(offTest.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(OFF_TEST_HELD_DIAGNOSTIC_MATH);
   });
 
   it("names records that exist in their track", () => {
@@ -106,7 +112,7 @@ describe("current pools exclude held versions", () => {
     for (const { track, question } of archive) {
       expect(question.scopeHold?.audience).toBe("grade8");
       const hold = GRADE8_SCOPE_HOLDS.find((h) => h.id === question.id && h.track === track)!;
-      if (!isCopyHold(hold)) expect(question.contentVersion ?? 1).toBe(1);
+      if (!isCopyHold(hold) && !isOffTestHold(hold)) expect(question.contentVersion ?? 1).toBe(1);
     }
     expect(archive.filter((a) => a.track === "bank").map((a) => a.question.id).sort()).toEqual(
       [...heldBankIds].sort(),
@@ -136,9 +142,9 @@ describe("diagnostic form safety", () => {
 
   it("blocks only the too-close math slots until their reviewed rewrites land", () => {
     // Dec 17, 2026: thirteen diagnostic math versions are hidden (6, then 7 more after the group re-check) as too close to official items.
-    // The form serves 50 ELA + 37 math until reviewed rewrites (higher contentVersion) clear them.
+    // Two more (off-test skills) are held too, so the form serves 50 ELA + 35 math until reviewed rewrites (higher contentVersion) clear them.
     expect(exam.ela.heldIds).toEqual([]);
-    expect([...exam.math.heldIds].sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
+    expect([...exam.math.heldIds].sort()).toEqual([...COPY_HELD_DIAGNOSTIC_MATH, ...OFF_TEST_HELD_DIAGNOSTIC_MATH].sort());
     expect(exam.isComplete).toBe(false);
   });
 });
