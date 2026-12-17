@@ -26,6 +26,7 @@ Nothing goes to John until Jed has reviewed it.
 - Multi step math questions carry every skill they use in `tags` (up to three), primary skill first.
 - The correct answer must not stand out by length. In a batch, the key is the longest choice no more often than chance (about 1 in 4), and never by more than about 15%. Checked by script before review (added Dec 14, 2026, after the poems batch review found the key was the longest choice in 17 of 23 items).
 - Every real-world claim in a passage is checked against live sources by the independent reviewer before the batch passes, not from memory, and the sources go in the batch's factCheck notes (added Dec 16, 2026, after the batch 4 review found two overstated claims).
+- Loose or close, every question tests the same specific skill as the Pearson item it cites (for example, "effect of adding a value on the mean and median", not just "statistics"). Loose changes the setting, wording and numbers; close also keeps the structure. The independent reviewer checks the skill match item by item, and a question whose skill is not on the official forms is not written (added Dec 16, 2026, after Jed's spot check found MATH-DAT-203 cited a box plot range and IQR item for a mean and median question).
 - Originality is checked by topic, setting, numbers and structure against every official form and the bank, not only by shared wording (added Dec 15, 2026, after a batch 3 item matched an older official item's scenario).
 
 ## The five batch rules
