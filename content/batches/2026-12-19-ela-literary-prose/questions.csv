@@ -1,0 +1,905 @@
+Question ID,Passage ID,Author,Type,Module,Skill Tag,Format,Passage,Question,Choice A,Choice B,Choice C,Choice D,Correct Answer,Explanation,Common Trap,Reviewer,Status,Error,Suggested Change,Published Date,Choice A Explanation,Choice B Explanation,Choice C Explanation,Choice D Explanation,Choice E,Choice E Explanation,Choice F,Choice F Explanation,TEI Spec (JSON),Revised By,Revision Notes
+ELA-RC-501,RC-P501,Claude,RC,Module 1,RC-THE; RC-MI,Multiple Choice Question,"In this story, a girl in a small Wisconsin town takes part in a school drive to collect milkweed pods in the fall of 1944, during World War II.
+
+The Fence Line
+
+1 The poster in Miss Halvorsen's classroom showed a sailor bobbing in a gray sea, held up by a life jacket. Beneath him, in tall letters, it said TWO BAGS SAVE ONE LIFE. Ruth Lindqvist had looked at it every morning for a week, and it annoyed her a little more each time.
+
+2 ""We are picking weeds,"" she told her friend Dorothy at recess. ""My brother Walt is on a ship in the Pacific, and I'm picking weeds.""
+
+3 That was not quite fair, and Ruth knew it. Before the war, life jackets had been stuffed with kapok, a fluffy fiber that grew on trees on the other side of the world. Now the enemy held the islands where most of those trees grew, and the Navy needed something else that would float. The silky floss inside a milkweed pod, Miss Halvorsen promised the class, floated very well. So every school in the county had been given a stack of mesh onion sacks, and every student was asked to fill at least two.
+
+4 On Saturday, Ruth took her sacks and her little brother, Arnie, out to the ditches along the county road. Arnie was eight and took the job as seriously as if General Eisenhower had asked him personally. He carried a stub of pencil and a scrap of paper and made a mark for every pod he picked.
+
+5 Ruth did not make marks. She grabbed. She stripped the stalks two and three pods at a time, and when she found a patch where the pods had already split, she yanked those too and crammed them in. White fluff escaped through the mesh and drifted across the road like a small snowstorm.
+
+6 ""Miss Halvorsen said only the closed ones,"" Arnie said. ""The open ones lose their stuffing.""
+
+7 ""It all counts,"" Ruth said. By noon her first sack bulged. Arnie's was barely half full, and he was frowning at his paper, adding up columns of tiny marks.
+
+8 In the afternoon they carried the sacks to the schoolyard, where the older boys had strung wire between two fence posts. The sacks would hang there for a few weeks, until the pods dried, and then a truck would haul them to the train. Dozens of sacks already sagged along the wire, each with a cardboard tag tied to its neck. Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.
+
+9 She stopped counting names and started counting sacks. Two bags, one life. She counted forty-one sacks, which made twenty life jackets, with one sack left waiting for a partner. Twenty sailors. She thought of the poster, of the man in the gray water, and then, because she could not help it, she thought of Walt.
+
+10 Ruth looked down at her own sack. Through the mesh she could see the split pods, already half empty, their floss tangled and dirty. She thought about a life jacket that was missing a handful of stuffing here and there, and about how much a handful might matter to the person wearing it.
+
+11 Ruth knelt and tied Arnie's tag for him. Then she untied her own sack, dumped it out on the grass, and began sorting the pods into two piles.
+
+12 ""What are you doing?"" Arnie asked.
+
+13 ""Starting over,"" she said. ""Do you still have your pencil?""
+
+14 They went back out on Sunday after church. Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack. It was slow. Her fingers grew sticky with milky sap, and the sun moved across the ditch while the sack filled by inches. Arnie made the marks for both of them.
+
+15 When they hung the new sack on the wire that evening, Arnie read his paper aloud. ""Three hundred and twelve,"" he said. ""That's yours.""
+
+16 Ruth nodded. On the walk home, a pod she had missed burst open in the ditch beside them, and its seeds lifted into the wind on their white threads, floating, just as Miss Halvorsen had promised they would.",Which statement best describes a theme of the story?,Children in wartime should be protected from worries about the people they love.,Knowing whom a task will help can change how carefully someone does it.,Competing with classmates is the best way to get a large job finished quickly.,Younger children often understand rules better than older children do.,B,"The story is built around a change in Ruth. At first she scorns the drive (""I'm picking weeds,"" paragraph 2) and crams split pods into her sack because ""It all counts"" (paragraph 7). When she counts the sacks on the wire as life jackets and sailors (paragraph 9), she thinks about ""how much a handful might matter to the person wearing it"" (paragraph 10). She starts over and picks slowly and carefully. A theme is that knowing whom a task will help can change how carefully someone does it.
+
+Tutor tip: Ask the student to describe how Ruth picks pods in paragraph 5 and in paragraph 14, then say in one sentence what caused the change.","Students pick the competition choice because paragraph 8 lists three tags reading Hanson. The next paragraph says Ruth stops counting names, so the story turns away from that idea.",,Provisional,,,,"Incorrect. Ruth does think of her brother Walt in paragraph 9, but the story never suggests that she should be shielded from that worry. Thinking of Walt is part of what helps her see the purpose of the work. This choice builds a theme from one detail instead of from what Ruth learns.","Correct. Ruth begins by calling the drive ""picking weeds"" (paragraph 2) and stuffing in split pods. Once she counts the sacks as life jackets and thinks of ""Twenty sailors"" and Walt (paragraph 9), she thinks about ""how much a handful might matter"" (paragraph 10), starts over, and picks ""one closed pod at a time"" (paragraph 14).","Incorrect. Ruth reads the name tags in paragraph 8, but in paragraph 9 she ""stopped counting names and started counting sacks."" The story moves her away from comparing herself with others, and her fast picking is the mistake she corrects. This choice takes the name tags as the point of the story.","Incorrect. Arnie follows Miss Halvorsen's rule about closed pods, but the story is about Ruth seeing why the rule matters, not about age. This choice turns one moment between Ruth and Arnie into a general claim the story does not make.",,,,,,Claude (writer),New item.
+ELA-RC-502,RC-P501,Claude,RC,Module 2,RC-TXT; RC-SEQ,Multiple Choice Question,"In this story, a girl in a small Wisconsin town takes part in a school drive to collect milkweed pods in the fall of 1944, during World War II.
+
+The Fence Line
+
+1 The poster in Miss Halvorsen's classroom showed a sailor bobbing in a gray sea, held up by a life jacket. Beneath him, in tall letters, it said TWO BAGS SAVE ONE LIFE. Ruth Lindqvist had looked at it every morning for a week, and it annoyed her a little more each time.
+
+2 ""We are picking weeds,"" she told her friend Dorothy at recess. ""My brother Walt is on a ship in the Pacific, and I'm picking weeds.""
+
+3 That was not quite fair, and Ruth knew it. Before the war, life jackets had been stuffed with kapok, a fluffy fiber that grew on trees on the other side of the world. Now the enemy held the islands where most of those trees grew, and the Navy needed something else that would float. The silky floss inside a milkweed pod, Miss Halvorsen promised the class, floated very well. So every school in the county had been given a stack of mesh onion sacks, and every student was asked to fill at least two.
+
+4 On Saturday, Ruth took her sacks and her little brother, Arnie, out to the ditches along the county road. Arnie was eight and took the job as seriously as if General Eisenhower had asked him personally. He carried a stub of pencil and a scrap of paper and made a mark for every pod he picked.
+
+5 Ruth did not make marks. She grabbed. She stripped the stalks two and three pods at a time, and when she found a patch where the pods had already split, she yanked those too and crammed them in. White fluff escaped through the mesh and drifted across the road like a small snowstorm.
+
+6 ""Miss Halvorsen said only the closed ones,"" Arnie said. ""The open ones lose their stuffing.""
+
+7 ""It all counts,"" Ruth said. By noon her first sack bulged. Arnie's was barely half full, and he was frowning at his paper, adding up columns of tiny marks.
+
+8 In the afternoon they carried the sacks to the schoolyard, where the older boys had strung wire between two fence posts. The sacks would hang there for a few weeks, until the pods dried, and then a truck would haul them to the train. Dozens of sacks already sagged along the wire, each with a cardboard tag tied to its neck. Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.
+
+9 She stopped counting names and started counting sacks. Two bags, one life. She counted forty-one sacks, which made twenty life jackets, with one sack left waiting for a partner. Twenty sailors. She thought of the poster, of the man in the gray water, and then, because she could not help it, she thought of Walt.
+
+10 Ruth looked down at her own sack. Through the mesh she could see the split pods, already half empty, their floss tangled and dirty. She thought about a life jacket that was missing a handful of stuffing here and there, and about how much a handful might matter to the person wearing it.
+
+11 Ruth knelt and tied Arnie's tag for him. Then she untied her own sack, dumped it out on the grass, and began sorting the pods into two piles.
+
+12 ""What are you doing?"" Arnie asked.
+
+13 ""Starting over,"" she said. ""Do you still have your pencil?""
+
+14 They went back out on Sunday after church. Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack. It was slow. Her fingers grew sticky with milky sap, and the sun moved across the ditch while the sack filled by inches. Arnie made the marks for both of them.
+
+15 When they hung the new sack on the wire that evening, Arnie read his paper aloud. ""Three hundred and twelve,"" he said. ""That's yours.""
+
+16 Ruth nodded. On the walk home, a pod she had missed burst open in the ditch beside them, and its seeds lifted into the wind on their white threads, floating, just as Miss Halvorsen had promised they would.",What is the main purpose of paragraph 3 in the story?,It shows that Ruth does not understand why the milkweed drive is being held.,It reveals that Ruth's brother asked her to help with the milkweed drive.,It describes the life jackets that Ruth later sees hanging on the school fence.,"It explains why the pods are needed, which shows that Ruth is wrong to dismiss the work.",D,"Paragraph 2 gives Ruth's complaint that she is only ""picking weeds."" Paragraph 3 begins, ""That was not quite fair, and Ruth knew it,"" and then explains that the Navy needed milkweed floss to replace kapok in life jackets. By giving the real purpose of the drive, the paragraph shows that Ruth's complaint is unfair and sets up the change she goes through later.
+
+Tutor tip: Have the student read the first sentence of paragraph 3 and say what ""That"" points back to.","Students pick the choice saying Ruth does not understand the drive, because she complains about it. The paragraph says ""Ruth knew it"": she understands the reason but resents the job.",,Provisional,,,,"Incorrect. Paragraph 3 opens, ""That was not quite fair, and Ruth knew it."" The reasons that follow are ones Ruth already knows. A student who reads ""not quite fair"" as a sign of confusion misses that Ruth's problem is her attitude, not her understanding.","Incorrect. Walt is mentioned in paragraph 2, but paragraph 3 says nothing about him asking Ruth to do anything. This choice joins a detail from paragraph 2 to paragraph 3 and invents a request.","Incorrect. What hangs on the wire in paragraph 8 is sacks of pods, not life jackets. Ruth only imagines the life jackets when she counts the sacks. This choice confuses the sacks with what they will become.","Correct. Paragraph 3 explains that kapok was cut off and that milkweed floss ""floated very well,"" so the Navy needed it. Its first sentence, ""That was not quite fair, and Ruth knew it,"" tells the reader that her ""picking weeds"" complaint in paragraph 2 dismisses work that matters.",,,,,,Claude (writer),New item.
+ELA-RC-503,RC-P501,Claude,RC,Module 1,RC-VOC; RC-ANL,Multiple Choice Question,"In this story, a girl in a small Wisconsin town takes part in a school drive to collect milkweed pods in the fall of 1944, during World War II.
+
+The Fence Line
+
+1 The poster in Miss Halvorsen's classroom showed a sailor bobbing in a gray sea, held up by a life jacket. Beneath him, in tall letters, it said TWO BAGS SAVE ONE LIFE. Ruth Lindqvist had looked at it every morning for a week, and it annoyed her a little more each time.
+
+2 ""We are picking weeds,"" she told her friend Dorothy at recess. ""My brother Walt is on a ship in the Pacific, and I'm picking weeds.""
+
+3 That was not quite fair, and Ruth knew it. Before the war, life jackets had been stuffed with kapok, a fluffy fiber that grew on trees on the other side of the world. Now the enemy held the islands where most of those trees grew, and the Navy needed something else that would float. The silky floss inside a milkweed pod, Miss Halvorsen promised the class, floated very well. So every school in the county had been given a stack of mesh onion sacks, and every student was asked to fill at least two.
+
+4 On Saturday, Ruth took her sacks and her little brother, Arnie, out to the ditches along the county road. Arnie was eight and took the job as seriously as if General Eisenhower had asked him personally. He carried a stub of pencil and a scrap of paper and made a mark for every pod he picked.
+
+5 Ruth did not make marks. She grabbed. She stripped the stalks two and three pods at a time, and when she found a patch where the pods had already split, she yanked those too and crammed them in. White fluff escaped through the mesh and drifted across the road like a small snowstorm.
+
+6 ""Miss Halvorsen said only the closed ones,"" Arnie said. ""The open ones lose their stuffing.""
+
+7 ""It all counts,"" Ruth said. By noon her first sack bulged. Arnie's was barely half full, and he was frowning at his paper, adding up columns of tiny marks.
+
+8 In the afternoon they carried the sacks to the schoolyard, where the older boys had strung wire between two fence posts. The sacks would hang there for a few weeks, until the pods dried, and then a truck would haul them to the train. Dozens of sacks already sagged along the wire, each with a cardboard tag tied to its neck. Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.
+
+9 She stopped counting names and started counting sacks. Two bags, one life. She counted forty-one sacks, which made twenty life jackets, with one sack left waiting for a partner. Twenty sailors. She thought of the poster, of the man in the gray water, and then, because she could not help it, she thought of Walt.
+
+10 Ruth looked down at her own sack. Through the mesh she could see the split pods, already half empty, their floss tangled and dirty. She thought about a life jacket that was missing a handful of stuffing here and there, and about how much a handful might matter to the person wearing it.
+
+11 Ruth knelt and tied Arnie's tag for him. Then she untied her own sack, dumped it out on the grass, and began sorting the pods into two piles.
+
+12 ""What are you doing?"" Arnie asked.
+
+13 ""Starting over,"" she said. ""Do you still have your pencil?""
+
+14 They went back out on Sunday after church. Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack. It was slow. Her fingers grew sticky with milky sap, and the sun moved across the ditch while the sack filled by inches. Arnie made the marks for both of them.
+
+15 When they hung the new sack on the wire that evening, Arnie read his paper aloud. ""Three hundred and twelve,"" he said. ""That's yours.""
+
+16 Ruth nodded. On the walk home, a pod she had missed burst open in the ditch beside them, and its seeds lifted into the wind on their white threads, floating, just as Miss Halvorsen had promised they would.","In paragraph 4, the narrator says that Arnie ""took the job as seriously as if General Eisenhower had asked him personally."" This comparison suggests that Arnie",treats collecting pods as an important duty.,hopes to become a soldier when he is older.,is afraid of getting in trouble with adults.,believes that a general is in charge of his school.,A,"The words ""as if"" signal a comparison. A request from General Eisenhower, a top commander in the war, would be an important order. Saying Arnie works as if Eisenhower asked him shows that he treats picking pods as a serious duty. His careful tally marks in the same paragraph support this.
+
+Tutor tip: Ask the student how someone would act if a famous leader gave them a job, then check that against what Arnie does in paragraph 4.","Students pick the soldier choice because the comparison names a general. The comparison describes Arnie's attitude toward this job, not his plans.",,Provisional,,,,"Correct. General Eisenhower was a top commander in the war, so a request from him would be a serious order. The comparison shows how much Arnie cares about the job, which matches his careful marks for ""every pod he picked"" (paragraph 4).",Incorrect. The comparison is about how Arnie treats the job now. Nothing in the story mentions his plans for the future. This choice reads the military name as a clue about Arnie's ambitions.,"Incorrect. ""Seriously"" describes how much Arnie cares, not fear of being punished. Nothing in the story shows Arnie worried about trouble.","Incorrect. This reads the comparison literally. The words ""as if"" show that no general actually asked Arnie anything.",,,,,,Claude (writer),New item.
+ELA-RC-504,RC-P501,Claude,RC,Module 2,RC-INF; RC-ANL,Multiple Choice Question,"In this story, a girl in a small Wisconsin town takes part in a school drive to collect milkweed pods in the fall of 1944, during World War II.
+
+The Fence Line
+
+1 The poster in Miss Halvorsen's classroom showed a sailor bobbing in a gray sea, held up by a life jacket. Beneath him, in tall letters, it said TWO BAGS SAVE ONE LIFE. Ruth Lindqvist had looked at it every morning for a week, and it annoyed her a little more each time.
+
+2 ""We are picking weeds,"" she told her friend Dorothy at recess. ""My brother Walt is on a ship in the Pacific, and I'm picking weeds.""
+
+3 That was not quite fair, and Ruth knew it. Before the war, life jackets had been stuffed with kapok, a fluffy fiber that grew on trees on the other side of the world. Now the enemy held the islands where most of those trees grew, and the Navy needed something else that would float. The silky floss inside a milkweed pod, Miss Halvorsen promised the class, floated very well. So every school in the county had been given a stack of mesh onion sacks, and every student was asked to fill at least two.
+
+4 On Saturday, Ruth took her sacks and her little brother, Arnie, out to the ditches along the county road. Arnie was eight and took the job as seriously as if General Eisenhower had asked him personally. He carried a stub of pencil and a scrap of paper and made a mark for every pod he picked.
+
+5 Ruth did not make marks. She grabbed. She stripped the stalks two and three pods at a time, and when she found a patch where the pods had already split, she yanked those too and crammed them in. White fluff escaped through the mesh and drifted across the road like a small snowstorm.
+
+6 ""Miss Halvorsen said only the closed ones,"" Arnie said. ""The open ones lose their stuffing.""
+
+7 ""It all counts,"" Ruth said. By noon her first sack bulged. Arnie's was barely half full, and he was frowning at his paper, adding up columns of tiny marks.
+
+8 In the afternoon they carried the sacks to the schoolyard, where the older boys had strung wire between two fence posts. The sacks would hang there for a few weeks, until the pods dried, and then a truck would haul them to the train. Dozens of sacks already sagged along the wire, each with a cardboard tag tied to its neck. Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.
+
+9 She stopped counting names and started counting sacks. Two bags, one life. She counted forty-one sacks, which made twenty life jackets, with one sack left waiting for a partner. Twenty sailors. She thought of the poster, of the man in the gray water, and then, because she could not help it, she thought of Walt.
+
+10 Ruth looked down at her own sack. Through the mesh she could see the split pods, already half empty, their floss tangled and dirty. She thought about a life jacket that was missing a handful of stuffing here and there, and about how much a handful might matter to the person wearing it.
+
+11 Ruth knelt and tied Arnie's tag for him. Then she untied her own sack, dumped it out on the grass, and began sorting the pods into two piles.
+
+12 ""What are you doing?"" Arnie asked.
+
+13 ""Starting over,"" she said. ""Do you still have your pencil?""
+
+14 They went back out on Sunday after church. Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack. It was slow. Her fingers grew sticky with milky sap, and the sun moved across the ditch while the sack filled by inches. Arnie made the marks for both of them.
+
+15 When they hung the new sack on the wire that evening, Arnie read his paper aloud. ""Three hundred and twelve,"" he said. ""That's yours.""
+
+16 Ruth nodded. On the walk home, a pod she had missed burst open in the ditch beside them, and its seeds lifted into the wind on their white threads, floating, just as Miss Halvorsen had promised they would.","In paragraph 9, Ruth ""stopped counting names and started counting sacks."" What does this change show about Ruth?",She is checking whether the Hanson family has filled more sacks than she has.,She is trying to work out how much money the school will earn from the sacks.,She begins to think about the sacks as life jackets for real people.,She realizes that the drive will not collect enough pods to make any life jackets.,C,"Counting names is about who filled the most sacks. Counting sacks leads Ruth straight to ""Two bags, one life"" and ""Twenty sailors"" (paragraph 9). The change shows that she has started to see each pair of sacks as a life jacket for a real person, and her thoughts go to her brother Walt.
+
+Tutor tip: Have the student read the three sentences after the quoted words and say what Ruth turns the number forty-one into.",Students pick the Hanson choice because paragraph 8 lists three Hanson tags. That is the counting Ruth stops; the question asks what replaces it.,,Provisional,,,,"Incorrect. Comparing herself with the Hanson family belongs to counting names, which is what Ruth stops doing. This choice describes what she was doing before the change, not the change itself.","Incorrect. The story never mentions money. Ruth's count turns into life jackets and sailors, not dollars. This choice adds a purpose the story does not give.","Correct. As soon as she counts sacks, Ruth thinks, ""Two bags, one life,"" turns forty-one sacks into ""twenty life jackets,"" and then thinks ""Twenty sailors"" and of Walt (paragraph 9).","Incorrect. Ruth works out that the sacks already make ""twenty life jackets"" (paragraph 9). The one sack ""waiting for a partner"" is a leftover, not a sign of failure. This choice misreads that detail.",,,,,,Claude (writer),New item.
+ELA-RC-505,RC-P501,Claude,RC,Module 1,RC-EV,Multiple Choice Question,"In this story, a girl in a small Wisconsin town takes part in a school drive to collect milkweed pods in the fall of 1944, during World War II.
+
+The Fence Line
+
+1 The poster in Miss Halvorsen's classroom showed a sailor bobbing in a gray sea, held up by a life jacket. Beneath him, in tall letters, it said TWO BAGS SAVE ONE LIFE. Ruth Lindqvist had looked at it every morning for a week, and it annoyed her a little more each time.
+
+2 ""We are picking weeds,"" she told her friend Dorothy at recess. ""My brother Walt is on a ship in the Pacific, and I'm picking weeds.""
+
+3 That was not quite fair, and Ruth knew it. Before the war, life jackets had been stuffed with kapok, a fluffy fiber that grew on trees on the other side of the world. Now the enemy held the islands where most of those trees grew, and the Navy needed something else that would float. The silky floss inside a milkweed pod, Miss Halvorsen promised the class, floated very well. So every school in the county had been given a stack of mesh onion sacks, and every student was asked to fill at least two.
+
+4 On Saturday, Ruth took her sacks and her little brother, Arnie, out to the ditches along the county road. Arnie was eight and took the job as seriously as if General Eisenhower had asked him personally. He carried a stub of pencil and a scrap of paper and made a mark for every pod he picked.
+
+5 Ruth did not make marks. She grabbed. She stripped the stalks two and three pods at a time, and when she found a patch where the pods had already split, she yanked those too and crammed them in. White fluff escaped through the mesh and drifted across the road like a small snowstorm.
+
+6 ""Miss Halvorsen said only the closed ones,"" Arnie said. ""The open ones lose their stuffing.""
+
+7 ""It all counts,"" Ruth said. By noon her first sack bulged. Arnie's was barely half full, and he was frowning at his paper, adding up columns of tiny marks.
+
+8 In the afternoon they carried the sacks to the schoolyard, where the older boys had strung wire between two fence posts. The sacks would hang there for a few weeks, until the pods dried, and then a truck would haul them to the train. Dozens of sacks already sagged along the wire, each with a cardboard tag tied to its neck. Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.
+
+9 She stopped counting names and started counting sacks. Two bags, one life. She counted forty-one sacks, which made twenty life jackets, with one sack left waiting for a partner. Twenty sailors. She thought of the poster, of the man in the gray water, and then, because she could not help it, she thought of Walt.
+
+10 Ruth looked down at her own sack. Through the mesh she could see the split pods, already half empty, their floss tangled and dirty. She thought about a life jacket that was missing a handful of stuffing here and there, and about how much a handful might matter to the person wearing it.
+
+11 Ruth knelt and tied Arnie's tag for him. Then she untied her own sack, dumped it out on the grass, and began sorting the pods into two piles.
+
+12 ""What are you doing?"" Arnie asked.
+
+13 ""Starting over,"" she said. ""Do you still have your pencil?""
+
+14 They went back out on Sunday after church. Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack. It was slow. Her fingers grew sticky with milky sap, and the sun moved across the ditch while the sack filled by inches. Arnie made the marks for both of them.
+
+15 When they hung the new sack on the wire that evening, Arnie read his paper aloud. ""Three hundred and twelve,"" he said. ""That's yours.""
+
+16 Ruth nodded. On the walk home, a pod she had missed burst open in the ditch beside them, and its seeds lifted into the wind on their white threads, floating, just as Miss Halvorsen had promised they would.",Which quotation from the story best supports the idea that Ruth at first cares more about filling her sack than about doing the job well?,"""We are picking weeds,"" she told her friend Dorothy at recess.","Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.","Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack.","""It all counts,"" Ruth said. By noon her first sack bulged.",D,"The question asks about Ruth's attitude at first. In paragraph 6, Arnie warns that open pods ""lose their stuffing."" Ruth answers, ""It all counts"" (paragraph 7). She is more interested in a full sack than in whether the pods are any good, and by noon her sack ""bulged"" while Arnie's was half full.
+
+Tutor tip: Ask the student what Ruth is answering when she says ""It all counts,"" and have them read paragraph 6 aloud.","Students pick the ""picking weeds"" sentence because it shows Ruth's poor attitude. It shows scorn for the drive, not a choice of speed over quality.",,Provisional,,,,"Incorrect. This sentence (paragraph 2) shows that Ruth looks down on the drive, but it says nothing about how she picks. It supports a different idea.",Incorrect. This sentence (paragraph 8) shows Ruth noticing other students' sacks. It does not show how carefully she filled her own.,"Incorrect. This sentence (paragraph 14) describes Ruth on Sunday, after she has dumped out her sack and started over. It shows her checking every pod with care, the opposite of the idea in the question. A student who skips the words ""at first"" in the question may choose it.","Correct. Ruth says this (paragraph 7) right after Arnie warns that the open pods ""lose their stuffing"" (paragraph 6). She waves off the warning because split pods still fill the sack, and the next sentence shows the result: her sack bulged by noon while Arnie's was half full.",,,,,,Claude (writer),New item.
+ELA-RC-506,RC-P501,Claude,RC,Module 2,RC-TXT; RC-THE,Multiple Choice Question,"In this story, a girl in a small Wisconsin town takes part in a school drive to collect milkweed pods in the fall of 1944, during World War II.
+
+The Fence Line
+
+1 The poster in Miss Halvorsen's classroom showed a sailor bobbing in a gray sea, held up by a life jacket. Beneath him, in tall letters, it said TWO BAGS SAVE ONE LIFE. Ruth Lindqvist had looked at it every morning for a week, and it annoyed her a little more each time.
+
+2 ""We are picking weeds,"" she told her friend Dorothy at recess. ""My brother Walt is on a ship in the Pacific, and I'm picking weeds.""
+
+3 That was not quite fair, and Ruth knew it. Before the war, life jackets had been stuffed with kapok, a fluffy fiber that grew on trees on the other side of the world. Now the enemy held the islands where most of those trees grew, and the Navy needed something else that would float. The silky floss inside a milkweed pod, Miss Halvorsen promised the class, floated very well. So every school in the county had been given a stack of mesh onion sacks, and every student was asked to fill at least two.
+
+4 On Saturday, Ruth took her sacks and her little brother, Arnie, out to the ditches along the county road. Arnie was eight and took the job as seriously as if General Eisenhower had asked him personally. He carried a stub of pencil and a scrap of paper and made a mark for every pod he picked.
+
+5 Ruth did not make marks. She grabbed. She stripped the stalks two and three pods at a time, and when she found a patch where the pods had already split, she yanked those too and crammed them in. White fluff escaped through the mesh and drifted across the road like a small snowstorm.
+
+6 ""Miss Halvorsen said only the closed ones,"" Arnie said. ""The open ones lose their stuffing.""
+
+7 ""It all counts,"" Ruth said. By noon her first sack bulged. Arnie's was barely half full, and he was frowning at his paper, adding up columns of tiny marks.
+
+8 In the afternoon they carried the sacks to the schoolyard, where the older boys had strung wire between two fence posts. The sacks would hang there for a few weeks, until the pods dried, and then a truck would haul them to the train. Dozens of sacks already sagged along the wire, each with a cardboard tag tied to its neck. Ruth read the tags as she walked: Peterson, Kowalski, Nygaard, Hanson, Hanson, Hanson.
+
+9 She stopped counting names and started counting sacks. Two bags, one life. She counted forty-one sacks, which made twenty life jackets, with one sack left waiting for a partner. Twenty sailors. She thought of the poster, of the man in the gray water, and then, because she could not help it, she thought of Walt.
+
+10 Ruth looked down at her own sack. Through the mesh she could see the split pods, already half empty, their floss tangled and dirty. She thought about a life jacket that was missing a handful of stuffing here and there, and about how much a handful might matter to the person wearing it.
+
+11 Ruth knelt and tied Arnie's tag for him. Then she untied her own sack, dumped it out on the grass, and began sorting the pods into two piles.
+
+12 ""What are you doing?"" Arnie asked.
+
+13 ""Starting over,"" she said. ""Do you still have your pencil?""
+
+14 They went back out on Sunday after church. Ruth worked down the ditch one closed pod at a time, turning each one over to check for cracks before it went into the sack. It was slow. Her fingers grew sticky with milky sap, and the sun moved across the ditch while the sack filled by inches. Arnie made the marks for both of them.
+
+15 When they hung the new sack on the wire that evening, Arnie read his paper aloud. ""Three hundred and twelve,"" he said. ""That's yours.""
+
+16 Ruth nodded. On the walk home, a pod she had missed burst open in the ditch beside them, and its seeds lifted into the wind on their white threads, floating, just as Miss Halvorsen had promised they would.","The story ends with milkweed seeds ""floating, just as Miss Halvorsen had promised they would"" (paragraph 16). What is the effect of this ending?",It connects the seeds to the life jackets and suggests that Ruth now believes in the work.,It suggests that Ruth regrets the pods she missed and plans to pick them the next day.,It shows that Ruth was right that the open pods are just as useful as the closed ones.,It reveals that the milkweed drive has ended and that Ruth's sack will not be needed.,A,"Miss Halvorsen's promise, given in paragraph 3, is that milkweed floss ""floated very well,"" which is why the Navy wants it for life jackets. At the end, Ruth sees floss from a burst pod ""floating, just as Miss Halvorsen had promised."" The floss rides the wind the way it will ride the water inside a life jacket. Coming right after Ruth starts over and fills a careful sack, the image ties the seeds back to the life jackets and suggests that she now believes in the work.
+
+Tutor tip: Ask the student what Miss Halvorsen promised and where in the story she promised it.","Students pick the choice about open pods because the seeds come from a pod that burst open. The floss drifts away on the wind, which shows why open pods are not useful.",,Provisional,,,,"Correct. Miss Halvorsen's promise was that the floss ""floated very well"" (paragraph 3), which is why it can fill life jackets. Seeing it float, after Ruth has started over and picked carefully, quietly confirms the purpose she now accepts.","Incorrect. The story says only that the pod was one ""she had missed."" Ruth ""nodded"" and kept walking; nothing shows regret or a plan. This choice adds feelings the ending does not give.","Incorrect. The floss from the burst pod blows away on the wind. That is exactly why Arnie said open pods ""lose their stuffing"" (paragraph 6). This choice reverses what the image shows.",Incorrect. Nothing in the last paragraph says the drive is over. The new sack has just been hung on the wire to dry (paragraph 15). This choice invents an outcome.,,,,,,Claude (writer),New item.
+ELA-RC-507,RC-P502,Claude,RC,Module 1,RC-THE,Multiple Choice Question,"In this story, the narrator looks back on the day in August 2003 when a huge power failure struck Cleveland, Ohio, and parts of the northeastern United States and Ontario, Canada.
+
+Seven Soccer Balls
+
+1 By the summer I turned eleven, Mrs. Petrakis owned seven of my soccer balls. I knew the exact number because I kept a list on the inside of my closet door, with the date each one had sailed over her fence. Her backyard was a garden of tomatoes, peppers, and bean poles, and she guarded it the way a museum guards its paintings. Anything that landed there did not come back.
+
+2 I had decided that she was the meanest person in Cleveland. I had never actually spoken to her. My evidence was the list.
+
+3 Then, on a hot Thursday afternoon in August 2003, a little after four o'clock, the ceiling fan in our living room slowed and stopped. The refrigerator went quiet. At first we thought it was just our house, and then we thought it was just our street. It was not until my father found a battery radio in the basement that we learned the truth: the power was out across parts of Ohio, Michigan, New York, and other states, and in much of Ontario, Canada. Tens of millions of people were sitting in the same silence we were.
+
+4 By evening the water from our kitchen faucet had slowed to a thin trickle, because the city's pumps ran on electricity too. My mother filled every pot she owned. My father stood in front of the open freezer, doing sad arithmetic about chicken.
+
+5 He was not the only one. Up and down our street, people were doing the same calculations, and one by one they began carrying their thawing food outside, as if the sidewalk might know what to do with it. That was when Mrs. Petrakis opened her front door.
+
+6 ""My stove is gas,"" she announced to no one in particular. ""Bring me what you have.""
+
+7 I would like to say I volunteered. In fact, my mother handed me a dripping package of ground beef and pointed. I climbed Mrs. Petrakis's front steps the way you might walk into the principal's office.
+
+8 Her kitchen was lit by candles and by the blue ring of a burner she had lit with a match. She was shorter than I expected. She took the meat, looked at me over her glasses, and said, ""You are the soccer player.""
+
+9 I said nothing. It seemed safest.
+
+10 ""Wash your hands in that bowl,"" she said. ""Then cut onions.""
+
+11 For the next three hours, I cut onions, then peppers, then more onions, while Mrs. Petrakis cooked everything our neighbors carried up her steps. Plates went out the front door as fast as she could fill them. Out on the street, people who had only nodded at each other for years sat on lawn chairs and coolers, eating by flashlight and talking in the dark. Someone played a guitar. The little Okafor kids fell asleep on a blanket in the middle of the road, which was safe, for once, because no cars were moving.
+
+12 Near midnight, when the last pan was soaking, Mrs. Petrakis disappeared into a back room. She came back carrying a laundry basket. In it were seven soccer balls, a little faded, every one of them clean.
+
+13 ""Every spring I plant,"" she said. ""Every summer, a ball lands on my tomatoes. I wait for someone to knock on my door and ask. Nobody knocks."" She set the basket down at my feet. ""Tonight you knocked.""
+
+14 I wanted to tell her that I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years. Instead I said thank you, and she nodded as if we had settled something.
+
+15 When the power came back, the refrigerators hummed again, the cars returned, and everyone went back inside. But I still have the list from my closet door. At the bottom, in eleven-year-old handwriting, there is one more line: August 14, all seven returned. Below it, in pencil, I added a line years later: Should have knocked sooner.",Which statement best describes a central message of the story?,An emergency is the only time when neighbors truly need one another.,Children should not be blamed for accidents such as lost soccer balls.,People can misjudge someone they have never really tried to know.,Keeping careful records is the best way to settle a disagreement.,C,"The narrator judges Mrs. Petrakis from a list of lost balls without ever speaking to her (paragraphs 1 and 2). When the blackout puts the narrator in her kitchen, she reveals that she was waiting for someone to ""knock on my door and ask"" (paragraph 13). The older narrator's note, ""Should have knocked sooner"" (paragraph 15), confirms the message: people can misjudge someone they have never really tried to know.
+
+Tutor tip: Have the student compare how the narrator describes Mrs. Petrakis in paragraph 2 with how she acts in paragraph 13.","Students pick the emergency choice because the blackout brings the street together. The story shows that happening but does not claim emergencies are the only time neighbors need each other, and the narrator's lesson is about Mrs. Petrakis.",,Provisional,,,,"Incorrect. The neighbors do help each other during the power failure, but the story never says this is the only time neighbors need one another. The word ""only"" makes a claim the story does not support.","Incorrect. This takes the young narrator's side of the dispute. By the end, the narrator writes ""Should have knocked sooner"" (paragraph 15), which puts the blame on the narrator's own silence.","Correct. The narrator decides Mrs. Petrakis is ""the meanest person in Cleveland"" without ever having ""actually spoken to her"" (paragraph 2). When they finally meet, she turns out to have kept the balls clean while waiting for someone to ask (paragraphs 12 and 13).","Incorrect. The list is the narrator's only ""evidence"" (paragraph 2), and it turns out to be poor evidence. The disagreement is settled by a conversation, not by the list.",,,,,,Claude (writer),New item.
+ELA-RC-508,RC-P502,Claude,RC,Module 1,RC-THE; RC-ANL,Multiple Choice Question,"In this story, the narrator looks back on the day in August 2003 when a huge power failure struck Cleveland, Ohio, and parts of the northeastern United States and Ontario, Canada.
+
+Seven Soccer Balls
+
+1 By the summer I turned eleven, Mrs. Petrakis owned seven of my soccer balls. I knew the exact number because I kept a list on the inside of my closet door, with the date each one had sailed over her fence. Her backyard was a garden of tomatoes, peppers, and bean poles, and she guarded it the way a museum guards its paintings. Anything that landed there did not come back.
+
+2 I had decided that she was the meanest person in Cleveland. I had never actually spoken to her. My evidence was the list.
+
+3 Then, on a hot Thursday afternoon in August 2003, a little after four o'clock, the ceiling fan in our living room slowed and stopped. The refrigerator went quiet. At first we thought it was just our house, and then we thought it was just our street. It was not until my father found a battery radio in the basement that we learned the truth: the power was out across parts of Ohio, Michigan, New York, and other states, and in much of Ontario, Canada. Tens of millions of people were sitting in the same silence we were.
+
+4 By evening the water from our kitchen faucet had slowed to a thin trickle, because the city's pumps ran on electricity too. My mother filled every pot she owned. My father stood in front of the open freezer, doing sad arithmetic about chicken.
+
+5 He was not the only one. Up and down our street, people were doing the same calculations, and one by one they began carrying their thawing food outside, as if the sidewalk might know what to do with it. That was when Mrs. Petrakis opened her front door.
+
+6 ""My stove is gas,"" she announced to no one in particular. ""Bring me what you have.""
+
+7 I would like to say I volunteered. In fact, my mother handed me a dripping package of ground beef and pointed. I climbed Mrs. Petrakis's front steps the way you might walk into the principal's office.
+
+8 Her kitchen was lit by candles and by the blue ring of a burner she had lit with a match. She was shorter than I expected. She took the meat, looked at me over her glasses, and said, ""You are the soccer player.""
+
+9 I said nothing. It seemed safest.
+
+10 ""Wash your hands in that bowl,"" she said. ""Then cut onions.""
+
+11 For the next three hours, I cut onions, then peppers, then more onions, while Mrs. Petrakis cooked everything our neighbors carried up her steps. Plates went out the front door as fast as she could fill them. Out on the street, people who had only nodded at each other for years sat on lawn chairs and coolers, eating by flashlight and talking in the dark. Someone played a guitar. The little Okafor kids fell asleep on a blanket in the middle of the road, which was safe, for once, because no cars were moving.
+
+12 Near midnight, when the last pan was soaking, Mrs. Petrakis disappeared into a back room. She came back carrying a laundry basket. In it were seven soccer balls, a little faded, every one of them clean.
+
+13 ""Every spring I plant,"" she said. ""Every summer, a ball lands on my tomatoes. I wait for someone to knock on my door and ask. Nobody knocks."" She set the basket down at my feet. ""Tonight you knocked.""
+
+14 I wanted to tell her that I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years. Instead I said thank you, and she nodded as if we had settled something.
+
+15 When the power came back, the refrigerators hummed again, the cars returned, and everyone went back inside. But I still have the list from my closet door. At the bottom, in eleven-year-old handwriting, there is one more line: August 14, all seven returned. Below it, in pencil, I added a line years later: Should have knocked sooner.","In paragraph 2, the narrator says, ""I had never actually spoken to her. My evidence was the list."" How do these sentences affect the tone of the opening?",They create an angry tone by showing that the narrator still blames Mrs. Petrakis.,They create a lightly humorous tone by showing how weak the narrator's case was.,They create a fearful tone by suggesting that Mrs. Petrakis is dangerous.,They create a serious tone by showing that the narrator has gathered strong proof.,B,"Right after calling Mrs. Petrakis ""the meanest person in Cleveland,"" the narrator admits, ""I had never actually spoken to her. My evidence was the list."" Calling the list ""evidence"" sounds like a courtroom, but the case is very thin. The older narrator is gently poking fun at the younger self, which gives the opening a lightly humorous tone.
+
+Tutor tip: Ask the student whether a list of lost balls could prove that someone is mean, and what the narrator thinks of that reasoning now.","Students pick the angry tone because the narrator calls Mrs. Petrakis ""the meanest person in Cleveland."" The two sentences that follow undercut that claim.",,Provisional,,,,"Incorrect. The narrator is looking back, and the ending shows the narrator no longer blames her (""Should have knocked sooner,"" paragraph 15). The word ""still"" is contradicted by the story.","Correct. Calling a list of lost balls ""evidence"" against someone the narrator had ""never actually spoken to"" is a gentle joke at the younger self's expense. The older narrator sees how little the judgment rested on.","Incorrect. The young narrator was afraid of her, but these sentences point out how little the narrator knew. They make the fear seem unfounded, not the woman dangerous.","Incorrect. This reads ""evidence"" at face value. A list of dates when balls went over a fence proves only that they went over the fence, not that she is mean.",,,,,,Claude (writer),New item.
+ELA-RC-509,RC-P502,Claude,RC,Module 2,RC-ANL; RC-SEQ,Multiple Choice Question,"In this story, the narrator looks back on the day in August 2003 when a huge power failure struck Cleveland, Ohio, and parts of the northeastern United States and Ontario, Canada.
+
+Seven Soccer Balls
+
+1 By the summer I turned eleven, Mrs. Petrakis owned seven of my soccer balls. I knew the exact number because I kept a list on the inside of my closet door, with the date each one had sailed over her fence. Her backyard was a garden of tomatoes, peppers, and bean poles, and she guarded it the way a museum guards its paintings. Anything that landed there did not come back.
+
+2 I had decided that she was the meanest person in Cleveland. I had never actually spoken to her. My evidence was the list.
+
+3 Then, on a hot Thursday afternoon in August 2003, a little after four o'clock, the ceiling fan in our living room slowed and stopped. The refrigerator went quiet. At first we thought it was just our house, and then we thought it was just our street. It was not until my father found a battery radio in the basement that we learned the truth: the power was out across parts of Ohio, Michigan, New York, and other states, and in much of Ontario, Canada. Tens of millions of people were sitting in the same silence we were.
+
+4 By evening the water from our kitchen faucet had slowed to a thin trickle, because the city's pumps ran on electricity too. My mother filled every pot she owned. My father stood in front of the open freezer, doing sad arithmetic about chicken.
+
+5 He was not the only one. Up and down our street, people were doing the same calculations, and one by one they began carrying their thawing food outside, as if the sidewalk might know what to do with it. That was when Mrs. Petrakis opened her front door.
+
+6 ""My stove is gas,"" she announced to no one in particular. ""Bring me what you have.""
+
+7 I would like to say I volunteered. In fact, my mother handed me a dripping package of ground beef and pointed. I climbed Mrs. Petrakis's front steps the way you might walk into the principal's office.
+
+8 Her kitchen was lit by candles and by the blue ring of a burner she had lit with a match. She was shorter than I expected. She took the meat, looked at me over her glasses, and said, ""You are the soccer player.""
+
+9 I said nothing. It seemed safest.
+
+10 ""Wash your hands in that bowl,"" she said. ""Then cut onions.""
+
+11 For the next three hours, I cut onions, then peppers, then more onions, while Mrs. Petrakis cooked everything our neighbors carried up her steps. Plates went out the front door as fast as she could fill them. Out on the street, people who had only nodded at each other for years sat on lawn chairs and coolers, eating by flashlight and talking in the dark. Someone played a guitar. The little Okafor kids fell asleep on a blanket in the middle of the road, which was safe, for once, because no cars were moving.
+
+12 Near midnight, when the last pan was soaking, Mrs. Petrakis disappeared into a back room. She came back carrying a laundry basket. In it were seven soccer balls, a little faded, every one of them clean.
+
+13 ""Every spring I plant,"" she said. ""Every summer, a ball lands on my tomatoes. I wait for someone to knock on my door and ask. Nobody knocks."" She set the basket down at my feet. ""Tonight you knocked.""
+
+14 I wanted to tell her that I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years. Instead I said thank you, and she nodded as if we had settled something.
+
+15 When the power came back, the refrigerators hummed again, the cars returned, and everyone went back inside. But I still have the list from my closet door. At the bottom, in eleven-year-old handwriting, there is one more line: August 14, all seven returned. Below it, in pencil, I added a line years later: Should have knocked sooner.",In what way does the power failure shape the events of the story?,"It leaves neighbors with food to cook, which brings the narrator into Mrs. Petrakis's kitchen.","It keeps the narrator's family inside all night, which gives the narrator time to update the list.","It makes the street too dark for soccer, which is why Mrs. Petrakis decides to return the balls.","It ruins the family's frozen food, which makes the narrator's parents argue with neighbors.",A,"The power failure sets the plot in motion. Thawing food sends neighbors outside (paragraph 5). Mrs. Petrakis, whose stove runs on gas, offers to cook (paragraph 6), and the narrator is sent to her door (paragraph 7). That meeting leads to the returned soccer balls and the narrator's new view of her.
+
+Tutor tip: Have the student list three events in order, from the fan stopping to the narrator climbing the steps, and say what links each one to the next.",Students pick the dark-street choice because the blackout and the returned balls happen the same night. Mrs. Petrakis states her own reason in paragraph 13.,,Provisional,,,,"Correct. Freezers thaw (paragraphs 4 and 5), Mrs. Petrakis offers her gas stove (paragraph 6), and the narrator's mother sends the narrator up her steps with ground beef (paragraph 7). Without the power failure, the two would not have met that night.","Incorrect. The narrator spends the evening in Mrs. Petrakis's kitchen, and the neighbors are outside on the street (paragraph 11). The last line on the list is added after the balls come back, not while the family waits indoors. This is contradicted by the story.","Incorrect. Mrs. Petrakis gives her own reason: ""Tonight you knocked"" (paragraph 13). The darkness has nothing to do with it. This choice invents a cause.","Incorrect. The father does ""sad arithmetic about chicken"" (paragraph 4), but no one argues. The neighbors share food. This choice adds a conflict the story does not have.",,,,,,Claude (writer),New item.
+ELA-RC-510,RC-P502,Claude,RC,Module 1,RC-EV; RC-INF,Multi-Select,"In this story, the narrator looks back on the day in August 2003 when a huge power failure struck Cleveland, Ohio, and parts of the northeastern United States and Ontario, Canada.
+
+Seven Soccer Balls
+
+1 By the summer I turned eleven, Mrs. Petrakis owned seven of my soccer balls. I knew the exact number because I kept a list on the inside of my closet door, with the date each one had sailed over her fence. Her backyard was a garden of tomatoes, peppers, and bean poles, and she guarded it the way a museum guards its paintings. Anything that landed there did not come back.
+
+2 I had decided that she was the meanest person in Cleveland. I had never actually spoken to her. My evidence was the list.
+
+3 Then, on a hot Thursday afternoon in August 2003, a little after four o'clock, the ceiling fan in our living room slowed and stopped. The refrigerator went quiet. At first we thought it was just our house, and then we thought it was just our street. It was not until my father found a battery radio in the basement that we learned the truth: the power was out across parts of Ohio, Michigan, New York, and other states, and in much of Ontario, Canada. Tens of millions of people were sitting in the same silence we were.
+
+4 By evening the water from our kitchen faucet had slowed to a thin trickle, because the city's pumps ran on electricity too. My mother filled every pot she owned. My father stood in front of the open freezer, doing sad arithmetic about chicken.
+
+5 He was not the only one. Up and down our street, people were doing the same calculations, and one by one they began carrying their thawing food outside, as if the sidewalk might know what to do with it. That was when Mrs. Petrakis opened her front door.
+
+6 ""My stove is gas,"" she announced to no one in particular. ""Bring me what you have.""
+
+7 I would like to say I volunteered. In fact, my mother handed me a dripping package of ground beef and pointed. I climbed Mrs. Petrakis's front steps the way you might walk into the principal's office.
+
+8 Her kitchen was lit by candles and by the blue ring of a burner she had lit with a match. She was shorter than I expected. She took the meat, looked at me over her glasses, and said, ""You are the soccer player.""
+
+9 I said nothing. It seemed safest.
+
+10 ""Wash your hands in that bowl,"" she said. ""Then cut onions.""
+
+11 For the next three hours, I cut onions, then peppers, then more onions, while Mrs. Petrakis cooked everything our neighbors carried up her steps. Plates went out the front door as fast as she could fill them. Out on the street, people who had only nodded at each other for years sat on lawn chairs and coolers, eating by flashlight and talking in the dark. Someone played a guitar. The little Okafor kids fell asleep on a blanket in the middle of the road, which was safe, for once, because no cars were moving.
+
+12 Near midnight, when the last pan was soaking, Mrs. Petrakis disappeared into a back room. She came back carrying a laundry basket. In it were seven soccer balls, a little faded, every one of them clean.
+
+13 ""Every spring I plant,"" she said. ""Every summer, a ball lands on my tomatoes. I wait for someone to knock on my door and ask. Nobody knocks."" She set the basket down at my feet. ""Tonight you knocked.""
+
+14 I wanted to tell her that I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years. Instead I said thank you, and she nodded as if we had settled something.
+
+15 When the power came back, the refrigerators hummed again, the cars returned, and everyone went back inside. But I still have the list from my closet door. At the bottom, in eleven-year-old handwriting, there is one more line: August 14, all seven returned. Below it, in pencil, I added a line years later: Should have knocked sooner.",Which two statements about Mrs. Petrakis are supported by paragraphs 12 and 13? Select two answers.,She kept the soccer balls to punish the narrator for damaging her garden.,She had been waiting for someone to come and ask for the balls.,She had taken care of the balls while she kept them.,She returns the balls because the narrator's mother asked her to.,"B, C","In paragraph 12, Mrs. Petrakis brings out seven balls, ""every one of them clean,"" so she took care of them. In paragraph 13 she explains, ""I wait for someone to knock on my door and ask. Nobody knocks."" She had been waiting for someone to ask for the balls. The other choices repeat the narrator's old view or add reasons the paragraphs do not give.
+
+Tutor tip: Have the student underline what Mrs. Petrakis does in paragraph 12 and what she says she does in paragraph 13, then match each to a choice.",Students pick the punishment choice because it matches what the narrator believed in paragraphs 1 and 2. Paragraphs 12 and 13 show that belief was wrong.,,Provisional,,,,"Incorrect. She says she was waiting for someone to ""knock on my door and ask"" (paragraph 13). That is the opposite of keeping the balls as a punishment. This choice repeats the young narrator's view, which the paragraphs correct.","Correct. Paragraph 13 says, ""I wait for someone to knock on my door and ask. Nobody knocks.""","Correct. Paragraph 12 says the balls were ""a little faded, every one of them clean.""","Incorrect. The mother sent the narrator with ground beef (paragraph 7), but nothing says she asked about the balls. Mrs. Petrakis gives her own reason: ""Tonight you knocked.""",She has decided to stop planting a garden every spring.,"Incorrect. She says, ""Every spring I plant"" (paragraph 13), which describes a habit she keeps. Nothing suggests she will stop.",,,"{""ms"": {""selectCount"": 2, ""instruction"": ""Select two answers."", ""solutionExplanation"": ""In paragraph 12, Mrs. Petrakis brings out seven balls, \""every one of them clean,\"" so she took care of them. In paragraph 13 she explains, \""I wait for someone to knock on my door and ask. Nobody knocks.\"" She had been waiting for someone to ask for the balls. The other choices repeat the narrator's old view or add reasons the paragraphs do not give.\n\nTutor tip: Have the student underline what Mrs. Petrakis does in paragraph 12 and what she says she does in paragraph 13, then match each to a choice.""}}",Claude (writer),New item.
+ELA-RC-511,RC-P502,Claude,RC,Module 2,RC-INF,Multiple Choice Question,"In this story, the narrator looks back on the day in August 2003 when a huge power failure struck Cleveland, Ohio, and parts of the northeastern United States and Ontario, Canada.
+
+Seven Soccer Balls
+
+1 By the summer I turned eleven, Mrs. Petrakis owned seven of my soccer balls. I knew the exact number because I kept a list on the inside of my closet door, with the date each one had sailed over her fence. Her backyard was a garden of tomatoes, peppers, and bean poles, and she guarded it the way a museum guards its paintings. Anything that landed there did not come back.
+
+2 I had decided that she was the meanest person in Cleveland. I had never actually spoken to her. My evidence was the list.
+
+3 Then, on a hot Thursday afternoon in August 2003, a little after four o'clock, the ceiling fan in our living room slowed and stopped. The refrigerator went quiet. At first we thought it was just our house, and then we thought it was just our street. It was not until my father found a battery radio in the basement that we learned the truth: the power was out across parts of Ohio, Michigan, New York, and other states, and in much of Ontario, Canada. Tens of millions of people were sitting in the same silence we were.
+
+4 By evening the water from our kitchen faucet had slowed to a thin trickle, because the city's pumps ran on electricity too. My mother filled every pot she owned. My father stood in front of the open freezer, doing sad arithmetic about chicken.
+
+5 He was not the only one. Up and down our street, people were doing the same calculations, and one by one they began carrying their thawing food outside, as if the sidewalk might know what to do with it. That was when Mrs. Petrakis opened her front door.
+
+6 ""My stove is gas,"" she announced to no one in particular. ""Bring me what you have.""
+
+7 I would like to say I volunteered. In fact, my mother handed me a dripping package of ground beef and pointed. I climbed Mrs. Petrakis's front steps the way you might walk into the principal's office.
+
+8 Her kitchen was lit by candles and by the blue ring of a burner she had lit with a match. She was shorter than I expected. She took the meat, looked at me over her glasses, and said, ""You are the soccer player.""
+
+9 I said nothing. It seemed safest.
+
+10 ""Wash your hands in that bowl,"" she said. ""Then cut onions.""
+
+11 For the next three hours, I cut onions, then peppers, then more onions, while Mrs. Petrakis cooked everything our neighbors carried up her steps. Plates went out the front door as fast as she could fill them. Out on the street, people who had only nodded at each other for years sat on lawn chairs and coolers, eating by flashlight and talking in the dark. Someone played a guitar. The little Okafor kids fell asleep on a blanket in the middle of the road, which was safe, for once, because no cars were moving.
+
+12 Near midnight, when the last pan was soaking, Mrs. Petrakis disappeared into a back room. She came back carrying a laundry basket. In it were seven soccer balls, a little faded, every one of them clean.
+
+13 ""Every spring I plant,"" she said. ""Every summer, a ball lands on my tomatoes. I wait for someone to knock on my door and ask. Nobody knocks."" She set the basket down at my feet. ""Tonight you knocked.""
+
+14 I wanted to tell her that I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years. Instead I said thank you, and she nodded as if we had settled something.
+
+15 When the power came back, the refrigerators hummed again, the cars returned, and everyone went back inside. But I still have the list from my closet door. At the bottom, in eleven-year-old handwriting, there is one more line: August 14, all seven returned. Below it, in pencil, I added a line years later: Should have knocked sooner.",What does paragraph 14 suggest about the narrator?,The narrator is annoyed that Mrs. Petrakis has taken credit for the evening's cooking.,The narrator is still afraid of Mrs. Petrakis and wants to leave her house quickly.,The narrator believes the balls should have been returned to the narrator's mother.,The narrator feels that Mrs. Petrakis is giving more credit than the narrator deserves.,D,"In paragraph 13, Mrs. Petrakis praises the narrator: ""Tonight you knocked."" In paragraph 14, the narrator wants to answer that ""I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years."" The narrator feels that the praise is more than the narrator deserves, but says only thank you.
+
+Tutor tip: Ask the student what Mrs. Petrakis thinks the narrator did, and what the narrator knows really happened.","Students pick the fear choice because paragraph 14 mentions being afraid. But the narrator stays, says thank you, and the paragraph ends with the two of them having ""settled something,"" not with the narrator hurrying away.",,Provisional,,,,"Incorrect. Paragraph 14 is about who ""knocked,"" not about who did the cooking. Nothing shows that the narrator is annoyed. This choice invents a complaint.","Incorrect. The narrator mentions having been afraid ""for three years,"" but nothing in the paragraph shows a wish to leave. The narrator says thank you, and Mrs. Petrakis nods ""as if we had settled something."" This choice is not supported.","Incorrect. The mother is mentioned only as the one who ""had sent me."" The narrator does not suggest that the balls belong with her. This choice misreads why the mother is named.","Correct. Mrs. Petrakis says ""Tonight you knocked"" (paragraph 13), but the narrator knows ""I hadn't knocked, that my mother had sent me"" (paragraph 14). The narrator wants to correct her because the credit is not earned.",,,,,,Claude (writer),New item.
+ELA-RC-512,RC-P502,Claude,RC,Module 2,RC-ANL; RC-TXT,Multiple Choice Question,"In this story, the narrator looks back on the day in August 2003 when a huge power failure struck Cleveland, Ohio, and parts of the northeastern United States and Ontario, Canada.
+
+Seven Soccer Balls
+
+1 By the summer I turned eleven, Mrs. Petrakis owned seven of my soccer balls. I knew the exact number because I kept a list on the inside of my closet door, with the date each one had sailed over her fence. Her backyard was a garden of tomatoes, peppers, and bean poles, and she guarded it the way a museum guards its paintings. Anything that landed there did not come back.
+
+2 I had decided that she was the meanest person in Cleveland. I had never actually spoken to her. My evidence was the list.
+
+3 Then, on a hot Thursday afternoon in August 2003, a little after four o'clock, the ceiling fan in our living room slowed and stopped. The refrigerator went quiet. At first we thought it was just our house, and then we thought it was just our street. It was not until my father found a battery radio in the basement that we learned the truth: the power was out across parts of Ohio, Michigan, New York, and other states, and in much of Ontario, Canada. Tens of millions of people were sitting in the same silence we were.
+
+4 By evening the water from our kitchen faucet had slowed to a thin trickle, because the city's pumps ran on electricity too. My mother filled every pot she owned. My father stood in front of the open freezer, doing sad arithmetic about chicken.
+
+5 He was not the only one. Up and down our street, people were doing the same calculations, and one by one they began carrying their thawing food outside, as if the sidewalk might know what to do with it. That was when Mrs. Petrakis opened her front door.
+
+6 ""My stove is gas,"" she announced to no one in particular. ""Bring me what you have.""
+
+7 I would like to say I volunteered. In fact, my mother handed me a dripping package of ground beef and pointed. I climbed Mrs. Petrakis's front steps the way you might walk into the principal's office.
+
+8 Her kitchen was lit by candles and by the blue ring of a burner she had lit with a match. She was shorter than I expected. She took the meat, looked at me over her glasses, and said, ""You are the soccer player.""
+
+9 I said nothing. It seemed safest.
+
+10 ""Wash your hands in that bowl,"" she said. ""Then cut onions.""
+
+11 For the next three hours, I cut onions, then peppers, then more onions, while Mrs. Petrakis cooked everything our neighbors carried up her steps. Plates went out the front door as fast as she could fill them. Out on the street, people who had only nodded at each other for years sat on lawn chairs and coolers, eating by flashlight and talking in the dark. Someone played a guitar. The little Okafor kids fell asleep on a blanket in the middle of the road, which was safe, for once, because no cars were moving.
+
+12 Near midnight, when the last pan was soaking, Mrs. Petrakis disappeared into a back room. She came back carrying a laundry basket. In it were seven soccer balls, a little faded, every one of them clean.
+
+13 ""Every spring I plant,"" she said. ""Every summer, a ball lands on my tomatoes. I wait for someone to knock on my door and ask. Nobody knocks."" She set the basket down at my feet. ""Tonight you knocked.""
+
+14 I wanted to tell her that I hadn't knocked, that my mother had sent me, that I had been afraid of her for three years. Instead I said thank you, and she nodded as if we had settled something.
+
+15 When the power came back, the refrigerators hummed again, the cars returned, and everyone went back inside. But I still have the list from my closet door. At the bottom, in eleven-year-old handwriting, there is one more line: August 14, all seven returned. Below it, in pencil, I added a line years later: Should have knocked sooner.",How does the final paragraph develop the narrator's point of view?,It shows that the narrator still keeps the list to remember how unfair Mrs. Petrakis was.,"It shows that the older narrator sees the problem as a failure to ask, not as meanness.",It shows that the narrator wishes the power had stayed off so the street would stay friendly.,It shows that the narrator learned to stop playing soccer near Mrs. Petrakis's yard.,B,"The final paragraph shows the narrator at two ages. The eleven-year-old writes ""August 14, all seven returned."" The adult adds, ""years later,"" ""Should have knocked sooner."" That added line shows the older narrator's point of view: the problem was the narrator's own failure to ask, not Mrs. Petrakis's meanness.
+
+Tutor tip: Have the student find the two lines on the list in paragraph 15 and say who wrote each one and when.","Students pick the choice about the list because the narrator still has it. The point of keeping it is the added line, which reverses the original judgment.",,Provisional,,,,"Incorrect. The narrator keeps the list, but its last line, ""Should have knocked sooner,"" blames the narrator, not Mrs. Petrakis. This choice stops reading before that line.","Correct. The line added ""years later,"" ""Should have knocked sooner,"" shows that the adult narrator now thinks the balls stayed away because no one asked, not because Mrs. Petrakis was mean.","Incorrect. The paragraph says that ""everyone went back inside"" when the power returned, but the narrator never wishes the power had stayed off. This choice adds a wish the story does not state.",Incorrect. The final paragraph says nothing about where the narrator plays soccer. This choice invents a lesson.,,,,,,Claude (writer),New item.
+ELA-RC-513,RC-P503,Claude,RC,Module 1,RC-THE; RC-MI,Multiple Choice Question,"In this story, a girl visiting her grandfather's farm in Kansas in August 1960 hopes to see Echo 1, a new satellite that people could see without a telescope.
+
+The Moving Star
+
+1 The newspaper said the satellite would cross the Kansas sky a little after nine o'clock, and by eight-thirty June had already dragged two kitchen chairs out to the edge of the wheat stubble behind her grandfather's house.
+
+2 ""It's a balloon,"" Grandpa Otto said from the porch. He had read the same article she had, slowly, with his finger under each line. ""They sent a balloon up into the sky. We had balloons when I was a boy, and nobody made a fuss.""
+
+3 ""It's a hundred feet across,"" June said. ""It's coated with aluminum so it shines. They're going to bounce radio messages off it, from one side of the country to the other."" She had cut the article out and folded it into her shirt pocket, and she touched it now, as if it might help prove her case.
+
+4 Grandpa grunted. But at a quarter to nine he came down off the porch, lowered himself into the second chair, and set his coffee cup in the dirt beside him.
+
+5 The sky over the farm was enormous. In town, where June lived with her parents, the streetlights washed most of the stars away, but out here they crowded together all the way down to the flat black line of the horizon. June tipped her head back until her neck ached. She saw an airplane, blinking red, and her heart jumped before she understood what it was. She saw a shooting star, which was wonderful, but which was not a satellite.
+
+6 Nine o'clock came. Then nine-fifteen. The crickets kept up their steady sawing in the grass.
+
+7 ""Newspapers,"" Grandpa said, not unkindly. ""They'll print anything.""
+
+8 June felt her throat tighten. She had told her whole Sunday school class about the satellite. She had told her cousins, who had laughed. She had pictured this moment for three days, and now it was turning into one more thing that grown-ups had been right about. She folded her arms and stared at the ground between her shoes.
+
+9 That was why she missed the beginning of it.
+
+10 ""June,"" Grandpa said quietly. His voice sounded different. ""Look there. Over the barn.""
+
+11 She looked. A star was moving. It did not blink like the airplane, and it did not streak like the shooting star. It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there. June did not breathe. Neither, she noticed, did her grandfather.
+
+12 They watched until it faded low in the northern sky. Then, for a long while, neither of them said anything at all.
+
+13 ""Nineteen ten,"" Grandpa said finally. ""I was about your age. Halley's Comet came that spring. A man drove through town selling pills he said would protect you from the comet's tail, and some folks bought them."" He laughed a little. ""My father wouldn't spend a nickel on them. But he woke me before dawn and took me out to the pasture, and we stood there and looked at that comet with its long tail across the sky. Neither of us said a word, either.""
+
+14 June turned to look at him. She had always thought of her grandfather as a man who had been old forever, a man who knew the price of wheat and the name of every cow and had never once been surprised by anything. She tried to picture him at twelve, standing in a cold pasture, his mouth open.
+
+15 ""Did you ever think you'd see something like this?"" she asked.
+
+16 ""No,"" he said. He picked up his coffee cup, found it empty, and set it down again. ""Your paper say when it comes back?""
+
+17 June pulled the article from her pocket and unfolded it, though it was far too dark to read. ""I'll find out,"" she said.",Which statement best describes a theme developed in the story?,Older people usually lose their sense of curiosity about the world.,Newspapers often promise events that never actually take place as described.,Patience is rewarded when people refuse to give up hope.,Sharing a moment of wonder can change how we see someone we know well.,D,"June expects her grandfather to scoff, and he does at first. But when the satellite appears, they watch together without breathing (paragraph 11). Afterward he tells her about seeing Halley's Comet with his own father in 1910, and June realizes that he too was once a child amazed by the sky (paragraphs 13 and 14). The story develops the theme that sharing a moment of wonder can change how we see someone we know well.
+
+Tutor tip: Ask the student how June describes her grandfather at the start of paragraph 14, what she imagines at the end of it, and what happened in between.","Students pick the patience choice because June waits a long time. The story says she gave up and looked down, which is why she missed the start.",,Provisional,,,,"Incorrect. This is what June believes before the sighting, when she thinks her grandfather ""had never once been surprised by anything"" (paragraph 14). The story shows that belief is wrong: he is the first to spot the satellite and is just as amazed.","Incorrect. Grandpa says ""They'll print anything"" (paragraph 7), but the satellite does appear. The story proves his doubt wrong, so it does not develop this idea.","Incorrect. June does give up for a moment; she ""stared at the ground between her shoes"" (paragraph 8) and so ""missed the beginning of it"" (paragraph 9). The story does not reward her for holding on to hope.","Correct. After June and her grandfather watch the satellite in silence, he tells her about seeing Halley's Comet at her age (paragraph 13), and she tries ""to picture him at twelve"" (paragraph 14). The shared moment changes how she sees him.",,,,,,Claude (writer),New item.
+ELA-RC-514,RC-P503,Claude,RC,Module 1,RC-INF; RC-VOC,Multiple Choice Question,"In this story, a girl visiting her grandfather's farm in Kansas in August 1960 hopes to see Echo 1, a new satellite that people could see without a telescope.
+
+The Moving Star
+
+1 The newspaper said the satellite would cross the Kansas sky a little after nine o'clock, and by eight-thirty June had already dragged two kitchen chairs out to the edge of the wheat stubble behind her grandfather's house.
+
+2 ""It's a balloon,"" Grandpa Otto said from the porch. He had read the same article she had, slowly, with his finger under each line. ""They sent a balloon up into the sky. We had balloons when I was a boy, and nobody made a fuss.""
+
+3 ""It's a hundred feet across,"" June said. ""It's coated with aluminum so it shines. They're going to bounce radio messages off it, from one side of the country to the other."" She had cut the article out and folded it into her shirt pocket, and she touched it now, as if it might help prove her case.
+
+4 Grandpa grunted. But at a quarter to nine he came down off the porch, lowered himself into the second chair, and set his coffee cup in the dirt beside him.
+
+5 The sky over the farm was enormous. In town, where June lived with her parents, the streetlights washed most of the stars away, but out here they crowded together all the way down to the flat black line of the horizon. June tipped her head back until her neck ached. She saw an airplane, blinking red, and her heart jumped before she understood what it was. She saw a shooting star, which was wonderful, but which was not a satellite.
+
+6 Nine o'clock came. Then nine-fifteen. The crickets kept up their steady sawing in the grass.
+
+7 ""Newspapers,"" Grandpa said, not unkindly. ""They'll print anything.""
+
+8 June felt her throat tighten. She had told her whole Sunday school class about the satellite. She had told her cousins, who had laughed. She had pictured this moment for three days, and now it was turning into one more thing that grown-ups had been right about. She folded her arms and stared at the ground between her shoes.
+
+9 That was why she missed the beginning of it.
+
+10 ""June,"" Grandpa said quietly. His voice sounded different. ""Look there. Over the barn.""
+
+11 She looked. A star was moving. It did not blink like the airplane, and it did not streak like the shooting star. It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there. June did not breathe. Neither, she noticed, did her grandfather.
+
+12 They watched until it faded low in the northern sky. Then, for a long while, neither of them said anything at all.
+
+13 ""Nineteen ten,"" Grandpa said finally. ""I was about your age. Halley's Comet came that spring. A man drove through town selling pills he said would protect you from the comet's tail, and some folks bought them."" He laughed a little. ""My father wouldn't spend a nickel on them. But he woke me before dawn and took me out to the pasture, and we stood there and looked at that comet with its long tail across the sky. Neither of us said a word, either.""
+
+14 June turned to look at him. She had always thought of her grandfather as a man who had been old forever, a man who knew the price of wheat and the name of every cow and had never once been surprised by anything. She tried to picture him at twelve, standing in a cold pasture, his mouth open.
+
+15 ""Did you ever think you'd see something like this?"" she asked.
+
+16 ""No,"" he said. He picked up his coffee cup, found it empty, and set it down again. ""Your paper say when it comes back?""
+
+17 June pulled the article from her pocket and unfolded it, though it was far too dark to read. ""I'll find out,"" she said.","In paragraph 3, June touches the article in her pocket ""as if it might help prove her case."" This detail suggests that June",plans to read the whole article aloud to her grandfather later that night.,is worried that the article has fallen out of her shirt pocket.,feels she must defend her excitement against her grandfather's doubts.,suspects that the article is wrong about how large the satellite is.,C,"In paragraph 2, Grandpa dismisses the satellite as just ""a balloon."" In paragraph 3, June answers with facts from the newspaper and touches the article ""as if it might help prove her case."" A ""case"" is one side of an argument, so the gesture shows that she feels she has to defend her excitement against his doubt.
+
+Tutor tip: Ask the student who June is arguing with and what she is trying to prove.","Students pick the read-aloud choice because the article is the object in the sentence. The phrase ""prove her case"" points to the argument with Grandpa.",,Provisional,,,,Incorrect. June touches the article but never says she will read it aloud. This choice turns a small gesture into a plan the story does not mention.,"Incorrect. The words ""prove her case"" show what the gesture is about: an argument, not a lost paper. A student who reads the touch as a check on the pocket misses the phrase that explains it.","Correct. Grandpa has just called the satellite ""a balloon"" and said ""nobody made a fuss"" (paragraph 2). June answers with facts and touches the article as if it were proof in an argument.","Incorrect. June repeats the article's facts as true (""It's a hundred feet across""). She is relying on the article, not doubting it. This choice reverses her attitude.",,,,,,Claude (writer),New item.
+ELA-RC-515,RC-P503,Claude,RC,Module 2,RC-TXT; RC-SEQ,Multiple Choice Question,"In this story, a girl visiting her grandfather's farm in Kansas in August 1960 hopes to see Echo 1, a new satellite that people could see without a telescope.
+
+The Moving Star
+
+1 The newspaper said the satellite would cross the Kansas sky a little after nine o'clock, and by eight-thirty June had already dragged two kitchen chairs out to the edge of the wheat stubble behind her grandfather's house.
+
+2 ""It's a balloon,"" Grandpa Otto said from the porch. He had read the same article she had, slowly, with his finger under each line. ""They sent a balloon up into the sky. We had balloons when I was a boy, and nobody made a fuss.""
+
+3 ""It's a hundred feet across,"" June said. ""It's coated with aluminum so it shines. They're going to bounce radio messages off it, from one side of the country to the other."" She had cut the article out and folded it into her shirt pocket, and she touched it now, as if it might help prove her case.
+
+4 Grandpa grunted. But at a quarter to nine he came down off the porch, lowered himself into the second chair, and set his coffee cup in the dirt beside him.
+
+5 The sky over the farm was enormous. In town, where June lived with her parents, the streetlights washed most of the stars away, but out here they crowded together all the way down to the flat black line of the horizon. June tipped her head back until her neck ached. She saw an airplane, blinking red, and her heart jumped before she understood what it was. She saw a shooting star, which was wonderful, but which was not a satellite.
+
+6 Nine o'clock came. Then nine-fifteen. The crickets kept up their steady sawing in the grass.
+
+7 ""Newspapers,"" Grandpa said, not unkindly. ""They'll print anything.""
+
+8 June felt her throat tighten. She had told her whole Sunday school class about the satellite. She had told her cousins, who had laughed. She had pictured this moment for three days, and now it was turning into one more thing that grown-ups had been right about. She folded her arms and stared at the ground between her shoes.
+
+9 That was why she missed the beginning of it.
+
+10 ""June,"" Grandpa said quietly. His voice sounded different. ""Look there. Over the barn.""
+
+11 She looked. A star was moving. It did not blink like the airplane, and it did not streak like the shooting star. It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there. June did not breathe. Neither, she noticed, did her grandfather.
+
+12 They watched until it faded low in the northern sky. Then, for a long while, neither of them said anything at all.
+
+13 ""Nineteen ten,"" Grandpa said finally. ""I was about your age. Halley's Comet came that spring. A man drove through town selling pills he said would protect you from the comet's tail, and some folks bought them."" He laughed a little. ""My father wouldn't spend a nickel on them. But he woke me before dawn and took me out to the pasture, and we stood there and looked at that comet with its long tail across the sky. Neither of us said a word, either.""
+
+14 June turned to look at him. She had always thought of her grandfather as a man who had been old forever, a man who knew the price of wheat and the name of every cow and had never once been surprised by anything. She tried to picture him at twelve, standing in a cold pasture, his mouth open.
+
+15 ""Did you ever think you'd see something like this?"" she asked.
+
+16 ""No,"" he said. He picked up his coffee cup, found it empty, and set it down again. ""Your paper say when it comes back?""
+
+17 June pulled the article from her pocket and unfolded it, though it was far too dark to read. ""I'll find out,"" she said.",Why does the author most likely include paragraph 5?,"It shows June mistaking other lights for the satellite, which builds suspense for the sighting.","It shows that June prefers the farm to town, which explains why she visits her grandfather so often.","It shows that the satellite is hard to see, which explains why June finally gives up.","It shows that June knows a great deal about the night sky, which impresses her grandfather.",A,"In paragraph 5, June searches a huge, star-filled sky. Her ""heart jumped"" at a blinking airplane, and a shooting star turns out not to be the satellite. These false alarms build suspense while she waits. They also set up paragraph 11, where the real satellite is described by how it differs from both: it ""did not blink like the airplane, and it did not streak like the shooting star.""
+
+Tutor tip: Have the student find the airplane and the shooting star again in paragraph 11 and say why the author mentions them twice.",Students pick the choice about the farm and town because the paragraph compares their skies. That comparison describes the setting; it does not explain June's visits.,,Provisional,,,,"Correct. June's ""heart jumped"" at a blinking airplane, and she sees a shooting star that ""was not a satellite."" These false alarms build suspense, and they also prepare for paragraph 11, where the satellite ""did not blink like the airplane"" and ""did not streak like the shooting star.""","Incorrect. The paragraph compares the number of stars in town and on the farm, but it never says June prefers the farm or how often she visits. This choice turns a description of the sky into a reason the story does not give.","Incorrect. The satellite has not appeared yet in paragraph 5, and when it does, it is easy to see. June gives up in paragraph 8 because time passes and she fears the grown-ups were right. This choice gives the wrong cause.","Incorrect. June mistakes an airplane for the satellite at first, and her grandfather says nothing about her knowledge. This choice is not supported by the paragraph.",,,,,,Claude (writer),New item.
+ELA-RC-516,RC-P503,Claude,RC,Module 2,RC-INF; RC-ANL,Multiple Choice Question,"In this story, a girl visiting her grandfather's farm in Kansas in August 1960 hopes to see Echo 1, a new satellite that people could see without a telescope.
+
+The Moving Star
+
+1 The newspaper said the satellite would cross the Kansas sky a little after nine o'clock, and by eight-thirty June had already dragged two kitchen chairs out to the edge of the wheat stubble behind her grandfather's house.
+
+2 ""It's a balloon,"" Grandpa Otto said from the porch. He had read the same article she had, slowly, with his finger under each line. ""They sent a balloon up into the sky. We had balloons when I was a boy, and nobody made a fuss.""
+
+3 ""It's a hundred feet across,"" June said. ""It's coated with aluminum so it shines. They're going to bounce radio messages off it, from one side of the country to the other."" She had cut the article out and folded it into her shirt pocket, and she touched it now, as if it might help prove her case.
+
+4 Grandpa grunted. But at a quarter to nine he came down off the porch, lowered himself into the second chair, and set his coffee cup in the dirt beside him.
+
+5 The sky over the farm was enormous. In town, where June lived with her parents, the streetlights washed most of the stars away, but out here they crowded together all the way down to the flat black line of the horizon. June tipped her head back until her neck ached. She saw an airplane, blinking red, and her heart jumped before she understood what it was. She saw a shooting star, which was wonderful, but which was not a satellite.
+
+6 Nine o'clock came. Then nine-fifteen. The crickets kept up their steady sawing in the grass.
+
+7 ""Newspapers,"" Grandpa said, not unkindly. ""They'll print anything.""
+
+8 June felt her throat tighten. She had told her whole Sunday school class about the satellite. She had told her cousins, who had laughed. She had pictured this moment for three days, and now it was turning into one more thing that grown-ups had been right about. She folded her arms and stared at the ground between her shoes.
+
+9 That was why she missed the beginning of it.
+
+10 ""June,"" Grandpa said quietly. His voice sounded different. ""Look there. Over the barn.""
+
+11 She looked. A star was moving. It did not blink like the airplane, and it did not streak like the shooting star. It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there. June did not breathe. Neither, she noticed, did her grandfather.
+
+12 They watched until it faded low in the northern sky. Then, for a long while, neither of them said anything at all.
+
+13 ""Nineteen ten,"" Grandpa said finally. ""I was about your age. Halley's Comet came that spring. A man drove through town selling pills he said would protect you from the comet's tail, and some folks bought them."" He laughed a little. ""My father wouldn't spend a nickel on them. But he woke me before dawn and took me out to the pasture, and we stood there and looked at that comet with its long tail across the sky. Neither of us said a word, either.""
+
+14 June turned to look at him. She had always thought of her grandfather as a man who had been old forever, a man who knew the price of wheat and the name of every cow and had never once been surprised by anything. She tried to picture him at twelve, standing in a cold pasture, his mouth open.
+
+15 ""Did you ever think you'd see something like this?"" she asked.
+
+16 ""No,"" he said. He picked up his coffee cup, found it empty, and set it down again. ""Your paper say when it comes back?""
+
+17 June pulled the article from her pocket and unfolded it, though it was far too dark to read. ""I'll find out,"" she said.",Grandpa Otto's actions in paragraph 4 and his words in paragraph 10 suggest that he is,eager to prove that June's newspaper article is wrong.,more interested in the satellite than his earlier remarks suggest.,tired of waiting and ready to go back into the house.,confident that he already knows what the satellite will look like.,B,"Grandpa's words at first are doubtful: the satellite is just ""a balloon"" (paragraph 2). But his actions say something else. In paragraph 4 he leaves the porch, sits in the second chair, and waits. In paragraph 10 he is the one who spots the satellite, and ""His voice sounded different"" as he says, ""Look there."" His actions show more interest than his earlier remarks suggest.
+
+Tutor tip: Have the student make two columns, what Grandpa says and what Grandpa does, and compare them.","Students pick the choice about proving the article wrong because of Grandpa's comments in paragraphs 2 and 7. The question asks about paragraphs 4 and 10, where his actions show interest.",,Provisional,,,,"Incorrect. Grandpa does doubt the article in paragraphs 2 and 7, but in paragraph 10 he is the one who points out the satellite to June. That action helps prove the article right.","Correct. After calling the satellite ""a balloon"" (paragraph 2), he comes down off the porch and sits to watch (paragraph 4). He is the first to spot it, and ""His voice sounded different"" when he tells June to look (paragraph 10).","Incorrect. In paragraph 4 he settles into a chair with his coffee, and in paragraph 10 he is the one who spots the satellite. Nothing in either paragraph shows him wanting to go inside.","Incorrect. His changed voice in paragraph 10 and his later answer ""No"" when June asks if he expected to see something like this (paragraphs 15 and 16) show that the sight surprises him.",,,,,,Claude (writer),New item.
+ELA-RC-517,RC-P503,Claude,RC,Module 1,RC-EV,Multiple Choice Question,"In this story, a girl visiting her grandfather's farm in Kansas in August 1960 hopes to see Echo 1, a new satellite that people could see without a telescope.
+
+The Moving Star
+
+1 The newspaper said the satellite would cross the Kansas sky a little after nine o'clock, and by eight-thirty June had already dragged two kitchen chairs out to the edge of the wheat stubble behind her grandfather's house.
+
+2 ""It's a balloon,"" Grandpa Otto said from the porch. He had read the same article she had, slowly, with his finger under each line. ""They sent a balloon up into the sky. We had balloons when I was a boy, and nobody made a fuss.""
+
+3 ""It's a hundred feet across,"" June said. ""It's coated with aluminum so it shines. They're going to bounce radio messages off it, from one side of the country to the other."" She had cut the article out and folded it into her shirt pocket, and she touched it now, as if it might help prove her case.
+
+4 Grandpa grunted. But at a quarter to nine he came down off the porch, lowered himself into the second chair, and set his coffee cup in the dirt beside him.
+
+5 The sky over the farm was enormous. In town, where June lived with her parents, the streetlights washed most of the stars away, but out here they crowded together all the way down to the flat black line of the horizon. June tipped her head back until her neck ached. She saw an airplane, blinking red, and her heart jumped before she understood what it was. She saw a shooting star, which was wonderful, but which was not a satellite.
+
+6 Nine o'clock came. Then nine-fifteen. The crickets kept up their steady sawing in the grass.
+
+7 ""Newspapers,"" Grandpa said, not unkindly. ""They'll print anything.""
+
+8 June felt her throat tighten. She had told her whole Sunday school class about the satellite. She had told her cousins, who had laughed. She had pictured this moment for three days, and now it was turning into one more thing that grown-ups had been right about. She folded her arms and stared at the ground between her shoes.
+
+9 That was why she missed the beginning of it.
+
+10 ""June,"" Grandpa said quietly. His voice sounded different. ""Look there. Over the barn.""
+
+11 She looked. A star was moving. It did not blink like the airplane, and it did not streak like the shooting star. It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there. June did not breathe. Neither, she noticed, did her grandfather.
+
+12 They watched until it faded low in the northern sky. Then, for a long while, neither of them said anything at all.
+
+13 ""Nineteen ten,"" Grandpa said finally. ""I was about your age. Halley's Comet came that spring. A man drove through town selling pills he said would protect you from the comet's tail, and some folks bought them."" He laughed a little. ""My father wouldn't spend a nickel on them. But he woke me before dawn and took me out to the pasture, and we stood there and looked at that comet with its long tail across the sky. Neither of us said a word, either.""
+
+14 June turned to look at him. She had always thought of her grandfather as a man who had been old forever, a man who knew the price of wheat and the name of every cow and had never once been surprised by anything. She tried to picture him at twelve, standing in a cold pasture, his mouth open.
+
+15 ""Did you ever think you'd see something like this?"" she asked.
+
+16 ""No,"" he said. He picked up his coffee cup, found it empty, and set it down again. ""Your paper say when it comes back?""
+
+17 June pulled the article from her pocket and unfolded it, though it was far too dark to read. ""I'll find out,"" she said.",Which sentence best shows that June begins to see her grandfather differently?,"""It's a balloon,"" Grandpa Otto said from the porch.",June felt her throat tighten.,"She tried to picture him at twelve, standing in a cold pasture, his mouth open.","June pulled the article from her pocket and unfolded it, though it was far too dark to read.",C,"Paragraph 14 shows the change directly. June ""had always thought of her grandfather as a man who had been old forever"" who ""had never once been surprised by anything."" After hearing his comet story, she ""tried to picture him at twelve, standing in a cold pasture, his mouth open."" She now sees him as someone who once felt the same wonder she does.
+
+Tutor tip: Ask the student to find the sentence that describes June's old view of her grandfather, then the sentence right after it.","Students pick the last sentence of the story because it shows June and Grandpa sharing a plan. It shows her excitement about the satellite, not a new view of him.",,Provisional,,,,Incorrect. This sentence (paragraph 2) comes at the start of the story and shows Grandpa's doubt. It does not show any change in how June sees him.,"Incorrect. This sentence (paragraph 8) shows June's disappointment while she waits. It is about her feelings over the satellite, not her view of her grandfather.","Correct. This sentence (paragraph 14) comes right after June recalls thinking of him as ""a man who had been old forever."" Picturing him as an amazed twelve-year-old shows her new view of him.",Incorrect. This sentence (paragraph 17) shows June eager to find the next pass of the satellite. It answers Grandpa's question but does not show how she sees him.,,,,,,Claude (writer),New item.
+ELA-RC-518,RC-P503,Claude,RC,Module 2,RC-VOC; RC-THE,Multiple Choice Question,"In this story, a girl visiting her grandfather's farm in Kansas in August 1960 hopes to see Echo 1, a new satellite that people could see without a telescope.
+
+The Moving Star
+
+1 The newspaper said the satellite would cross the Kansas sky a little after nine o'clock, and by eight-thirty June had already dragged two kitchen chairs out to the edge of the wheat stubble behind her grandfather's house.
+
+2 ""It's a balloon,"" Grandpa Otto said from the porch. He had read the same article she had, slowly, with his finger under each line. ""They sent a balloon up into the sky. We had balloons when I was a boy, and nobody made a fuss.""
+
+3 ""It's a hundred feet across,"" June said. ""It's coated with aluminum so it shines. They're going to bounce radio messages off it, from one side of the country to the other."" She had cut the article out and folded it into her shirt pocket, and she touched it now, as if it might help prove her case.
+
+4 Grandpa grunted. But at a quarter to nine he came down off the porch, lowered himself into the second chair, and set his coffee cup in the dirt beside him.
+
+5 The sky over the farm was enormous. In town, where June lived with her parents, the streetlights washed most of the stars away, but out here they crowded together all the way down to the flat black line of the horizon. June tipped her head back until her neck ached. She saw an airplane, blinking red, and her heart jumped before she understood what it was. She saw a shooting star, which was wonderful, but which was not a satellite.
+
+6 Nine o'clock came. Then nine-fifteen. The crickets kept up their steady sawing in the grass.
+
+7 ""Newspapers,"" Grandpa said, not unkindly. ""They'll print anything.""
+
+8 June felt her throat tighten. She had told her whole Sunday school class about the satellite. She had told her cousins, who had laughed. She had pictured this moment for three days, and now it was turning into one more thing that grown-ups had been right about. She folded her arms and stared at the ground between her shoes.
+
+9 That was why she missed the beginning of it.
+
+10 ""June,"" Grandpa said quietly. His voice sounded different. ""Look there. Over the barn.""
+
+11 She looked. A star was moving. It did not blink like the airplane, and it did not streak like the shooting star. It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there. June did not breathe. Neither, she noticed, did her grandfather.
+
+12 They watched until it faded low in the northern sky. Then, for a long while, neither of them said anything at all.
+
+13 ""Nineteen ten,"" Grandpa said finally. ""I was about your age. Halley's Comet came that spring. A man drove through town selling pills he said would protect you from the comet's tail, and some folks bought them."" He laughed a little. ""My father wouldn't spend a nickel on them. But he woke me before dawn and took me out to the pasture, and we stood there and looked at that comet with its long tail across the sky. Neither of us said a word, either.""
+
+14 June turned to look at him. She had always thought of her grandfather as a man who had been old forever, a man who knew the price of wheat and the name of every cow and had never once been surprised by anything. She tried to picture him at twelve, standing in a cold pasture, his mouth open.
+
+15 ""Did you ever think you'd see something like this?"" she asked.
+
+16 ""No,"" he said. He picked up his coffee cup, found it empty, and set it down again. ""Your paper say when it comes back?""
+
+17 June pulled the article from her pocket and unfolded it, though it was far too dark to read. ""I'll find out,"" she said.","Read this sentence from paragraph 11.
+
+""It simply slid, steady and silver, across the dark, as if it had somewhere to be but plenty of time to get there.""
+
+What does this description convey about the satellite?",It moves so quickly that June can barely follow it.,"It seems lost, wandering without any clear direction.",It looks dull and ordinary when compared with the shooting star.,"It moves smoothly and calmly, as though following a set path.",D,"Each part of the sentence adds to one picture. ""Slid"" and ""steady"" show smooth, even motion, unlike the blinking airplane and streaking shooting star. The comparison ""as if it had somewhere to be but plenty of time to get there"" suggests both a set path and a calm, unhurried pace. The description conveys that the satellite moves smoothly and calmly, as though following a set path.
+
+Tutor tip: Have the student split the comparison at the word ""but"" and say what each half tells about how the satellite moves.","Students pick the dull choice because ""steady"" sounds plain. In paragraph 11, ""steady"" sets the satellite apart from lights that blink or streak, and the characters are amazed.",,Provisional,,,,"Incorrect. ""Plenty of time to get there"" describes a calm, unhurried motion, and June and her grandfather watch ""until it faded"" (paragraph 12). This choice reverses the description.","Incorrect. ""As if it had somewhere to be"" gives the satellite a purpose, the opposite of being lost. This choice misses the first half of the comparison.","Incorrect. ""Steady"" means it does not flicker or streak, not that it is dull. ""Silver"" and the characters' amazement show that it is anything but ordinary.","Correct. ""Slid"" and ""steady"" describe smooth motion, ""somewhere to be"" suggests a set course, and ""plenty of time"" suggests calm.",,,,,,Claude (writer),New item.
+ELA-RC-519,RC-P504,Claude,RC,Module 1,RC-THE; RC-MI,Multiple Choice Question,"In this story, a thirteen-year-old boy goes with his father, who grew up in Vietnam, to buy a part at a hardware store in Sacramento, California.
+
+The Right Part
+
+1 Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store. It was not because he needed help carrying things. It was because I spoke English without an accent, and he did not.
+
+2 I hated these trips. I was thirteen, and I had a theory that the whole world was watching me at all times, waiting for me to do something embarrassing. Standing beside my father while he searched for words in front of a clerk was about the worst thing that could happen.
+
+3 That Saturday it was the kitchen faucet. It had been dripping for a week, a steady tap, tap, tap that my father said sounded like money leaving the building. He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.
+
+4 The clerk at the plumbing counter wore a name tag that said GARY. He looked at my father, then at me. ""What can I do for you?"" he asked me.
+
+5 ""My dad needs a part for a faucet,"" I said.
+
+6 My father set the sandwich bag on the counter and began to explain, in his careful English, that the washer was the wrong size and that the seat inside the valve was worn. Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""
+
+7 I felt my face go hot. Two customers in the next aisle had turned to look. I wanted to disappear into the shelves of garden hoses.
+
+8 ""Ba,"" I said in Vietnamese, ""just let me tell him.""
+
+9 But my father was not looking at me. He had taken a stubby pencil from a cup on the counter, pulled a receipt from his wallet, and turned it over. Then he began to draw.
+
+10 I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet. But I had never really watched. His lines were quick and straight. In less than a minute, there was the valve, sliced open as if with a knife, every piece in its place. He wrote a size beside each part, first in millimeters and then in inches, and he circled the worn seat twice.
+
+11 Gary stopped leaning. He picked up the receipt and studied it, and his eyebrows went up.
+
+12 ""You an engineer or something?"" he asked.
+
+13 This time my father did not wait for me. ""In Vietnam,"" he said. ""Bridges. Twelve years.""
+
+14 I looked at the receipt in Gary's hands. Every line on it was in a language Gary could read without me: the sizes, the cut-open valve, the circled seat. For years I had stood at counters like this one, turning my father's words into English, and somewhere along the way I had decided that this made me the one who understood how things worked. I had it backward. I only knew the words. He knew the valve.
+
+15 Gary came back from the stockroom with two small boxes. ""This one's what you asked for,"" he said, to my father this time. ""This other one's better. Lasts longer."" My father turned the second box over in his hands, read the label, and nodded.
+
+16 At home, my father spread the dish towel on the counter again and laid out the new parts. ""You hold the flashlight,"" he said. Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""
+
+17 So I did it, and he told me how, in Vietnamese and English mixed together, pointing at each piece before I touched it. For once I was the one listening carefully to every word. When I turned the handle at the end, the water ran and then stopped, and the kitchen went quiet. My father nodded once, the same nod he had given the label on the box.",Which statement best expresses a central idea of the story?,A person's skill and knowledge may go unnoticed when others focus on how he speaks.,Children who speak two languages should handle every conversation for their parents.,Store clerks should explain products more slowly to customers who are learning English.,Fixing things yourself is always cheaper than paying someone to do the work.,A,"At the counter, Gary treats the father as someone who cannot understand him, and the narrator is embarrassed by the father's slow English. The father's precise drawing changes both of them: Gary asks if he is an engineer, and the narrator realizes, ""I only knew the words. He knew the valve"" (paragraph 14). A central idea is that a person's skill and knowledge may go unnoticed when others focus on how he speaks.
+
+Tutor tip: Ask the student what Gary and the narrator each notice about the father before the drawing and after it.",Students pick the choice about children speaking for their parents because that is how the story begins. The father's drawing and his answer in paragraph 13 show that he does not need the narrator to speak for him.,,Provisional,,,,"Correct. Gary speaks to the father ""very slowly and very loudly"" (paragraph 6), and even the narrator realizes, ""I only knew the words. He knew the valve"" (paragraph 14). The drawing reveals the knowledge that his careful English had hidden.","Incorrect. This is the role the narrator plays at the start, but the story moves away from it. In paragraph 13, ""my father did not wait for me,"" and the drawing speaks for him.","Incorrect. Gary's slow, loud speech is what embarrasses the narrator in paragraph 7, and it changes once Gary sees the drawing. The story does not present it as a good practice.","Incorrect. The father's joke that the drip ""sounded like money leaving the building"" (paragraph 3) is about wasted water, not about the cost of repairs. The story never compares the cost of fixing and hiring.",,,,,,Claude (writer),New item.
+ELA-RC-520,RC-P504,Claude,RC,Module 1,RC-VOC; RC-ANL,Multiple Choice Question,"In this story, a thirteen-year-old boy goes with his father, who grew up in Vietnam, to buy a part at a hardware store in Sacramento, California.
+
+The Right Part
+
+1 Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store. It was not because he needed help carrying things. It was because I spoke English without an accent, and he did not.
+
+2 I hated these trips. I was thirteen, and I had a theory that the whole world was watching me at all times, waiting for me to do something embarrassing. Standing beside my father while he searched for words in front of a clerk was about the worst thing that could happen.
+
+3 That Saturday it was the kitchen faucet. It had been dripping for a week, a steady tap, tap, tap that my father said sounded like money leaving the building. He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.
+
+4 The clerk at the plumbing counter wore a name tag that said GARY. He looked at my father, then at me. ""What can I do for you?"" he asked me.
+
+5 ""My dad needs a part for a faucet,"" I said.
+
+6 My father set the sandwich bag on the counter and began to explain, in his careful English, that the washer was the wrong size and that the seat inside the valve was worn. Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""
+
+7 I felt my face go hot. Two customers in the next aisle had turned to look. I wanted to disappear into the shelves of garden hoses.
+
+8 ""Ba,"" I said in Vietnamese, ""just let me tell him.""
+
+9 But my father was not looking at me. He had taken a stubby pencil from a cup on the counter, pulled a receipt from his wallet, and turned it over. Then he began to draw.
+
+10 I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet. But I had never really watched. His lines were quick and straight. In less than a minute, there was the valve, sliced open as if with a knife, every piece in its place. He wrote a size beside each part, first in millimeters and then in inches, and he circled the worn seat twice.
+
+11 Gary stopped leaning. He picked up the receipt and studied it, and his eyebrows went up.
+
+12 ""You an engineer or something?"" he asked.
+
+13 This time my father did not wait for me. ""In Vietnam,"" he said. ""Bridges. Twelve years.""
+
+14 I looked at the receipt in Gary's hands. Every line on it was in a language Gary could read without me: the sizes, the cut-open valve, the circled seat. For years I had stood at counters like this one, turning my father's words into English, and somewhere along the way I had decided that this made me the one who understood how things worked. I had it backward. I only knew the words. He knew the valve.
+
+15 Gary came back from the stockroom with two small boxes. ""This one's what you asked for,"" he said, to my father this time. ""This other one's better. Lasts longer."" My father turned the second box over in his hands, read the label, and nodded.
+
+16 At home, my father spread the dish towel on the counter again and laid out the new parts. ""You hold the flashlight,"" he said. Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""
+
+17 So I did it, and he told me how, in Vietnamese and English mixed together, pointing at each piece before I touched it. For once I was the one listening carefully to every word. When I turned the handle at the end, the water ran and then stopped, and the kitchen went quiet. My father nodded once, the same nod he had given the label on the box.","In paragraph 3, the father says the dripping faucet ""sounded like money leaving the building."" This phrase suggests that the father",is afraid that someone is stealing from the apartment.,wants his son to pay for the repair with his own money.,sees the leak as a waste that he wants to stop.,plans to complain to the owner of the building.,C,"The father compares the ""tap, tap, tap"" of the drip to the sound of ""money leaving the building."" Every drop is wasted water that costs money, so the phrase shows that he sees the leak as a waste. He has already taken the whole faucet apart, shows that he means to stop it.
+
+Tutor tip: Ask the student what is actually leaving the building with each drip.","Students pick the stealing choice because ""money leaving"" sounds like a theft. The phrase is a comparison for wasted water.",,Provisional,,,,"Incorrect. This reads the phrase literally. The ""money"" is the water dripping away, not cash being taken.",Incorrect. Nothing in the story says who pays for the part. This choice adds a detail that the passage does not support.,"Correct. Each drip is wasted water, and water costs money, so the drip sounds like money leaving. The father has already taken the faucet apart to fix it (paragraph 3).","Incorrect. The word ""building"" names where the money is leaving, not someone to complain to. The father fixes the faucet himself.",,,,,,Claude (writer),New item.
+ELA-RC-521,RC-P504,Claude,RC,Module 2,RC-TXT; RC-ANL,Multiple Choice Question,"In this story, a thirteen-year-old boy goes with his father, who grew up in Vietnam, to buy a part at a hardware store in Sacramento, California.
+
+The Right Part
+
+1 Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store. It was not because he needed help carrying things. It was because I spoke English without an accent, and he did not.
+
+2 I hated these trips. I was thirteen, and I had a theory that the whole world was watching me at all times, waiting for me to do something embarrassing. Standing beside my father while he searched for words in front of a clerk was about the worst thing that could happen.
+
+3 That Saturday it was the kitchen faucet. It had been dripping for a week, a steady tap, tap, tap that my father said sounded like money leaving the building. He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.
+
+4 The clerk at the plumbing counter wore a name tag that said GARY. He looked at my father, then at me. ""What can I do for you?"" he asked me.
+
+5 ""My dad needs a part for a faucet,"" I said.
+
+6 My father set the sandwich bag on the counter and began to explain, in his careful English, that the washer was the wrong size and that the seat inside the valve was worn. Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""
+
+7 I felt my face go hot. Two customers in the next aisle had turned to look. I wanted to disappear into the shelves of garden hoses.
+
+8 ""Ba,"" I said in Vietnamese, ""just let me tell him.""
+
+9 But my father was not looking at me. He had taken a stubby pencil from a cup on the counter, pulled a receipt from his wallet, and turned it over. Then he began to draw.
+
+10 I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet. But I had never really watched. His lines were quick and straight. In less than a minute, there was the valve, sliced open as if with a knife, every piece in its place. He wrote a size beside each part, first in millimeters and then in inches, and he circled the worn seat twice.
+
+11 Gary stopped leaning. He picked up the receipt and studied it, and his eyebrows went up.
+
+12 ""You an engineer or something?"" he asked.
+
+13 This time my father did not wait for me. ""In Vietnam,"" he said. ""Bridges. Twelve years.""
+
+14 I looked at the receipt in Gary's hands. Every line on it was in a language Gary could read without me: the sizes, the cut-open valve, the circled seat. For years I had stood at counters like this one, turning my father's words into English, and somewhere along the way I had decided that this made me the one who understood how things worked. I had it backward. I only knew the words. He knew the valve.
+
+15 Gary came back from the stockroom with two small boxes. ""This one's what you asked for,"" he said, to my father this time. ""This other one's better. Lasts longer."" My father turned the second box over in his hands, read the label, and nodded.
+
+16 At home, my father spread the dish towel on the counter again and laid out the new parts. ""You hold the flashlight,"" he said. Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""
+
+17 So I did it, and he told me how, in Vietnamese and English mixed together, pointing at each piece before I touched it. For once I was the one listening carefully to every word. When I turned the handle at the end, the water ran and then stopped, and the kitchen went quiet. My father nodded once, the same nod he had given the label on the box.","Why is the narrator's description of his ""theory"" in paragraph 2 important to the story?","It explains why the narrator, rather than his father, usually repairs things at home.","It prepares for the narrator's embarrassment at the counter, a feeling the story later overturns.","It shows that other customers really were watching the narrator, which proves his theory right.",It reveals that the narrator dislikes hardware stores because he finds the trips boring.,B,"In paragraph 2, the narrator explains his theory that ""the whole world was watching me at all times,"" and that standing beside his father at a counter would be ""about the worst thing that could happen."" That sets up his hot face and wish to ""disappear"" in paragraph 7. The rest of the story overturns that feeling: he learns how much his father knows and by the end he is ""the one listening carefully to every word"" (paragraph 17).
+
+Tutor tip: Have the student find the place where the theory seems to come true, then the place where the narrator stops thinking about it.","Students pick the choice that the theory is proved right because two customers do look. One glance from two people is not the whole world watching, and the story moves past his worry.",,Provisional,,,,"Incorrect. Paragraph 1 says that ""my father fixed it himself."" The theory is about being watched, not about repairs. This choice is contradicted by the story.","Correct. The narrator believes ""the whole world was watching"" (paragraph 2), so when Gary talks to his father ""very slowly and very loudly"" (paragraph 6), ""I felt my face go hot,"" and two customers turn to look (paragraph 7). By paragraph 14, the narrator sees the scene differently, and in paragraph 17 he is ""the one listening carefully to every word.""","Incorrect. Two customers do turn to look (paragraph 7), but the theory in paragraph 2 is that ""the whole world"" watches him ""at all times."" The story treats that as the exaggerated worry of a thirteen-year-old, not as something proven.","Incorrect. The narrator ""hated these trips"" because of embarrassment, not boredom. Paragraph 2 explains the reason directly.",,,,,,Claude (writer),New item.
+ELA-RC-522,RC-P504,Claude,RC,Module 2,RC-INF; RC-ANL,Multiple Choice Question,"In this story, a thirteen-year-old boy goes with his father, who grew up in Vietnam, to buy a part at a hardware store in Sacramento, California.
+
+The Right Part
+
+1 Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store. It was not because he needed help carrying things. It was because I spoke English without an accent, and he did not.
+
+2 I hated these trips. I was thirteen, and I had a theory that the whole world was watching me at all times, waiting for me to do something embarrassing. Standing beside my father while he searched for words in front of a clerk was about the worst thing that could happen.
+
+3 That Saturday it was the kitchen faucet. It had been dripping for a week, a steady tap, tap, tap that my father said sounded like money leaving the building. He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.
+
+4 The clerk at the plumbing counter wore a name tag that said GARY. He looked at my father, then at me. ""What can I do for you?"" he asked me.
+
+5 ""My dad needs a part for a faucet,"" I said.
+
+6 My father set the sandwich bag on the counter and began to explain, in his careful English, that the washer was the wrong size and that the seat inside the valve was worn. Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""
+
+7 I felt my face go hot. Two customers in the next aisle had turned to look. I wanted to disappear into the shelves of garden hoses.
+
+8 ""Ba,"" I said in Vietnamese, ""just let me tell him.""
+
+9 But my father was not looking at me. He had taken a stubby pencil from a cup on the counter, pulled a receipt from his wallet, and turned it over. Then he began to draw.
+
+10 I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet. But I had never really watched. His lines were quick and straight. In less than a minute, there was the valve, sliced open as if with a knife, every piece in its place. He wrote a size beside each part, first in millimeters and then in inches, and he circled the worn seat twice.
+
+11 Gary stopped leaning. He picked up the receipt and studied it, and his eyebrows went up.
+
+12 ""You an engineer or something?"" he asked.
+
+13 This time my father did not wait for me. ""In Vietnam,"" he said. ""Bridges. Twelve years.""
+
+14 I looked at the receipt in Gary's hands. Every line on it was in a language Gary could read without me: the sizes, the cut-open valve, the circled seat. For years I had stood at counters like this one, turning my father's words into English, and somewhere along the way I had decided that this made me the one who understood how things worked. I had it backward. I only knew the words. He knew the valve.
+
+15 Gary came back from the stockroom with two small boxes. ""This one's what you asked for,"" he said, to my father this time. ""This other one's better. Lasts longer."" My father turned the second box over in his hands, read the label, and nodded.
+
+16 At home, my father spread the dish towel on the counter again and laid out the new parts. ""You hold the flashlight,"" he said. Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""
+
+17 So I did it, and he told me how, in Vietnamese and English mixed together, pointing at each piece before I touched it. For once I was the one listening carefully to every word. When I turned the handle at the end, the water ran and then stopped, and the kitchen went quiet. My father nodded once, the same nod he had given the label on the box.","In paragraph 14, the narrator says, ""I only knew the words. He knew the valve."" What do these sentences suggest?",The narrator wishes he had learned about plumbing instead of practicing his English.,The narrator believes Gary still does not understand the father's drawing.,The narrator decides that he will never translate for his father again.,The narrator sees that speaking English is not the same as knowing how things work.,D,"The narrator had believed that turning his father's words into English made him ""the one who understood how things worked."" Then he says, ""I had it backward."" ""The words"" are only the language; ""the valve"" is real understanding of how the faucet works. The sentences show he now sees that speaking English is not the same as knowing how things work.
+
+Tutor tip: Ask the student what the narrator thought he knew before this moment and what he says his father knew.","Students pick the choice about never translating again because the narrator sounds as if he has changed his mind about something. What changes is his view of who understood the repair, not a decision about translating.",,Provisional,,,,Incorrect. Nothing in the story suggests regret about learning English. The sentences contrast two kinds of knowing; they do not express a wish. This choice is not supported.,"Incorrect. Gary studies the drawing, his ""eyebrows went up,"" and he asks if the father is an engineer (paragraphs 11 and 12). The narrator says the drawing is in ""a language Gary could read without me."" The passage contradicts this choice.","Incorrect. The story never says this. At home the father still speaks ""in Vietnamese and English mixed together"" (paragraph 17). This choice turns a realization into a promise the story does not make.","Correct. The narrator had thought translating ""made me the one who understood how things worked."" ""I had it backward"" shows the change: his knowledge was only ""the words,"" while his father understood ""the valve.""",,,,,,Claude (writer),New item.
+ELA-RC-523,RC-P504,Claude,RC,Module 2,RC-EV; RC-ANL,Multi-Select,"In this story, a thirteen-year-old boy goes with his father, who grew up in Vietnam, to buy a part at a hardware store in Sacramento, California.
+
+The Right Part
+
+1 Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store. It was not because he needed help carrying things. It was because I spoke English without an accent, and he did not.
+
+2 I hated these trips. I was thirteen, and I had a theory that the whole world was watching me at all times, waiting for me to do something embarrassing. Standing beside my father while he searched for words in front of a clerk was about the worst thing that could happen.
+
+3 That Saturday it was the kitchen faucet. It had been dripping for a week, a steady tap, tap, tap that my father said sounded like money leaving the building. He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.
+
+4 The clerk at the plumbing counter wore a name tag that said GARY. He looked at my father, then at me. ""What can I do for you?"" he asked me.
+
+5 ""My dad needs a part for a faucet,"" I said.
+
+6 My father set the sandwich bag on the counter and began to explain, in his careful English, that the washer was the wrong size and that the seat inside the valve was worn. Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""
+
+7 I felt my face go hot. Two customers in the next aisle had turned to look. I wanted to disappear into the shelves of garden hoses.
+
+8 ""Ba,"" I said in Vietnamese, ""just let me tell him.""
+
+9 But my father was not looking at me. He had taken a stubby pencil from a cup on the counter, pulled a receipt from his wallet, and turned it over. Then he began to draw.
+
+10 I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet. But I had never really watched. His lines were quick and straight. In less than a minute, there was the valve, sliced open as if with a knife, every piece in its place. He wrote a size beside each part, first in millimeters and then in inches, and he circled the worn seat twice.
+
+11 Gary stopped leaning. He picked up the receipt and studied it, and his eyebrows went up.
+
+12 ""You an engineer or something?"" he asked.
+
+13 This time my father did not wait for me. ""In Vietnam,"" he said. ""Bridges. Twelve years.""
+
+14 I looked at the receipt in Gary's hands. Every line on it was in a language Gary could read without me: the sizes, the cut-open valve, the circled seat. For years I had stood at counters like this one, turning my father's words into English, and somewhere along the way I had decided that this made me the one who understood how things worked. I had it backward. I only knew the words. He knew the valve.
+
+15 Gary came back from the stockroom with two small boxes. ""This one's what you asked for,"" he said, to my father this time. ""This other one's better. Lasts longer."" My father turned the second box over in his hands, read the label, and nodded.
+
+16 At home, my father spread the dish towel on the counter again and laid out the new parts. ""You hold the flashlight,"" he said. Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""
+
+17 So I did it, and he told me how, in Vietnamese and English mixed together, pointing at each piece before I touched it. For once I was the one listening carefully to every word. When I turned the handle at the end, the water ran and then stopped, and the kitchen went quiet. My father nodded once, the same nod he had given the label on the box.",Gary's view of the narrator's father shifts during the scene at the counter. Which two sentences from the story give evidence of this shift? Select two answers.,Gary stopped leaning.,"He looked at my father, then at me.","Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""","""This one's what you asked for,"" he said, to my father this time.","A, D","At first Gary speaks to the narrator instead of the father (paragraph 4) and leans in to talk ""very slowly and very loudly"" (paragraph 6). After the drawing, ""Gary stopped leaning"" (paragraph 11), and when he returns with the parts he speaks ""to my father this time"" (paragraph 15). These two sentences show the change. The other choices show his first attitude or describe the father.
+
+Tutor tip: Have the student sort the five sentences into before the drawing and after the drawing, then ask which after sentences are about Gary.","Students choose the ""IS IT. FOR. A SINK?"" sentence because it is the most memorable moment with Gary. It shows his attitude before it changes.",,Provisional,,,,"Correct. In paragraph 6, Gary ""leaned toward him"" to speak slowly and loudly. In paragraph 11, after seeing the drawing, he stops, which shows that he no longer treats the father as someone who cannot understand him.","Incorrect. This sentence (paragraph 4) comes before the drawing. Gary then speaks to the narrator instead of the father, so it shows his attitude at the start, not a change.","Incorrect. This sentence (paragraph 6) shows Gary's first attitude, which treats the father as someone who cannot follow normal speech. It is the attitude that later changes.","Correct. In paragraph 4, Gary asked the narrator, ""What can I do for you?"" In paragraph 15 he speaks ""to my father this time,"" and he even recommends a better part.","My father turned the second box over in his hands, read the label, and nodded.","Incorrect. This sentence (paragraph 15) describes the father's actions, not Gary's. It does not show anything about Gary's attitude.",,,"{""ms"": {""selectCount"": 2, ""instruction"": ""Select two answers."", ""solutionExplanation"": ""At first Gary speaks to the narrator instead of the father (paragraph 4) and leans in to talk \""very slowly and very loudly\"" (paragraph 6). After the drawing, \""Gary stopped leaning\"" (paragraph 11), and when he returns with the parts he speaks \""to my father this time\"" (paragraph 15). These two sentences show the change. The other choices show his first attitude or describe the father.\n\nTutor tip: Have the student sort the five sentences into before the drawing and after the drawing, then ask which after sentences are about Gary.""}}",Claude (writer),New item.
+ELA-RC-524,RC-P504,Claude,RC,Module 1,RC-EV; RC-INF,Multiple Choice Question,"In this story, a thirteen-year-old boy goes with his father, who grew up in Vietnam, to buy a part at a hardware store in Sacramento, California.
+
+The Right Part
+
+1 Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store. It was not because he needed help carrying things. It was because I spoke English without an accent, and he did not.
+
+2 I hated these trips. I was thirteen, and I had a theory that the whole world was watching me at all times, waiting for me to do something embarrassing. Standing beside my father while he searched for words in front of a clerk was about the worst thing that could happen.
+
+3 That Saturday it was the kitchen faucet. It had been dripping for a week, a steady tap, tap, tap that my father said sounded like money leaving the building. He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.
+
+4 The clerk at the plumbing counter wore a name tag that said GARY. He looked at my father, then at me. ""What can I do for you?"" he asked me.
+
+5 ""My dad needs a part for a faucet,"" I said.
+
+6 My father set the sandwich bag on the counter and began to explain, in his careful English, that the washer was the wrong size and that the seat inside the valve was worn. Gary leaned toward him and said, very slowly and very loudly, ""IS IT. FOR. A SINK?""
+
+7 I felt my face go hot. Two customers in the next aisle had turned to look. I wanted to disappear into the shelves of garden hoses.
+
+8 ""Ba,"" I said in Vietnamese, ""just let me tell him.""
+
+9 But my father was not looking at me. He had taken a stubby pencil from a cup on the counter, pulled a receipt from his wallet, and turned it over. Then he began to draw.
+
+10 I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet. But I had never really watched. His lines were quick and straight. In less than a minute, there was the valve, sliced open as if with a knife, every piece in its place. He wrote a size beside each part, first in millimeters and then in inches, and he circled the worn seat twice.
+
+11 Gary stopped leaning. He picked up the receipt and studied it, and his eyebrows went up.
+
+12 ""You an engineer or something?"" he asked.
+
+13 This time my father did not wait for me. ""In Vietnam,"" he said. ""Bridges. Twelve years.""
+
+14 I looked at the receipt in Gary's hands. Every line on it was in a language Gary could read without me: the sizes, the cut-open valve, the circled seat. For years I had stood at counters like this one, turning my father's words into English, and somewhere along the way I had decided that this made me the one who understood how things worked. I had it backward. I only knew the words. He knew the valve.
+
+15 Gary came back from the stockroom with two small boxes. ""This one's what you asked for,"" he said, to my father this time. ""This other one's better. Lasts longer."" My father turned the second box over in his hands, read the label, and nodded.
+
+16 At home, my father spread the dish towel on the counter again and laid out the new parts. ""You hold the flashlight,"" he said. Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""
+
+17 So I did it, and he told me how, in Vietnamese and English mixed together, pointing at each piece before I touched it. For once I was the one listening carefully to every word. When I turned the handle at the end, the water ran and then stopped, and the kitchen went quiet. My father nodded once, the same nod he had given the label on the box.",Which quotation from the story best supports the idea that the father wants his son to learn to make repairs himself?,"Then, after a moment, he took the flashlight back and put the wrench in my hand instead. ""No. You do it. I tell you how.""","Whenever something in our apartment broke, my father fixed it himself, and whenever he needed a part, he took me with him to the hardware store.","He had taken the whole thing apart on a dish towel, and now a small rubber washer and a brass screw sat in a sandwich bag in his jacket pocket.","I had seen him draw before, at the kitchen table, when he worked out how to fit a bookshelf into a corner or fix the hinge on a cabinet.",A,"At home, the father first asks his son only to hold the flashlight. Then he changes his mind, puts the wrench in his son's hand, and says, ""No. You do it. I tell you how"" (paragraph 16). He wants his son to make the repair himself while he guides him. The other quotations show the father's skill or the son's role as translator, not a wish to teach.
+
+Tutor tip: Ask the student who is holding the wrench before and after the father speaks in paragraph 16.","Students pick the first sentence of the story because the father brings his son on every repair trip. The story says that is for translating, not for learning repairs.",,Provisional,,,,"Correct. In paragraph 16, the father takes back the flashlight and puts the wrench in his son's hand. He wants his son to do the repair while he explains each step.","Incorrect. This sentence (paragraph 1) shows that the father takes his son along, but the next sentences give the reason: the son speaks English without an accent. It is about translating, not learning repairs.",Incorrect. This sentence (paragraph 3) shows the father's own skill. The father works alone here; nothing in it involves teaching his son.,"Incorrect. This sentence (paragraph 10) shows that the son had seen his father plan repairs, but the next sentence says ""I had never really watched."" Nothing shows the father trying to teach him.",,,,,,Claude (writer),New item.

@@ -96,7 +96,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. Arnie follows Miss Halvorsen's rule about closed pods, but the story is about Ruth seeing why the rule matters, not about age. This choice turns one moment between Ruth and Arnie into a general claim the story does not make."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the commonTrap invented 'Hanson twins'; it now says three tags read Hanson. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-502",
@@ -154,7 +161,14 @@
           "isCorrect": true,
           "explanation": "Correct. Paragraph 3 explains that kapok was cut off and that milkweed floss \"floated very well,\" so the Navy needed it. Its first sentence, \"That was not quite fair, and Ruth knew it,\" tells the reader that her \"picking weeds\" complaint in paragraph 2 dismisses work that matters."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the key repeated 'unfair' from the paragraph's first sentence; it now says Ruth is wrong to dismiss the work, and D's explanation was updated. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-503",
@@ -212,7 +226,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This reads the comparison literally. The words \"as if\" show that no general actually asked Arnie anything."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-504",
@@ -270,7 +291,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. Ruth works out that the sacks already make \"twenty life jackets\" (paragraph 9). The one sack \"waiting for a partner\" is a leftover, not a sign of failure. This choice misreads that detail."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: choice A, its explanation and the trap invented 'Hanson twins'; they now say the Hanson family. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-505",
@@ -327,7 +355,14 @@
           "isCorrect": true,
           "explanation": "Correct. Ruth says this (paragraph 7) right after Arnie warns that the open pods \"lose their stuffing\" (paragraph 6). She waves off the warning because split pods still fill the sack, and the next sentence shows the result: her sack bulged by noon while Arnie's was half full."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the key was a short outlier, so it now quotes two sentences and the stem says 'quotation'; choice C now uses the rewritten paragraph 14, which no longer echoes RC-P111. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-506",
@@ -385,7 +420,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. Nothing in the last paragraph says the drive is over. The new sack has just been hung on the wire to dry (paragraph 15). This choice invents an outcome."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: Miss Halvorsen's promise was not in the passage; RC-P501 paragraph 3 now attributes it to her, and a sentence on floating was added to the solution. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-507",
@@ -442,7 +484,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The list is the narrator's only \"evidence\" (paragraph 2), and it turns out to be poor evidence. The disagreement is settled by a conversation, not by the list."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-508",
@@ -500,7 +549,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This reads \"evidence\" at face value. A list of dates when balls went over a fence proves only that they went over the fence, not that she is mean."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: relabeled close, since it keeps A 3-1's choice structure; originality note updated. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-509",
@@ -558,7 +614,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The father does \"sad arithmetic about chicken\" (paragraph 4), but no one argues. The neighbors share food. This choice adds a conflict the story does not have."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: B's explanation said 'night', now 'evening'; A's explanation is hedged to 'that night'. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-510",
@@ -628,6 +691,13 @@
         "selectCount": 2,
         "instruction": "Select two answers.",
         "solutionExplanation": "In paragraph 12, Mrs. Petrakis brings out seven balls, \"every one of them clean,\" so she took care of them. In paragraph 13 she explains, \"I wait for someone to knock on my door and ask. Nobody knocks.\" She had been waiting for someone to ask for the balls. The other choices repeat the narrator's old view or add reasons the paragraphs do not give.\n\nTutor tip: Have the student underline what Mrs. Petrakis does in paragraph 12 and what she says she does in paragraph 13, then match each to a choice."
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the citation now points to A 1-4 (two statements), with a note that Forms A to D have no literary prose select-two item. Re-checked: pass."
       }
     },
     {
@@ -685,7 +755,14 @@
           "isCorrect": true,
           "explanation": "Correct. Mrs. Petrakis says \"Tonight you knocked\" (paragraph 13), but the narrator knows \"I hadn't knocked, that my mother had sent me\" (paragraph 14). The narrator wants to correct her because the credit is not earned."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the trap and B's explanation stated a false past-perfect rule; both now rest on what the narrator does in paragraph 14. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-512",
@@ -743,7 +820,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The final paragraph says nothing about where the narrator plays soccer. This choice invents a lesson."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-513",
@@ -801,7 +885,14 @@
           "isCorrect": true,
           "explanation": "Correct. After June and her grandfather watch the satellite in silence, he tells her about seeing Halley's Comet at her age (paragraph 13), and she tries \"to picture him at twelve\" (paragraph 14). The shared moment changes how she sees him."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the key said 'each other', which the story does not support both ways; it now says the shared moment changes how we see someone we know well. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-514",
@@ -859,7 +950,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. June repeats the article's facts as true (\"It's a hundred feet across\"). She is relying on the article, not doubting it. This choice reverses her attitude."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-515",
@@ -917,7 +1015,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. June mistakes an airplane for the satellite at first, and her grandfather says nothing about her knowledge. This choice is not supported by the paragraph."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-516",
@@ -975,7 +1080,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. His changed voice in paragraph 10 and his later answer \"No\" when June asks if he expected to see something like this (paragraphs 15 and 16) show that the sight surprises him."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the key's 'more than he first lets on' echoed bank item ELA-RC-147, so it was reworded; 'still watching the sky' became 'the one who spots the satellite'. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-517",
@@ -1032,7 +1144,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This sentence (paragraph 17) shows June eager to find the next pass of the satellite. It answers Grandpa's question but does not show how she sees him."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-518",
@@ -1090,7 +1209,14 @@
           "isCorrect": true,
           "explanation": "Correct. \"Slid\" and \"steady\" describe smooth motion, \"somewhere to be\" suggests a set course, and \"plenty of time\" suggests calm."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. No issues. Pass."
+      }
     },
     {
       "id": "ELA-RC-519",
@@ -1148,7 +1274,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The father's joke that the drip \"sounded like money leaving the building\" (paragraph 3) is about wasted water, not about the cost of repairs. The story never compares the cost of fixing and hiring."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: quotations updated to the rewritten RC-P504 paragraph 14. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-520",
@@ -1206,7 +1339,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The word \"building\" names where the money is leaving, not someone to complain to. The father fixes the faucet himself."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: C's explanation no longer assumes the family pays for water; the solution's tense was corrected ('has already taken'). Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-521",
@@ -1264,7 +1404,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. The narrator \"hated these trips\" because of embarrassment, not boredom. Paragraph 2 explains the reason directly."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: 'glad' (not in the text) became a paragraph 17 quotation; B's explanation now gets the cause of the hot face right. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-522",
@@ -1322,7 +1469,14 @@
           "isCorrect": true,
           "explanation": "Correct. The narrator had thought translating \"made me the one who understood how things worked.\" \"I had it backward\" shows the change: his knowledge was only \"the words,\" while his father understood \"the valve.\""
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: rejected; the old item tested a beat paraphrased from RC-P108. Replaced with a new item on the rewritten paragraph 14 ('I only knew the words. He knew the valve.'); one defensible key, D. Re-checked: pass."
+      }
     },
     {
       "id": "ELA-RC-523",
@@ -1392,6 +1546,13 @@
         "selectCount": 2,
         "instruction": "Select two answers.",
         "solutionExplanation": "At first Gary speaks to the narrator instead of the father (paragraph 4) and leans in to talk \"very slowly and very loudly\" (paragraph 6). After the drawing, \"Gary stopped leaning\" (paragraph 11), and when he returns with the parts he speaks \"to my father this time\" (paragraph 15). These two sentences show the change. The other choices show his first attitude or describe the father.\n\nTutor tip: Have the student sort the five sentences into before the drawing and after the drawing, then ask which after sentences are about Gary."
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the citation now points to C 6-5 (two sentences); the stem was reworded away from bank item ELA-RC-165. Exactly two defensible answers, A and D. Re-checked: pass."
       }
     },
     {
@@ -1450,7 +1611,14 @@
           "isCorrect": false,
           "explanation": "Incorrect. This sentence (paragraph 10) shows that the son had seen his father plan repairs, but the next sentence says \"I had never really watched.\" Nothing shows the father trying to teach him."
         }
-      ]
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-agent",
+        "reviewedAt": "2026-12-17",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved before reading the key; key, every distractor and its explanation, every quotation and paragraph reference, tags, module, Grade 8 level, answer length, Pearson citation and originality (plot and structure against Forms A to D, 2017-26 forms and the bank) checked; passage facts checked live. Round 1: the key was 32 characters against 136 to 144; it now quotes the full paragraph 16 moment. Re-checked: pass."
+      }
     }
   ]
 }
