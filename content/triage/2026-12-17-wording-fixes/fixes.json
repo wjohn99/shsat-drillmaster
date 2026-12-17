@@ -1,0 +1,333 @@
+{
+  "description": "Wording-only fixes to live questions, drafted Dec 17 from Claude chat's demo review. Not applied. Waiting for Jed's approval. No key, choice text or stem changes.",
+  "fixes": [
+    {
+      "track": "bank",
+      "id": "ELA-REB-002",
+      "version": 2,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-002",
+      "version": 2,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct even though",
+      "new": "Sentence 2 has no error, even though"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-002",
+      "version": 2,
+      "field": "choice C explanation",
+      "old": "Sentence 3 is correct",
+      "new": "Sentence 3 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-002",
+      "version": 2,
+      "field": "commonTrap",
+      "old": "students who flag every opening phrase",
+      "new": "students who mark every opening phrase as an error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-004",
+      "version": 2,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-004",
+      "version": 2,
+      "field": "choice C explanation",
+      "old": "Sentence 3 is correct",
+      "new": "Sentence 3 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-004",
+      "version": 2,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-105",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-105",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-105",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-107",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-107",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-107",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-110",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-110",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-110",
+      "version": 1,
+      "field": "commonTrap",
+      "old": "Students often flag sentence 2",
+      "new": "Students often choose sentence 2"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-112",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-114",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-114",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-115",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-115",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-115",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-117",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-117",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-117",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-124",
+      "version": 2,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-124",
+      "version": 2,
+      "field": "choice C explanation",
+      "old": "Sentence 3 is correct",
+      "new": "Sentence 3 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-124",
+      "version": 2,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-126",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-126",
+      "version": 1,
+      "field": "choice C explanation",
+      "old": "Sentence 3 is correct",
+      "new": "Sentence 3 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-126",
+      "version": 1,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-128",
+      "version": 1,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-128",
+      "version": 1,
+      "field": "choice B explanation",
+      "old": "Sentence 2 is correct",
+      "new": "Sentence 2 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-128",
+      "version": 1,
+      "field": "choice C explanation",
+      "old": "Sentence 3 is correct",
+      "new": "Sentence 3 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-128",
+      "version": 1,
+      "field": "commonTrap",
+      "old": "may flag it",
+      "new": "may choose it"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-129",
+      "version": 2,
+      "field": "choice A explanation",
+      "old": "Sentence 1 is correct",
+      "new": "Sentence 1 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-129",
+      "version": 2,
+      "field": "choice C explanation",
+      "old": "Sentence 3 is correct",
+      "new": "Sentence 3 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-129",
+      "version": 2,
+      "field": "choice D explanation",
+      "old": "Sentence 4 is correct",
+      "new": "Sentence 4 has no error"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-140",
+      "version": 1,
+      "field": "commonTrap",
+      "old": "may instead flag sentence 2",
+      "new": "may instead choose sentence 2"
+    },
+    {
+      "track": "bank",
+      "id": "ELA-REB-006",
+      "version": 1,
+      "field": "commonTrap",
+      "old": "Students often flag",
+      "new": "Students often choose"
+    },
+    {
+      "track": "diagnostic",
+      "id": "ELA-REB-003",
+      "version": 2,
+      "field": "commonTrap",
+      "old": "Students may flag this",
+      "new": "Students may choose this"
+    }
+  ]
+}
