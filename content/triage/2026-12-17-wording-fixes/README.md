@@ -1,6 +1,6 @@
-# Wording fixes to live questions (drafts, not applied)
+# Wording fixes to live questions (approved and applied Dec 17)
 
-Drafted Dec 17 from Claude chat's review of the demo tour. Waiting for Jed's approval. Nothing here is loaded by the app.
+Drafted Dec 17 from Claude chat's review of the demo tour. Approved by Jed on Dec 17 and applied: bank items 002, 004, 124 and 129 and diagnostic 003 were edited in their existing version 2 revisions; the other 11 got version 2 revisions in `content/revisions/bank/ela-wording-2026-12-17.json`.
 
 `fixes.json` lists 41 wording-only changes in 16 live questions (15 bank, 1 diagnostic). No stem, choice text or key changes.
 
