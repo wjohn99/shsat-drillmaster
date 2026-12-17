@@ -48,7 +48,7 @@ describe("scope hold list", () => {
     expect(copy.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(COPY_HELD_DIAGNOSTIC_MATH);
     for (const hold of copy) expect(hold.clearedByContentVersion).not.toBeNull();
     const offTest = GRADE8_SCOPE_HOLDS.filter(isOffTestHold);
-    expect(offTest).toHaveLength(16);
+    expect(offTest).toHaveLength(17);
     expect(offTest.filter((h) => h.track === "diagnostic").map((h) => h.id).sort()).toEqual(OFF_TEST_HELD_DIAGNOSTIC_MATH);
   });
 
