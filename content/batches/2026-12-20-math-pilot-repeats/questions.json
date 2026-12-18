@@ -14,59 +14,59 @@
    "tags": [
     "NUM-RAT"
    ],
-   "stem": "At a school bake sale, 72 cookies were sold. The numbers of muffins, cookies, and brownies sold were in the ratio 4:9:2, respectively. How many muffins and brownies were sold in all?",
+   "stem": "The numbers of tulips, daisies, and lilies that a garden club planted were in the ratio 7:3:6, respectively. The club planted 48 lilies. How many tulips and daisies did the club plant in all?",
    "choices": [
     {
      "id": "MATH-NUM-301-a",
      "label": "A",
-     "text": "32",
+     "text": "30",
      "isCorrect": false,
-     "explanation": "This is the number of muffins only. Each part of the ratio is 72 ÷ 9 = 8, so there were 4 × 8 = 32 muffins. The question also asks for the brownies, 2 × 8 = 16, so the total is 32 + 16 = 48."
+     "explanation": "This treats 48 as the number of all the flowers, so one part is 48 ÷ (7 + 3 + 6) = 3 and the tulips and daisies are 10 × 3 = 30. The 48 flowers are only the lilies."
     },
     {
      "id": "MATH-NUM-301-b",
      "label": "B",
-     "text": "48",
-     "isCorrect": true,
-     "explanation": "Correct. The cookies are 9 parts of the ratio, so each part is 72 ÷ 9 = 8. The muffins and brownies together are 4 + 2 = 6 parts, so 6 × 8 = 48 muffins and brownies were sold."
+     "text": "56",
+     "isCorrect": false,
+     "explanation": "This is the number of tulips only, 7 × 8 = 56. It leaves out the 3 × 8 = 24 daisies."
     },
     {
      "id": "MATH-NUM-301-c",
      "label": "C",
-     "text": "88",
+     "text": "72",
      "isCorrect": false,
-     "explanation": "This adds the cookies and the brownies, 72 + 2 × 8 = 88, instead of the muffins and the brownies. The muffins are 4 parts and the brownies are 2 parts, so the total is (4 + 2) × 8 = 48."
+     "explanation": "This adds the lilies and the daisies, 48 + 24 = 72, instead of the tulips and the daisies."
     },
     {
      "id": "MATH-NUM-301-d",
      "label": "D",
-     "text": "120",
-     "isCorrect": false,
-     "explanation": "This is the total of all three items, (4 + 9 + 2) × 8 = 120. The question asks only for the muffins and the brownies, which are 4 + 2 = 6 parts: 6 × 8 = 48."
+     "text": "80",
+     "isCorrect": true,
+     "explanation": "Correct. The tulips and daisies are 7 + 3 = 10 parts, and each part is 8 flowers."
     }
    ],
-   "solutionExplanation": "The ratio 4:9:2 means that for every 4 muffins sold, 9 cookies and 2 brownies were sold. The 72 cookies are 9 parts, so one part is 72 ÷ 9 = 8. Muffins: 4 × 8 = 32. Brownies: 2 × 8 = 16. Together, 32 + 16 = 48.\n\nTutor tip: If the student chose D, have them reread which items the question asks about; if C, have them write the name of each item above its number in the ratio before computing; if A, have them check that their answer includes both kinds of items.",
-   "commonTrap": "Students find the value of one part (8) and then multiply by the sum of all three ratio numbers, 15 × 8 = 120 (choice D). Only the muffins and brownies, 4 + 2 = 6 parts, are asked for.",
+   "solutionExplanation": "The 48 lilies are 6 parts of the ratio, so one part is 48 ÷ 6 = 8 flowers. Tulips: 7 × 8 = 56. Daisies: 3 × 8 = 24. Together, 56 + 24 = 80.\n\nTutor tip: If the student chose A, have them say which flower the 48 counts; if C, have them write each flower's name above its number in the ratio before computing; if B, have them check that the answer includes both kinds of flowers.",
+   "commonTrap": "Students read 48 as the number of all the flowers and divide by 7 + 3 + 6 = 16, getting 30 (choice A).",
    "pearsonSource": {
     "form": "C",
     "item": "Math Item 24",
     "skill": "Use a three-part ratio and the known count for one part to find the combined count of the other two parts."
    },
    "matchType": "close",
-   "originalityNote": "C 24 (exact reprint of 2022-23 Form A, Item 88): three-part ratio with the count for one part known; find the value of one part, then the combined count of the other two parts. This item keeps that skill and those two steps with a bake sale setting, the ratio 4:9:2, and a known count of 72, stated before the ratio. The other three-part ratio items on the 2017-18 to 2021-22 forms were checked and differ in setting and numbers. Labeled close because it keeps the source's structure. Nearest bank items, MATH-NUM-009 and MATH-APP-204, use two-part ratios, and MATH-NUM-115 combines two ratios that share a term.",
+   "originalityNote": "C 24 (exact reprint of 2022-23 Form A, Item 88): three-part ratio with the count for one part known; find the value of one part, then the combined count of the other two parts. This item keeps that skill and those two steps with a garden club, the ratio 7:3:6, and a known count of 48 for the last term of the ratio, given after the ratio, so the known term and the order of facts differ from the source. The key is D, not the source's letter. The other three-part ratio items on the 2017-18 to 2021-22 forms were checked and differ in setting and numbers. Labeled close because it keeps the source's two-step structure. Nearest bank items, MATH-NUM-009 and MATH-APP-204, use two-part ratios, and MATH-NUM-115 combines two ratios that share a term.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: new garden setting and numbers, known count moved to the last ratio term, new wrong answers, key moved from B to D.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 1,
-    "notes": "Added the serial comma in the stem. Same skill as C 24; not a twin."
+    "issuesFound": 0,
+    "notes": "Re-reviewed after the 2026-12-18 near-twin revision. Key and all wrong-answer values recomputed (30, 56, 72). Same two steps as C 24; known count is now the last ratio term, no source choice value, key D, not C 24's letter. Not a twin."
    }
   },
   {
@@ -78,59 +78,59 @@
     "DAT-PROB",
     "NUM-FR"
    ],
-   "stem": "Each of the 72 volunteers at a park cleanup worked at the river site, the meadow site, or both sites. A total of 40 volunteers worked at the river site, and 50 volunteers worked at the meadow site. The volunteers who worked at both sites make up what fraction of all 72 volunteers?",
+   "stem": "At a spring fair, 36 parents helped at the bake table and 54 parents helped at the book table. Each of the 75 parent helpers helped at one or both of these tables. What fraction of the 75 parent helpers helped at both tables?",
    "choices": [
     {
      "id": "MATH-DAT-301-a",
      "label": "A",
-     "text": "3/4",
+     "text": "1/6",
      "isCorrect": false,
-     "explanation": "This is the fraction who worked at exactly one site. Since 40 + 50 − 72 = 18 worked at both sites, 72 − 18 = 54 worked at only one, and 54/72 = 3/4. The question asks about the volunteers who worked at both sites."
+     "explanation": "This divides the 15 parents who helped at both tables by 36 + 54 = 90, the sum of the two table counts. There were only 75 parents, so divide by 75."
     },
     {
      "id": "MATH-DAT-301-b",
      "label": "B",
-     "text": "9/25",
-     "isCorrect": false,
-     "explanation": "This divides the 18 volunteers who worked at both sites by the 50 volunteers at the meadow site: 18/50 = 9/25. The question asks for a fraction of all 72 volunteers."
+     "text": "1/5",
+     "isCorrect": true,
+     "explanation": "Correct. The table counts add to 90, which is 15 more than the 75 parents, so 15 parents helped at both tables, and 15/75 = 1/5."
     },
     {
      "id": "MATH-DAT-301-c",
      "label": "C",
-     "text": "11/36",
+     "text": "5/18",
      "isCorrect": false,
-     "explanation": "This is the fraction who worked only at the river site: 40 − 18 = 22, and 22/72 = 11/36. The question asks about the 18 volunteers who are in both groups."
+     "explanation": "This divides the 15 parents who helped at both tables by the 54 parents at the book table: 15/54 = 5/18. The question asks for a fraction of all 75 helpers."
     },
     {
      "id": "MATH-DAT-301-d",
      "label": "D",
-     "text": "1/4",
-     "isCorrect": true,
-     "explanation": "Correct. The two site counts add to 40 + 50 = 90, which is 90 − 72 = 18 more than the number of volunteers. So 18 volunteers were counted twice, once for each site, and they worked at both sites. As a fraction of all the volunteers, 18/72 = 1/4."
+     "text": "4/5",
+     "isCorrect": false,
+     "explanation": "This is the fraction who helped at only one table: 75 − 15 = 60, and 60/75 = 4/5."
     }
    ],
-   "solutionExplanation": "Adding the two site counts counts every volunteer who worked at both sites twice: 40 + 50 = 90. There are only 72 volunteers, so 90 − 72 = 18 volunteers worked at both sites. As a fraction of all the volunteers, 18/72 = 1/4.\n\nTutor tip: If the student chose B, have them say which group the question says to compare with; if A or C, have them draw two overlapping circles, write 18 in the overlap, 22 in the river-only part and 32 in the meadow-only part, and point to the part the question asks about.",
-   "commonTrap": "Students find the 18 volunteers who worked at both sites but divide by the size of one group, 18/50 = 9/25 (choice B), instead of by all 72 volunteers.",
+   "solutionExplanation": "Adding the two table counts counts every parent who helped at both tables twice: 36 + 54 = 90. There are only 75 parents, so 90 − 75 = 15 parents helped at both tables. As a fraction of all the helpers, 15/75 = 1/5.\n\nTutor tip: If the student chose A, have them say how many parents there were in all; if C, have them reread which group the question compares with; if D, have them draw two overlapping circles, write 15 in the overlap, 21 in the bake-only part and 39 in the book-only part, and point to the part the question asks about.",
+   "commonTrap": "Students divide the 15 parents in both groups by 36 + 54 = 90, getting 1/6 (choice A), as if 90 were the number of helpers.",
    "pearsonSource": {
     "form": "D",
     "item": "Math Item 17",
     "skill": "Find how many are in both of two overlapping groups from the group sizes and the total, then write that number as a fraction of the total."
    },
    "matchType": "loose",
-   "originalityNote": "D 17 (exact reprint of 2022-23 Form B, Item 76): two overlapping groups with the total and each group's size given; find the overlap by adding the groups and subtracting the total, then write it as a fraction of the total. This item keeps that skill and both steps with park cleanup volunteers and the numbers 72, 40, and 50 (overlap 18). Labeled loose because the trap set differs: only dividing the overlap by one group instead of the total (9/25) is a source trap type; exactly one site (3/4) and one site only (11/36) are new. Nearest bank item, MATH-DAT-220 (campers in canoeing and archery), gives a neither count and asks how many are in exactly one activity.",
+   "originalityNote": "D 17 (exact reprint of 2022-23 Form B, Item 76): two overlapping groups with the total and each group's size given; find the overlap by adding the groups and subtracting the total, then write it as a fraction of the total. This item keeps that skill and both steps with parent helpers at a fair and the numbers 36, 54, and 75 (overlap 15, answer 1/5). The group sizes come first and the total last, and the key is B, not the source's letter. Labeled loose because the order of facts and the trap set differ: only dividing the overlap by one group instead of the total (5/18) is a source trap type; dividing by the sum of the groups (1/6) and exactly one table (4/5) are new. Nearest bank item, MATH-DAT-220 (campers in canoeing and archery), gives a neither count and asks how many are in exactly one activity.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: new setting and numbers, total given last, new trap (dividing by the sum of the groups), key moved from D to B.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 1,
-    "notes": "Relabeled loose (trap set differs from D 17). Same skill; not a twin."
+    "issuesFound": 0,
+    "notes": "Re-reviewed after the 2026-12-18 near-twin revision. Key and all wrong-answer fractions recomputed (1/6, 5/18, 4/5). Same steps as D 17 (overlap from sum minus total, then a fraction of the total); total now given last, no source choice value, key B, not D 17's letter. Not a twin."
    }
   },
   {
@@ -200,33 +200,33 @@
     {
      "id": "MATH-DAT-303-a",
      "label": "A",
-     "text": "7",
+     "text": "4",
      "isCorrect": false,
-     "explanation": "This counts only the groups that include one particular project, such as project 1, which can be grouped with any of the other 7. Every other project starts groups too, so the full count is (8 × 7) ÷ 2 = 28."
+     "explanation": "This splits the 8 projects into 4 separate pairs, 8 ÷ 2 = 4. A project can be in many different groups, such as project 1 with project 2 and project 1 with project 3."
     },
     {
      "id": "MATH-DAT-303-b",
      "label": "B",
-     "text": "15",
+     "text": "7",
      "isCorrect": false,
-     "explanation": "This adds 8 + 7 = 15 instead of multiplying. Each of the 8 choices for a first project can go with each of the 7 choices for a second project, which gives 8 × 7 = 56 ordered choices, and then 56 ÷ 2 = 28 groups."
+     "explanation": "This counts only the groups that include one particular project, such as project 1, which can be grouped with any of the other 7. Groups such as project 2 and project 3 are left out."
     },
     {
      "id": "MATH-DAT-303-c",
      "label": "C",
      "text": "28",
      "isCorrect": true,
-     "explanation": "Correct. There are 8 × 7 = 56 ways to choose a first project and then a different second project. Each group of 2 shows up twice in that count, once in each order, and the ribbons are identical, so there are 56 ÷ 2 = 28 groups."
+     "explanation": "Correct. The 8 × 7 = 56 ordered choices count each group twice, and 56 ÷ 2 = 28."
     },
     {
      "id": "MATH-DAT-303-d",
      "label": "D",
      "text": "56",
      "isCorrect": false,
-     "explanation": "This is 8 × 7 = 56, which counts each group twice, for example project 1 then project 2, and project 2 then project 1. The ribbons are identical, so the order does not matter: 56 ÷ 2 = 28."
+     "explanation": "This is 8 × 7 = 56, which counts each group twice, for example project 1 then project 2, and project 2 then project 1."
     }
    ],
-   "solutionExplanation": "Choose a first project in 8 ways and a different second project in 7 ways: 8 × 7 = 56. Because the ribbons are identical, choosing project 1 and then project 2 gives the same group as choosing project 2 and then project 1, so each group is counted twice. There are 56 ÷ 2 = 28 groups. Check by listing: project 1 can be grouped with 7 others, project 2 with 6 new ones, and so on, for 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.\n\nTutor tip: If the student chose D, have them list the groups that include project 1 and project 2 and look for repeats; if A, have them say whether a group like project 2 and project 3 was counted; if B, have them list the first few groups to see why the counts multiply.",
+   "solutionExplanation": "Choose a first project in 8 ways and a different second project in 7 ways: 8 × 7 = 56. Because the ribbons are identical, choosing project 1 and then project 2 gives the same group as choosing project 2 and then project 1, so each group is counted twice. There are 56 ÷ 2 = 28 groups. Check by listing: project 1 can be grouped with 7 others, project 2 with 6 new ones, and so on, for 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28.\n\nTutor tip: If the student chose D, have them list the groups that include project 1 and project 2 and look for repeats; if B, have them say whether a group like project 2 and project 3 was counted; if A, have them say whether project 1 can be in more than one group.",
    "commonTrap": "Students multiply 8 × 7 = 56 (choice D) and forget to divide by 2, so each group of 2 projects is counted twice.",
    "pearsonSource": {
     "form": "A",
@@ -234,20 +234,20 @@
     "skill": "Count the unordered pairs that can be chosen from a set of distinct objects."
    },
    "matchType": "loose",
-   "originalityNote": "A 29 (Kenny Tan's map: 2018-19 Form A, Item 91; the same item is also in the 2017-18 and 2021-22 Form A text): count the unordered pairs that can be chosen from a set of distinct objects (ordered count, then divide by 2). This item keeps that skill and those steps with science fair projects, identical ribbons, and a set of 8 (answer 28). Labeled loose because the trap set differs: only forgetting to divide by 2 (56) is a source trap type; counting one object's partners only and adding instead of multiplying are new, and the key letter differs. A 2017-18 Form B same-skill item was also checked; it has a different structure and numbers. Nearest bank item, MATH-DAT-215, chooses groups of 3 clubs from 5.",
+   "originalityNote": "A 29 (Kenny Tan's map: 2018-19 Form A, Item 91; the same item is also in the 2017-18 and 2021-22 Form A text): count the unordered pairs that can be chosen from a set of distinct objects (ordered count, then divide by 2). This item keeps that skill and those steps with science fair projects, identical ribbons, and a set of 8 (answer 28). Labeled loose because the trap set differs in part: forgetting to divide by 2 (56) is a source trap type and is kept; splitting the set into separate pairs (4) and counting one object's partners only (7) are new. No choice equals the source's answer, and the key letter differs. A 2017-18 Form B same-skill item was also checked; it has a different structure and numbers. Nearest bank item, MATH-DAT-215, chooses groups of 3 clubs from 5.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: replaced choice B (its value equaled the source's answer) with 16, from multiplying the projects by the ribbons; key stays C. Second revision 2026-12-18 after independent review: 16 (8 × 2) was a source trap type; replaced with 4 (8 ÷ 2, separate pairs); choices reordered A 4, B 7, C 28, D 56; key C.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
     "issuesFound": 1,
-    "notes": "Replaced the 16 and 64 distractors, which copied A 29's trap design, with 7 and 15; key moved to C."
+    "notes": "Round one: 16 (8 x 2) was A 29's objects-times-2 trap type and the note called it new; writer replaced it with 4 (8 / 2, separate pairs). Re-review: key 28 C; wrong answers recomputed (4, 7, 56); one source trap type kept and the note now says so; no source choice value. Not a twin."
    }
   },
   {
@@ -259,59 +259,59 @@
     "DAT-STA",
     "NUM-RAT"
    ],
-   "stem": "An inspector randomly chose 30 of the 330 loaves of bread that a bakery baked on Monday and weighed them. Only 4 of the 30 loaves were underweight, and every other loaf in the sample had the correct weight. Using the sample results, about how many of the loaves that were not weighed can be expected to have the correct weight?",
+   "stem": "A town library randomly chose 40 of its 440 teen members for a survey. Of the 40 members surveyed, 7 said they had never borrowed an e-book, and the rest said they had. Based on the survey, about how many of the members who were not surveyed have borrowed an e-book?",
    "choices": [
     {
      "id": "MATH-DAT-304-a",
      "label": "A",
-     "text": "40",
+     "text": "70",
      "isCorrect": false,
-     "explanation": "This predicts the underweight loaves among the 300 loaves that were not weighed: 300 × 4/30 = 40. The question asks about loaves with the correct weight, which were 30 − 4 = 26 of the 30 in the sample."
+     "explanation": "This predicts the members who have never borrowed an e-book: 400 × 7/40 = 70. The question asks about members who have."
     },
     {
      "id": "MATH-DAT-304-b",
      "label": "B",
-     "text": "234",
+     "text": "297",
      "isCorrect": false,
-     "explanation": "This finds the correct prediction, 300 × 26/30 = 260, and then also subtracts the 26 sample loaves with the correct weight: 260 − 26 = 234. The 300 loaves that were not weighed already leave out the whole sample, so nothing more is subtracted."
+     "explanation": "This subtracts the 33 surveyed borrowers from 330, but the 400 members who were not surveyed already leave out everyone surveyed."
     },
     {
      "id": "MATH-DAT-304-c",
      "label": "C",
-     "text": "256",
+     "text": "323",
      "isCorrect": false,
-     "explanation": "This applies the sample rate to all 330 loaves, 330 × 26/30 = 286, and then subtracts all 30 sample loaves: 286 − 30 = 256. Only 26 of the sample loaves had the correct weight, so the count to remove is 26: 286 − 26 = 260."
+     "explanation": "This predicts for all 440 members, 440 × 33/40 = 363, and then subtracts all 40 surveyed members. Only 33 of them are borrowers, so subtract 33."
     },
     {
      "id": "MATH-DAT-304-d",
      "label": "D",
-     "text": "260",
+     "text": "330",
      "isCorrect": true,
-     "explanation": "Correct. In the sample, 30 − 4 = 26 of the 30 loaves had the correct weight. The loaves that were not weighed number 330 − 30 = 300. The prediction is 300 × 26/30 = 260."
+     "explanation": "Correct. The 400 members who were not surveyed are expected to borrow at the survey rate of 33/40."
     }
    ],
-   "solutionExplanation": "In the sample, 30 − 4 = 26 loaves had the correct weight, so the sample rate is 26/30. The loaves that were not weighed number 330 − 30 = 300. Based on the sample, about 300 × 26/30 = 260 of them have the correct weight. Another way: predict for all 330 loaves, 330 × 26/30 = 286, and remove the 26 sample loaves that had the correct weight: 286 − 26 = 260.\n\nTutor tip: If the student chose C, have them say how many of the 30 sample loaves had the correct weight; if B, have them say whether the 300 loaves include any sample loaves; if A, have them say which kind of loaf the question asks about.",
-   "commonTrap": "Students predict for all 330 loaves, 330 × 26/30 = 286, and then subtract all 30 sample loaves, getting 256 (choice C). Only the 26 sample loaves with the correct weight are counted in 286, so subtract 26.",
+   "solutionExplanation": "In the survey, 40 − 7 = 33 members had borrowed an e-book, so the rate is 33/40. The members who were not surveyed number 440 − 40 = 400. Based on the survey, about 400 × 33/40 = 330 of them have borrowed an e-book. Another way: predict for all 440 members, 440 × 33/40 = 363, and remove the 33 surveyed members who have borrowed one: 363 − 33 = 330.\n\nTutor tip: If the student chose C, have them say how many of the 40 surveyed members had borrowed an e-book; if B, have them say whether the 400 members include anyone who was surveyed; if A, have them say which members the question asks about.",
+   "commonTrap": "Students predict for all 440 members, get 363, and then subtract all 40 surveyed members instead of the 33 borrowers, getting 323 (choice C).",
    "pearsonSource": {
     "form": "C",
     "item": "Math Item 39",
     "skill": "Use a random sample to predict how many items in the rest of a population (not counting the sample) have a trait, when the sample gives the count without the trait."
    },
    "matchType": "loose",
-   "originalityNote": "C 39 (exact reprint of 2022-23 Form A, Item 105): random sample with the count lacking a trait given; predict how many in the rest of the population (not counting the sample) have the trait, using the complement count in the sample, the size of the rest of the population, and the sample rate. This item keeps that skill and every step with bread loaves checked for weight and the numbers 330, 30, and 4 (answer 260). Labeled loose because the stem opens with the sample rather than the population, and the trap set differs: only one source trap type (predicting the count lacking the trait) is kept; the other two are new errors in removing the sample (subtracting it twice, or subtracting all 30 loaves from the whole-population prediction). A 2019-20 Form A same-skill item was also checked and differs. Nearest bank item, MATH-DAT-222 (eighth graders who bike), predicts for the whole population, including the sample.",
+   "originalityNote": "C 39 (exact reprint of 2022-23 Form A, Item 105): random sample with the count lacking a trait given; predict how many in the rest of the population (not counting the sample) have the trait, using the complement count in the sample, the size of the rest of the population, and the sample rate. This item keeps that skill and every step with a library survey of teen members about borrowing e-books and the numbers 440, 40, and 7 (answer 330); the kind of setting differs from the source's. Labeled loose because the stem opens with the sample rather than the population, and the trap set differs: only one source trap type (predicting the count lacking the trait) is kept; the other two are new errors in removing the sample (subtracting it twice, or subtracting the whole sample from the whole-population prediction). No choice equals a source choice. A 2019-20 Form A same-skill item was also checked and differs. Nearest bank item, MATH-DAT-222 (eighth graders who bike), predicts for the whole population, including the sample.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: recast from checking goods to a member survey, with new numbers and recomputed wrong answers; same steps; key D. Second revision 2026-12-18 after independent review: choice A matched a source choice; 7 non-borrowers instead of 6 (answer 330), choices recomputed; key D.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 2,
-    "notes": "Replaced the distractors that mirrored C 39's four paths (now 40, 234, 256, 260; key D) and reordered the stem to open with the sample."
+    "issuesFound": 1,
+    "notes": "Round one: choice A (60) equaled C 39's choice A from the same error; writer changed 6 to 7. Re-review: key 330 D; wrong answers recomputed (70, 297, 323); same steps as C 39; no source choice value; note names no source setting or numbers. Not a twin."
    }
   },
   {
@@ -323,59 +323,59 @@
     "APP-RTD",
     "NUM-RAT"
    ],
-   "stem": "A glacier slides 3 feet each day, and 1 foot = 12 inches. Which expression gives the number of inches the glacier slides each minute?",
+   "stem": "A humidifier uses 2 gallons of water each day, and 1 gallon = 16 cups. Which expression gives the number of cups of water the humidifier uses each minute?",
    "choices": [
     {
      "id": "MATH-APP-301-a",
      "label": "A",
-     "text": "(3 × 12) ÷ 1,440",
-     "isCorrect": true,
-     "explanation": "Correct. The glacier slides 3 × 12 = 36 inches each day. A day has 24 × 60 = 1,440 minutes, so it slides 36 ÷ 1,440 inch each minute, which is (3 × 12) ÷ 1,440."
+     "text": "(2 ÷ 16) ÷ 1,440",
+     "isCorrect": false,
+     "explanation": "This divides by 16 to change gallons to cups. A cup is smaller than a gallon, so 2 gallons is 2 × 16 = 32 cups."
     },
     {
      "id": "MATH-APP-301-b",
      "label": "B",
-     "text": "(3 × 12) ÷ 24",
+     "text": "(2 × 16) ÷ 24",
      "isCorrect": false,
-     "explanation": "This divides by 24, which changes the rate from inches per day to inches per hour. Each hour has 60 minutes, so divide by 24 × 60 = 1,440 to get inches per minute."
+     "explanation": "This divides by 24, which gives cups per hour. Each hour has 60 minutes, so divide by 24 × 60 = 1,440."
     },
     {
      "id": "MATH-APP-301-c",
      "label": "C",
-     "text": "(3 × 12) ÷ 60",
+     "text": "(2 × 16) × 1,440",
      "isCorrect": false,
-     "explanation": "This divides by 60, the number of minutes in an hour. The rate is given per day, and a day has 24 × 60 = 1,440 minutes."
+     "explanation": "This multiplies by 1,440, the minutes in a day. The humidifier uses less water in 1 minute than in 1 day, so divide."
     },
     {
      "id": "MATH-APP-301-d",
      "label": "D",
-     "text": "(3 × 12) × 1,440",
-     "isCorrect": false,
-     "explanation": "This multiplies by 1,440, the number of minutes in a day. The glacier slides a shorter distance in 1 minute than in 1 day, so divide by 1,440."
+     "text": "(2 × 16) ÷ 1,440",
+     "isCorrect": true,
+     "explanation": "Correct. 2 × 16 gives cups per day, and dividing by the 1,440 minutes in a day gives cups per minute."
     }
    ],
-   "solutionExplanation": "Change feet to inches: 3 feet per day is 3 × 12 = 36 inches per day. Change days to minutes: 1 day is 24 hours, and each hour is 60 minutes, so 1 day is 24 × 60 = 1,440 minutes. The glacier slides 36 ÷ 1,440 = 1/40 inch each minute. The expression is (3 × 12) ÷ 1,440.\n\nTutor tip: If the student chose B or C, have them say how many minutes are in 1 day; if D, have them say whether the glacier slides farther in 1 minute or in 1 day.",
-   "commonTrap": "Students divide by 24 (choice B) and stop after changing days to hours. A rate per minute needs both changes: 24 hours in a day and 60 minutes in an hour, or 1,440 minutes in a day.",
+   "solutionExplanation": "Change gallons to cups: 2 gallons per day is 2 × 16 = 32 cups per day. Change days to minutes: 1 day is 24 hours, and each hour is 60 minutes, so 1 day is 24 × 60 = 1,440 minutes. The humidifier uses 32 ÷ 1,440 = 1/45 cup each minute. The expression is (2 × 16) ÷ 1,440.\n\nTutor tip: If the student chose B, have them say how many minutes are in 1 day; if A, have them say whether 2 gallons is more or fewer than 2 cups; if C, have them say whether the humidifier uses more water in 1 minute or in 1 day.",
+   "commonTrap": "Students divide by 24 (choice B) and stop after changing days to hours; a rate per minute also needs the 60 minutes in each hour.",
    "pearsonSource": {
     "form": "A",
     "item": "Math Item 2",
     "skill": "Choose the calculation that converts a rate to new units of amount and time."
    },
    "matchType": "loose",
-   "originalityNote": "A 2 (Kenny Tan's map: 2018-19 Form A, Item 86; the same item is also in the 2017-18 and 2021-22 Form A text): choose the calculation that converts a rate to new units of amount and time, with a two-stage time change. This item keeps that skill and format with a glacier, feet to inches, and days to minutes (24 × 60 = 1,440). Labeled loose because the trap set differs: only dividing by 60 alone is a source trap type; dividing by 24 only and multiplying by 1,440 are new, and the key letter differs. Nearest bank items, MATH-APP-220 (a snail's speed in inches per hour) and MATH-APP-210 and MATH-APP-016 (leaky faucets), ask for a number, not an expression.",
+   "originalityNote": "A 2 (Kenny Tan's map: 2018-19 Form A, Item 86; the same item is also in the 2017-18 and 2021-22 Form A text): choose the calculation that converts a rate to new units of amount and time, with a two-stage time change. This item keeps that skill and format with water used by a humidifier, gallons to cups, and days to minutes (24 × 60 = 1,440). Labeled loose because the quantity and two of the three traps differ: dividing by the unit factor instead of multiplying and multiplying by 1,440 are new, while dividing by 24 only is the same one-stage time-conversion error as the source's. The key letter differs from the source's. Nearest bank items, MATH-APP-220 (a snail's speed in inches per hour) and MATH-APP-210 and MATH-APP-016 (leaky faucets), ask for a number, not an expression.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: recast to a new quantity (water used), new numbers, dropped the divide-by-60-only trap for a divide-by-16 error, key moved from A to D. Second revision 2026-12-18 after independent review: originality note corrected to say the divide-by-24-only trap is the same one-stage error type as the source; no content change.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 2,
-    "notes": "Made the time change two-stage (days to minutes) to match A 2's difficulty; new glacier setting; relabeled loose."
+    "issuesFound": 1,
+    "notes": "Round one: the note said no source trap type was used, but dividing by 24 only is A 2's one-stage time-conversion trap type; writer corrected the note. Re-review: key (2 x 16) / 1,440 D; every expression checked; same two-stage conversion as A 2; loose label honest. Not a twin."
    }
   },
   {
@@ -504,59 +504,59 @@
     "DAT-PROB",
     "APP-PCT"
    ],
-   "stem": "A gardener planted 80 seeds of a new kind of pepper, and 85% of them sprouted. She then planted 120 more seeds of the same kind. Based on her results, how many sprouted seeds can she expect from both plantings together?",
+   "stem": "Marco planted 60 tomato seeds, and 85% of them sprouted. He then planted 160 more seeds of the same kind. Based on his results, how many sprouted seeds can he expect from both plantings together?",
    "choices": [
     {
      "id": "MATH-DAT-306-a",
      "label": "A",
-     "text": "68",
-     "isCorrect": false,
-     "explanation": "This is the number of seeds that sprouted in the first planting only: 80 × 0.85 = 68. The question asks for both plantings, so add the 120 × 0.85 = 102 expected from the second planting."
+     "text": "187",
+     "isCorrect": true,
+     "explanation": "Correct. The 51 seeds that sprouted plus the 136 expected from the new planting give 187."
     },
     {
      "id": "MATH-DAT-306-b",
      "label": "B",
-     "text": "102",
+     "text": "196",
      "isCorrect": false,
-     "explanation": "This is the number expected to sprout in the second planting only: 120 × 0.85 = 102. The 68 seeds that sprouted in the first planting must be added: 68 + 102 = 170."
+     "explanation": "This adds the 60 seeds planted the first time, not the 51 that sprouted, to the 136 expected from the new seeds."
     },
     {
      "id": "MATH-DAT-306-c",
      "label": "C",
-     "text": "170",
-     "isCorrect": true,
-     "explanation": "Correct. In the first planting, 80 × 0.85 = 68 seeds sprouted. Based on that rate, about 120 × 0.85 = 102 of the new seeds can be expected to sprout. Together, 68 + 102 = 170."
+     "text": "211",
+     "isCorrect": false,
+     "explanation": "This adds all 160 new seeds to the 51 that sprouted, as if every new seed will sprout. Only about 85% of them are expected to."
     },
     {
      "id": "MATH-DAT-306-d",
      "label": "D",
-     "text": "188",
+     "text": "220",
      "isCorrect": false,
-     "explanation": "This adds all 120 new seeds to the 68 that sprouted, 68 + 120 = 188, as if every new seed will sprout. Based on her results, only about 85% of the new seeds will sprout: 120 × 0.85 = 102."
+     "explanation": "This is every seed planted, 60 + 160 = 220. It leaves out the 85% sprouting rate for both plantings."
     }
    ],
-   "solutionExplanation": "In the first planting, 85% of 80 seeds sprouted: 0.85 × 80 = 68. Using the same rate for the second planting, about 0.85 × 120 = 102 seeds can be expected to sprout. The total is 68 + 102 = 170. Another way: 85% of all 80 + 120 = 200 seeds is 0.85 × 200 = 170.\n\nTutor tip: If the student chose A or B, have them reread \"both plantings together\"; if D, have them say whether every new seed is likely to sprout, based on the first planting.",
-   "commonTrap": "Students find the 102 seeds expected to sprout in the second planting (choice B) and stop, without adding the 68 seeds that already sprouted.",
+   "solutionExplanation": "In the first planting, 85% of 60 seeds sprouted: 0.85 × 60 = 51. Using the same rate for the second planting, about 0.85 × 160 = 136 seeds can be expected to sprout. The total is 51 + 136 = 187. Another way: 85% of all 60 + 160 = 220 seeds is 0.85 × 220 = 187.\n\nTutor tip: If the student chose B, have them say how many of the first 60 seeds sprouted; if C or D, have them say whether every seed is likely to sprout, based on the first planting.",
+   "commonTrap": "Students add the 60 seeds planted the first time instead of the 51 that sprouted, getting 60 + 136 = 196 (choice B).",
    "pearsonSource": {
     "form": "B",
     "item": "Math Item 49",
     "skill": "Use an experimental probability from earlier trials to predict a total count over the earlier and the new trials together."
    },
    "matchType": "close",
-   "originalityNote": "B 49 (Kenny Tan's map: 2018-19 Form B, Item 114; the same item is also in the 2017-18 and 2021-22 Form B text): use an experimental rate from earlier trials to predict a total count over the earlier and new trials together (count from the first trials, expected count for the new trials, then add). This item keeps that skill and those steps with seeds sprouting and the numbers 80, 85%, and 120 (answer 170). Labeled close because it keeps the source's structure. Nearest bank item, MATH-DAT-224 (a spinner), finds experimental probabilities and a prediction for new spins only.",
+   "originalityNote": "B 49 (Kenny Tan's map: 2018-19 Form B, Item 114; the same item is also in the 2017-18 and 2021-22 Form B text): use an experimental rate from earlier trials to predict a total count over the earlier and new trials together (count from the first trials, expected count for the new trials, then add). This item keeps that skill and those steps with tomato seeds and the numbers 60, 85%, and 160 (answer 187). Labeled close because it keeps the source's structure. The trap set keeps one source trap type (the planted count used in place of the count from the first trials, 196); the every-new-seed-sprouts (211) and every-seed-sprouts (220) traps are new, and the new-trials-only trap is not used. The key letter differs from the source's. Nearest bank item, MATH-DAT-224 (a spinner), finds experimental probabilities and a prediction for new spins only.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: new numbers, replaced the new-trials-only trap with new errors, key moved from C to A. Second revision 2026-12-18 after independent review: originality note corrected to say one source trap type (planted count in place of the first-trial count) is kept; no content change.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 0,
-    "notes": "No issues. Same skill as B 49; not a twin."
+    "issuesFound": 1,
+    "notes": "Round one: the note called the trap set new, but 196 (planted count used for the first trials) is B 49's trap type; writer corrected the note. Re-review: key 187 A; wrong answers recomputed (196, 211, 220); same steps as B 49; close label honest. Not a twin."
    }
   },
   {
@@ -568,59 +568,59 @@
     "NUM-RAT",
     "GEO-TRI"
    ],
-   "stem": "On a scale model of a barn, the triangular top of the front wall has two sides that are each 6 inches long and a third side that is 10 inches long. On the actual barn, each of the two equal sides is 27 feet long. How long is the third side on the actual barn?",
+   "stem": "A model sailboat has a triangular sail. On the model, two sides of the sail are each 8 centimeters long, and the third side is 5 centimeters long. On the real sailboat, each of the two equal sides of the sail is 12 meters long. How long is the third side of the sail on the real sailboat?",
    "choices": [
     {
      "id": "MATH-GEO-301-a",
      "label": "A",
-     "text": "16.2 ft",
+     "text": "3.75 m",
      "isCorrect": false,
-     "explanation": "This multiplies 27 by 6/10 instead of 10/6, which matches the model's 10-inch side with the barn's 27-foot side. The 27-foot sides match the 6-inch sides: 6/27 = 10/x, so x = 45."
+     "explanation": "This matches each 12-meter side with both 8-centimeter sides together, 16 centimeters, so it multiplies 5 by 12/16 = 0.75. Each 12-meter side matches one 8-centimeter side."
     },
     {
      "id": "MATH-GEO-301-b",
      "label": "B",
-     "text": "22.5 ft",
-     "isCorrect": false,
-     "explanation": "This matches the barn's 27-foot side with both 6-inch model sides together, 12 inches, so it multiplies 10 by 27/12 = 2.25. Each 27-foot side matches one 6-inch side, so the factor is 27 ÷ 6 = 4.5, and 10 × 4.5 = 45."
+     "text": "7.5 m",
+     "isCorrect": true,
+     "explanation": "Correct. Each real length in meters is 12 ÷ 8 = 1.5 times the model length in centimeters, and 5 × 1.5 = 7.5."
     },
     {
      "id": "MATH-GEO-301-c",
      "label": "C",
-     "text": "31 ft",
+     "text": "9 m",
      "isCorrect": false,
-     "explanation": "This adds the same amount to each side. The equal sides grow from 6 to 27, an increase of 21, and 10 + 21 = 31. A scale model multiplies every length by the same number, 27 ÷ 6 = 4.5, so the third side is 10 × 4.5 = 45 feet."
+     "explanation": "This adds the same amount to each side: the equal sides grew from 8 to 12, an increase of 4, and 5 + 4 = 9. A scale model multiplies every length by the same number."
     },
     {
      "id": "MATH-GEO-301-d",
      "label": "D",
-     "text": "45 ft",
-     "isCorrect": true,
-     "explanation": "Correct. Each barn length in feet is 27 ÷ 6 = 4.5 times the matching model length in inches. The third side is 10 × 4.5 = 45 feet."
+     "text": "19.2 m",
+     "isCorrect": false,
+     "explanation": "This matches the 12-meter side with the 5-centimeter side, 5/12 = 8/x, so x = 19.2. The 12-meter sides are the equal sides, which match the 8-centimeter sides."
     }
    ],
-   "solutionExplanation": "The model's 6-inch sides match the barn's 27-foot sides, so each barn length in feet is 27 ÷ 6 = 4.5 times the model length in inches. The third side on the barn is 10 × 4.5 = 45 feet. As a proportion: 6/27 = 10/x, so 6x = 270 and x = 45.\n\nTutor tip: If the student chose C, have them check whether 6 to 27 and 10 to 31 are equivalent ratios; if A or B, have them label which model side matches which barn side before setting up the proportion.",
-   "commonTrap": "Students add 21 feet to the third side because the equal sides grew from 6 to 27, which gives 31 feet (choice C). A scale model multiplies every length by the same number; it does not add the same amount.",
+   "solutionExplanation": "The model's 8-centimeter sides match the real 12-meter sides, so each real length in meters is 12 ÷ 8 = 1.5 times the model length in centimeters. The third side of the real sail is 5 × 1.5 = 7.5 meters. As a proportion: 8/12 = 5/x, so 8x = 60 and x = 7.5.\n\nTutor tip: If the student chose C, have them check whether 8 to 12 and 5 to 9 are equivalent ratios; if A or D, have them label which model side matches which real side before setting up the proportion.",
+   "commonTrap": "Students add 4 meters to the third side because the equal sides grew from 8 to 12, getting 9 meters (choice C).",
    "pearsonSource": {
     "form": "A",
     "item": "Math Item 23",
     "skill": "Use a scale drawing of a triangle with two equal sides to find the actual length of the third side."
    },
    "matchType": "loose",
-   "originalityNote": "A 23 (Kenny Tan's map: 2018-19 Form A, Item 83; the same item is also in the 2017-18 and 2021-22 Form A text): scale drawing of a triangle with two equal sides; find the scale factor from the equal sides, then multiply to get the actual third side. This item keeps that skill and those steps with a model barn and the lengths 6, 6, and 10 inches and 27 feet (answer 45 feet); the scale factor is 4.5, not a whole number. Labeled loose because the trap set differs: only adding instead of multiplying (31) is a source trap type; a mismatched proportion (16.2) and matching one barn side with both model sides (22.5) are new. The scale drawing items on the 2019-20, 2020-21, 2023-24 and 2024-25 forms were checked and use a different setup. No bank item uses a scale model of a triangle.",
+   "originalityNote": "A 23 (Kenny Tan's map: 2018-19 Form A, Item 83; the same item is also in the 2017-18 and 2021-22 Form A text): scale drawing of a triangle with two equal sides; find the scale factor from the equal sides, then multiply to get the actual third side. This item keeps that skill and those steps with a model sailboat's sail, centimeters on the model and meters on the boat, and the lengths 8, 8, and 5 centimeters and 12 meters (answer 7.5 meters). Here the third side is the shorter side, and the scale factor is 1.5, not a whole number. Labeled loose because the trap set differs: only adding instead of multiplying (9) is a source trap type; matching one real side with both model sides (3.75) and a mismatched proportion (19.2) are new. The key is B, not the source's letter. The scale drawing items on the 2019-20, 2020-21, 2023-24 and 2024-25 forms were checked and use a different setup. No bank item uses a scale model of a triangle.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: new setting, centimeter-to-meter units, the third side now the shorter one, new numbers and wrong answers, key moved from D to B.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 3,
-    "notes": "Model in inches; replaced the same-number distractor with 22.5 ft; tags now NUM-RAT, GEO-TRI; relabeled loose."
+    "issuesFound": 0,
+    "notes": "Re-reviewed after the 2026-12-18 near-twin revision. Key and all wrong-answer values recomputed (3.75, 9, 19.2). Same steps as A 23 (scale factor from the equal sides, then the third side); cm-to-m model sail, third side shorter, no source choice value, key B, not A 23's letter. Not a twin."
    }
   },
   {
@@ -759,35 +759,35 @@
     "DAT-PROB",
     "DAT-GR"
    ],
-   "stem": "For a bike repair shop, the table lists the chance of each number of customers arriving during the first 15 minutes after the shop opens.\n\nWhat is the probability that at least 3 customers arrive during the first 15 minutes after the shop opens?",
+   "stem": "For a bike repair shop, the table lists the chance of each number of customers arriving during the first 15 minutes after the shop opens.\n\nWhat is the probability that at least 4 customers arrive during the first 15 minutes after the shop opens?",
    "choices": [
     {
      "id": "MATH-DAT-309-a",
      "label": "A",
-     "text": "0.24",
+     "text": "0.23",
      "isCorrect": false,
-     "explanation": "This adds the rows for 4 and 5 customers, 0.15 + 0.09 = 0.24, which is the probability of more than 3 customers. At least 3 customers also includes exactly 3, so add 0.22: 0.46."
+     "explanation": "This adds only the rows for 5 and 6 customers, 0.15 + 0.08 = 0.23, which is the probability of more than 4 customers."
     },
     {
      "id": "MATH-DAT-309-b",
      "label": "B",
-     "text": "0.46",
+     "text": "0.42",
      "isCorrect": true,
-     "explanation": "Correct. At least 3 customers means 3, 4, or 5 customers. Add those rows: 0.22 + 0.15 + 0.09 = 0.46."
+     "explanation": "Correct. The rows for 4, 5, and 6 customers add to 0.42."
     },
     {
      "id": "MATH-DAT-309-c",
      "label": "C",
-     "text": "0.54",
+     "text": "0.58",
      "isCorrect": false,
-     "explanation": "This is the probability of fewer than 3 customers, 0.08 + 0.19 + 0.27 = 0.54. At least 3 customers is the rest of the table: 1 − 0.54 = 0.46."
+     "explanation": "This adds the rows for 0 through 3 customers, which is the probability of fewer than 4 customers."
     },
     {
      "id": "MATH-DAT-309-d",
      "label": "D",
-     "text": "0.73",
+     "text": "0.64",
      "isCorrect": false,
-     "explanation": "This adds the rows for 2 through 5 customers, 0.27 + 0.22 + 0.15 + 0.09 = 0.73, which is the probability of at least 2 customers. The row for 2 customers does not belong."
+     "explanation": "This also adds the row for 3 customers, 0.22, which gives the probability of at least 3 customers."
     }
    ],
    "cgt": {
@@ -801,15 +801,15 @@
      "rows": [
       [
        "0",
-       "0.08"
+       "0.06"
       ],
       [
        "1",
-       "0.19"
+       "0.12"
       ],
       [
        "2",
-       "0.27"
+       "0.18"
       ],
       [
        "3",
@@ -817,37 +817,41 @@
       ],
       [
        "4",
-       "0.15"
+       "0.19"
       ],
       [
        "5",
-       "0.09"
+       "0.15"
+      ],
+      [
+       "6",
+       "0.08"
       ]
      ]
     }
    },
-   "solutionExplanation": "At least 3 customers means 3, 4, or 5 customers. Add the probabilities in those rows: 0.22 + 0.15 + 0.09 = 0.46. Check with the other rows: the probability of 0, 1, or 2 customers is 0.08 + 0.19 + 0.27 = 0.54, and 1 − 0.54 = 0.46.\n\nTutor tip: If the student chose A, have them list the numbers of customers that count as \"at least 3\"; if C, have them say which rows they added and whether those rows have at least 3 customers; if D, have them check whether 2 is at least 3.",
-   "commonTrap": "Students read \"at least 3\" as \"more than 3\" and add only the rows for 4 and 5 customers, getting 0.24 (choice A).",
+   "solutionExplanation": "At least 4 customers means 4, 5, or 6 customers. Add the probabilities in those rows: 0.19 + 0.15 + 0.08 = 0.42. Check with the other rows: the probability of 0, 1, 2, or 3 customers is 0.06 + 0.12 + 0.18 + 0.22 = 0.58, and 1 − 0.58 = 0.42.\n\nTutor tip: If the student chose A, have them list the numbers of customers that count as \"at least 4\"; if C, have them say which rows they added and whether those rows have at least 4 customers; if D, have them check whether 3 is at least 4.",
+   "commonTrap": "Students read \"at least 4\" as \"more than 4\" and add only the rows for 5 and 6 customers, getting 0.23 (choice A).",
    "pearsonSource": {
     "form": "D",
     "item": "Math Item 39",
     "skill": "Add probabilities from a table of outcomes to find the probability of an outcome at or above a value."
    },
    "matchType": "loose",
-   "originalityNote": "D 39 (exact reprint of 2022-23 Form B, Item 103): table of probabilities for a count; add the rows at or above a value. This item keeps that skill, the table format, and that step with customers at a bike repair shop and the probabilities 0.08, 0.19, 0.27, 0.22, 0.15, and 0.09 (answer 0.46). Labeled loose because the trap set differs: only reading at least as more than is a source trap type; fewer than 3 (0.54) and at least 2 (0.73) are new. Nearest bank item, MATH-DAT-213 (text messages), has a missing probability that must be found first.",
+   "originalityNote": "D 39 (exact reprint of 2022-23 Form B, Item 103): table of probabilities for a count; add the rows at or above a value. This item keeps that skill, the table format, and that step with customers at a bike repair shop, seven rows for 0 to 6 customers, the cutoff at least 4, and the probabilities 0.06, 0.12, 0.18, 0.22, 0.19, 0.15, and 0.08 (answer 0.42). The number of rows and the cutoff differ from the source, and no choice equals a source value. Labeled loose because the trap set differs: only reading at least as more than is a source trap type; fewer than 4 (0.58) and at least 3 (0.64) are new. Nearest bank item, MATH-DAT-213 (text messages), has a missing probability that must be found first.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: table now has seven rows (0 to 6) and the cutoff is at least 4; new probabilities and recomputed choices; key B. Second revision 2026-12-18 after independent review: choice A matched a source value; new table probabilities (answer 0.42), choices recomputed; key B.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
     "issuesFound": 1,
-    "notes": "Relabeled loose (trap set differs from D 39)."
+    "notes": "Round one: choice A (0.21) equaled a D 39 choice and table value; writer replaced the table. Re-review: rows sum to 1; key 0.42 B; wrong answers recomputed (0.23, 0.58, 0.64); same add-the-rows step as D 39; no source choice or table value. Not a twin."
    }
   },
   {
@@ -912,59 +916,59 @@
    "tags": [
     "NUM-INT"
    ],
-   "stem": "A new freezer was turned on at 6:00 a.m., when the temperature inside it was 9°C. The temperature inside the freezer then dropped 4°C each hour until 11:00 a.m. What was the temperature inside the freezer at 11:00 a.m.?",
+   "stem": "A gauge at a reservoir shows how far the water level is above or below a painted mark: positive readings are above the mark, and negative readings are below it. At 7:00 a.m. the gauge read 14 centimeters. The water level then fell 5 centimeters each hour until 11:00 a.m. What did the gauge read at 11:00 a.m.?",
    "choices": [
     {
      "id": "MATH-NUM-304-a",
      "label": "A",
-     "text": "−20°C",
+     "text": "−34 cm",
      "isCorrect": false,
-     "explanation": "This is the total drop, 5 × 4 = 20 degrees, written as a temperature. The freezer started at 9°C, so the temperature at 11:00 a.m. was 9 − 20 = −11°C."
+     "explanation": "This adds the starting reading and the drop, 14 + 20 = 34, and makes the sum negative because the level fell. The level started 14 centimeters above the mark, not below it."
     },
     {
      "id": "MATH-NUM-304-b",
      "label": "B",
-     "text": "−15°C",
+     "text": "−20 cm",
      "isCorrect": false,
-     "explanation": "This counts the hours 6, 7, 8, 9, 10, and 11 as 6 hours of drops: 9 − 6 × 4 = −15. From 6:00 a.m. to 11:00 a.m. is 11 − 6 = 5 hours, so the drop is 5 × 4 = 20 degrees."
+     "explanation": "This is the total drop, 4 × 5 = 20 centimeters, written as the reading. It leaves out the starting reading of 14."
     },
     {
      "id": "MATH-NUM-304-c",
      "label": "C",
-     "text": "−11°C",
+     "text": "−6 cm",
      "isCorrect": true,
-     "explanation": "Correct. From 6:00 a.m. to 11:00 a.m. is 5 hours, so the temperature dropped 5 × 4 = 20 degrees. 9 − 20 = −11, so the temperature was −11°C."
+     "explanation": "Correct. The level fell 20 centimeters from 14, which ends 6 centimeters below the mark."
     },
     {
      "id": "MATH-NUM-304-d",
      "label": "D",
-     "text": "11°C",
+     "text": "6 cm",
      "isCorrect": false,
-     "explanation": "This subtracts in the wrong order, 20 − 9 = 11. The temperature started at 9°C and dropped 20 degrees, which takes it 11 degrees below 0: 9 − 20 = −11."
+     "explanation": "This subtracts in the wrong order, 20 − 14 = 6. The level ended below the mark, so the reading is negative."
     }
    ],
-   "solutionExplanation": "From 6:00 a.m. to 11:00 a.m. is 11 − 6 = 5 hours. The temperature dropped 4 degrees each hour, for a total drop of 5 × 4 = 20 degrees. Starting at 9°C, the temperature was 9 − 20 = −11°C.\n\nTutor tip: If the student chose B, have them count the hours that pass (6 to 7 is one hour), not the clock times; if D, have them show 9 − 20 on a number line; if A, have them say what temperature the freezer started at.",
-   "commonTrap": "Students find the 20-degree drop and then subtract 20 − 9 = 11 (choice D), losing the negative sign. A 20-degree drop from 9°C ends below 0, at −11°C.",
+   "solutionExplanation": "From 7:00 a.m. to 11:00 a.m. is 11 − 7 = 4 hours. The level fell 5 centimeters each hour, for a total drop of 4 × 5 = 20 centimeters. Starting at 14, the reading was 14 − 20 = −6 centimeters, 6 centimeters below the mark.\n\nTutor tip: If the student chose D or A, have them show 14 − 20 on a number line; if B, have them say what the gauge read at 7:00 a.m.",
+   "commonTrap": "Students find the 20-centimeter drop and then subtract 20 − 14 = 6 (choice D), losing the negative sign.",
    "pearsonSource": {
     "form": "B",
     "item": "Math Item 10",
     "skill": "Find a final value after a steady hourly decrease that crosses below 0."
    },
    "matchType": "loose",
-   "originalityNote": "B 10 (Kenny Tan's map: 2018-19 Form B, Item 68; the same item is also in the 2017-18 and 2021-22 Form B text): final value after a steady hourly decrease that crosses below 0; find the hours from the clock times, multiply by the rate, and subtract from the start. This item keeps that skill and those steps with a new freezer cooling down and the numbers 9°C, 4 degrees per hour, and 6:00 a.m. to 11:00 a.m. (answer −11°C). Labeled loose because the trap set differs: only miscounting the hours is a source trap type; giving the drop as the answer and a sign error are new. No choice matches a source choice. Nearest bank item, MATH-APP-019 (a diver rising), works backward from two positions to find a rate.",
+   "originalityNote": "B 10 (Kenny Tan's map: 2018-19 Form B, Item 68; the same item is also in the 2017-18 and 2021-22 Form B text): final value after a steady hourly decrease that crosses below 0; find the hours from the clock times, multiply by the rate, and subtract from the start. This item keeps that skill and those steps with a different quantity, a reservoir level read against a gauge mark, and the numbers 14 centimeters, 5 centimeters per hour, and 7:00 a.m. to 11:00 a.m. (answer −6 centimeters). Labeled loose because the quantity and the trap set differ: miscounting the hours is not used (it gives −11, not a choice); giving the drop as the reading, a sign error, and combining the start and the drop as one negative are new. The key letter differs from the source's. Nearest bank item, MATH-APP-019 (a diver rising), works backward from two positions to find a rate.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: recast from a temperature to a reservoir gauge reading, new numbers, hour-miscount trap removed, new wrong answers; key C.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 2,
-    "notes": "Kept the time span in one half-day (removed the cross-noon step B 10 never asks for); relabeled loose."
+    "issuesFound": 0,
+    "notes": "Re-reviewed after the 2026-12-18 near-twin revision. Key and all wrong-answer values recomputed (-34, -20, 6). Same steps as B 10 (hours from clock times, total drop, subtract). Reservoir gauge, new numbers and no source choice value or hour-miscount trap; key C, not B 10's letter. Not a twin."
    }
   },
   {
@@ -1038,38 +1042,38 @@
    "tags": [
     "NUM-FR"
    ],
-   "stem": "Lucia bought 3 1/4 pounds of birdseed on Saturday and 2 1/2 pounds of birdseed on Sunday. She put 2/3 pound of the birdseed in her bird feeder each day on Monday, Tuesday, Wednesday, and Thursday. How many pounds of the birdseed she bought were left?",
+   "stem": "Lucia bought a 3 1/4-pound bag of birdseed at a garden store and a 2 1/2-pound bag at a hardware store. She filled 4 bird feeders with 2/3 pound of the birdseed each. How many pounds of the birdseed she bought were left?",
    "choices": [
     {
      "id": "MATH-NUM-306-a",
      "label": "A",
      "text": "1 1/12",
      "isCorrect": false,
-     "explanation": "This writes 4 × 2/3 as the mixed number 4 2/3, then subtracts: 5 3/4 − 4 2/3 = 1 1/12. But 4 × 2/3 = 8/3 = 2 2/3, so the amount left is 5 3/4 − 2 2/3 = 3 1/12."
+     "explanation": "This writes 4 × 2/3 as the mixed number 4 2/3, then subtracts: 5 3/4 − 4 2/3 = 1 1/12. But 4 × 2/3 = 8/3 = 2 2/3."
     },
     {
      "id": "MATH-NUM-306-b",
      "label": "B",
      "text": "2 2/3",
      "isCorrect": false,
-     "explanation": "This is the amount she put in the feeder, 4 × 2/3 = 8/3 = 2 2/3 pounds. The question asks for the amount left: 5 3/4 − 2 2/3 = 3 1/12."
+     "explanation": "This is the amount she put in the feeders, 4 × 2/3 = 2 2/3 pounds, not the amount left."
     },
     {
      "id": "MATH-NUM-306-c",
      "label": "C",
      "text": "3 1/12",
      "isCorrect": true,
-     "explanation": "Correct. She bought 3 1/4 + 2 1/2 = 5 3/4 pounds. She used 4 × 2/3 = 8/3 = 2 2/3 pounds. 5 3/4 − 2 2/3 = 5 9/12 − 2 8/12 = 3 1/12 pounds."
+     "explanation": "Correct. She had 5 3/4 pounds and used 2 2/3 pounds, which leaves 3 1/12 pounds."
     },
     {
      "id": "MATH-NUM-306-d",
      "label": "D",
      "text": "8 5/12",
      "isCorrect": false,
-     "explanation": "This adds the birdseed she used instead of subtracting it: 5 3/4 + 2 2/3 = 8 5/12. The birdseed in the feeder is no longer in the amount she bought, so subtract: 5 3/4 − 2 2/3 = 3 1/12."
+     "explanation": "This adds the birdseed she used instead of subtracting it: 5 3/4 + 2 2/3 = 8 5/12."
     }
    ],
-   "solutionExplanation": "Add the amounts she bought: 3 1/4 + 2 1/2 = 3 1/4 + 2 2/4 = 5 3/4 pounds. She used 2/3 pound on each of 4 days: 4 × 2/3 = 8/3 = 2 2/3 pounds. Subtract with a common denominator of 12: 5 3/4 − 2 2/3 = 5 9/12 − 2 8/12 = 3 1/12 pounds.\n\nTutor tip: If the student chose A, have them write 4 × 2/3 as an improper fraction first; if B, have them reread what the question asks for; if D, have them say whether the amount left should be more or less than the amount she bought.",
+   "solutionExplanation": "Add the amounts she bought: 3 1/4 + 2 1/2 = 3 1/4 + 2 2/4 = 5 3/4 pounds. She used 2/3 pound for each of 4 feeders: 4 × 2/3 = 8/3 = 2 2/3 pounds. Subtract with a common denominator of 12: 5 3/4 − 2 2/3 = 5 9/12 − 2 8/12 = 3 1/12 pounds.\n\nTutor tip: If the student chose A, have them write 4 × 2/3 as an improper fraction first; if B, have them reread what the question asks for; if D, have them say whether the amount left should be more or less than the amount she bought.",
    "commonTrap": "Students write 4 × 2/3 as 4 2/3 instead of 8/3 = 2 2/3, and get 5 3/4 − 4 2/3 = 1 1/12 (choice A).",
    "pearsonSource": {
     "form": "D",
@@ -1077,20 +1081,20 @@
     "skill": "Add mixed numbers and subtract a repeated fractional amount to find what is left."
    },
    "matchType": "loose",
-   "originalityNote": "D 22 (exact reprint of 2022-23 Form B, Item 81): add mixed numbers and subtract a repeated fractional amount to find what is left (add the amounts gained, multiply the repeated amount by the number of days, subtract). This item keeps that skill and those steps with birdseed bought and put in a feeder and the numbers 3 1/4, 2 1/2, and 2/3 on 4 named days (answer 3 1/12), where thirds and fourths need a common denominator of 12. Labeled loose because the facts are given in a narrative stem instead of a list, and the trap set differs (writing 4 × 2/3 as 4 2/3, giving the amount used, and adding). One other 2022-23 Form B item was checked; it tests a unit rate, a different skill. Nearest bank item, MATH-NUM-203 (a hiking trail), subtracts two single amounts with no repeated amount.",
+   "originalityNote": "D 22 (exact reprint of 2022-23 Form B, Item 81): add mixed numbers and subtract a repeated fractional amount to find what is left (add the amounts gained, multiply the repeated amount by the number of times it is used, subtract). This item keeps that skill and those steps with two bags of birdseed from two stores and 4 bird feeders filled with the same amount, the numbers 3 1/4, 2 1/2, and 2/3 (answer 3 1/12), where thirds and fourths need a common denominator of 12. No days are named; the repeated amount is spread over feeders, not over days. Labeled loose because the facts are given in a narrative stem instead of a list, and the trap set differs (writing 4 × 2/3 as 4 2/3, giving the amount used, and adding). One other 2022-23 Form B item was checked; it tests a unit rate, a different skill. Nearest bank item, MATH-NUM-203 (a hiking trail), subtracts two single amounts with no repeated amount.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: removed the named days (amounts now come from two stores and go into 4 feeders); numbers, choices and key C unchanged.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
-    "issuesFound": 1,
-    "notes": "Named the four days (removed the inclusive day-count step); new fraction-error traps; key C."
+    "issuesFound": 0,
+    "notes": "Re-reviewed after the 2026-12-18 near-twin revision. Key and all wrong-answer values recomputed with exact fractions (1 1/12, 2 2/3, 8 5/12). Same steps as D 22 (add, multiply the repeated amount, subtract); named days removed, no source choice value, key C, not D 22's letter. Not a twin."
    }
   },
   {
@@ -1164,59 +1168,59 @@
    "tags": [
     "DAT-PROB"
    ],
-   "stem": "A library cart held 45 books, and 15 of them were mysteries. Ana took 9 books off the cart, and 4 of the books she took were mysteries. One of the books still on the cart is then chosen at random. What is the probability that it is a mystery?",
+   "stem": "A library cart held 30 books, and 9 of them were mysteries. Ana took 7 books off the cart, and 2 of the books she took were mysteries. One of the books still on the cart is then chosen at random. What is the probability that it is a mystery?",
    "choices": [
     {
      "id": "MATH-DAT-310-a",
      "label": "A",
-     "text": "11/45",
+     "text": "7/30",
      "isCorrect": false,
-     "explanation": "This subtracts the 4 mysteries Ana took from the 15 mysteries but still divides by all 45 books. Ana also took 9 books off the cart, so only 45 − 9 = 36 books are left."
+     "explanation": "This subtracts Ana's 2 mysteries from the 9 mysteries but still divides by all 30 books. Only 23 books are left."
     },
     {
      "id": "MATH-DAT-310-b",
      "label": "B",
-     "text": "11/36",
-     "isCorrect": true,
-     "explanation": "Correct. After Ana took her books, the cart has 45 − 9 = 36 books, and 15 − 4 = 11 of them are mysteries. The probability is 11/36."
+     "text": "3/10",
+     "isCorrect": false,
+     "explanation": "This is 9/30 = 3/10, the probability before Ana took any books."
     },
     {
      "id": "MATH-DAT-310-c",
      "label": "C",
-     "text": "1/3",
-     "isCorrect": false,
-     "explanation": "This is 15/45 = 1/3, the probability before Ana took any books. Her 9 books, including 4 mysteries, are no longer on the cart."
+     "text": "7/23",
+     "isCorrect": true,
+     "explanation": "Correct. The cart has 23 books left, and 7 of them are mysteries."
     },
     {
      "id": "MATH-DAT-310-d",
      "label": "D",
-     "text": "5/12",
+     "text": "9/23",
      "isCorrect": false,
-     "explanation": "This is 15/36 = 5/12. It removes Ana's 9 books from the total but does not remove her 4 mysteries from the number of mysteries: 11/36."
+     "explanation": "This removes Ana's 7 books from the total but keeps all 9 mysteries. Two of the mysteries are gone."
     }
    ],
-   "solutionExplanation": "Only the books still on the cart can be chosen. There are 45 − 9 = 36 books left, and 15 − 4 = 11 of them are mysteries. The probability of choosing a mystery is 11/36.\n\nTutor tip: If the student chose C, have them say which books can still be chosen; if A or D, have them write the number of books left and the number of mysteries left before writing a fraction.",
-   "commonTrap": "Students subtract Ana's books from only one part of the fraction, giving 11/45 (choice A) or 15/36 (choice D). Both the number of mysteries and the number of books change.",
+   "solutionExplanation": "Only the books still on the cart can be chosen. There are 30 − 7 = 23 books left, and 9 − 2 = 7 of them are mysteries. The probability of choosing a mystery is 7/23.\n\nTutor tip: If the student chose B, have them say which books can still be chosen; if A or D, have them write the number of books left and the number of mysteries left before writing a fraction.",
+   "commonTrap": "Students subtract Ana's books from only one part of the fraction, giving 7/30 (choice A) or 9/23 (choice D).",
    "pearsonSource": {
     "form": "C",
     "item": "Math Item 36",
     "skill": "Find a probability for a draw from what remains after a known group of items is removed."
    },
    "matchType": "loose",
-   "originalityNote": "C 36 (exact reprint of 2022-23 Form A, Item 102): probability for a draw from what remains after a known group is removed (subtract from the total and from the count with the trait, then divide). This item keeps that skill and those steps with books on a library cart and the numbers 45 books, 15 mysteries, 9 taken, and 4 mysteries taken (answer 11/36). A 2020-21 and 2024-25 Form B item was also checked and has a different setup. Labeled loose because the trap set differs: none of the wrong choices (numerator adjusted only, denominator adjusted only, probability before removal) is a source trap type. Nearest bank item, MATH-DAT-212 (tea bags), asks for the items without the trait.",
+   "originalityNote": "C 36 (exact reprint of 2022-23 Form A, Item 102): probability for a draw from what remains after a known group is removed (subtract from the total and from the count with the trait, then divide). This item keeps that skill and those steps with books on a library cart and the numbers 30 books, 9 mysteries, 7 taken, and 2 mysteries taken (answer 7/23). No choice equals the source's answer or another source choice, and the key letter differs from the source's. A 2020-21 and 2024-25 Form B item was also checked and has a different setup. Labeled loose because the trap set differs: none of the wrong choices (numerator adjusted only, denominator adjusted only, probability before removal) is a source trap type. Nearest bank item, MATH-DAT-212 (tea bags), asks for the items without the trait.",
    "reviewStatus": "provisional",
    "originalAuthor": "Claude",
    "revisedBy": [
     "Claude (writer)"
    ],
-   "revisionNotes": "New item.",
+   "revisionNotes": "New item. Revised 2026-12-18 after the near-twin check: new numbers so no choice equals a source value; key moved from B to C. Second revision 2026-12-18 after independent review: choice A equaled the source's answer; new numbers 30, 9, 7, 2 (answer 7/23); key C.",
    "createdAt": "2026-12-17T12:00:00Z",
    "independentReview": {
-    "reviewer": "independent-reviewer-pilot-1",
-    "reviewedAt": "2026-12-17",
+    "reviewer": "independent-reviewer-pilot-dec18",
+    "reviewedAt": "2026-12-18",
     "verdict": "pass",
     "issuesFound": 1,
-    "notes": "Relabeled loose (no source trap type kept)."
+    "notes": "Round one: choice A (1/4, from 10 of 40) equaled C 36's answer and echoed its remaining counts; writer changed to 30, 9, 7, 2. Re-review: key 7/23 C; wrong answers recomputed (7/30, 3/10, 9/23); same steps as C 36; no source choice value or count; note names no source objects or numbers. Not a twin."
    }
   },
   {
