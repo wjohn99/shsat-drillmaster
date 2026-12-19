@@ -226,5 +226,11 @@
     "disposition": "fixed",
     "revision": "bank:MATH-ALG-004@2",
     "note": "MATH-ALG-004@2 and MATH-ALG-106@2 (metadata: ALG-SYS to ALG-LIN + APP-FIN) and MATH-ALG-115@2 (feedback: ALG-SYS removed, solution rewritten in one variable). MATH-ALG-005 already carries ALG-LIN and needs no change. ALG-107/108 carry ALG-FUN, not ALG-SYS, and are outside this key."
+  },
+  {
+    "key": "MATH:bank:MATH-ALG-010:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-010@2",
+    "note": "Replaced the stem and all four choices because the original was too close to Pearson Form A Math item 6. Version 2 distributes −2 across (3x + 5). Key is A, −2x − 8. Module stays 1, tag stays ALG-EXP, and the item stays provisional. New choice IDs -v2-a to -v2-d. Version 1 stays in its source batch."
   }
 ]

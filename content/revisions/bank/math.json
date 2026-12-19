@@ -1063,6 +1063,68 @@
         "MATH:bank:MATH-ALG-114:1",
         "SCOPE:bank:MATH-ALG-114"
       ]
+    },
+    {
+      "id": "MATH-ALG-010",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-EXP"
+      ],
+      "stem": "Which expression is equivalent to 9 + (4x − 7) − 2(3x + 5)?",
+      "choices": [
+        {
+          "id": "MATH-ALG-010-v2-a",
+          "label": "A",
+          "text": "−2x − 8",
+          "isCorrect": true,
+          "explanation": "Correct. The −2 multiplies both terms in the second group: −2 × 3x = −6x and −2 × 5 = −10. That gives 9 + 4x − 7 − 6x − 10. The x-terms are 4x − 6x = −2x. The numbers are 9 − 7 − 10 = −8."
+        },
+        {
+          "id": "MATH-ALG-010-v2-b",
+          "label": "B",
+          "text": "−2x + 12",
+          "isCorrect": false,
+          "explanation": "This comes from distributing the 2 to both terms but applying the minus sign only to 3x, writing −6x + 10. The numbers become 9 − 7 + 10 = 12, so the expression is −2x + 12."
+        },
+        {
+          "id": "MATH-ALG-010-v2-c",
+          "label": "C",
+          "text": "10x − 8",
+          "isCorrect": false,
+          "explanation": "This comes from distributing the 2 to both terms but applying the minus sign only to 5, writing +6x − 10. The x-terms become 4x + 6x = 10x, and the numbers are 9 − 7 − 10 = −8, so the expression is 10x − 8."
+        },
+        {
+          "id": "MATH-ALG-010-v2-d",
+          "label": "D",
+          "text": "x − 3",
+          "isCorrect": false,
+          "explanation": "This comes from ignoring the 2 and distributing only a minus sign. That gives 9 + 4x − 7 − 3x − 5 = x − 3."
+        }
+      ],
+      "solutionExplanation": "The −2 multiplies both terms in the second group: −2 × 3x = −6x and −2 × 5 = −10. The expression becomes 9 + 4x − 7 − 6x − 10. Combine the x-terms: 4x − 6x = −2x. Combine the numbers: 9 − 7 − 10 = −8. The result is −2x − 8.",
+      "commonTrap": "Students distribute the 2 to both terms but apply the minus sign to only one of them, which gives −2x + 12 or 10x − 8. Others drop the 2 and distribute only a minus sign, which gives x − 3. The −2 multiplies every term inside the parentheses.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "revisedBy": [
+        "Jed Levine"
+      ],
+      "revisionNotes": "Replaced the stem and all four choices because the original was too close to Pearson Form A Math item 6. The new item distributes −2 across (3x + 5). Key is A, −2x − 8. Choice D, x − 3, is the old key and comes from dropping the 2. Module stays 1. Tag stays ALG-EXP. New choice IDs -v2-a to -v2-d. Left provisional. Version 1 stays in its source batch.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "timeToSolve": 120,
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "MATH:bank:MATH-ALG-010:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer",
+        "reviewedAt": "2026-12-19",
+        "verdict": "pass",
+        "issuesFound": 3,
+        "notes": "Key A is −2x − 8. Fixed B and C explanations and the common trap so each named mistake produces that exact choice."
+      }
     }
   ]
 }
