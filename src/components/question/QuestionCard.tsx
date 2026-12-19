@@ -17,6 +17,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { useQuestionReports } from "@/contexts/QuestionReportsContext";
 import { useQuestionReviews } from "@/contexts/QuestionReviewContext";
 import { canReviewQuestions } from "@/lib/questionReviewService";
+import { isProvisionalQuestion } from "@/lib/reviewStatus";
 
 interface QuestionCardProps {
   question: Question;
@@ -126,8 +127,22 @@ export const QuestionCard = ({ question }: QuestionCardProps) => {
         </div>
       </CardContent>
 
-      <CardFooter className="mt-auto p-4 pt-0">
-        <Button asChild size="sm" className="w-full" variant={subjectVariant === 'math' ? 'default' : 'default'}>
+      <CardFooter className="mt-auto flex gap-2 p-4 pt-0">
+        {canReviewQuestions(profile?.role) && isProvisionalQuestion(question) ? (
+          <Button asChild size="sm" className="flex-1">
+            <Link to={`/question/${question.id}`}>Review</Link>
+          </Button>
+        ) : null}
+        <Button
+          asChild
+          size="sm"
+          className="flex-1"
+          variant={
+            canReviewQuestions(profile?.role) && isProvisionalQuestion(question)
+              ? "outline"
+              : "default"
+          }
+        >
           <Link to={`/question/${question.id}?practice=true`}>Practice</Link>
         </Button>
       </CardFooter>

@@ -644,7 +644,7 @@ export default function Question() {
               </CardContent>
             </Card>
 
-            <QuestionReviewPanel question={question} />
+            <QuestionReviewPanel question={question} queueNav />
             <QuestionReportsPanel questionId={question.id} />
 
             {/* User Notes */}
