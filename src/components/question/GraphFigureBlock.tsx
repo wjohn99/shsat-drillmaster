@@ -67,9 +67,9 @@ export function GraphFigureBlock({
     [xMin, xMax, yMin, yMax]
   );
 
-  const handleClick = (e: React.MouseEvent<SVGSVGElement>) => {
+  const plotAt = (clientX: number, clientY: number) => {
     if (disabled) return;
-    const m = clientToMath(e.clientX, e.clientY);
+    const m = clientToMath(clientX, clientY);
     if (!m) return;
     let { x, y } = m;
     if (spec.snapToGrid != null && spec.snapToGrid > 0) {
@@ -77,6 +77,16 @@ export function GraphFigureBlock({
       y = snapToStep(y, spec.snapToGrid);
     }
     onChange(`${x},${y}`);
+  };
+
+  const handlePointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
+    if (disabled) return;
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      /* Some environments reject capture; plotting still uses the pointer coordinates. */
+    }
+    plotAt(e.clientX, e.clientY);
   };
 
   const userPt =
@@ -107,13 +117,11 @@ export function GraphFigureBlock({
 
   const gridLinesX: number[] = [];
   const gridLinesY: number[] = [];
-  if (showGrid) {
-    for (let g = Math.ceil(xMin / step) * step; g <= xMax + 1e-9; g += step) {
-      if (g >= xMin - 1e-9) gridLinesX.push(g);
-    }
-    for (let g = Math.ceil(yMin / step) * step; g <= yMax + 1e-9; g += step) {
-      if (g >= yMin - 1e-9) gridLinesY.push(g);
-    }
+  for (let g = Math.ceil(xMin / step) * step; g <= xMax + 1e-9; g += step) {
+    if (g >= xMin - 1e-9) gridLinesX.push(g);
+  }
+  for (let g = Math.ceil(yMin / step) * step; g <= yMax + 1e-9; g += step) {
+    if (g >= yMin - 1e-9) gridLinesY.push(g);
   }
 
   const axisX0 = yMin <= 0 && yMax >= 0 ? toSvg(xMin, 0).sy : null;
@@ -132,12 +140,12 @@ export function GraphFigureBlock({
         ref={svgRef}
         viewBox={`0 0 ${VB} ${VB}`}
         className={cn(
-          "h-auto max-h-[min(480px,75vh)] w-full max-w-lg cursor-crosshair rounded-md border border-border bg-background",
+          "h-auto max-h-[min(480px,75vh)] w-full max-w-lg touch-none cursor-crosshair rounded-md border border-border bg-background",
           disabled && "cursor-default opacity-90"
         )}
-        onClick={handleClick}
+        onPointerDown={handlePointerDown}
         role="img"
-        aria-label="Interactive coordinate plane; click to plot a point"
+        aria-label="Interactive coordinate plane; tap to plot a point"
       >
         <rect
           x={PAD}
@@ -201,7 +209,36 @@ export function GraphFigureBlock({
           />
         )}
 
-        <text x={PAD + PLOT / 2} y={VB - 8} textAnchor="middle" className="fill-muted-foreground text-[11px]">
+        {gridLinesX.map((gx) => {
+          const { sx } = toSvg(gx, yMin);
+          return (
+            <text
+              key={`xl-${gx}`}
+              x={sx}
+              y={PAD + PLOT + 16}
+              textAnchor="middle"
+              className="fill-muted-foreground text-[10px]"
+            >
+              {formatCoord(gx)}
+            </text>
+          );
+        })}
+        {gridLinesY.map((gy) => {
+          const { sy } = toSvg(xMin, gy);
+          return (
+            <text
+              key={`yl-${gy}`}
+              x={PAD - 6}
+              y={sy + 3}
+              textAnchor="end"
+              className="fill-muted-foreground text-[10px]"
+            >
+              {formatCoord(gy)}
+            </text>
+          );
+        })}
+
+        <text x={PAD + PLOT / 2} y={VB - 6} textAnchor="middle" className="fill-muted-foreground text-[11px]">
           x
         </text>
         <text

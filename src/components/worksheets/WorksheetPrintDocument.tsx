@@ -1,4 +1,5 @@
 import { CgtBlock } from "@/components/question/CgtBlock";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { MathText } from "@/lib/mathText";
 import { isIndyCheckboxMultiSubtype } from "@/lib/indyAta";
 import { buildWorksheetPrintBlocks } from "@/lib/worksheetPrint";
@@ -271,7 +272,7 @@ export function WorksheetPrintDocument({
               Reading passage: {block.passage.title}
             </h2>
             {range ? <p className="mb-3 italic text-[10.5pt] text-neutral-600">{range}</p> : null}
-            <PrintParagraphs text={block.passage.body} className="mb-6" />
+            <PassageBody text={block.passage.body} className="mb-6" />
             {block.questions.map((item) => (
               <PrintQuestion
                 key={item.question.id}

@@ -45,7 +45,6 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
     [profile?.uid, state?.entries],
   );
 
-  const [comment, setComment] = useState("");
   const [suggestedEdits, setSuggestedEdits] = useState("");
   const [saving, setSaving] = useState(false);
   const [approving, setApproving] = useState(false);
@@ -56,7 +55,6 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
   }, [question.id, showPanel, watchQuestion]);
 
   useEffect(() => {
-    setComment(myEntry?.comment ?? "");
     setSuggestedEdits(myEntry?.suggestedEdits ?? "");
   }, [myEntry, question.id]);
 
@@ -72,7 +70,7 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
     try {
       await saveTutorReview({
         questionId: question.id,
-        comment,
+        comment: myEntry?.comment ?? "",
         suggestedEdits,
       });
       toast({
@@ -133,7 +131,7 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
           <div className="min-w-0 space-y-1">
             <CardTitle className="text-lg">Tutor review</CardTitle>
             <p className="text-sm text-muted-foreground">
-              Save a review to send this to Jed. Comments and suggested edits are optional.
+              Save a review to send this to Jed. Suggested edits are optional.
               Only Jed can remove the provisional tag.
             </p>
           </div>
@@ -160,16 +158,6 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
           </p>
         ) : (
           <div className="space-y-4">
-            <div className="space-y-2">
-              <Label htmlFor={`review-comment-${question.id}`}>Comments</Label>
-              <Textarea
-                id={`review-comment-${question.id}`}
-                value={comment}
-                onChange={(event) => setComment(event.target.value)}
-                placeholder="Notes for other tutors or Jed..."
-                rows={3}
-              />
-            </div>
             <div className="space-y-2">
               <Label htmlFor={`review-edits-${question.id}`}>Suggested edits</Label>
               <Textarea

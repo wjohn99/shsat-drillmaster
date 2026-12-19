@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { NotesWorkbench } from "@/components/notes/NotesWorkbench";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { QuestionResponseFields } from "@/components/question/QuestionResponseFields";
 import { SubjectStripe } from "@/components/question/SubjectStripe";
 import { ReportQuestionButton } from "@/components/question/ReportQuestionButton";
@@ -813,11 +814,7 @@ export function DiagnosticExamRunner({
                       />
                     ) : (
                       <div className="prose prose-sm max-w-none">
-                        {passage.body.split("\n\n").map((para, i) => (
-                          <p key={i} className="mb-4 whitespace-pre-wrap leading-relaxed last:mb-0">
-                            {para}
-                          </p>
-                        ))}
+                        <PassageBody text={passage.body} />
                       </div>
                     )}
                   </CardContent>

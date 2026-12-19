@@ -7,6 +7,7 @@ import type { QuestionReviewState } from "@/types/questionReview";
 
 const ctx = vi.hoisted(() => ({
   states: new Map(),
+  saveTutorReview: vi.fn().mockResolvedValue(undefined),
   jedFinalApprove: vi.fn().mockResolvedValue(undefined),
   email: "jed@steppreptutoring.com",
 }));
@@ -20,7 +21,7 @@ vi.mock("@/contexts/AuthContext", () => ({
 vi.mock("@/contexts/QuestionReviewContext", () => ({
   useQuestionReviews: () => ({
     states: ctx.states,
-    saveTutorReview: vi.fn(),
+    saveTutorReview: ctx.saveTutorReview,
     jedFinalApprove: ctx.jedFinalApprove,
     watchQuestion: () => () => undefined,
   }),
@@ -86,5 +87,22 @@ describe("QuestionReviewPanel after a content change", () => {
     expect(screen.getByText("Needs a tutor review")).toBeTruthy();
     expect(screen.getByRole("button", { name: "Save my review" })).toBeTruthy();
     expect(screen.queryByRole("button", { name: "Approve this version" })).toBeNull();
+  });
+
+  it("keeps the suggested edits box and drops the comments box", () => {
+    ctx.email = "tutor@steppreptutoring.com";
+    ctx.states = new Map();
+    render(<QuestionReviewPanel question={original} />);
+    expect(screen.queryByLabelText("Comments")).toBeNull();
+    expect(screen.getByLabelText("Suggested edits")).toBeTruthy();
+    fireEvent.change(screen.getByLabelText("Suggested edits"), {
+      target: { value: "Fix the key." },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Save my review" }));
+    expect(ctx.saveTutorReview).toHaveBeenCalledWith({
+      questionId: original.id,
+      comment: "",
+      suggestedEdits: "Fix the key.",
+    });
   });
 });

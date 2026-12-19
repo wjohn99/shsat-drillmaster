@@ -16,7 +16,7 @@ export function HotSpotBlock({
   disabled = false,
   showSolution = false,
 }: HotSpotBlockProps) {
-  const { imageSrc, imageAlt = "Question image", spots } = spec;
+  const { imageSrc, imageAlt = "Question image", spots, correctSpotId } = spec;
 
   return (
     <div className="space-y-3">
@@ -27,11 +27,11 @@ export function HotSpotBlock({
           Click the correct region on the image.
         </p>
       )}
-      <div className="relative inline-block max-w-full overflow-hidden rounded-md border border-border bg-muted/30">
+      <div className="relative mx-auto w-full max-w-2xl overflow-hidden rounded-md border border-border bg-muted/30">
         <img
           src={publicUrl(imageSrc)}
           alt={imageAlt}
-          className="block h-auto max-h-[min(420px,70vh)] w-full max-w-2xl object-contain"
+          className="block h-auto w-full object-contain"
           draggable={false}
         />
         <div className="absolute inset-0">

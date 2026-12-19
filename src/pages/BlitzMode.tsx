@@ -29,6 +29,7 @@ import { parseIcSelectionsForQuestion, serializeIcSelections } from "@/lib/indyI
 import { parseDndPlacementsForQuestion, serializeDndPlacements } from "@/lib/indyDnd";
 import { shouldShowElaHighlighter } from "@/lib/elaHighlighter";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { MathText } from "@/lib/mathText";
 import { canSubmitQuestionAnswer, isQuestionAnswerCorrect } from "@/lib/sessionGrading";
 import { DIAGNOSTIC_RESERVED_QUESTION_IDS } from "@/data/shsatDiagnosticForm";
@@ -296,11 +297,7 @@ export default function BlitzMode() {
                 />
               ) : (
                 <div className="prose prose-sm max-w-none">
-                  {passage.body.split("\n\n").map((para, i) => (
-                    <p key={i} className="mb-4 last:mb-0 leading-relaxed whitespace-pre-wrap">
-                      {para}
-                    </p>
-                  ))}
+                  <PassageBody text={passage.body} />
                 </div>
               )}
             </CardContent>

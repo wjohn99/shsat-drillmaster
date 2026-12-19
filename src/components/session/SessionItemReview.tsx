@@ -10,6 +10,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { ModuleBadge } from "@/components/question/ModuleBadge";
 import { ReportQuestionButton } from "@/components/question/ReportQuestionButton";
 import { QuestionResponseFields } from "@/components/question/QuestionResponseFields";
@@ -239,14 +240,7 @@ export function SessionItemReview({
                           />
                         ) : (
                           <div className="prose prose-sm max-w-none">
-                            {passage.body.split("\n\n").map((para, i) => (
-                              <p
-                                key={i}
-                                className="mb-4 whitespace-pre-wrap leading-relaxed last:mb-0"
-                              >
-                                {para}
-                              </p>
-                            ))}
+                            <PassageBody text={passage.body} />
                           </div>
                         )}
                       </div>

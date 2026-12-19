@@ -21,6 +21,7 @@ import type { SessionAnalyticsEvent } from "@/types/sessionAnalytics";
 import { parseAtaAnswer, serializeAtaAnswer } from "@/lib/indyAta";
 import { shouldShowElaHighlighter } from "@/lib/elaHighlighter";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { MathText } from "@/lib/mathText";
 import { canSubmitQuestionAnswer, isQuestionAnswerCorrect } from "@/lib/sessionGrading";
 import { reachedQuestionIndex } from "@/lib/worksheetSkip";
@@ -583,11 +584,7 @@ export function SessionQuestionRunner({
                   />
                 ) : (
                   <div className="prose prose-sm max-w-none">
-                    {passage.body.split("\n\n").map((para, i) => (
-                      <p key={i} className="mb-4 whitespace-pre-wrap leading-relaxed last:mb-0">
-                        {para}
-                      </p>
-                    ))}
+                    <PassageBody text={passage.body} />
                   </div>
                 )}
               </CardContent>

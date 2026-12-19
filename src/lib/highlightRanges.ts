@@ -70,3 +70,24 @@ export function getTextOffsetIn(root: HTMLElement, node: Node, offset: number): 
   }
   return total;
 }
+
+/**
+ * Source offset for a passage that may render tables. Marked slices carry
+ * `data-src-start`; unmarked text falls back to document order.
+ */
+export function getSourceOffsetIn(root: HTMLElement, node: Node, offset: number): number {
+  const host = node instanceof Element ? node : node.parentElement;
+  const marked = host?.closest("[data-src-start]");
+  if (!marked || !root.contains(marked)) {
+    return getTextOffsetIn(root, node, offset);
+  }
+  const start = Number(marked.getAttribute("data-src-start") || "0");
+  const walker = document.createTreeWalker(marked, NodeFilter.SHOW_TEXT);
+  let local = 0;
+  while (walker.nextNode()) {
+    const tn = walker.currentNode as Text;
+    if (tn === node) return start + local + offset;
+    local += tn.length;
+  }
+  return start + local;
+}
