@@ -56,6 +56,12 @@ export interface DndSpec {
    * Other zones must stay empty; only zones listed in `correctMapping` are scored.
    */
   singlePlacement?: boolean;
+  /**
+   * Zones that share a category and accept their mapped items in any order,
+   * e.g. [["z1","z2"],["z3","z4"]] for two quotations per theme. Scoring checks
+   * that each group holds exactly its mapped items, so students are not asked to order them.
+   */
+  zoneGroups?: string[][];
   solutionExplanation?: string;
 }
 

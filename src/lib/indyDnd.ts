@@ -8,6 +8,28 @@ function isSinglePlacementDnd(spec: DndSpec): boolean {
   return spec.singlePlacement === true;
 }
 
+function zoneGroupOf(spec: DndSpec, zoneId: string): string[] | undefined {
+  return spec.zoneGroups?.find((g) => g.includes(zoneId));
+}
+
+/**
+ * Whether the item placed in one zone counts as correct. In a zone group, any item
+ * mapped to a zone of that group is correct, provided no other zone of the group holds it.
+ */
+export function isDndZonePlacementOk(
+  spec: DndSpec,
+  placements: Record<string, string | null>,
+  zoneId: string
+): boolean {
+  const placed = placements[zoneId];
+  if (placed == null || placed === "") return false;
+  const group = zoneGroupOf(spec, zoneId);
+  if (!group) return placed === spec.correctMapping[zoneId];
+  const allowed = new Set(group.map((z) => spec.correctMapping[z]).filter(Boolean));
+  if (!allowed.has(placed)) return false;
+  return group.every((z) => z === zoneId || placements[z] !== placed);
+}
+
 /** All-or-nothing: every zone must match correctMapping exactly (or single-placement rules). */
 export function isDndPlacementCorrect(
   spec: DndSpec,
@@ -29,9 +51,7 @@ export function isDndPlacementCorrect(
   }
 
   for (const z of spec.zones) {
-    const placed = placements[z.id];
-    const expected = spec.correctMapping[z.id];
-    if (placed == null || placed !== expected) return false;
+    if (!isDndZonePlacementOk(spec, placements, z.id)) return false;
   }
   return true;
 }

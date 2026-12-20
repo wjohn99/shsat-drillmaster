@@ -115,6 +115,13 @@ def validate_dnd(q: dict, errors: list[str]) -> None:
         errors.append(f"{qid}: dnd correctMapping must map zone ids to pool ids")
     if not dnd.get("singlePlacement") and set(mapping) != zones:
         errors.append(f"{qid}: every zone needs a correct item (or set singlePlacement)")
+    seen: set = set()
+    for group in dnd.get("zoneGroups", []) or []:
+        if not isinstance(group, list) or len(group) < 2 or not set(group) <= zones:
+            errors.append(f"{qid}: each dnd zoneGroups entry must list two or more zone ids")
+        elif seen & set(group):
+            errors.append(f"{qid}: a zone may belong to only one dnd zone group")
+        seen |= set(group or [])
     for p in dnd.get("pool", []):
         if not p.get("explanation"):
             errors.append(f"{qid}: pool item {p.get('id')} has no explanation")

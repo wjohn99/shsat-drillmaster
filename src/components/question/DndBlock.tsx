@@ -2,6 +2,7 @@ import { useCallback } from "react";
 import type { DndSpec, DndZone } from "@/types";
 import { MathText } from "@/lib/mathText";
 import { cn } from "@/lib/utils";
+import { isDndZonePlacementOk } from "@/lib/indyDnd";
 
 const DND_MIME = "application/x-indy-dnd-id";
 
@@ -84,8 +85,8 @@ export function DndBlock({ spec, placements, onChange, disabled, showSolution }:
   }) => {
     const item = draggableById(spec, draggableId);
     if (!item) return null;
-    const expected = zoneId != null ? spec.correctMapping[zoneId] : undefined;
-    const solutionCorrect = showSolution && zoneId != null ? draggableId === expected : undefined;
+    const solutionCorrect =
+      showSolution && zoneId != null ? isDndZonePlacementOk(spec, placements, zoneId) : undefined;
 
     return (
       <div
@@ -105,10 +106,10 @@ export function DndBlock({ spec, placements, onChange, disabled, showSolution }:
   };
 
   const zoneFeedback = (zone: DndZone, placedId: string | null | undefined) => {
-    const expected = spec.correctMapping[zone.id];
     const filled = placedId != null;
-    const zoneOk = showSolution && filled && placedId === expected;
-    const zoneBad = showSolution && filled && placedId !== expected;
+    const ok = filled && isDndZonePlacementOk(spec, placements, zone.id);
+    const zoneOk = showSolution && ok;
+    const zoneBad = showSolution && filled && !ok;
     const emptyBad = showSolution && !filled;
     return { zoneOk, zoneBad, emptyBad };
   };
