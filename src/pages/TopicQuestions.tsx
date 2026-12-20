@@ -22,6 +22,7 @@ import { GraphFigureBlock } from "@/components/question/GraphFigureBlock";
 import { parseIcSelectionsForQuestion, serializeIcSelections } from "@/lib/indyIc";
 import { shouldShowElaHighlighter } from "@/lib/elaHighlighter";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { ModuleBadge } from "@/components/question/ModuleBadge";
 import { ProvisionalBadge } from "@/components/question/ProvisionalBadge";
 import { ReportQuestionButton } from "@/components/question/ReportQuestionButton";
@@ -172,11 +173,7 @@ export default function TopicQuestions() {
                       </CardTitle>
                     </CardHeader>
                     <CardContent className="pt-0 prose prose-sm max-w-none">
-                      {passage.body.split("\n\n").map((para, i) => (
-                        <p key={i} className="mb-4 last:mb-0 leading-relaxed whitespace-pre-wrap">
-                          {para}
-                        </p>
-                      ))}
+                      <PassageBody text={passage.body} />
                     </CardContent>
                   </Card>
                 )}

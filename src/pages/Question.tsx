@@ -62,6 +62,7 @@ import { InlineChoiceBlock } from "@/components/question/InlineChoiceBlock";
 import { HotSpotBlock } from "@/components/question/HotSpotBlock";
 import { GraphFigureBlock } from "@/components/question/GraphFigureBlock";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { shouldShowElaHighlighter } from "@/lib/elaHighlighter";
 
 const NOTES_STORAGE_KEY = "question-notes";
@@ -340,11 +341,7 @@ export default function Question() {
                     />
                   ) : (
                     <div className="prose prose-sm max-w-none">
-                      {passage.body.split("\n\n").map((paragraph, index) => (
-                        <p key={index} className="mb-4 leading-relaxed whitespace-pre-wrap">
-                          {paragraph}
-                        </p>
-                      ))}
+                      <PassageBody text={passage.body} />
                     </div>
                   )}
                 </CardContent>
@@ -647,7 +644,7 @@ export default function Question() {
               </CardContent>
             </Card>
 
-            <QuestionReviewPanel question={question} />
+            <QuestionReviewPanel question={question} queueNav />
             <QuestionReportsPanel questionId={question.id} />
 
             {/* User Notes */}

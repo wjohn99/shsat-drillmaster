@@ -8,6 +8,8 @@ import {
   isJedApprovalValid,
   needsJedApproval,
   needsTutorReview,
+  nextReviewQueueQuestion,
+  reviewQueueCount,
 } from "@/lib/reviewStatus";
 import type { Question } from "@/types";
 import type { QuestionReviewState } from "@/types/questionReview";
@@ -189,5 +191,34 @@ describe("review status with content-aware approvals", () => {
     const reviewed = state({ jedApproved: false, jedApprovedAtMs: undefined, reviewerUids: ["t1"], awaitingJedApproval: true });
     expect(needsJedApproval(q, reviewed)).toBe(true);
     expect(needsTutorReview(q, undefined)).toBe(true);
+  });
+});
+
+describe("review queue walk", () => {
+  const first = question({ id: "Q1" });
+  const second = question({ id: "Q2" });
+  const third = question({ id: "Q3" });
+  const reviewed = state({
+    questionId: "Q2",
+    jedApproved: false,
+    jedApprovedAtMs: undefined,
+    reviewerUids: ["t1"],
+    awaitingJedApproval: true,
+  });
+
+  it("returns the next unreviewed question and wraps around", () => {
+    const questions = [first, second, third];
+    const states = new Map([["Q2", reviewed]]);
+    expect(nextReviewQueueQuestion(questions, states, "Q1", "tutor")?.id).toBe("Q3");
+    expect(nextReviewQueueQuestion(questions, states, "Q3", "tutor")?.id).toBe("Q1");
+    expect(reviewQueueCount(questions, states, "tutor", "Q1")).toBe(1);
+  });
+
+  it("walks Jed's awaiting queue separately from tutor review", () => {
+    const questions = [first, second, third];
+    const states = new Map([["Q2", reviewed]]);
+    expect(nextReviewQueueQuestion(questions, states, "Q1", "jed")?.id).toBe("Q2");
+    expect(nextReviewQueueQuestion(questions, states, "Q2", "jed")).toBeUndefined();
+    expect(reviewQueueCount(questions, states, "jed")).toBe(1);
   });
 });

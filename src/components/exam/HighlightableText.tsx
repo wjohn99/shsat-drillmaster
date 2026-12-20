@@ -9,12 +9,15 @@ import { Highlighter } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
   addHighlightRange,
+  getSourceOffsetIn,
   getTextOffsetIn,
   loadHighlightRanges,
   saveHighlightRanges,
   type HighlightRange,
 } from "@/lib/highlightRanges";
 import { MathText } from "@/lib/mathText";
+import { PassageBody } from "@/components/exam/PassageBody";
+import { splitPassageBlocks } from "@/lib/asciiTable";
 
 const MARK_CLASS =
   "rounded-sm px-px bg-[#FFEB3B] text-foreground dark:bg-[#FDD835] dark:text-foreground";
@@ -51,6 +54,17 @@ function renderHighlightedText(text: string, ranges: HighlightRange[]) {
   return <>{nodes}</>;
 }
 
+function rangesForSlice(ranges: HighlightRange[], sourceStart: number, length: number): HighlightRange[] {
+  const sourceEnd = sourceStart + length;
+  return ranges
+    .filter((range) => range.end > sourceStart && range.start < sourceEnd)
+    .map((range) => ({
+      start: Math.max(0, range.start - sourceStart),
+      end: Math.min(length, range.end - sourceStart),
+    }))
+    .filter((range) => range.end > range.start);
+}
+
 type HighlightableTextProps = {
   text: string;
   storageKey: string;
@@ -68,6 +82,8 @@ export function HighlightableText({
   const [ranges, setRanges] = useState<HighlightRange[]>(() =>
     loadHighlightRanges(storageKey)
   );
+  const passageHasTable =
+    variant === "passage" && splitPassageBlocks(text).some((block) => block.kind === "table");
 
   useEffect(() => {
     setRanges(loadHighlightRanges(storageKey));
@@ -97,8 +113,9 @@ export function HighlightableText({
     const range = sel.getRangeAt(0);
     if (!root.contains(range.commonAncestorContainer)) return;
 
-    const start = getTextOffsetIn(root, range.startContainer, range.startOffset);
-    const end = getTextOffsetIn(root, range.endContainer, range.endOffset);
+    const offsetOf = passageHasTable ? getSourceOffsetIn : getTextOffsetIn;
+    const start = offsetOf(root, range.startContainer, range.startOffset);
+    const end = offsetOf(root, range.endContainer, range.endOffset);
     const lo = Math.min(start, end);
     const hi = Math.max(start, end);
     if (hi <= lo) return;
@@ -107,7 +124,7 @@ export function HighlightableText({
       addHighlightRange(prev, { start: lo, end: hi }, text.length)
     );
     sel.removeAllRanges();
-  }, [text.length]);
+  }, [passageHasTable, text.length]);
 
   const clearAll = useCallback(() => setRanges([]), []);
 
@@ -143,7 +160,15 @@ export function HighlightableText({
         )}
         tabIndex={0}
       >
-        {variant === "passage" ? (
+        {variant === "passage" && passageHasTable ? (
+          <PassageBody
+            text={text}
+            className="space-y-4"
+            renderSlice={(slice, sourceStart) =>
+              renderHighlightedText(slice, rangesForSlice(ranges, sourceStart, slice.length))
+            }
+          />
+        ) : variant === "passage" ? (
           renderHighlightedText(text, ranges)
         ) : (
           <p className="mb-0">{renderHighlightedText(text, ranges)}</p>

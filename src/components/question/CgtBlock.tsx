@@ -11,7 +11,7 @@ export function CgtBlock({ spec, className }: CgtBlockProps) {
   const { visual, sourceNote } = spec;
 
   return (
-    <div className={cn("space-y-3", className)}>
+    <div className={cn("min-w-0 max-w-full space-y-3", className)}>
       {visual.type === "table" && <CgtTable visual={visual} />}
       {visual.type === "barChart" && <CgtBarChart visual={visual} />}
       {sourceNote ? (
@@ -27,20 +27,20 @@ function CgtTable({
   visual: Extract<CgtSpec["visual"], { type: "table" }>;
 }) {
   return (
-    <div className="overflow-x-auto rounded-lg border border-foreground/15 bg-muted/20">
+    <div className="max-w-full overflow-x-auto rounded-lg border border-foreground/15 bg-muted/20">
       {visual.caption ? (
         <p className="border-b border-foreground/10 bg-muted/40 px-3 py-2 text-center text-sm font-medium">
           <MathText text={visual.caption} />
         </p>
       ) : null}
-      <table className="w-full min-w-[280px] border-collapse text-sm">
+      <table className="w-max min-w-full border-collapse text-sm">
         <thead>
           <tr className="border-b border-foreground/20 bg-background">
             {visual.headers.map((h, i) => (
               <th
                 key={i}
                 scope="col"
-                className="px-3 py-2 text-left font-semibold text-foreground"
+                className="whitespace-normal px-3 py-2 text-left align-bottom font-semibold text-foreground"
               >
                 <MathText text={h} />
               </th>
@@ -51,7 +51,13 @@ function CgtTable({
           {visual.rows.map((row, ri) => (
             <tr key={ri} className="border-b border-foreground/10 last:border-0">
               {row.map((cell, ci) => (
-                <td key={ci} className="px-3 py-2 text-foreground">
+                <td
+                  key={ci}
+                  className={cn(
+                    "px-3 py-2 align-top text-foreground",
+                    ci === 0 ? "whitespace-normal" : "whitespace-nowrap",
+                  )}
+                >
                   <MathText text={String(cell)} />
                 </td>
               ))}
@@ -71,30 +77,30 @@ function CgtBarChart({
   const max = Math.max(1, ...visual.values.map((v) => Math.abs(v)));
 
   return (
-    <div className="rounded-lg border border-foreground/15 bg-muted/20 p-4">
+    <div className="max-w-full rounded-lg border border-foreground/15 bg-muted/20 p-3 sm:p-4">
       {visual.title ? (
         <p className="mb-4 text-center text-sm font-medium text-foreground">{visual.title}</p>
       ) : null}
-      <div className="space-y-3">
+      <div className="grid grid-cols-[minmax(4.5rem,6.5rem)_minmax(0,1fr)_auto] items-center gap-x-2 gap-y-3 sm:grid-cols-[minmax(6rem,8.5rem)_minmax(0,1fr)_auto] sm:gap-x-3">
         {visual.categories.map((cat, i) => {
           const v = visual.values[i] ?? 0;
           const pct = (Math.abs(v) / max) * 100;
+          const label = `${v}${visual.valueSuffix ?? ""}`;
           return (
-            <div key={i} className="flex items-center gap-3">
-              <span className="w-24 shrink-0 text-right text-xs text-muted-foreground sm:w-32 sm:text-sm">
+            <div key={i} className="contents">
+              <span className="break-words text-right text-xs leading-snug text-muted-foreground sm:text-sm">
                 {cat}
               </span>
-              <div className="min-h-7 min-w-0 flex-1 rounded bg-background/80">
+              <div className="min-w-0 rounded bg-background/80">
                 <div
-                  className="flex h-7 min-w-[2rem] items-center justify-end rounded bg-primary/85 px-2 text-xs font-medium text-primary-foreground transition-[width]"
-                  style={{ width: `${Math.max(pct, 6)}%` }}
-                >
-                  <span className="tabular-nums">
-                    {v}
-                    {visual.valueSuffix ?? ""}
-                  </span>
-                </div>
+                  className="h-7 rounded bg-primary/85"
+                  style={{ width: `${Math.max(pct, 4)}%` }}
+                  aria-hidden
+                />
               </div>
+              <span className="whitespace-nowrap text-xs font-medium tabular-nums text-foreground sm:text-sm">
+                {label}
+              </span>
             </div>
           );
         })}

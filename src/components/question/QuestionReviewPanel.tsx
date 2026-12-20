@@ -1,13 +1,18 @@
 import { useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import { MessageSquare, PencilLine, ShieldCheck } from "lucide-react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useQuestionReviews } from "@/contexts/QuestionReviewContext";
+import { useQuestions } from "@/contexts/QuestionsContext";
 import { canReviewQuestions, isJedReviewer } from "@/lib/questionReviewService";
 import {
   isJedApprovalStale,
   isJedApprovalValid,
   isProvisionalQuestion,
   needsJedApproval,
+  nextReviewQueueQuestion,
+  reviewQueueCount,
+  type ReviewQueueKind,
 } from "@/lib/reviewStatus";
 import { toast } from "@/hooks/use-toast";
 import type { Question } from "@/types";
@@ -30,10 +35,17 @@ function formatReviewDate(ms?: number): string {
 type QuestionReviewPanelProps = {
   question: Question;
   className?: string;
+  /** Question page only. Session review keeps its own next-item controls. */
+  queueNav?: boolean;
 };
 
-export function QuestionReviewPanel({ question, className }: QuestionReviewPanelProps) {
+export function QuestionReviewPanel({
+  question,
+  className,
+  queueNav = false,
+}: QuestionReviewPanelProps) {
   const { profile } = useAuth();
+  const { questions } = useQuestions();
   const { states, saveTutorReview, jedFinalApprove, watchQuestion } = useQuestionReviews();
   const state = states.get(question.id);
   const canReview = canReviewQuestions(profile?.role);
@@ -45,7 +57,6 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
     [profile?.uid, state?.entries],
   );
 
-  const [comment, setComment] = useState("");
   const [suggestedEdits, setSuggestedEdits] = useState("");
   const [saving, setSaving] = useState(false);
   const [approving, setApproving] = useState(false);
@@ -56,7 +67,6 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
   }, [question.id, showPanel, watchQuestion]);
 
   useEffect(() => {
-    setComment(myEntry?.comment ?? "");
     setSuggestedEdits(myEntry?.suggestedEdits ?? "");
   }, [myEntry, question.id]);
 
@@ -66,18 +76,31 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
   const approvalStale = isJedApprovalStale(question, state);
   const awaitingJed = needsJedApproval(question, state);
   const otherEntries = (state?.entries ?? []).slice().sort((a, b) => a.updatedAtMs - b.updatedAtMs);
+  const editsDraft = suggestedEdits.trim();
+  const queueKind: ReviewQueueKind =
+    isJed && (awaitingJed || jedApproved) ? "jed" : "tutor";
+  const nextQueueQuestion = queueNav
+    ? nextReviewQueueQuestion(questions, states, question.id, queueKind)
+    : undefined;
+  const remainingInQueue = queueNav
+    ? reviewQueueCount(questions, states, queueKind, question.id)
+    : 0;
+  const queueNoun =
+    queueKind === "jed" ? "awaiting your approval" : "needing a tutor review";
 
-  const handleSave = async () => {
+  const saveReview = async (edits: string, noIssues: boolean) => {
     setSaving(true);
     try {
       await saveTutorReview({
         questionId: question.id,
-        comment,
-        suggestedEdits,
+        comment: myEntry?.comment ?? "",
+        suggestedEdits: edits,
       });
       toast({
-        title: "Review saved",
-        description: "This question moved to Reviewed. Jed gives the final approval.",
+        title: noIssues ? "Sent to Jed" : "Suggested edits sent",
+        description: noIssues
+          ? "This question has no issues and is waiting for Jed's final approval."
+          : "This question moved to Reviewed. Jed gives the final approval.",
       });
     } catch (err) {
       toast({
@@ -133,8 +156,8 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
           <div className="min-w-0 space-y-1">
             <CardTitle className="text-lg">Tutor review</CardTitle>
             <p className="text-sm text-muted-foreground">
-              Save a review to send this to Jed. Comments and suggested edits are optional.
-              Only Jed can remove the provisional tag.
+              If this question has no issues, send it to Jed. Add suggested edits
+              only when something should change. Only Jed can remove the provisional tag.
             </p>
           </div>
           {statusBadge}
@@ -160,16 +183,20 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
           </p>
         ) : (
           <div className="space-y-4">
-            <div className="space-y-2">
-              <Label htmlFor={`review-comment-${question.id}`}>Comments</Label>
-              <Textarea
-                id={`review-comment-${question.id}`}
-                value={comment}
-                onChange={(event) => setComment(event.target.value)}
-                placeholder="Notes for other tutors or Jed..."
-                rows={3}
-              />
-            </div>
+            {myEntry && (
+              <p className="text-sm text-muted-foreground">
+                {myEntry.suggestedEdits
+                  ? "You already sent suggested edits. Update them, or clear the box to send this as no issues."
+                  : "You already sent this to Jed with no issues."}
+              </p>
+            )}
+            <Button
+              onClick={() => void saveReview("", true)}
+              disabled={saving || editsDraft.length > 0}
+              size="sm"
+            >
+              {saving ? "Saving..." : "No issues"}
+            </Button>
             <div className="space-y-2">
               <Label htmlFor={`review-edits-${question.id}`}>Suggested edits</Label>
               <Textarea
@@ -180,8 +207,17 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
                 rows={3}
               />
             </div>
-            <Button onClick={() => void handleSave()} disabled={saving} size="sm">
-              {saving ? "Saving..." : myEntry ? "Update my review" : "Save my review"}
+            <Button
+              onClick={() => void saveReview(suggestedEdits, false)}
+              disabled={saving || editsDraft.length === 0}
+              size="sm"
+              variant="outline"
+            >
+              {saving
+                ? "Saving..."
+                : myEntry
+                  ? "Update edits"
+                  : "Send edits"}
             </Button>
           </div>
         )}
@@ -203,6 +239,31 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
                   ? "Approve this version"
                   : "Remove provisional tag"}
             </Button>
+          </div>
+        )}
+
+        {queueNav && (
+          <div className="flex flex-wrap items-center gap-3">
+            {nextQueueQuestion ? (
+              <Button asChild variant="outline" size="sm">
+                <Link to={`/question/${nextQueueQuestion.id}`}>
+                  {queueKind === "jed"
+                    ? "Next question awaiting approval"
+                    : "Next question needing review"}
+                </Link>
+              </Button>
+            ) : (
+              <p className="text-sm text-muted-foreground">
+                {queueKind === "jed"
+                  ? "No more questions are waiting for your approval."
+                  : "No more questions need a tutor review."}
+              </p>
+            )}
+            {remainingInQueue > 0 && (
+              <span className="text-xs text-muted-foreground">
+                {remainingInQueue} more {queueNoun}
+              </span>
+            )}
           </div>
         )}
 
@@ -237,11 +298,13 @@ export function QuestionReviewPanel({ question, className }: QuestionReviewPanel
                       <span>{entry.comment}</span>
                     </p>
                   )}
-                  {entry.suggestedEdits && (
+                  {entry.suggestedEdits ? (
                     <p className="flex items-start gap-2 text-sm">
                       <PencilLine className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted-foreground" />
                       <span>{entry.suggestedEdits}</span>
                     </p>
+                  ) : (
+                    <p className="text-sm text-muted-foreground">No issues.</p>
                   )}
                 </li>
               ))}

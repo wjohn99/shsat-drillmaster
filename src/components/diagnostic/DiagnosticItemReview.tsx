@@ -19,6 +19,7 @@ import {
   TableRow,
 } from "@/components/ui/table";
 import { HighlightableText } from "@/components/exam/HighlightableText";
+import { PassageBody } from "@/components/exam/PassageBody";
 import { QuestionResponseFields } from "@/components/question/QuestionResponseFields";
 import { QuestionSolutionPanel } from "@/components/question/QuestionSolutionPanel";
 import { ModuleBadge } from "@/components/question/ModuleBadge";
@@ -317,11 +318,7 @@ export function DiagnosticItemReview({
                       />
                     ) : (
                       <div className="prose prose-sm max-w-none">
-                        {passage.body.split("\n\n").map((para, i) => (
-                          <p key={i} className="mb-4 whitespace-pre-wrap leading-relaxed last:mb-0">
-                            {para}
-                          </p>
-                        ))}
+                        <PassageBody text={passage.body} />
                       </div>
                     )}
                   </div>

@@ -2113,6 +2113,19 @@
    "severity": "low",
    "classification": "wording",
    "summary": "Post-audit wording fix from the Dec 17 demo review: the trap says \"choose\" instead of \"flag\"."
+  },
+  {
+   "key": "MATH:bank:MATH-ALG-010:1",
+   "source": "tutor rewrite approved 2026-12-19",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-010"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "item_similarity",
+   "summary": "Original bank item was too close to Pearson Form A Math item 6. Replace it with the approved rewrite that distributes −2 across the second group."
   }
  ]
 }

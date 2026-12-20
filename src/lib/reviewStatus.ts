@@ -119,3 +119,46 @@ export function needsTutorReview(
     !needsJedApproval(question, state)
   );
 }
+
+export type ReviewQueueKind = "tutor" | "jed";
+
+function inReviewQueue(
+  question: Question,
+  state: QuestionReviewState | undefined,
+  kind: ReviewQueueKind,
+): boolean {
+  return kind === "jed" ? needsJedApproval(question, state) : needsTutorReview(question, state);
+}
+
+/**
+ * Next catalog item in a review queue, starting after `currentId` and wrapping around.
+ * The current question is never returned, so a just-saved item drops out of the walk.
+ */
+export function nextReviewQueueQuestion(
+  questions: Question[],
+  states: Map<string, QuestionReviewState>,
+  currentId: string,
+  kind: ReviewQueueKind,
+): Question | undefined {
+  if (questions.length === 0) return undefined;
+  const start = questions.findIndex((question) => question.id === currentId);
+  const from = start >= 0 ? start + 1 : 0;
+  for (let offset = 0; offset < questions.length; offset += 1) {
+    const question = questions[(from + offset) % questions.length];
+    if (question.id === currentId) continue;
+    if (inReviewQueue(question, states.get(question.id), kind)) return question;
+  }
+  return undefined;
+}
+
+export function reviewQueueCount(
+  questions: Question[],
+  states: Map<string, QuestionReviewState>,
+  kind: ReviewQueueKind,
+  excludeId?: string,
+): number {
+  return questions.filter((question) => {
+    if (excludeId && question.id === excludeId) return false;
+    return inReviewQueue(question, states.get(question.id), kind);
+  }).length;
+}
