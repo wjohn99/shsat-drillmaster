@@ -1,0 +1,634 @@
+Question ID,Passage ID,Author,Type,Module,Skill Tag,Format,Passage,Question,Choice A,Choice B,Choice C,Choice D,Correct Answer,Explanation,Common Trap,Reviewer,Status,Error,Suggested Change,Published Date,Choice A Explanation,Choice B Explanation,Choice C Explanation,Choice D Explanation,Choice E,Choice E Explanation,Choice F,Choice F Explanation,TEI Spec (JSON),Revised By,Revision Notes
+ELA-RC-615,RC-P603,Claude,RC,Module 1,RC-MI; RC-INF,Multiple Choice Question,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years",Which statement best describes how lines 1–4 begin to develop a central idea of the poem?,"They show the speaker's memory bringing back the dead of both armies, so that the war seems present again.",They announce that the fighting between the North and the South is about to break out again after a long peace.,They present the speaker as a commander who is preparing his army to march forward into a new battle.,They suggest that the speaker has nearly forgotten the war and is struggling to picture the faces of the soldiers.,A,"Lines 1 to 4 set up the situation of the whole poem. The speaker names the ""Ashes of soldiers South or North"" (line 1), the dead of both armies, and says that as he looks back, ""The war resumes, again to my sense your shapes"" (line 3). The war returns only in his mind, through memory. The rest of the poem builds on this: the dead ""silently gather round"" him (line 10), and he asks them to stay. So the first stanza introduces the idea that remembering brings the dead of both sides back to the speaker.
+
+Tutor tip: Have the student find the verb in line 2 that tells what the speaker is doing (""muse""). Ask whether the war in line 3 is happening in the world or in his thoughts.","Students choose the renewed-fighting choice because line 3 says ""The war resumes."" The phrase ""to my sense"" shows that the war resumes in the speaker's memory, not on a real battlefield.",,Provisional,,,,"Correct. ""Ashes of soldiers South or North"" (line 1) names the dead of both armies, and ""As I muse retrospective"" (line 2) shows that the speaker is remembering. The war ""resumes"" only ""to my sense"" (line 3).","Incorrect. This reads ""The war resumes"" (line 3) as a real event. The words ""to my sense"" place the war in the speaker's thoughts, and the soldiers he sees are already dead.","Incorrect. ""The advance of the armies"" (line 4) is something the speaker sees again in memory. Nothing in the stanza shows him giving orders or preparing troops for battle.","Incorrect. ""Muse retrospective"" means he is looking back, not that he is forgetting. The shapes of the soldiers come back to him clearly, and later they ""gather round"" him (line 10).",,,,,,Claude (writer),New item.
+ELA-RC-616,RC-P603,Claude,RC,Module 2,RC-ANL; RC-THE,Multiple Choice Question,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years","Read lines 5–6 from the poem.
+
+Noiseless as mists and vapors,
+From their graves in the trenches ascending,
+
+What does the comparison to ""mists and vapors"" suggest about the dead soldiers?","They are slowly fading from the speaker's memory, the way morning mist thins out and disappears.",The battlefields where they died are still covered by the smoke of the guns that were fired there.,"They rise silently and without solid bodies, drifting up from their graves to surround the speaker.",There are so many of them that they block the speaker's view of the living people around him.,C,"The comparison describes how the dead come to the speaker. Mist makes no sound and has no solid form, and it drifts upward. The lines that follow match these qualities: the soldiers rise ""From their graves,"" come ""In wafted clouds,"" and ""silently gather round"" the speaker (lines 6 to 10). The comparison shows them returning quietly, as spirits without bodies, and closing in around him.
+
+Tutor tip: Ask the student to list two or three qualities of mist (sound, weight, direction of movement), then check which qualities the next four lines repeat.","Students choose the fading choice because mist often thins and vanishes. In this poem the mist-like soldiers do the opposite: they come closer and ""gather round"" the speaker.",,Provisional,,,,"Incorrect. Mist can vanish, but the soldiers here grow closer. They ""silently gather round"" the speaker (line 10), and later he tells them to ""gather closer yet"" (line 23).","Incorrect. The vapors are the soldiers themselves, rising ""From their graves"" (line 6). The lines describe the dead, not smoke on a battlefield.","Correct. Mist is ""Noiseless"" and weightless and drifts upward, and the dead come ""ascending"" (line 6) to ""silently gather round"" him (line 10).","Incorrect. Line 8 mentions ""countless graves,"" but the comparison is about how the soldiers move, not their number, and nothing says they hide the living from him.",,,,,,Claude (writer),New item.
+ELA-RC-617,RC-P603,Claude,RC,Module 2,RC-TXT; RC-THE,Multiple Choice Question,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years","The poem opens with ""Ashes of soldiers South or North"" (line 1) and closes with ""For the ashes of all dead soldiers South or North"" (line 41). What is the effect of repeating this phrase at the beginning and the end of the poem?",It shows that the speaker's feelings about the dead soldiers stay exactly the same from the start of the poem to the end.,"It frames the poem as an offering to the dead of both armies, so the speaker's final gift of love reaches every soldier.","It reminds the reader that two regions fought the war, which explains why the speaker blames both sides for the deaths.",It signals that the speaker's memories have come full circle and that the war is about to begin again.,B,"The repeated phrase frames the poem. In line 1 the speaker names the dead of both armies as the subject of his musing. By line 41 he has turned to love and asks to become ""a fountain"" of it (line 39). The closing line says whom that love is for: ""all dead soldiers South or North."" The repetition, with the added words ""For the"" and ""all dead,"" makes the whole poem an offering to every soldier who died, whichever side he fought on.
+
+Tutor tip: Have the student compare line 1 and line 41 word by word and name what was added (""For,"" ""the,"" ""all,"" ""dead""). Then ask what the speaker is giving in the lines just before line 41.","Students choose the unchanged-feelings choice because the same words open and close the poem. The repetition holds the subject steady while the speaker's response changes, from musing on the past to offering love.",,Provisional,,,,"Incorrect. The subject stays the same, but the speaker's response changes. After ""But love is not over"" (line 31), he moves from musing on the past to asking to give out love.","Correct. Line 1 names the dead of both sides, and line 41 says the speaker's love is ""For the ashes of all dead soldiers South or North.""","Incorrect. The phrase names both sides, but the speaker never blames anyone. He honors the dead ""with tender pride"" (line 35).","Incorrect. The war ""resumes"" only ""to my sense"" (line 3), in memory. Nothing at the end of the poem suggests a new war.",,,,,,Claude (writer),"New item. 2026-12-20, after independent review: solution now names all the words line 41 adds (""For the"" and ""all dead""), not just ""all""; tutor tip word list and originalityNote updated to match."
+ELA-RC-618,RC-P603,Claude,RC,Module 2,RC-EV; RC-INF,Multiple Choice Question,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years",The speaker hopes that the dead soldiers will stay with him for as long as he lives. Which lines best support this idea?,"""Noiseless as mists and vapors, / From their graves in the trenches ascending,"" (lines 5–6)","""Faces so pale with wondrous eyes, very dear, gather closer yet, / Draw close, but speak not."" (lines 23–24)","""That I exhale love from me wherever I go like a moist perennial dew,"" (line 40)","""Invisible to the rest henceforth become my companions, / Follow me ever"" (lines 26–27)",D,"The idea has two parts: the dead stay with the speaker, and they stay for the rest of his life. Lines 26 and 27 contain both. ""Henceforth"" means from now on, ""become my companions"" asks them to stay with him, and ""Follow me ever"" asks for always. The line continues ""desert me not while I live"" (line 27). The other lines show the dead arriving, coming near in the moment, or the speaker's love going out to others.
+
+Tutor tip: Have the student underline the time words in each option (""ascending,"" ""yet,"" ""henceforth,"" ""ever,"" ""wherever"") and ask which ones point to the rest of the speaker's life.","Students choose lines 23 and 24 because ""gather closer yet"" and ""Draw close"" show the dead near the speaker. Those lines ask for closeness at this moment and say nothing about how long it lasts.",,Provisional,,,,"Incorrect. These lines show the dead arriving, rising from their graves. They say nothing about how long the dead will stay.",Incorrect. The speaker asks the dead to come near now. Nothing in these lines extends that wish to the rest of his life.,"Incorrect. ""Wherever I go"" describes the speaker's love going out from him. The line is about what he gives, not about the dead staying with him.","Correct. ""Henceforth"" (from now on), ""become my companions,"" and ""Follow me ever"" ask the dead to stay with him always.",,,,,,Claude (writer),New item.
+ELA-RC-619,RC-P603,Claude,RC,Module 2,RC-ANL; RC-INF,Multiple Choice Question,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years","Read lines 11–18 from the poem.
+
+Now sound no note O trumpeters,
+Not at the head of my cavalry parading on spirited horses,
+With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+My handsome tan-faced horsemen! what life, what joy and pride,
+With all the perils were yours.)
+
+Nor you drummers, neither at reveille at dawn,
+Nor the long roll alarming the camp, nor even the muffled beat for burial,
+Nothing from you this time O drummers bearing my warlike drums.
+
+What do these lines reveal about the speaker's point of view?","He believes that the dead are best honored in silence, without even the music of a military funeral.",He is ashamed of the cavalry and wishes he could forget the horsemen who fought in the war.,He misses the excitement of riding with the cavalry and wishes that he could return to the battlefield to feel it again.,He thinks that the soldiers deserve a far grander ceremony than any trumpeters or drummers could provide.,A,"The speaker tells the trumpeters to ""sound no note"" and the drummers that he wants ""Nothing from you this time."" He refuses every kind of military sound, ""even the muffled beat for burial."" The next stanza gives his reason: he will honor the dead with ""this chant of my silent soul"" (line 22). He still admires the horsemen (""what life, what joy and pride""), so he is not rejecting them. He believes that silence, not ceremony, is the right way to honor them.
+
+Tutor tip: Ask the student to list every sound the speaker turns away in these lines, then find the word in line 22 that tells what he chooses instead.","Students choose the longing-for-battle choice because the parenthesis praises the horsemen's ""life"" and ""joy."" That praise is a memory of the dead; the lines themselves turn the music away, and nothing says the speaker wants to return to war.",,Provisional,,,,"Correct. He refuses trumpets and drums, ""even the muffled beat for burial,"" and chooses ""this chant of my silent soul"" (line 22).","Incorrect. He calls them ""my brave horsemen"" and praises their ""life"" and ""joy and pride."" These are words of admiration, not shame.",Incorrect. The praise in the parenthesis remembers the dead horsemen. The speaker sends the trumpets and drums away and never asks to go back to war.,"Incorrect. He does not ask for something grander. He asks for silence: ""sound no note"" and ""Nothing from you this time.""",,,,,,Claude (writer),New item.
+ELA-RC-620,RC-P603,Claude,RC,Module 2,RC-THE; RC-INF,Multiple Choice Question,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years","Read lines 37–38 from the poem.
+
+Make these ashes to nourish and blossom,
+O love, solve all, fructify all with the last chemistry.
+
+Which belief of the speaker's is expressed most clearly through the word choice in these lines?","Memories of the dead should give way to new growth, so that the living can leave their grief behind them.",Science will one day be able to explain what happens to people after they die.,Love can change the remains of the dead into something that gives new life.,The soldiers' sacrifice will be rewarded when the nation that they fought for grows strong again.,C,"The lines use the language of growth. ""Ashes,"" which stand for the remains of the dead, are asked to ""nourish and blossom,"" and love is asked to ""fructify,"" or make fruitful, everything. ""Chemistry"" names a change from one substance into another. Together the words express a belief that love can change the remains of the dead into something that feeds new life. The poem does not ask the living to forget: the stanza before asks to ""bathe the memories of all dead soldiers"" (line 34).
+
+Tutor tip: Have the student sort the words in the two lines into words of death and words of life, then ask what the speaker wants love to do with the first group.","Students choose the moving-on choice because ""nourish and blossom"" sounds like leaving grief behind. The speaker wants the memories kept and bathed in love (line 34), so the new life grows from the dead rather than replacing them.",,Provisional,,,,"Incorrect. The words describe growth, but the speaker never asks anyone to let go of memory. He asks love to ""bathe the memories of all dead soldiers"" (line 34).","Incorrect. ""Chemistry"" here names a change that love performs, not a scientific discovery, and the lines speak to ""love,"" not to scientists.","Correct. ""Ashes"" are asked to ""nourish and blossom,"" and love is asked to ""fructify,"" or make fruitful, ""all.""","Incorrect. The poem honors the dead of both sides, ""South or North,"" and never mentions a nation's strength or a reward for either side.",,,,,,Claude (writer),New item.
+ELA-RC-621,RC-P603,Claude,RC,Module 2,RC-THE; RC-EV,Drag and Drop,"Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.
+
+Ashes of Soldiers
+by Walt Whitman
+
+     Ashes of soldiers South or North,
+     As I muse retrospective murmuring a chant in thought,
+     The war resumes, again to my sense your shapes,
+     And again the advance of the armies.
+
+ 5   Noiseless as mists and vapors,
+     From their graves in the trenches ascending,
+     From cemeteries all through Virginia and Tennessee,
+     From every point of the compass out of the countless graves,
+     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,
+10   And silently gather round me.
+
+     Now sound no note O trumpeters,
+     Not at the head of my cavalry parading on spirited horses,
+     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!
+     My handsome tan-faced horsemen! what life, what joy and pride,
+15   With all the perils were yours.)
+
+     Nor you drummers, neither at reveille at dawn,
+     Nor the long roll alarming the camp, nor even the muffled beat for burial,
+     Nothing from you this time O drummers bearing my warlike drums.
+
+     But aside from these and the marts of wealth and the crowded promenade,
+20   Admitting around me comrades close unseen by the rest and voiceless,
+     The slain elate and alive again, the dust and debris alive,
+     I chant this chant of my silent soul in the name of all dead soldiers.
+
+     Faces so pale with wondrous eyes, very dear, gather closer yet,
+     Draw close, but speak not.
+
+25   Phantoms of countless lost,
+     Invisible to the rest henceforth become my companions,
+     Follow me ever—desert me not while I live.
+
+     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,
+     But sweet, ah sweet, are the dead with their silent eyes.
+
+30   Dearest comrades, all is over and long gone,
+     But love is not over—and what love, O comrades!
+     Perfume from battle-fields rising, up from the foetor arising.
+
+     Perfume therefore my chant, O love, immortal love,
+     Give me to bathe the memories of all dead soldiers,
+35   Shroud them, embalm them, cover them all over with tender pride.
+
+     Perfume all—make all wholesome,
+     Make these ashes to nourish and blossom,
+     O love, solve all, fructify all with the last chemistry.
+
+     Give me exhaustless, make me a fountain,
+40   That I exhale love from me wherever I go like a moist perennial dew,
+     For the ashes of all dead soldiers South or North.
+
+retrospective: looking back on the past
+carbines: short rifles carried by soldiers on horseback
+reveille: a drum or bugle call that wakes soldiers in the morning
+long roll: a drumbeat that calls soldiers to arms
+marts: markets
+promenade: a public walkway
+elate: joyful
+foetor: a foul smell
+fructify: to make fruitful
+exhaustless: never used up
+perennial: lasting through the years","The poem develops two themes: that remembering the dead keeps them present among the living, and that love can turn loss into something sweet and life-giving. Sort the four quotations by the theme each one best supports.",,,,,See TEI Spec,"Two quotations show the dead made present by memory. In line 3 the war and the soldiers' ""shapes"" return ""to my sense"" as the speaker remembers, and in line 20 the dead are ""around me,"" close to the speaker though ""unseen by the rest."" Two quotations show love changing loss. In line 32 love turns the ""foetor,"" the stench of the battlefields, into ""Perfume,"" and in line 40 the speaker's love goes out ""like a moist perennial dew,"" a lasting moisture that feeds growth.
+
+Tutor tip: For each quotation, have the student ask: is something being brought back, or is something being changed into something new?","Students put the line 32 quotation with the memory theme because ""rising"" echoes the soldiers ""ascending"" from their graves (line 6). What rises in line 32 is perfume from a foul smell, a change brought about by love, not the dead returning.",,Provisional,,,,,,,,,,,,"{""dnd"": {""instruction"": ""Move each quotation into a box under the theme it supports. Each theme gets two quotations, in either order."", ""pool"": [{""id"": ""q1"", ""text"": ""\""Perfume from battle-fields rising, up from the foetor arising.\"" (line 32)"", ""explanation"": ""Love: love turns the \""foetor,\"" a foul smell, into \""Perfume.\"" Loss is changed into something sweet.""}, {""id"": ""q2"", ""text"": ""\""The war resumes, again to my sense your shapes,\"" (line 3)"", ""explanation"": ""Memory: as the speaker remembers, the soldiers' \""shapes\"" return \""to my sense.\""""}, {""id"": ""q3"", ""text"": ""\""That I exhale love from me wherever I go like a moist perennial dew,\"" (line 40)"", ""explanation"": ""Love: the speaker's love goes out like dew, a lasting moisture that helps things grow.""}, {""id"": ""q4"", ""text"": ""\""Admitting around me comrades close unseen by the rest and voiceless,\"" (line 20)"", ""explanation"": ""Memory: the dead are present \""around me,\"" close to the speaker though \""unseen by the rest.\""""}], ""zones"": [{""id"": ""z1"", ""prompt"": ""Remembering the dead keeps them present among the living""}, {""id"": ""z2"", ""prompt"": ""Remembering the dead keeps them present among the living""}, {""id"": ""z3"", ""prompt"": ""Love can turn loss into something sweet and life-giving""}, {""id"": ""z4"", ""prompt"": ""Love can turn loss into something sweet and life-giving""}], ""correctMapping"": {""z1"": ""q2"", ""z2"": ""q4"", ""z3"": ""q1"", ""z4"": ""q3""}, ""solutionExplanation"": ""Two quotations show the dead made present by memory. In line 3 the war and the soldiers' \""shapes\"" return \""to my sense\"" as the speaker remembers, and in line 20 the dead are \""around me,\"" close to the speaker though \""unseen by the rest.\"" Two quotations show love changing loss. In line 32 love turns the \""foetor,\"" the stench of the battlefields, into \""Perfume,\"" and in line 40 the speaker's love goes out \""like a moist perennial dew,\"" a lasting moisture that feeds growth.\n\nTutor tip: For each quotation, have the student ask: is something being brought back, or is something being changed into something new?"", ""zoneGroups"": [[""z1"", ""z2""], [""z3"", ""z4""]]}}",Claude (writer),"New item. Revised 2026-12-20 after independent review: removed the poem-order step (the two boxes under each theme now accept either order, using the app's new zone groups); love theme reworded to ""something sweet and life-giving"" to fit line 32."
+ELA-RC-622,RC-P604,Claude,RC,Module 2,RC-MI; RC-INF,Multiple Choice Question,"1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.
+
+2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.
+
+3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.
+
+4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.
+
+5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.
+
+6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or ""Dutch learning."" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.
+
+7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.
+
+8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.
+
+9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked.",How does paragraph 6 help develop a central idea of the passage?,It shows that the shogunate secretly encouraged Japanese scholars to study European science while it publicly restricted the Dutch.,It explains how a place meant to limit contact with Europeans instead became a route by which European knowledge entered Japan.,"It argues that Siebold's school did more for Japan than the trade in copper, sugar, and silk that the Company carried on.",It suggests that the interpreters stopped watching the Dutch once they became interested in the books the Dutch had brought.,B,"A central idea of the passage, stated at the end of paragraph 1, is that Dejima's purpose changed again and again: it was ""built to keep foreigners at a distance"" but ""became an unexpected channel for foreign ideas."" Paragraph 6 develops the second half of that idea. It opens with ""the barrier began to turn into a bridge"" and then traces the steps: the interpreters had to learn Dutch, their knowledge ""spread to scholars elsewhere in Japan,"" and later Siebold taught European medicine near Nagasaki.
+
+Tutor tip: Have the student read the last sentence of paragraph 1 and match one of its four stages to paragraph 6.","Students choose the interpreters choice because the paragraph says the barrier ""began to turn into a bridge."" The bridge is the flow of knowledge, and the paragraph never says the interpreters stopped watching the Dutch.",,Provisional,,,,"Incorrect. The paragraph never says the government encouraged this study. It describes the interpreters as the people ""whose job was to monitor the Dutch""; they learned Dutch to do that job, not as part of a secret plan.","Correct. ""The barrier began to turn into a bridge"": the interpreters' Dutch opened ""Dutch books on medicine, astronomy, and geography,"" and the knowledge spread through rangaku and Siebold's school.",Incorrect. The paragraph describes the school but never compares its value with the trade in paragraph 4.,"Incorrect. The paragraph says the interpreters gained access to books ""in doing so,"" that is, while doing their job. It does not say they gave up monitoring.",,,,,,Claude (writer),New item.
+ELA-RC-623,RC-P604,Claude,RC,Module 2,RC-TXT; RC-INF,Multiple Choice Question,"1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.
+
+2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.
+
+3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.
+
+4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.
+
+5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.
+
+6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or ""Dutch learning."" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.
+
+7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.
+
+8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.
+
+9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked.","What is the most likely reason the author mentions, in paragraph 4, that the number of Company ships allowed to arrive ""declined over time""?",to show that the Dutch were gradually losing interest in trading with Japan after the move to Dejima,to explain why the trade in Japanese copper had come to an end by the time the treaties were signed,"to illustrate how tightly the Japanese government limited the Dutch presence, even as the trade continued",to suggest that the island had become too small to store the goods that the Company's ships carried,C,"Paragraph 4 opens with its main point: ""Confinement was precisely what the Dutch experienced."" The ship limits come in a list of controls (townspeople barred, merchants kept from the city, dealings run through officials and interpreters). The word ""allowed"" shows that the limit came from the Japanese side. The next sentence adds that the Company ""nevertheless accepted these conditions."" The detail shows how tightly the government held the Dutch presence while the trade went on.
+
+Tutor tip: Have the student read the sentence before and after the detail and name the paragraph's main point in one word (""confinement"").","Students choose the losing-interest choice because fewer ships arrived. The passage says the number of ships ""allowed"" to arrive declined, so the limit was set by the government, and the Company kept trading.",,Provisional,,,,"Incorrect. The passage says the number of ships ""allowed"" to arrive declined. The limit came from the government, and the Company ""accepted these conditions, because the trade was valuable.""","Incorrect. The passage never says the copper trade ended. Copper remained ""the most important export,"" and the trading post's role ended because of the treaties in paragraph 7.","Correct. The ship limits appear in a list of controls that supports ""Confinement was precisely what the Dutch experienced,"" and the next sentence says the trade went on.","Incorrect. Paragraph 2 gives the island's size, but no sentence links its size to the number of ships.",,,,,,Claude (writer),New item.
+ELA-RC-624,RC-P604,Claude,RC,Module 2,RC-TXT; RC-MI,Multiple Choice Question,"1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.
+
+2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.
+
+3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.
+
+4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.
+
+5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.
+
+6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or ""Dutch learning."" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.
+
+7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.
+
+8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.
+
+9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked.",Paragraph 8 first presents the difficulties of bringing Dejima back and then describes what the city did about them. What does this structure add to the passage?,"By naming the obstacles to restoring Dejima and then the steps the city took to overcome them, it shows that recovering the island took sustained effort.","By describing the buildings that had vanished, it shows that the restoration could not begin until the island was once again surrounded by water.","By explaining how the land passed into private hands, it shows that the owners tried to stop the city from restoring the island.","By describing the discovery of the old bridge's location, it shows that this find was the main reason the city decided to restore Dejima.",A,"Paragraph 8 first names the problem: ""Bringing Dejima back presented several difficulties"" (the buildings had vanished, the shoreline was buried, the land was privately owned). Then it gives the city's response: buying back the land, rebuilding from ""excavations and surviving historical records,"" and placing a footbridge where the old bridge had stood. Following the difficulties with the city's steps shows that recovering the lost island was a deliberate, long effort, which develops the last stage of the history named in paragraph 1.
+
+Tutor tip: Have the student list the difficulties in paragraph 8 in one column and the city's steps in another, then ask what the order (difficulties first, steps second) shows about the restoration.","Students choose the excavation choice because the paragraph describes digging that found the old bridge. The excavations came after the city began the restoration in 1996; they were part of the solution, not the reason for starting it.",,Provisional,,,,"Correct. The paragraph lists the vanished buildings, the buried shoreline and the private land, then the steps the city took: buying the land back (finished by 2001), rebuilding from records and excavations, and building the footbridge.","Incorrect. The paragraph never says water had to return first. The city began rebuilding in 1996 while the shoreline ""lay buried beneath streets.""","Incorrect. The paragraph says only that the city ""had finished buying back the privately owned land"" by 2001. It describes no resistance from the owners.","Incorrect. The bridge site was found during the restoration, which began in 1996. The find was part of the solution, not its cause.",,,,,,Claude (writer),"New item. 2026-12-20, after independent review: new stem that describes the paragraph's order without naming problem and solution; key A reworded so it no longer claims each obstacle had its own answer; solution and tutor tip changed to match; choice A and C explanations updated to the hedged paragraph 8 wording (""had finished buying back"")."
+ELA-RC-625,RC-P604,Claude,RC,Module 1,RC-EV; RC-INF,Multiple Choice Question,"1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.
+
+2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.
+
+3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.
+
+4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.
+
+5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.
+
+6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or ""Dutch learning."" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.
+
+7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.
+
+8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.
+
+9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked.",The Dutch East India Company was willing to give up much of its freedom in exchange for profit. Which sentence from the passage best supports this idea?,"""Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima."" (paragraph 3)","""The Company nevertheless accepted these conditions, because the trade was valuable."" (paragraph 4)","""Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki."" (paragraph 4)","""These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan."" (paragraph 5)",B,"The idea has two parts: what the Company gave up and what it gained. Only one sentence states both. In paragraph 4, after a list of restrictions, the author writes that the Company ""nevertheless accepted these conditions, because the trade was valuable."" ""These conditions"" are the freedoms the Company lost (townspeople barred, merchants kept from the city, ships limited), and ""valuable"" is the profit. ""Accepted"" shows the Company made the exchange willingly. The other sentences describe the move to Dejima, a lost freedom with no gain, or the visits to Edo.
+
+Tutor tip: Have the student restate the stem's idea in two halves (given up, gained) and check each option for both halves.","Students choose the sentence about townspeople and merchants because a merchant who ""could rarely cross into Nagasaki"" has clearly lost freedom. That sentence shows only what the Company gave up; it says nothing about profit or why the Company stayed.",,Provisional,,,,Incorrect. This sentence tells how the Company came to Dejima. It names neither a lost freedom nor a profit.,"Correct. ""These conditions"" are the lost freedoms listed just before it, and ""valuable"" is the profit the Company gained by accepting them.","Incorrect. This sentence shows freedom the Company lost, but not the profit it gained in exchange.","Incorrect. This sentence is about the journeys to Edo and what Japanese scholars gained from them, not about the Company's reason for staying.",,,,,,Claude (writer),"New item. 2026-12-20, after independent review: new stem (giving up freedom in exchange for profit) so the key no longer restates the stem and the student must map ""these conditions"" to lost freedom and ""valuable"" to profit; solution, commonTrap and the A, B and C explanations rewritten to name that mapping. Key stays B."
+ELA-RC-626,RC-P604,Claude,RC,Module 2,RC-MI; RC-SEQ,Multiple Choice Question,"1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.
+
+2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.
+
+3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.
+
+4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.
+
+5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.
+
+6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or ""Dutch learning."" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.
+
+7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.
+
+8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.
+
+9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked.",Which sentence best summarizes how Dejima stopped being an island?,"After harbor improvements filled in the water around Dejima, Japan signed treaties that opened other ports, and the island's bridge was torn down when the river beside it was widened.","When the river beside Dejima was widened in the late 1800s, workers tore down the small bridge that had joined the island to the shore since the 1630s.","Dejima lost its role as the only Dutch trading post by 1859, and in 1996 the city of Nagasaki began a full-scale restoration so that it could rebuild the island.","Once treaties ended its role as the only Dutch trading post, Dejima lost its purpose, its bridge was removed, and harbor work slowly filled in the water around it.",D,"Paragraph 7 gives the process in order. First, treaties in the 1850s opened other ports, so by 1859 Dejima ""was no longer the sole Dutch trading post"" and ""lost its reason to exist."" Next, in the late 1800s, the river was widened, the old bridge was torn down, and harbor work ""gradually filled in the water around it."" Finally, by the early twentieth century, the island ""had been absorbed into the city."" A good summary keeps this order and the main steps and leaves out side details.
+
+Tutor tip: Have the student number the events in paragraph 7 (1, 2, 3) and check each choice against that order.","Students choose the choice that starts with the harbor work because it names the right events. It puts them in the wrong order: the treaties came first, and the filling in came after.",,Provisional,,,,Incorrect. These are the right events in the wrong order. The treaties of the 1850s came first; the river work and the filling in came afterward.,Incorrect. This gives only one step of the process and leaves out why the island lost its purpose and how the water around it was filled in.,"Incorrect. The first part is accurate, but the second part jumps to the restoration in paragraph 8 instead of explaining how the island disappeared.","Correct. It keeps the order of paragraph 7: the treaties ended its role, the island ""lost its reason to exist,"" the old bridge was torn down, and harbor work filled in the water around it.",,,,,,Claude (writer),"New item. 2026-12-20, after independent review: choice C rewritten (""by 1859""; the 1996 step is now the start of the full-scale restoration) so it no longer states a false sequence after the paragraph 8 hedge."
+ELA-RC-627,RC-P604,Claude,RC,Module 2,RC-TXT; RC-MI,Multiple Choice Question,"1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.
+
+2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.
+
+3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.
+
+4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.
+
+5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.
+
+6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or ""Dutch learning."" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.
+
+7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.
+
+8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.
+
+9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked.",The idea that the Japanese government kept contact with the Dutch under close control is shown mainly through which kind of detail in the passage?,"details about the copper the Dutch shipped out of Japan and the sugar, silk, spices, and books they brought in",details about how the interpreters learned Dutch and passed on what they read in Dutch books to scholars across Japan,details about the treaties of the 1850s that opened other Japanese ports to foreign trade,"details about who could enter the island, how many ships could come, and when the post's head had to visit Edo",D,"Several parts of the passage touch on the Dutch, so the question is which kind of detail carries this idea. Paragraphs 4 and 5 do: townspeople were ""barred from the island,"" the merchants ""could rarely cross into Nagasaki,"" the number of ships ""allowed"" to arrive was cut, and the head of the post was ""required to make the long journey to Edo."" Each is a rule the government set. Details about trade goods, Dutch learning and the treaties show other ideas.
+
+Tutor tip: Have the student test each choice by asking who, if anyone, is setting a limit in those details. Only one kind of detail always points to the government.","Students choose the interpreters choice because paragraph 6 says the interpreters' job ""was to monitor the Dutch."" The paragraph uses the interpreters to show knowledge spreading into Japan, not the government's control.",,Provisional,,,,"Incorrect. The trade goods in paragraph 4 show why the trade was ""valuable"" to the Company, not how the government limited it.","Incorrect. Paragraph 6 uses the interpreters to show knowledge spreading, ""the barrier began to turn into a bridge,"" not to show control.","Incorrect. The treaties in paragraph 7 show the end of Dejima's special role, a loosening of control rather than an example of it.","Correct. Each of these is a rule set by the government: townspeople ""barred,"" ships ""allowed"" in smaller numbers, and required journeys to Edo (paragraphs 4 and 5).",,,,,,Claude (writer),"New item. Revised 2026-12-20 after independent review: solution now quotes the passage's ""required to make the long journey to Edo"" in place of ""on a fixed schedule"", which the hedged paragraph 5 no longer supports."

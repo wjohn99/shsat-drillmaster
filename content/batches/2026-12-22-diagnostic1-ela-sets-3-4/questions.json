@@ -1,0 +1,1072 @@
+{
+ "batch": "2026-12-22-diagnostic1-ela-sets-3-4",
+ "description": "Diagnostic 1 (SHSAT, Grade 8 students seeking Grade 9 entry), ELA reading sets E3 and E4, blueprint slots 15 to 27. Two passages: RC-P603 'Ashes of Soldiers' by Walt Whitman (public-domain free verse, 41 lines in 12 stanzas, with a turn at lines 30 to 31 from mourning to love), and RC-P604 'The Island That Disappeared' (original informational passage on the history of the Dejima trading post at Nagasaki, a place whose purpose changed over time). Set E3 ends with a drag-and-drop theme sort (INDY-DND).",
+ "diagnostic": {
+  "form": "Diagnostic 1",
+  "subject": "ELA",
+  "slots": "15-27",
+  "sets": [
+   "E3",
+   "E4"
+  ],
+  "blueprint": "scratchpad blueprint/blueprint.md section 3; slots.json slots 15 to 27",
+  "idNote": "IDs ELA-RC-615 to 627 and passages RC-P603, RC-P604 were unused in content/ and src/data on 2026-12-18. Later sets should start at ELA-RC-628 / RC-P605 or coordinate.",
+  "dndNote": "The app scores each drop box against one item (src/lib/indyDnd.ts), so the two-theme sort in ELA-RC-621 uses two boxes per theme, filled in poem order, and the instruction says so. An order-free 'two per box' zone type would be closer to the official item."
+ },
+ "passageMetrics": {
+  "method": "Measured by script with textstat 0.7.3 (lexicon_count, flesch_kincaid_grade, dale_chall) and the vowel-group syllable heuristic used in the blueprint's levels.py, on the numbered paragraphs only with paragraph numbers removed (RC-P604), and on the poem lines only with the intro note, title, byline, line numbers and glossary removed (RC-P603).",
+  "RC_P603": {
+   "target": "free verse, 38-44 lines, two or more stanzas, a turn near the end, 300-380 words, top of the official poem range",
+   "lines": 41,
+   "stanzas": 12,
+   "words": 380,
+   "wordsIfDashJoinedWordsSplit": 384,
+   "turn": "lines 30-31 ('all is over and long gone, / But love is not over')",
+   "fkTextstat": 9.6,
+   "daleChall": 8.8,
+   "note": "Official poems run about 25 to 44 lines (blueprint). This poem sits at the top of that range in length and uses dense nineteenth-century diction (glossary of 11 words)."
+  },
+  "RC_P604": {
+   "target": "850-950 words, FK grade 11-12 on the numbered paragraphs",
+   "numberedParagraphWords": 891,
+   "fkTextstat": 11.2,
+   "fkHeuristic": 13.3,
+   "daleChall": 9.05,
+   "sentences": 38,
+   "paragraphs": 9,
+   "officialComparison": "Same method as the Sets 1-2 batch: Fall D Set 1 FK 12.8 textstat / 14.5 heuristic; Fall A Set 4 8.7 / 10.3. RC-P604 (11.2 / 13.3) is in the target band and near the top of the official informational range."
+  }
+ },
+ "reviewStatusValues": {
+  "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+  "final": "Also reviewed by a second team member. Badge removed."
+ },
+ "factCheck": [
+  "Checked 2026-12-18 by the writer (Claude) with live web searches (result summaries; direct page fetches of wikipedia.org, gutenberg.org, archive.org, whitmanarchive.org and poetryfoundation.org were blocked by this session's network). The independent reviewer must re-check each claim live. RC-P604 is original DrillMaster writing; no sentence is taken from any source, and no real person is quoted.",
+  "RC-P603 Ashes of Soldiers (Walt Whitman). Text: Project Gutenberg eBook #1322, Leaves of Grass (the 1891-92 edition), fetched from the GITenberg mirror (raw.githubusercontent.com/GITenberg/Leaves-of-Grass_1322/master/1322.txt) and compared line by line with the copy of the same eBook in the NLTK Gutenberg corpus (whitman-leaves.txt); the two agree. Changes: wrapped lines rejoined, source indents removed, double hyphens printed as dashes. 41 lines, 12 stanzas, 380 words (textstat lexicon count). Publication history (Walt Whitman Archive encyclopedia entry 363 and manuscript notes loc.00054, via search): written in 1865 and first printed as 'Hymn of Dead Soldiers' in Drum-Taps (1865); the opening and closing lines about ashes were added and the poem retitled in 1871. The intro note says only that Whitman 'first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years.' Public domain in the U.S. (published before 1930). Whitman does not appear on any of the 20 official tests or in content/ or src/data (grep, 2026-12-18). Glossary definitions are standard dictionary senses; 'long roll' is the drumbeat that calls troops to arms.",
+  "RC-P604 The Island That Disappeared (Dejima). Built as an artificial, fan-shaped island in Nagasaki harbor in 1634 to 1636 by order of the Tokugawa shogunate to house Portuguese traders apart from the population (sources differ on 1634 or 1635 as the start; the passage says 'created in the 1630s' and 'completed in 1636'); area about 15,000 square meters (15,395 m2 in one source) (Wikipedia 'Dejima'; mlit.go.jp multilingual commentary R2-00456 'Dejima Dutch Trading Post'; japan-experience.com 'Dejima: The Dutch Trading Post That Was Japan's Window to the World'). Single small bridge to the shore (structurae.net 'Dejima Footbridge'; jsce.or.jp Tanaka Prize 2018 entry). Portuguese expelled 1639 after the Shimabara rebellion; Dutch East India Company post moved from Hirado to Dejima in 1641 (Wikipedia; ndl.go.jp 'Japan-Netherlands Exchange, Part 1: Tracing the History'; Leiden Wereldmuseum blog 'Deshima Dutch trading post'). Exclusive Dutch post 1641 to 1859 (Tokyo Edo Legacy Travel 'Dejima'; Leiden Wereldmuseum); treaties of the 1850s opened other ports (Wikipedia). Japanese civilians barred from the island and Dutch generally kept from Nagasaki; the passage hedges with 'ordinary townspeople were barred' and 'could rarely cross' (Wikipedia via search summary; Cambridge chapter 'Knowledge and use of Japanese by the Dutch on Dejima'). Ships: two a year from 1715, one from 1790 (Wikipedia via search summary; other sources differ on the earlier period, which the passage does not give). The one-ship limit is reported as reversed in 1799 (independent review), so the passage says only 'for some years after 1790, to only one.' Exports led by copper, shipped onward to Asian markets; imports included sugar, silk, spices, and European goods such as glass, books and scientific instruments (Wikipedia; V&A 'Japan's encounter with Europe, 1573-1853'). Mission to Edo yearly until 1790, then every four years (Wikipedia 'Dutch missions to Edo'; nagasakidejima.jp chronology); sources differ on the exact later schedule, so the passage says 'every year for about a century and a half, and less often after 1790' (1641 to 1790 at Dejima is about 150 years). Rangaku began with the Nagasaki interpreters (Wikipedia 'Rangaku'); Kaitai Shinsho, published 1774, was translated from a Dutch-language anatomy text that was itself a Dutch translation of a German work, so the passage says 'a Dutch-language anatomy text' (nagasakidejima.jp chronology; Wikipedia 'Rangaku'). Siebold, German physician, arrived at Dejima August 1823 and opened the Narutaki school outside Nagasaki in 1824 where students learned European medicine (Wikipedia 'Philipp Franz von Siebold'; qsr.mlit.go.jp 'Academic inheritance (4)'; nippon.com). 'Half a century later' = 1774 to 1823/24. In the Meiji period the river beside the island was widened and the old bridge removed; harbor reclamation in the late 1800s and a 1904 harbor redesign absorbed the island (structurae.net; gdrc.org 'Reconstructing Memory, Rebuilding Identity'; dailytrust.com/oldphotosjapan summaries). Full-scale restoration begun by the city in 1996; all private land in public ownership by 2001, but the purchases had begun decades before 1996, so the passage says 'By 2001 it had finished buying back the privately owned land, a process begun decades earlier' and gives no start date; buildings reconstructed on original sites (nagasakidejima.jp/english/restoration-work). Omotemon footbridge at the excavated site of the old bridge, completed 2017, reconnecting Dejima for the first time in about 130 years (royal-house.nl, speech of Princess Laurentien, 24 Nov 2017; fukuoka-now.com; dutchculture.nl 'Dejima revived and reconnected'; structurae.net). Long-term aim to surround the island with water again (nagasakidejima.jp) is not stated in the passage. The national historic site date (1911 or 1922 in different sources) is not used. Interpretive sentences (the shogunate associated the Portuguese with missionaries; the Dutch were Protestant traders rather than missionaries; the government judged their trade could be permitted if confined) are standard summaries in the same sources, worded as the author's account.",
+  "Topic check (2026-12-18): Dejima, Nagasaki, Deshima, shogun and Tokugawa appear on none of the 20 official tests (stuy/*.txt, pearson/*-txt, ocr2) and nowhere in content/ or src/data. Japan appears on the official tests only in passing mentions. Dejima shares only the blueprint's 'place that changed over time' frame with the official history passages, not any setting or facts.",
+  "Revised 2026-12-20 after independent review: RC-P604 paragraphs 4, 5, 6 and 8 hedged as noted in the RC-P604 entry above (ship limit after 1790, Edo missions after 1790, Kaitai Shinsho's source, land buy-back timing). Metrics recomputed with textstat on the revised numbered paragraphs; the heuristic FK figure was not recomputed (blueprint levels.py not available in this session)."
+ ],
+ "passages": [
+  {
+   "id": "RC-P603",
+   "title": "Ashes of Soldiers",
+   "sourceMeta": "Poem · Walt Whitman, \"Ashes of Soldiers,\" in *Leaves of Grass* (Philadelphia: David McKay, 1891-92). First published, without its opening and closing lines about ashes, as \"Hymn of Dead Soldiers\" in *Drum-Taps* (New York, 1865); expanded and retitled in 1871. Public domain in the U.S. Text from Project Gutenberg eBook #1322, *Leaves of Grass* (https://www.gutenberg.org/ebooks/1322), retrieved from the GITenberg mirror (https://raw.githubusercontent.com/GITenberg/Leaves-of-Grass_1322/master/1322.txt) and checked against the copy in the NLTK Gutenberg corpus. Lines that the source wraps are rejoined; the source's double hyphens are printed as dashes. The glossary is DrillMaster's.",
+   "body": "Walt Whitman first wrote this poem in 1865, at the end of the American Civil War, and revised it in later years. In it, the speaker remembers the soldiers of both armies who died in the war.\n\nAshes of Soldiers\nby Walt Whitman\n\n     Ashes of soldiers South or North,\n     As I muse retrospective murmuring a chant in thought,\n     The war resumes, again to my sense your shapes,\n     And again the advance of the armies.\n\n 5   Noiseless as mists and vapors,\n     From their graves in the trenches ascending,\n     From cemeteries all through Virginia and Tennessee,\n     From every point of the compass out of the countless graves,\n     In wafted clouds, in myriads large, or squads of twos or threes or single ones they come,\n10   And silently gather round me.\n\n     Now sound no note O trumpeters,\n     Not at the head of my cavalry parading on spirited horses,\n     With sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!\n     My handsome tan-faced horsemen! what life, what joy and pride,\n15   With all the perils were yours.)\n\n     Nor you drummers, neither at reveille at dawn,\n     Nor the long roll alarming the camp, nor even the muffled beat for burial,\n     Nothing from you this time O drummers bearing my warlike drums.\n\n     But aside from these and the marts of wealth and the crowded promenade,\n20   Admitting around me comrades close unseen by the rest and voiceless,\n     The slain elate and alive again, the dust and debris alive,\n     I chant this chant of my silent soul in the name of all dead soldiers.\n\n     Faces so pale with wondrous eyes, very dear, gather closer yet,\n     Draw close, but speak not.\n\n25   Phantoms of countless lost,\n     Invisible to the rest henceforth become my companions,\n     Follow me ever—desert me not while I live.\n\n     Sweet are the blooming cheeks of the living—sweet are the musical voices sounding,\n     But sweet, ah sweet, are the dead with their silent eyes.\n\n30   Dearest comrades, all is over and long gone,\n     But love is not over—and what love, O comrades!\n     Perfume from battle-fields rising, up from the foetor arising.\n\n     Perfume therefore my chant, O love, immortal love,\n     Give me to bathe the memories of all dead soldiers,\n35   Shroud them, embalm them, cover them all over with tender pride.\n\n     Perfume all—make all wholesome,\n     Make these ashes to nourish and blossom,\n     O love, solve all, fructify all with the last chemistry.\n\n     Give me exhaustless, make me a fountain,\n40   That I exhale love from me wherever I go like a moist perennial dew,\n     For the ashes of all dead soldiers South or North.\n\nretrospective: looking back on the past\ncarbines: short rifles carried by soldiers on horseback\nreveille: a drum or bugle call that wakes soldiers in the morning\nlong roll: a drumbeat that calls soldiers to arms\nmarts: markets\npromenade: a public walkway\nelate: joyful\nfoetor: a foul smell\nfructify: to make fruitful\nexhaustless: never used up\nperennial: lasting through the years"
+  },
+  {
+   "id": "RC-P604",
+   "title": "The Island That Disappeared",
+   "sourceMeta": "Original DrillMaster passage (informational, history of a place that changed over time: the Dejima trading post at Nagasaki, Japan), written by Claude for Diagnostic 1 Set E4. Real-world facts and sources are in this batch's factCheck notes.",
+   "body": "1 Visitors who walk through the reconstructed warehouses of Dejima, in the middle of the Japanese port city of Nagasaki, are often puzzled to learn that they are standing on an island. Busy streets and modern buildings now surround it on every side. Yet for more than two centuries this small, fan-shaped patch of ground was surrounded by the sea, and it served as the narrow passage through which Japan conducted almost all of its official dealings with Europe. The history of Dejima is the history of a place whose purpose changed repeatedly: it was built to keep foreigners at a distance, it became an unexpected channel for foreign ideas, it disappeared into the expanding city, and it has finally been rebuilt as a monument to its own past.\n\n2 The island was created in the 1630s, when the Tokugawa shogunate, the military government that ruled Japan, was growing suspicious of the Portuguese merchants who traded at Nagasaki. Japanese officials associated the Portuguese with Christian missionaries, whose teachings the government had come to regard as a threat to its authority. Rather than banning the merchants outright, the shogunate ordered workers to construct an artificial island in the harbor, completed in 1636, where the Portuguese could be housed apart from the local population. The finished island covered roughly fifteen thousand square meters and was joined to the shore by a single small bridge.\n\n3 The arrangement did not last. After a rebellion in which many of the participants were Christians, the shogunate expelled the Portuguese from Japan entirely in 1639, leaving the island empty. Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima. The Dutch were Protestant traders rather than missionaries, and the government judged that their commerce could be permitted as long as it was confined to a place where it could be watched closely.\n\n4 Confinement was precisely what the Dutch experienced. Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki. Most dealings passed through officials and licensed interpreters, and even the number of Company ships allowed to arrive declined over time, to two a year from 1715 and, for some years after 1790, to only one. The Company nevertheless accepted these conditions, because the trade was valuable. Japanese copper, the most important export, was shipped onward to markets across Asia, while the Dutch brought in sugar, silk, spices, and European goods such as glassware, books, and scientific instruments.\n\n5 Contact with the government in Edo, the shogun's capital, was equally controlled. The head of the trading post was required to make the long journey to Edo to present gifts and pay his respects, every year for about a century and a half, and less often after 1790. These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.\n\n6 It was on Dejima itself, however, that the barrier began to turn into a bridge. The interpreters whose job was to monitor the Dutch had to learn the Dutch language, and in doing so they gained access to Dutch books on medicine, astronomy, and geography. Over the following decades, their knowledge spread to scholars elsewhere in Japan, giving rise to a movement known as rangaku, or \"Dutch learning.\" In 1774 a group of Japanese physicians published a translation of a Dutch-language anatomy text, a work that drew wide attention to European medical knowledge. Half a century later, the German physician Philipp Franz von Siebold, who arrived at the trading post in 1823, opened a school on the outskirts of Nagasaki where Japanese students studied European medicine.\n\n7 The island's special position ended almost as abruptly as it had begun. In the 1850s, under pressure from Western powers, Japan signed treaties that opened additional ports to foreign trade, and by 1859 Dejima was no longer the sole Dutch trading post. Without its monopoly, the island lost its reason to exist. In the late 1800s, the river beside it was widened and the old bridge was torn down, and harbor improvements gradually filled in the water around it. By the early twentieth century, the island had been absorbed into the city, and the outline of its fan shape could no longer be traced.\n\n8 Bringing Dejima back presented several difficulties. The original buildings had vanished, the shoreline lay buried beneath streets, and much of the land had passed into private hands. In 1996 the city of Nagasaki began a full-scale restoration. By 2001 it had finished buying back the privately owned land, a process begun decades earlier, and it relied on excavations and surviving historical records to reconstruct buildings on their original sites. Excavations also revealed where the old bridge had stood, and in 2017 a modern footbridge was completed at that location, connecting Dejima to the city by its historic entrance for the first time in about 130 years.\n\n9 Today, the restored island no longer controls anything. Its warehouses hold exhibits rather than copper, and its gate now welcomes visitors instead of turning them away. In a sense, Dejima has reversed its original purpose: a site designed to limit what outsiders could see of Japan now invites visitors from around the world to see how that limitation once worked."
+  }
+ ],
+ "questions": [
+  {
+   "id": "ELA-RC-615",
+   "subject": "ELA",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-MI",
+    "RC-INF"
+   ],
+   "passageId": "RC-P603",
+   "stem": "Which statement best describes how lines 1–4 begin to develop a central idea of the poem?",
+   "solutionExplanation": "Lines 1 to 4 set up the situation of the whole poem. The speaker names the \"Ashes of soldiers South or North\" (line 1), the dead of both armies, and says that as he looks back, \"The war resumes, again to my sense your shapes\" (line 3). The war returns only in his mind, through memory. The rest of the poem builds on this: the dead \"silently gather round\" him (line 10), and he asks them to stay. So the first stanza introduces the idea that remembering brings the dead of both sides back to the speaker.\n\nTutor tip: Have the student find the verb in line 2 that tells what the speaker is doing (\"muse\"). Ask whether the war in line 3 is happening in the world or in his thoughts.",
+   "commonTrap": "Students choose the renewed-fighting choice because line 3 says \"The war resumes.\" The phrase \"to my sense\" shows that the war resumes in the speaker's memory, not on a real battlefield.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 1 Item 1",
+    "skill": "Explain how the opening stanza of a poem helps establish a central idea of the poem.",
+    "olderPrinting": "2018-2019 Form B Item 38"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 1-1 asks how a poem's first stanza helps establish a central idea. Same skill on a different public-domain poem (Whitman). Loose: the stem is a question rather than a sentence completion, the stanza is four lines, and each distractor misreads a specific phrase of our stanza (\"The war resumes,\" \"advance of the armies,\" \"muse retrospective\"). Key position and relative length differ from the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 15,
+    "set": "E3",
+    "position": 15,
+    "difficulty": "medium",
+    "blueprintSkill": "R-CI-PART: how a paragraph, section, set of details or lines conveys or develops a central idea"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-615-a",
+     "label": "A",
+     "text": "They show the speaker's memory bringing back the dead of both armies, so that the war seems present again.",
+     "isCorrect": true,
+     "explanation": "Correct. \"Ashes of soldiers South or North\" (line 1) names the dead of both armies, and \"As I muse retrospective\" (line 2) shows that the speaker is remembering. The war \"resumes\" only \"to my sense\" (line 3)."
+    },
+    {
+     "id": "ELA-RC-615-b",
+     "label": "B",
+     "text": "They announce that the fighting between the North and the South is about to break out again after a long peace.",
+     "isCorrect": false,
+     "explanation": "Incorrect. This reads \"The war resumes\" (line 3) as a real event. The words \"to my sense\" place the war in the speaker's thoughts, and the soldiers he sees are already dead."
+    },
+    {
+     "id": "ELA-RC-615-c",
+     "label": "C",
+     "text": "They present the speaker as a commander who is preparing his army to march forward into a new battle.",
+     "isCorrect": false,
+     "explanation": "Incorrect. \"The advance of the armies\" (line 4) is something the speaker sees again in memory. Nothing in the stanza shows him giving orders or preparing troops for battle."
+    },
+    {
+     "id": "ELA-RC-615-d",
+     "label": "D",
+     "text": "They suggest that the speaker has nearly forgotten the war and is struggling to picture the faces of the soldiers.",
+     "isCorrect": false,
+     "explanation": "Incorrect. \"Muse retrospective\" means he is looking back, not that he is forgetting. The shapes of the soldiers come back to him clearly, and later they \"gather round\" him (line 10)."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: A. Lines 1-4 match the Gutenberg #1322 text. Same skill as A Set 1 Item 1 (opening stanza and central idea); key and distractors differ from the source. Capitalized first letters of quoted fragments at sentence starts are accepted convention."
+   }
+  },
+  {
+   "id": "ELA-RC-616",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-ANL",
+    "RC-THE"
+   ],
+   "passageId": "RC-P603",
+   "stem": "Read lines 5–6 from the poem.\n\nNoiseless as mists and vapors,\nFrom their graves in the trenches ascending,\n\nWhat does the comparison to \"mists and vapors\" suggest about the dead soldiers?",
+   "solutionExplanation": "The comparison describes how the dead come to the speaker. Mist makes no sound and has no solid form, and it drifts upward. The lines that follow match these qualities: the soldiers rise \"From their graves,\" come \"In wafted clouds,\" and \"silently gather round\" the speaker (lines 6 to 10). The comparison shows them returning quietly, as spirits without bodies, and closing in around him.\n\nTutor tip: Ask the student to list two or three qualities of mist (sound, weight, direction of movement), then check which qualities the next four lines repeat.",
+   "commonTrap": "Students choose the fading choice because mist often thins and vanishes. In this poem the mist-like soldiers do the opposite: they come closer and \"gather round\" the speaker.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Passage Set 4 Item 1",
+    "skill": "Explain what a comparison in a poem conveys about the thing described.",
+    "olderPrinting": "2019-2020 Form A Item 19"
+   },
+   "matchType": "loose",
+   "originalityNote": "D 4-1 asks what a comparison in a poem is used to convey. Same skill on a different poem and comparison. Loose: our stem quotes the lines and asks what the comparison suggests about the dead; our comparison is about movement and form. Distractors come from misreadings of our lines (mist that fades, gun smoke, the count of graves). Key position differs from the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 16,
+    "set": "E3",
+    "position": 16,
+    "difficulty": "hard",
+    "blueprintSkill": "R-FIG: meaning or effect of a comparison, simile, personification or image"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-616-a",
+     "label": "A",
+     "text": "They are slowly fading from the speaker's memory, the way morning mist thins out and disappears.",
+     "isCorrect": false,
+     "explanation": "Incorrect. Mist can vanish, but the soldiers here grow closer. They \"silently gather round\" the speaker (line 10), and later he tells them to \"gather closer yet\" (line 23)."
+    },
+    {
+     "id": "ELA-RC-616-b",
+     "label": "B",
+     "text": "The battlefields where they died are still covered by the smoke of the guns that were fired there.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The vapors are the soldiers themselves, rising \"From their graves\" (line 6). The lines describe the dead, not smoke on a battlefield."
+    },
+    {
+     "id": "ELA-RC-616-c",
+     "label": "C",
+     "text": "They rise silently and without solid bodies, drifting up from their graves to surround the speaker.",
+     "isCorrect": true,
+     "explanation": "Correct. Mist is \"Noiseless\" and weightless and drifts upward, and the dead come \"ascending\" (line 6) to \"silently gather round\" him (line 10)."
+    },
+    {
+     "id": "ELA-RC-616-d",
+     "label": "D",
+     "text": "There are so many of them that they block the speaker's view of the living people around him.",
+     "isCorrect": false,
+     "explanation": "Incorrect. Line 8 mentions \"countless graves,\" but the comparison is about how the soldiers move, not their number, and nothing says they hide the living from him."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C. Stem lines 5-6 verbatim. Same skill as D Set 4 Item 1 (what a comparison conveys); key letter differs from the source key (A). Each distractor misreads our lines; explanations check out."
+   }
+  },
+  {
+   "id": "ELA-RC-617",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-TXT",
+    "RC-THE"
+   ],
+   "passageId": "RC-P603",
+   "stem": "The poem opens with \"Ashes of soldiers South or North\" (line 1) and closes with \"For the ashes of all dead soldiers South or North\" (line 41). What is the effect of repeating this phrase at the beginning and the end of the poem?",
+   "solutionExplanation": "The repeated phrase frames the poem. In line 1 the speaker names the dead of both armies as the subject of his musing. By line 41 he has turned to love and asks to become \"a fountain\" of it (line 39). The closing line says whom that love is for: \"all dead soldiers South or North.\" The repetition, with the added words \"For the\" and \"all dead,\" makes the whole poem an offering to every soldier who died, whichever side he fought on.\n\nTutor tip: Have the student compare line 1 and line 41 word by word and name what was added (\"For,\" \"the,\" \"all,\" \"dead\"). Then ask what the speaker is giving in the lines just before line 41.",
+   "commonTrap": "Students choose the unchanged-feelings choice because the same words open and close the poem. The repetition holds the subject steady while the speaker's response changes, from musing on the past to offering love.",
+   "pearsonSource": {
+    "form": "C",
+    "item": "Passage Set 4 Item 3",
+    "skill": "Explain how the repetition of a phrase at two points in a poem contributes to its meaning.",
+    "olderPrinting": "2022-2023 Form A Item 46"
+   },
+   "matchType": "loose",
+   "originalityNote": "C 4-3 asks how a phrase repeated at two points in a poem contributes to meaning. Same skill on a different poem. Loose: our repetition is a frame at the first and last lines with added words, and each distractor misreads our poem (unchanged feelings, blame, the war resuming). Key position differs from the writer's solve of the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 17,
+    "set": "E3",
+    "position": 17,
+    "difficulty": "hard",
+    "blueprintSkill": "R-POEM-FORM: effect of a poem's form, line break, repetition or italics on meaning"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item. 2026-12-20, after independent review: solution now names all the words line 41 adds (\"For the\" and \"all dead\"), not just \"all\"; tutor tip word list and originalityNote updated to match.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-617-a",
+     "label": "A",
+     "text": "It shows that the speaker's feelings about the dead soldiers stay exactly the same from the start of the poem to the end.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The subject stays the same, but the speaker's response changes. After \"But love is not over\" (line 31), he moves from musing on the past to asking to give out love."
+    },
+    {
+     "id": "ELA-RC-617-b",
+     "label": "B",
+     "text": "It frames the poem as an offering to the dead of both armies, so the speaker's final gift of love reaches every soldier.",
+     "isCorrect": true,
+     "explanation": "Correct. Line 1 names the dead of both sides, and line 41 says the speaker's love is \"For the ashes of all dead soldiers South or North.\""
+    },
+    {
+     "id": "ELA-RC-617-c",
+     "label": "C",
+     "text": "It reminds the reader that two regions fought the war, which explains why the speaker blames both sides for the deaths.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The phrase names both sides, but the speaker never blames anyone. He honors the dead \"with tender pride\" (line 35)."
+    },
+    {
+     "id": "ELA-RC-617-d",
+     "label": "D",
+     "text": "It signals that the speaker's memories have come full circle and that the war is about to begin again.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The war \"resumes\" only \"to my sense\" (line 3), in memory. Nothing at the end of the poem suggests a new war."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: B. Round 1: the solution said line 41 adds only the word 'all' (it adds 'For the' and 'all dead'); tutor tip and originalityNote had the same slip. Fixed in round 2 and rechecked. Same skill as C Set 4 Item 3; source key A by reviewer's solve, ours B."
+   }
+  },
+  {
+   "id": "ELA-RC-618",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-EV",
+    "RC-INF"
+   ],
+   "passageId": "RC-P603",
+   "stem": "The speaker hopes that the dead soldiers will stay with him for as long as he lives. Which lines best support this idea?",
+   "solutionExplanation": "The idea has two parts: the dead stay with the speaker, and they stay for the rest of his life. Lines 26 and 27 contain both. \"Henceforth\" means from now on, \"become my companions\" asks them to stay with him, and \"Follow me ever\" asks for always. The line continues \"desert me not while I live\" (line 27). The other lines show the dead arriving, coming near in the moment, or the speaker's love going out to others.\n\nTutor tip: Have the student underline the time words in each option (\"ascending,\" \"yet,\" \"henceforth,\" \"ever,\" \"wherever\") and ask which ones point to the rest of the speaker's life.",
+   "commonTrap": "Students choose lines 23 and 24 because \"gather closer yet\" and \"Draw close\" show the dead near the speaker. Those lines ask for closeness at this moment and say nothing about how long it lasts.",
+   "pearsonSource": {
+    "form": "B",
+    "item": "Passage Set 6 Item 2",
+    "skill": "Select the lines of a poem that best support a stated idea about the speaker.",
+    "olderPrinting": "2023-2024 Form A Item 19"
+   },
+   "matchType": "close",
+   "originalityNote": "B 6-2 asks which quoted lines support a stated idea about the speaker. Close: same structure (four quoted line groups with line numbers), new poem, a new idea about the speaker, and options drawn from our poem. The stem states the idea in its own sentence instead of the source's single-sentence frame. Key position differs from the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 18,
+    "set": "E3",
+    "position": 18,
+    "difficulty": "hard",
+    "blueprintSkill": "R-EVID: pick the sentence, detail or lines that best support a stated idea or claim"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-618-a",
+     "label": "A",
+     "text": "\"Noiseless as mists and vapors, / From their graves in the trenches ascending,\" (lines 5–6)",
+     "isCorrect": false,
+     "explanation": "Incorrect. These lines show the dead arriving, rising from their graves. They say nothing about how long the dead will stay."
+    },
+    {
+     "id": "ELA-RC-618-b",
+     "label": "B",
+     "text": "\"Faces so pale with wondrous eyes, very dear, gather closer yet, / Draw close, but speak not.\" (lines 23–24)",
+     "isCorrect": false,
+     "explanation": "Incorrect. The speaker asks the dead to come near now. Nothing in these lines extends that wish to the rest of his life."
+    },
+    {
+     "id": "ELA-RC-618-c",
+     "label": "C",
+     "text": "\"That I exhale love from me wherever I go like a moist perennial dew,\" (line 40)",
+     "isCorrect": false,
+     "explanation": "Incorrect. \"Wherever I go\" describes the speaker's love going out from him. The line is about what he gives, not about the dead staying with him."
+    },
+    {
+     "id": "ELA-RC-618-d",
+     "label": "D",
+     "text": "\"Invisible to the rest henceforth become my companions, / Follow me ever\" (lines 26–27)",
+     "isCorrect": true,
+     "explanation": "Correct. \"Henceforth\" (from now on), \"become my companions,\" and \"Follow me ever\" ask the dead to stay with him always."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: D. All four quoted line groups and line numbers verified against the poem. Same skill and structure as B Set 6 Item 2 (close); key differs from the source key. Choice D stops at 'Follow me ever', which keeps the stem's 'as long as he lives' from being a word match."
+   }
+  },
+  {
+   "id": "ELA-RC-619",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-ANL",
+    "RC-INF"
+   ],
+   "passageId": "RC-P603",
+   "stem": "Read lines 11–18 from the poem.\n\nNow sound no note O trumpeters,\nNot at the head of my cavalry parading on spirited horses,\nWith sabres drawn and glistening, and carbines by their thighs, (ah my brave horsemen!\nMy handsome tan-faced horsemen! what life, what joy and pride,\nWith all the perils were yours.)\n\nNor you drummers, neither at reveille at dawn,\nNor the long roll alarming the camp, nor even the muffled beat for burial,\nNothing from you this time O drummers bearing my warlike drums.\n\nWhat do these lines reveal about the speaker's point of view?",
+   "solutionExplanation": "The speaker tells the trumpeters to \"sound no note\" and the drummers that he wants \"Nothing from you this time.\" He refuses every kind of military sound, \"even the muffled beat for burial.\" The next stanza gives his reason: he will honor the dead with \"this chant of my silent soul\" (line 22). He still admires the horsemen (\"what life, what joy and pride\"), so he is not rejecting them. He believes that silence, not ceremony, is the right way to honor them.\n\nTutor tip: Ask the student to list every sound the speaker turns away in these lines, then find the word in line 22 that tells what he chooses instead.",
+   "commonTrap": "Students choose the longing-for-battle choice because the parenthesis praises the horsemen's \"life\" and \"joy.\" That praise is a memory of the dead; the lines themselves turn the music away, and nothing says the speaker wants to return to war.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 1 Item 5",
+    "skill": "Explain how specific lines of a poem convey the speaker's point of view.",
+    "olderPrinting": "2018-2019 Form B Item 46"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 1-5 asks how two quoted lines help convey the speaker's point of view. Same skill on a different poem. Loose: our stem quotes two stanzas and asks what they reveal, and the distractors misread our lines (shame, longing for battle, a grander ceremony). The key is not the longest choice, unlike the source, and its position differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 19,
+    "set": "E3",
+    "position": 19,
+    "difficulty": "hard",
+    "blueprintSkill": "R-POV-SPEAKER: how the poet or author develops the speaker's or narrator's point of view"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-619-a",
+     "label": "A",
+     "text": "He believes that the dead are best honored in silence, without even the music of a military funeral.",
+     "isCorrect": true,
+     "explanation": "Correct. He refuses trumpets and drums, \"even the muffled beat for burial,\" and chooses \"this chant of my silent soul\" (line 22)."
+    },
+    {
+     "id": "ELA-RC-619-b",
+     "label": "B",
+     "text": "He is ashamed of the cavalry and wishes he could forget the horsemen who fought in the war.",
+     "isCorrect": false,
+     "explanation": "Incorrect. He calls them \"my brave horsemen\" and praises their \"life\" and \"joy and pride.\" These are words of admiration, not shame."
+    },
+    {
+     "id": "ELA-RC-619-c",
+     "label": "C",
+     "text": "He misses the excitement of riding with the cavalry and wishes that he could return to the battlefield to feel it again.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The praise in the parenthesis remembers the dead horsemen. The speaker sends the trumpets and drums away and never asks to go back to war."
+    },
+    {
+     "id": "ELA-RC-619-d",
+     "label": "D",
+     "text": "He thinks that the soldiers deserve a far grander ceremony than any trumpeters or drummers could provide.",
+     "isCorrect": false,
+     "explanation": "Incorrect. He does not ask for something grander. He asks for silence: \"sound no note\" and \"Nothing from you this time.\""
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: A. Stem lines 11-18 verbatim. Same skill as A Set 1 Item 5 (quoted lines and the speaker's point of view). Tested D ('grander ceremony') hardest; it fails because the speaker asks for silence, as its explanation says. Key differs from the source key."
+   }
+  },
+  {
+   "id": "ELA-RC-620",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-THE",
+    "RC-INF"
+   ],
+   "passageId": "RC-P603",
+   "stem": "Read lines 37–38 from the poem.\n\nMake these ashes to nourish and blossom,\nO love, solve all, fructify all with the last chemistry.\n\nWhich belief of the speaker's is expressed most clearly through the word choice in these lines?",
+   "solutionExplanation": "The lines use the language of growth. \"Ashes,\" which stand for the remains of the dead, are asked to \"nourish and blossom,\" and love is asked to \"fructify,\" or make fruitful, everything. \"Chemistry\" names a change from one substance into another. Together the words express a belief that love can change the remains of the dead into something that feeds new life. The poem does not ask the living to forget: the stanza before asks to \"bathe the memories of all dead soldiers\" (line 34).\n\nTutor tip: Have the student sort the words in the two lines into words of death and words of life, then ask what the speaker wants love to do with the first group.",
+   "commonTrap": "Students choose the moving-on choice because \"nourish and blossom\" sounds like leaving grief behind. The speaker wants the memories kept and bathed in love (line 34), so the new life grows from the dead rather than replacing them.",
+   "pearsonSource": {
+    "form": "B",
+    "item": "Passage Set 6 Item 4",
+    "skill": "Explain what the word choice in quoted lines of a poem conveys about the speaker's belief.",
+    "olderPrinting": "2023-2024 Form A Item 21"
+   },
+   "matchType": "loose",
+   "originalityNote": "B 6-4 asks what the word choice in quoted lines conveys about a speaker's belief. Same skill on a different poem. Loose: the stem is a question in our own words, the lines are about growth, and each distractor misreads a word in our lines (\"blossom\" as forgetting, \"chemistry\" as science, the soldiers' cause). Key position differs from the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 20,
+    "set": "E3",
+    "position": 20,
+    "difficulty": "very hard",
+    "blueprintSkill": "R-WORD-EFFECT: effect of specific words or phrases on tone, mood or meaning"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-620-a",
+     "label": "A",
+     "text": "Memories of the dead should give way to new growth, so that the living can leave their grief behind them.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The words describe growth, but the speaker never asks anyone to let go of memory. He asks love to \"bathe the memories of all dead soldiers\" (line 34)."
+    },
+    {
+     "id": "ELA-RC-620-b",
+     "label": "B",
+     "text": "Science will one day be able to explain what happens to people after they die.",
+     "isCorrect": false,
+     "explanation": "Incorrect. \"Chemistry\" here names a change that love performs, not a scientific discovery, and the lines speak to \"love,\" not to scientists."
+    },
+    {
+     "id": "ELA-RC-620-c",
+     "label": "C",
+     "text": "Love can change the remains of the dead into something that gives new life.",
+     "isCorrect": true,
+     "explanation": "Correct. \"Ashes\" are asked to \"nourish and blossom,\" and love is asked to \"fructify,\" or make fruitful, \"all.\""
+    },
+    {
+     "id": "ELA-RC-620-d",
+     "label": "D",
+     "text": "The soldiers' sacrifice will be rewarded when the nation that they fought for grows strong again.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The poem honors the dead of both sides, \"South or North,\" and never mentions a nation's strength or a reward for either side."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C. Stem lines 37-38 verbatim; line 34 reference in the explanations correct. Same skill as B Set 6 Item 4 (word choice and the speaker's belief); key differs from the source key (A). Key is the shortest choice."
+   }
+  },
+  {
+   "id": "ELA-RC-621",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "INDY-DND",
+   "tags": [
+    "RC-THE",
+    "RC-EV"
+   ],
+   "passageId": "RC-P603",
+   "stem": "The poem develops two themes: that remembering the dead keeps them present among the living, and that love can turn loss into something sweet and life-giving. Sort the four quotations by the theme each one best supports.",
+   "solutionExplanation": "Two quotations show the dead made present by memory. In line 3 the war and the soldiers' \"shapes\" return \"to my sense\" as the speaker remembers, and in line 20 the dead are \"around me,\" close to the speaker though \"unseen by the rest.\" Two quotations show love changing loss. In line 32 love turns the \"foetor,\" the stench of the battlefields, into \"Perfume,\" and in line 40 the speaker's love goes out \"like a moist perennial dew,\" a lasting moisture that feeds growth.\n\nTutor tip: For each quotation, have the student ask: is something being brought back, or is something being changed into something new?",
+   "commonTrap": "Students put the line 32 quotation with the memory theme because \"rising\" echoes the soldiers \"ascending\" from their graves (line 6). What rises in line 32 is perfume from a foul smell, a change brought about by love, not the dead returning.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 1 Item 7",
+    "skill": "Sort quotations from a poem into two boxes by the theme each supports (drag-and-drop technology-enhanced item).",
+    "olderPrinting": "2025-2026 Form A Item 08"
+   },
+   "matchType": "close",
+   "originalityNote": "A 1-7 sorts quotations from a poem into two theme boxes. Close: same task (quotations sorted under two stated themes), new poem, our own two themes, and four quotations from our poem. Each theme has two boxes that accept its quotations in either order, so no ordering step is added.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 21,
+    "set": "E3",
+    "position": 21,
+    "difficulty": "very hard",
+    "blueprintSkill": "R-THEME: how a part, interaction or the speaker's thoughts develop a theme"
+   },
+   "timeToSolve": 180,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item. Revised 2026-12-20 after independent review: removed the poem-order step (the two boxes under each theme now accept either order, using the app's new zone groups); love theme reworded to \"something sweet and life-giving\" to fit line 32.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "dnd": {
+    "instruction": "Move each quotation into a box under the theme it supports. Each theme gets two quotations, in either order.",
+    "pool": [
+     {
+      "id": "q1",
+      "text": "\"Perfume from battle-fields rising, up from the foetor arising.\" (line 32)",
+      "explanation": "Love: love turns the \"foetor,\" a foul smell, into \"Perfume.\" Loss is changed into something sweet."
+     },
+     {
+      "id": "q2",
+      "text": "\"The war resumes, again to my sense your shapes,\" (line 3)",
+      "explanation": "Memory: as the speaker remembers, the soldiers' \"shapes\" return \"to my sense.\""
+     },
+     {
+      "id": "q3",
+      "text": "\"That I exhale love from me wherever I go like a moist perennial dew,\" (line 40)",
+      "explanation": "Love: the speaker's love goes out like dew, a lasting moisture that helps things grow."
+     },
+     {
+      "id": "q4",
+      "text": "\"Admitting around me comrades close unseen by the rest and voiceless,\" (line 20)",
+      "explanation": "Memory: the dead are present \"around me,\" close to the speaker though \"unseen by the rest.\""
+     }
+    ],
+    "zones": [
+     {
+      "id": "z1",
+      "prompt": "Remembering the dead keeps them present among the living"
+     },
+     {
+      "id": "z2",
+      "prompt": "Remembering the dead keeps them present among the living"
+     },
+     {
+      "id": "z3",
+      "prompt": "Love can turn loss into something sweet and life-giving"
+     },
+     {
+      "id": "z4",
+      "prompt": "Love can turn loss into something sweet and life-giving"
+     }
+    ],
+    "correctMapping": {
+     "z1": "q2",
+     "z2": "q4",
+     "z3": "q1",
+     "z4": "q3"
+    },
+    "solutionExplanation": "Two quotations show the dead made present by memory. In line 3 the war and the soldiers' \"shapes\" return \"to my sense\" as the speaker remembers, and in line 20 the dead are \"around me,\" close to the speaker though \"unseen by the rest.\" Two quotations show love changing loss. In line 32 love turns the \"foetor,\" the stench of the battlefields, into \"Perfume,\" and in line 40 the speaker's love goes out \"like a moist perennial dew,\" a lasting moisture that feeds growth.\n\nTutor tip: For each quotation, have the student ask: is something being brought back, or is something being changed into something new?",
+    "zoneGroups": [
+     [
+      "z1",
+      "z2"
+     ],
+     [
+      "z3",
+      "z4"
+     ]
+    ]
+   },
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: z1/z2 lines 3 and 20, z3/z4 lines 32 and 40. Round 1: the earlier/later sub-boxes added an ordering step absent from A Set 1 Item 7 and scored a correct sort in the wrong order as 0; line 32 fit 'a source of new life' only indirectly. Round 2: zoneGroups (commit 2b18874, logic and src/test/indyDndGroups.test.ts checked, 5 tests pass) removes the ordering step, and the love theme now reads 'something sweet and life-giving'. All four quotations verbatim with correct line numbers."
+   }
+  },
+  {
+   "id": "ELA-RC-622",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-MI",
+    "RC-INF"
+   ],
+   "passageId": "RC-P604",
+   "stem": "How does paragraph 6 help develop a central idea of the passage?",
+   "solutionExplanation": "A central idea of the passage, stated at the end of paragraph 1, is that Dejima's purpose changed again and again: it was \"built to keep foreigners at a distance\" but \"became an unexpected channel for foreign ideas.\" Paragraph 6 develops the second half of that idea. It opens with \"the barrier began to turn into a bridge\" and then traces the steps: the interpreters had to learn Dutch, their knowledge \"spread to scholars elsewhere in Japan,\" and later Siebold taught European medicine near Nagasaki.\n\nTutor tip: Have the student read the last sentence of paragraph 1 and match one of its four stages to paragraph 6.",
+   "commonTrap": "Students choose the interpreters choice because the paragraph says the barrier \"began to turn into a bridge.\" The bridge is the flow of knowledge, and the paragraph never says the interpreters stopped watching the Dutch.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 4 Item 5",
+    "skill": "Explain how one paragraph of an informational passage contributes to a central idea of the passage.",
+    "olderPrinting": "2018-2019 Form A Item 22"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 4-5 asks how one paragraph contributes to a central idea. Same skill on a new passage (Dejima). Loose: the stem is a question, the paragraph is about the spread of knowledge, and each distractor misreads our paragraph (secret encouragement, a ranking of Siebold against trade, interpreters who stop their work). Key position differs from the writer's solve of the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 22,
+    "set": "E4",
+    "position": 22,
+    "difficulty": "hard",
+    "blueprintSkill": "R-CI-PART: how a paragraph, section, set of details or lines conveys or develops a central idea"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-622-a",
+     "label": "A",
+     "text": "It shows that the shogunate secretly encouraged Japanese scholars to study European science while it publicly restricted the Dutch.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The paragraph never says the government encouraged this study. It describes the interpreters as the people \"whose job was to monitor the Dutch\"; they learned Dutch to do that job, not as part of a secret plan."
+    },
+    {
+     "id": "ELA-RC-622-b",
+     "label": "B",
+     "text": "It explains how a place meant to limit contact with Europeans instead became a route by which European knowledge entered Japan.",
+     "isCorrect": true,
+     "explanation": "Correct. \"The barrier began to turn into a bridge\": the interpreters' Dutch opened \"Dutch books on medicine, astronomy, and geography,\" and the knowledge spread through rangaku and Siebold's school."
+    },
+    {
+     "id": "ELA-RC-622-c",
+     "label": "C",
+     "text": "It argues that Siebold's school did more for Japan than the trade in copper, sugar, and silk that the Company carried on.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The paragraph describes the school but never compares its value with the trade in paragraph 4."
+    },
+    {
+     "id": "ELA-RC-622-d",
+     "label": "D",
+     "text": "It suggests that the interpreters stopped watching the Dutch once they became interested in the books the Dutch had brought.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The paragraph says the interpreters gained access to books \"in doing so,\" that is, while doing their job. It does not say they gave up monitoring."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: B. Paragraph 6 claims checked (Kaitai Shinsho 1774, Siebold at Dejima 1823 and the Narutaki school on the outskirts of Nagasaki from 1824). Same skill as A Set 4 Item 5 (paragraph and central idea); source key A by reviewer's solve, ours B."
+   }
+  },
+  {
+   "id": "ELA-RC-623",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-TXT",
+    "RC-INF"
+   ],
+   "passageId": "RC-P604",
+   "stem": "What is the most likely reason the author mentions, in paragraph 4, that the number of Company ships allowed to arrive \"declined over time\"?",
+   "solutionExplanation": "Paragraph 4 opens with its main point: \"Confinement was precisely what the Dutch experienced.\" The ship limits come in a list of controls (townspeople barred, merchants kept from the city, dealings run through officials and interpreters). The word \"allowed\" shows that the limit came from the Japanese side. The next sentence adds that the Company \"nevertheless accepted these conditions.\" The detail shows how tightly the government held the Dutch presence while the trade went on.\n\nTutor tip: Have the student read the sentence before and after the detail and name the paragraph's main point in one word (\"confinement\").",
+   "commonTrap": "Students choose the losing-interest choice because fewer ships arrived. The passage says the number of ships \"allowed\" to arrive declined, so the limit was set by the government, and the Company kept trading.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Passage Set 3 Item 2",
+    "skill": "Explain why the author of an informational passage includes particular details in a paragraph.",
+    "olderPrinting": "2023-2024 Form A Item 53"
+   },
+   "matchType": "loose",
+   "originalityNote": "D 3-2 asks why the author includes particular details in a paragraph. Same skill on a new passage. Loose: our detail is a fact about trade limits, the stem quotes the phrase, and each distractor misreads our paragraph (who set the limit, the end of trade, the island's size). Key position differs from the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 23,
+    "set": "E4",
+    "position": 23,
+    "difficulty": "hard",
+    "blueprintSkill": "R-PURPOSE: why the author includes a detail, quotation or word"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-623-a",
+     "label": "A",
+     "text": "to show that the Dutch were gradually losing interest in trading with Japan after the move to Dejima",
+     "isCorrect": false,
+     "explanation": "Incorrect. The passage says the number of ships \"allowed\" to arrive declined. The limit came from the government, and the Company \"accepted these conditions, because the trade was valuable.\""
+    },
+    {
+     "id": "ELA-RC-623-b",
+     "label": "B",
+     "text": "to explain why the trade in Japanese copper had come to an end by the time the treaties were signed",
+     "isCorrect": false,
+     "explanation": "Incorrect. The passage never says the copper trade ended. Copper remained \"the most important export,\" and the trading post's role ended because of the treaties in paragraph 7."
+    },
+    {
+     "id": "ELA-RC-623-c",
+     "label": "C",
+     "text": "to illustrate how tightly the Japanese government limited the Dutch presence, even as the trade continued",
+     "isCorrect": true,
+     "explanation": "Correct. The ship limits appear in a list of controls that supports \"Confinement was precisely what the Dutch experienced,\" and the next sentence says the trade went on."
+    },
+    {
+     "id": "ELA-RC-623-d",
+     "label": "D",
+     "text": "to suggest that the island had become too small to store the goods that the Company's ships carried",
+     "isCorrect": false,
+     "explanation": "Incorrect. Paragraph 2 gives the island's size, but no sentence links its size to the number of ships."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C. Same skill as D Set 3 Item 2 (why the author includes a detail); key differs from the source key (D). Passage note: the 1790 one-ship limit is reported as reversed in 1799, so the paragraph 4 sentence needs a hedge, but the hedge keeps the quoted phrase 'declined over time' and does not change this item."
+   }
+  },
+  {
+   "id": "ELA-RC-624",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-TXT",
+    "RC-MI"
+   ],
+   "passageId": "RC-P604",
+   "stem": "Paragraph 8 first presents the difficulties of bringing Dejima back and then describes what the city did about them. What does this structure add to the passage?",
+   "solutionExplanation": "Paragraph 8 first names the problem: \"Bringing Dejima back presented several difficulties\" (the buildings had vanished, the shoreline was buried, the land was privately owned). Then it gives the city's response: buying back the land, rebuilding from \"excavations and surviving historical records,\" and placing a footbridge where the old bridge had stood. Following the difficulties with the city's steps shows that recovering the lost island was a deliberate, long effort, which develops the last stage of the history named in paragraph 1.\n\nTutor tip: Have the student list the difficulties in paragraph 8 in one column and the city's steps in another, then ask what the order (difficulties first, steps second) shows about the restoration.",
+   "commonTrap": "Students choose the excavation choice because the paragraph describes digging that found the old bridge. The excavations came after the city began the restoration in 1996; they were part of the solution, not the reason for starting it.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 4 Item 3",
+    "skill": "Explain how a problem-and-solution structure in one paragraph contributes to the development of ideas in an informational passage.",
+    "olderPrinting": "2018-2019 Form A Item 21"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 4-3 asks how a problem-and-solution structure in one paragraph develops ideas. Same skill on a new passage. Loose: our problem is restoring a vanished place, and each distractor misreads our paragraph (water as a requirement, owners' resistance, excavation as the cause). Key position and relative length differ from the writer's solve of the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 24,
+    "set": "E4",
+    "position": 24,
+    "difficulty": "hard",
+    "blueprintSkill": "R-TEXTSTRUCT: how an organizing pattern (sequence, chronology, problem and solution) develops ideas"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item. 2026-12-20, after independent review: new stem that describes the paragraph's order without naming problem and solution; key A reworded so it no longer claims each obstacle had its own answer; solution and tutor tip changed to match; choice A and C explanations updated to the hedged paragraph 8 wording (\"had finished buying back\").",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-624-a",
+     "label": "A",
+     "text": "By naming the obstacles to restoring Dejima and then the steps the city took to overcome them, it shows that recovering the island took sustained effort.",
+     "isCorrect": true,
+     "explanation": "Correct. The paragraph lists the vanished buildings, the buried shoreline and the private land, then the steps the city took: buying the land back (finished by 2001), rebuilding from records and excavations, and building the footbridge."
+    },
+    {
+     "id": "ELA-RC-624-b",
+     "label": "B",
+     "text": "By describing the buildings that had vanished, it shows that the restoration could not begin until the island was once again surrounded by water.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The paragraph never says water had to return first. The city began rebuilding in 1996 while the shoreline \"lay buried beneath streets.\""
+    },
+    {
+     "id": "ELA-RC-624-c",
+     "label": "C",
+     "text": "By explaining how the land passed into private hands, it shows that the owners tried to stop the city from restoring the island.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The paragraph says only that the city \"had finished buying back the privately owned land\" by 2001. It describes no resistance from the owners."
+    },
+    {
+     "id": "ELA-RC-624-d",
+     "label": "D",
+     "text": "By describing the discovery of the old bridge's location, it shows that this find was the main reason the city decided to restore Dejima.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The bridge site was found during the restoration, which began in 1996. The find was part of the solution, not its cause."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: A. Round 1: the stem reused a stock phrase from the A Set 4 Item 3 stem, and key A and the solution claimed a step answered each obstacle (nothing answers the buried shoreline). Both fixed in round 2; explanations match the hedged paragraph 8. Same skill as A Set 4 Item 3; source key D by writer's solve, ours A."
+   }
+  },
+  {
+   "id": "ELA-RC-625",
+   "subject": "ELA",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-EV",
+    "RC-INF"
+   ],
+   "passageId": "RC-P604",
+   "stem": "The Dutch East India Company was willing to give up much of its freedom in exchange for profit. Which sentence from the passage best supports this idea?",
+   "solutionExplanation": "The idea has two parts: what the Company gave up and what it gained. Only one sentence states both. In paragraph 4, after a list of restrictions, the author writes that the Company \"nevertheless accepted these conditions, because the trade was valuable.\" \"These conditions\" are the freedoms the Company lost (townspeople barred, merchants kept from the city, ships limited), and \"valuable\" is the profit. \"Accepted\" shows the Company made the exchange willingly. The other sentences describe the move to Dejima, a lost freedom with no gain, or the visits to Edo.\n\nTutor tip: Have the student restate the stem's idea in two halves (given up, gained) and check each option for both halves.",
+   "commonTrap": "Students choose the sentence about townspeople and merchants because a merchant who \"could rarely cross into Nagasaki\" has clearly lost freedom. That sentence shows only what the Company gave up; it says nothing about profit or why the Company stayed.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 4 Item 4",
+    "skill": "Select the sentence from an informational passage that best supports a stated idea about why a person or group succeeded or acted.",
+    "olderPrinting": "2018-2019 Form A Item 19"
+   },
+   "matchType": "close",
+   "originalityNote": "A 4-4 asks which quoted sentence best supports a stated idea. Close: same structure (four quoted sentences with paragraph numbers), new passage, a new idea about a company's motive, and options drawn from our passage. The stem states the idea in its own sentence. Key position and relative length differ from the writer's solve of the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 25,
+    "set": "E4",
+    "position": 25,
+    "difficulty": "medium",
+    "blueprintSkill": "R-EVID: pick the sentence, detail or lines that best support a stated idea or claim"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item. 2026-12-20, after independent review: new stem (giving up freedom in exchange for profit) so the key no longer restates the stem and the student must map \"these conditions\" to lost freedom and \"valuable\" to profit; solution, commonTrap and the A, B and C explanations rewritten to name that mapping. Key stays B.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-625-a",
+     "label": "A",
+     "text": "\"Two years later, officials ordered the Dutch East India Company, which had operated a trading post farther north at Hirado, to move its business to Dejima.\" (paragraph 3)",
+     "isCorrect": false,
+     "explanation": "Incorrect. This sentence tells how the Company came to Dejima. It names neither a lost freedom nor a profit."
+    },
+    {
+     "id": "ELA-RC-625-b",
+     "label": "B",
+     "text": "\"The Company nevertheless accepted these conditions, because the trade was valuable.\" (paragraph 4)",
+     "isCorrect": true,
+     "explanation": "Correct. \"These conditions\" are the lost freedoms listed just before it, and \"valuable\" is the profit the Company gained by accepting them."
+    },
+    {
+     "id": "ELA-RC-625-c",
+     "label": "C",
+     "text": "\"Ordinary townspeople were barred from the island, and the merchants themselves could rarely cross into Nagasaki.\" (paragraph 4)",
+     "isCorrect": false,
+     "explanation": "Incorrect. This sentence shows freedom the Company lost, but not the profit it gained in exchange."
+    },
+    {
+     "id": "ELA-RC-625-d",
+     "label": "D",
+     "text": "\"These visits were ceremonies of obedience, but they also gave curious Japanese officials and scholars a rare opportunity to question Europeans directly about the world beyond Japan.\" (paragraph 5)",
+     "isCorrect": false,
+     "explanation": "Incorrect. This sentence is about the journeys to Edo and what Japanese scholars gained from them, not about the Company's reason for staying."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: B. Round 1: the stem restated the key sentence nearly word for word, dropping the inference A Set 4 Item 4 requires. Round 2 stem (freedom given up for profit) makes the student map 'these conditions' to lost freedom and 'valuable' to profit; choice C is now a real trap. Source key C, ours B."
+   }
+  },
+  {
+   "id": "ELA-RC-626",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-MI",
+    "RC-SEQ"
+   ],
+   "passageId": "RC-P604",
+   "stem": "Which sentence best summarizes how Dejima stopped being an island?",
+   "solutionExplanation": "Paragraph 7 gives the process in order. First, treaties in the 1850s opened other ports, so by 1859 Dejima \"was no longer the sole Dutch trading post\" and \"lost its reason to exist.\" Next, in the late 1800s, the river was widened, the old bridge was torn down, and harbor work \"gradually filled in the water around it.\" Finally, by the early twentieth century, the island \"had been absorbed into the city.\" A good summary keeps this order and the main steps and leaves out side details.\n\nTutor tip: Have the student number the events in paragraph 7 (1, 2, 3) and check each choice against that order.",
+   "commonTrap": "Students choose the choice that starts with the harbor work because it names the right events. It puts them in the wrong order: the treaties came first, and the filling in came after.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 4 Item 7",
+    "skill": "Choose the sentence that best summarizes a sequence of steps described in an informational passage.",
+    "olderPrinting": "2018-2019 Form A Item 17"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 4-7 asks for the best summary of a set of steps. Same skill on a new passage (how an island became land). Loose: our steps are a historical process, and each distractor is a misreading of our paragraph (misordered steps, one step only, a jump to the restoration). The key is not the longest choice, unlike the source, and its position differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 26,
+    "set": "E4",
+    "position": 26,
+    "difficulty": "hard",
+    "blueprintSkill": "R-SUMMARY: best summary of a process, life cycle or section"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item. 2026-12-20, after independent review: choice C rewritten (\"by 1859\"; the 1996 step is now the start of the full-scale restoration) so it no longer states a false sequence after the paragraph 8 hedge.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-626-a",
+     "label": "A",
+     "text": "After harbor improvements filled in the water around Dejima, Japan signed treaties that opened other ports, and the island's bridge was torn down when the river beside it was widened.",
+     "isCorrect": false,
+     "explanation": "Incorrect. These are the right events in the wrong order. The treaties of the 1850s came first; the river work and the filling in came afterward."
+    },
+    {
+     "id": "ELA-RC-626-b",
+     "label": "B",
+     "text": "When the river beside Dejima was widened in the late 1800s, workers tore down the small bridge that had joined the island to the shore since the 1630s.",
+     "isCorrect": false,
+     "explanation": "Incorrect. This gives only one step of the process and leaves out why the island lost its purpose and how the water around it was filled in."
+    },
+    {
+     "id": "ELA-RC-626-c",
+     "label": "C",
+     "text": "Dejima lost its role as the only Dutch trading post by 1859, and in 1996 the city of Nagasaki began a full-scale restoration so that it could rebuild the island.",
+     "isCorrect": false,
+     "explanation": "Incorrect. The first part is accurate, but the second part jumps to the restoration in paragraph 8 instead of explaining how the island disappeared."
+    },
+    {
+     "id": "ELA-RC-626-d",
+     "label": "D",
+     "text": "Once treaties ended its role as the only Dutch trading post, Dejima lost its purpose, its bridge was removed, and harbor work slowly filled in the water around it.",
+     "isCorrect": true,
+     "explanation": "Correct. It keeps the order of paragraph 7: the treaties ended its role, the island \"lost its reason to exist,\" the old bridge was torn down, and harbor work filled in the water around it."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: D. Round 1: after the paragraph 8 hedge, choice C would have stated a false sequence (buy-back beginning in 1996) and said 'in 1859' where the passage says 'by 1859'. Rewritten in round 2 and rechecked against paragraphs 7 and 8. Same skill as A Set 4 Item 7; source key A, ours D."
+   }
+  },
+  {
+   "id": "ELA-RC-627",
+   "subject": "ELA",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "RC-TXT",
+    "RC-MI"
+   ],
+   "passageId": "RC-P604",
+   "stem": "The idea that the Japanese government kept contact with the Dutch under close control is shown mainly through which kind of detail in the passage?",
+   "solutionExplanation": "Several parts of the passage touch on the Dutch, so the question is which kind of detail carries this idea. Paragraphs 4 and 5 do: townspeople were \"barred from the island,\" the merchants \"could rarely cross into Nagasaki,\" the number of ships \"allowed\" to arrive was cut, and the head of the post was \"required to make the long journey to Edo.\" Each is a rule the government set. Details about trade goods, Dutch learning and the treaties show other ideas.\n\nTutor tip: Have the student test each choice by asking who, if anyone, is setting a limit in those details. Only one kind of detail always points to the government.",
+   "commonTrap": "Students choose the interpreters choice because paragraph 6 says the interpreters' job \"was to monitor the Dutch.\" The paragraph uses the interpreters to show knowledge spreading into Japan, not the government's control.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Passage Set 6 Item 7",
+    "skill": "Identify the kind of detail through which an informational passage mainly illustrates a stated idea.",
+    "olderPrinting": "2019-2020 Form B Item 57"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 6-7 asks through which kind of detail a passage mainly illustrates an idea. Same skill on a new passage. Loose: our idea is about government control, and each distractor names a real kind of detail in our passage that carries a different idea (trade goods, Dutch learning, the treaties). Key position differs from the source.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 27,
+    "set": "E4",
+    "position": 27,
+    "difficulty": "very hard",
+    "blueprintSkill": "R-ILLUS: how an idea is illustrated mainly (which kind of detail carries it)"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item. Revised 2026-12-20 after independent review: solution now quotes the passage's \"required to make the long journey to Edo\" in place of \"on a fixed schedule\", which the hedged paragraph 5 no longer supports.",
+   "createdAt": "2026-12-22T12:00:00Z",
+   "choices": [
+    {
+     "id": "ELA-RC-627-a",
+     "label": "A",
+     "text": "details about the copper the Dutch shipped out of Japan and the sugar, silk, spices, and books they brought in",
+     "isCorrect": false,
+     "explanation": "Incorrect. The trade goods in paragraph 4 show why the trade was \"valuable\" to the Company, not how the government limited it."
+    },
+    {
+     "id": "ELA-RC-627-b",
+     "label": "B",
+     "text": "details about how the interpreters learned Dutch and passed on what they read in Dutch books to scholars across Japan",
+     "isCorrect": false,
+     "explanation": "Incorrect. Paragraph 6 uses the interpreters to show knowledge spreading, \"the barrier began to turn into a bridge,\" not to show control."
+    },
+    {
+     "id": "ELA-RC-627-c",
+     "label": "C",
+     "text": "details about the treaties of the 1850s that opened other Japanese ports to foreign trade",
+     "isCorrect": false,
+     "explanation": "Incorrect. The treaties in paragraph 7 show the end of Dejima's special role, a loosening of control rather than an example of it."
+    },
+    {
+     "id": "ELA-RC-627-d",
+     "label": "D",
+     "text": "details about who could enter the island, how many ships could come, and when the post's head had to visit Edo",
+     "isCorrect": true,
+     "explanation": "Correct. Each of these is a rule set by the government: townspeople \"barred,\" ships \"allowed\" in smaller numbers, and required journeys to Edo (paragraphs 4 and 5)."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-ela-34",
+    "reviewedAt": "2026-12-20",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: D. Same skill as A Set 6 Item 7 (which kind of detail mainly illustrates an idea); source key C, ours D. Each distractor names a real kind of detail in the passage that carries a different idea. Round 2: after the paragraph 5 hedge, the solution's \"on a fixed schedule\" was no longer supported; it now quotes the passage's \"required to make the long journey to Edo\" (verbatim, paragraph 5). Rechecked all quotations against the edited passage."
+   }
+  }
+ ]
+}
