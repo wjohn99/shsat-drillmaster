@@ -5,54 +5,73 @@
     {
       "id": "MATH-ALG-002",
       "subject": "MATH",
-      "subtype": "MC4_A-D",
       "module": "1",
-      "stem": "Which of the following equations has the same solution as the equation 8x − 4 = 52?",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN",
+        "NUM-FR"
+      ],
+      "stem": "What value of x makes the equation −0.4(x + 5) = 22 true?",
       "choices": [
         {
-          "id": "MATH-ALG-002-v2-a",
+          "id": "MATH-ALG-002-v2-s-a",
           "label": "A",
-          "text": "8x + 4 = 56",
-          "isCorrect": false,
-          "explanation": "This comes from adding 4 to both sides but writing the left side as 8x + 4 instead of 8x. Its solution is 8x = 52, so x = 6.5, not 7."
-        },
-        {
-          "id": "MATH-ALG-002-v2-b",
-          "label": "B",
-          "text": "2x − 1 = 13",
+          "text": "−60",
           "isCorrect": true,
-          "explanation": "Correct. Dividing every term of 8x − 4 = 52 by 4 gives 2x − 1 = 13. Its solution is 2x = 14, so x = 7, the same as the original equation."
+          "explanation": "Correct. −0.4x − 2 = 22, so −0.4x = 24 and x = 24 ÷ (−0.4) = −60."
         },
         {
-          "id": "MATH-ALG-002-v2-c",
+          "id": "MATH-ALG-002-v2-s-b",
+          "label": "B",
+          "text": "−50",
+          "isCorrect": false,
+          "explanation": "This comes from writing −0.4 × 5 as +2 instead of −2. Then −0.4x = 20 and x = −50."
+        },
+        {
+          "id": "MATH-ALG-002-v2-s-c",
           "label": "C",
-          "text": "x/2 = 3",
+          "text": "−42.5",
           "isCorrect": false,
-          "explanation": "This matches subtracting 4 from 52 instead of adding it: 8x = 48, so x = 6. The solution of x/2 = 3 is 6, not 7."
+          "explanation": "This comes from multiplying only x by −0.4: −0.4x + 5 = 22, so −0.4x = 17 and x = −42.5."
         },
         {
-          "id": "MATH-ALG-002-v2-d",
+          "id": "MATH-ALG-002-v2-s-d",
           "label": "D",
-          "text": "2x − 4 = 13",
+          "text": "60",
           "isCorrect": false,
-          "explanation": "This divides 8x and 52 by 4 but leaves the −4 unchanged. Its solution is 2x = 17, so x = 8.5, not 7. Every term on both sides must be divided by 4."
+          "explanation": "This comes from dividing 24 by 0.4 instead of −0.4. A positive number divided by a negative number is negative."
         }
       ],
-      "tags": [
-        "ALG-LIN"
-      ],
+      "solutionExplanation": "Distribute −0.4 to both terms in the parentheses: −0.4x − 2 = 22. Add 2 to both sides: −0.4x = 24. Divide both sides by −0.4: x = −60. Check: −0.4(−60 + 5) = −0.4 × (−55) = 22.\n\nTutor tip: If the student chose B, have them say the sign of −0.4 × 5 before writing it; if C, have them draw an arrow from −0.4 to each term in the parentheses; if D, have them circle the negative sign on −0.4 before dividing.",
+      "commonTrap": "Students often write −0.4 × 5 as +2 instead of −2, which leads to −50 (choice B).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 27",
+        "skill": "Solve a linear equation in which a negative decimal multiplies a sum in parentheses: distribute, undo the constant, divide by the negative decimal."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 27: solve an equation in which a negative decimal multiplies a sum in parentheses, by distributing, undoing the constant term, and dividing by the negative decimal. This item keeps those three steps in the same order with its own decimal, constant and solution, and asks for the solution as a four-choice question instead of filling in each step, so its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
       "timeToSolve": 120,
+      "reviewStatus": "provisional",
       "createdAt": "2026-06-26T12:06:00Z",
-      "solutionExplanation": "First solve the given equation. Add 4 to both sides: 8x = 56. Divide both sides by 8: x = 7. Then find the choice whose solution is also 7. Dividing every term of 8x − 4 = 52 by 4 gives 2x − 1 = 13, which is choice B. Check: 2 × 7 − 1 = 14 − 1 = 13.",
-      "commonTrap": "Students divide 8x and 52 by 4 but forget to divide the −4 as well, which gives 2x − 4 = 13 (choice D). Dividing an equation by a number means dividing every term on both sides.",
+      "revisedBy": [
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21), edited in place at version 2. The earlier version 2 divided every term of 8x − 4 = 52 by 4, which drops two steps of Form A Math Item 27: distributing a negative decimal over a group and dividing by a negative decimal. New stem −0.4(x + 5) = 22 needs distribute, undo the constant, divide by −0.4, in that order; key −60 (A). Wrong answers from errors on these numbers: −50 (−0.4 × 5 written as +2), −42.5 (multiplies only x), 60 (divides by 0.4). Tags add NUM-FR. The earlier version 2 fixes (explanations added, no two choices with the same error) still hold. New choice IDs -v2-s-a to -v2-s-d, so exact-ID lookups never match the earlier version 2 choices (review displays still map old answers by letter, as for every rewrite). Pearson source, match label and originality note added. Earlier version 2 notes: Added solutionExplanation, commonTrap and per-choice explanations (the tracker version had none). Stem gets a question mark and consistent math spacing with a true minus sign. Old choice D (2x-3=10) solved to 6.5, the same as choice A, so it duplicated an error; replaced with 2x − 4 = 13 (x = 8.5), the divide-only-some-terms error. All four choice texts changed (spacing and minus signs, plus the new D), so all four get -v2 IDs. Key stays B (x = 7). Choice solutions are now 6.5, 7, 6, 8.5, all distinct.",
       "contentVersion": 2,
       "changeType": "substantive",
       "auditFindings": [
         "MATH:bank:MATH-ALG-002:1",
-        "MATH:bank:MATH-ALG-002:2"
+        "MATH:bank:MATH-ALG-002:2",
+        "SAME:bank:MATH-ALG-002:1"
       ],
-      "revisionNotes": "Added solutionExplanation, commonTrap and per-choice explanations (the tracker version had none). Stem gets a question mark and consistent math spacing with a true minus sign. Old choice D (2x-3=10) solved to 6.5, the same as choice A, so it duplicated an error; replaced with 2x − 4 = 13 (x = 8.5), the divide-only-some-terms error. All four choice texts changed (spacing and minus signs, plus the new D), so all four get -v2 IDs. Key stays B (x = 7). Choice solutions are now 6.5, 7, 6, 8.5, all distinct.",
-      "reviewStatus": "provisional"
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key A is −60; all three wrong answers recompute from their named errors on −0.4(x + 5) = 22. Steps match Form A Math Item 27 in order (distribute the negative decimal, undo the constant, divide by the negative decimal); loose is right for the format change; no choice equals a source tile value. Non-blocking: the revisionNotes claim that stored answers against the earlier version 2 choices can never match new content is too strong, because resolveOneChoiceId in src/lib/questionExplanation.ts falls back to the trailing letter; and the MATH:bank:MATH-ALG-002:1 and :2 ledger notes in math-bank.json still describe the superseded 8x − 4 = 52 content."
+      }
     },
     {
       "id": "MATH-ALG-004",
@@ -114,45 +133,52 @@
     {
       "id": "MATH-ALG-006",
       "subject": "MATH",
-      "module": "1",
+      "module": "2",
       "subtype": "MC4_A-D",
       "tags": [
         "ALG-LIN",
-        "APP-FIN"
+        "NUM-INT"
       ],
-      "stem": "Lena and Omar worked a total of 15 hours last week. Lena worked 3 more hours than Omar. Omar earns $12 per hour. How much did Omar earn last week?",
+      "stem": "Two consecutive even integers add up to −26. Subtract 5 from the lesser one, and add 3 to the greater one. What is the product of the two new numbers?",
       "choices": [
         {
-          "id": "MATH-ALG-006-v2-a",
+          "id": "MATH-ALG-006-v2-s-a",
           "label": "A",
-          "text": "$72",
-          "isCorrect": true,
-          "explanation": "Correct. If Omar worked h hours, then h + (h + 3) = 15, so 2h = 12 and h = 6. Omar earned 6 × $12 = $72."
+          "text": "119",
+          "isCorrect": false,
+          "explanation": "This comes from adding 2 to −26 instead of subtracting it: 2n = −24, so the integers are −12 and −10, the new numbers are −17 and −7, and (−17)(−7) = 119."
         },
         {
-          "id": "MATH-ALG-006-v2-b",
+          "id": "MATH-ALG-006-v2-s-b",
           "label": "B",
-          "text": "$90",
+          "text": "168",
           "isCorrect": false,
-          "explanation": "This splits the 15 hours evenly, 7.5 hours each, and 7.5 × $12 = $90. Lena worked 3 more hours than Omar, so their hours are not equal."
+          "explanation": "This is the product of the original integers, (−14)(−12) = 168. The 5 and the 3 were never applied."
         },
         {
-          "id": "MATH-ALG-006-v2-c",
+          "id": "MATH-ALG-006-v2-s-c",
           "label": "C",
-          "text": "$108",
-          "isCorrect": false,
-          "explanation": "This is Lena's pay: she worked 6 + 3 = 9 hours, and 9 × $12 = $108. The question asks about Omar, who worked fewer hours."
+          "text": "171",
+          "isCorrect": true,
+          "explanation": "Correct. The integers are −14 and −12. The new numbers are −19 and −9, and (−19)(−9) = 171."
         },
         {
-          "id": "MATH-ALG-006-v2-d",
+          "id": "MATH-ALG-006-v2-s-d",
           "label": "D",
-          "text": "$144",
+          "text": "187",
           "isCorrect": false,
-          "explanation": "This uses 12 hours for Omar. After subtracting 3 from 15, 2h = 12, so 12 is twice Omar's hours. Dividing by 2 gives 6 hours, not 12, and 12 × $12 = $144 is too much."
+          "explanation": "This applies the changes to the wrong integers: −14 + 3 = −11 and −12 − 5 = −17, and (−11)(−17) = 187. The lesser integer is −14."
         }
       ],
-      "solutionExplanation": "Let h be the number of hours Omar worked. Lena worked 3 more hours, so she worked h + 3 hours. Together they worked 15 hours: h + (h + 3) = 15. Combine like terms: 2h + 3 = 15. Subtract 3 from both sides: 2h = 12. Divide by 2: h = 6. Omar worked 6 hours and earned 6 × $12 = $72. Check: Lena worked 6 + 3 = 9 hours, and 6 + 9 = 15.",
-      "commonTrap": "Students reach 2h = 12 and use 12 as Omar's hours, getting $144. The 12 is the hours for two people with Lena's extra 3 hours removed, so divide by 2 to find Omar's 6 hours.",
+      "solutionExplanation": "Let n be the lesser integer. The next even integer is n + 2, so n + (n + 2) = −26. Then 2n + 2 = −26, 2n = −28 and n = −14. The integers are −14 and −12. The new numbers are −14 − 5 = −19 and −12 + 3 = −9, and (−19)(−9) = 171.\n\nTutor tip: If the student chose B, have them list each change from the second sentence before multiplying; if D, have them place −14 and −12 on a number line and say which is less; if A, have them check that their two integers add to −26.",
+      "commonTrap": "Students find −14 and −12 and multiply them right away, which gives 168 (choice B); both numbers must be changed first.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 14",
+        "skill": "Two integers a fixed step apart with a negative sum: solve, change each integer by a given amount, then multiply the results."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 14: two integers a fixed step apart have a given negative sum; write one in terms of the other, solve, change each integer by a given amount, then multiply the two results. This item keeps those steps in the same order with consecutive even integers, its own sum and its own changes (the lesser number decreases and the greater increases), and asks it as a four-choice question whose wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
       "reviewStatus": "provisional",
       "originalAuthor": "Jed Levine",
       "trackerReviewer": "BA",
@@ -160,14 +186,22 @@
         "Jed Levine",
         "Claude"
       ],
-      "revisionNotes": "Grade 8 scope rewrite. Version 1 (If x + y = 15 and x − y = 3, what is xy?) is a formal pair of simultaneous equations and stays preserved in its source batch. Version 2 is a sum/difference story solved with one variable: h + (h + 3) = 15 gives h = 6, and Omar earns 6 × $12 = $72. Objective changes from solving a system to writing and solving a one-variable equation from a story, so tags change from ALG-SYS to ALG-LIN (primary) and APP-FIN. Distractors come from named errors: even split ($90), answering for Lena ($108), and stopping at 2h = 12 ($144). New stem, choices, key and solution; all choices have -v2 IDs. Module stays 1 (one equation, two steps, then one multiplication). Clears the bank hold at clearedByContentVersion 2.",
       "createdAt": "2026-10-11T12:00:00Z",
+      "revisionNotes": "Strict same-skill rewrite (Dec 21), edited in place at version 2. The earlier version 2 (an hours-and-pay story) solved a sum with a fixed difference and then applied one rate to one number, which drops Form A Math Item 14's steps of changing both values and multiplying them, and its negative values. New item: two consecutive even integers with sum −26 (−14 and −12); subtract 5 from the lesser and add 3 to the greater; product (−19)(−9) = 171, key C. Wrong answers: 119 (2n = −24 sign slip), 168 (changes never applied), 187 (changes applied to the wrong integers). Tags ALG-LIN and NUM-INT; APP-FIN removed because there is no money. Still one equation in one variable, so it stays in Grade 8 scope and keeps changeType scope-rewrite and the hold clearance at version 2. New choice IDs -v2-s-a to -v2-s-d, so exact-ID lookups never match the earlier version 2 choices (review displays still map old answers by letter, as for every rewrite). Module 2 (solve, change both numbers, multiply). Labeled loose. Pearson source, match label and originality note added. Earlier version 2 notes: Grade 8 scope rewrite. Version 1 (If x + y = 15 and x − y = 3, what is xy?) is a formal pair of simultaneous equations and stays preserved in its source batch. Version 2 is a sum/difference story solved with one variable: h + (h + 3) = 15 gives h = 6, and Omar earns 6 × $12 = $72. Objective changes from solving a system to writing and solving a one-variable equation from a story, so tags change from ALG-SYS to ALG-LIN (primary) and APP-FIN. Distractors come from named errors: even split ($90), answering for Lena ($108), and stopping at 2h = 12 ($144). New stem, choices, key and solution; all choices have -v2 IDs. Module stays 1 (one equation, two steps, then one multiplication). Clears the bank hold at clearedByContentVersion 2.",
       "contentVersion": 2,
       "changeType": "scope-rewrite",
       "auditFindings": [
         "MATH:bank:MATH-ALG-006:1",
-        "SCOPE:bank:MATH-ALG-006"
-      ]
+        "SCOPE:bank:MATH-ALG-006",
+        "SAME:bank:MATH-ALG-006:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 3,
+        "notes": "Key C is 171; 119, 168 and 187 recompute from their named errors. Steps match Form A Math Item 14 in order. Round 1 fixes applied: matchType loose (numeric entry to four-choice), Module 2 (solve, change both numbers, multiply), and the choice-ID sentence in revisionNotes corrected. No choice equals a source value."
+      }
     },
     {
       "id": "MATH-ALG-106",
@@ -233,39 +267,62 @@
       "tags": [
         "ALG-LIN"
       ],
-      "stem": "The sum of two numbers is 50. Three times the smaller number is 10 more than the larger number. What is the larger number?",
+      "stem": "Tank A holds 4 times as much water as Tank B. Then 9 liters of water are pumped from Tank A into Tank B. After that, Tank A holds 12 more liters than Tank B. How many liters of water did Tank A hold at first?",
       "ee": {
         "instruction": "Enter your answer as a number.",
         "acceptableAnswers": [
-          "35",
-          "35.0"
+          "40",
+          "40.0"
         ]
       },
       "commonWrongAnswers": [
         {
-          "answer": "15",
-          "explanation": "This is the smaller number. The question asks for the larger number, 50 − 15 = 35."
+          "answer": "28",
+          "explanation": "This comes from taking the 9 liters out of Tank A but not adding them to Tank B: 4b − 9 = b + 12, so 3b = 21, b = 7 and 4b = 28."
         },
         {
-          "answer": "40",
-          "explanation": "This comes from writing 3s + 10 = 50 − s, which says the larger number is the one that is 10 more. Then 4s = 40 gives s = 10 and a larger number of 50 − 10 = 40. The stem says three times the smaller number is the one that is 10 more."
+          "answer": "16",
+          "explanation": "This comes from ignoring the 9 liters that were pumped: 4b = b + 12, so b = 4 and 4b = 16."
+        },
+        {
+          "answer": "10",
+          "explanation": "This is how much Tank B held at first. Tank A held 4 times as much."
+        },
+        {
+          "answer": "31",
+          "explanation": "This is how much Tank A holds after the pumping, 40 − 9 = 31. The question asks how much it held at first."
         }
       ],
-      "solutionExplanation": "Let s be the smaller number. The two numbers add to 50, so the larger number is 50 − s. Three times the smaller number is 10 more than the larger number: 3s = (50 − s) + 10. Simplify the right side: 3s = 60 − s. Add s to both sides: 4s = 60, so s = 15. The larger number is 50 − 15 = 35. Check: 3 × 15 = 45, which is 10 more than 35.",
-      "commonTrap": "\"Three times the smaller number is 10 more than the larger number\" means 3s = (50 − s) + 10. Students who write 3s + 10 = 50 − s reverse the relationship and get 40.",
+      "solutionExplanation": "Let b be the number of liters Tank B held at first, so Tank A held 4b liters. After 9 liters move, Tank A holds 4b − 9 and Tank B holds b + 9. Tank A now holds 12 more liters than Tank B: 4b − 9 = (b + 9) + 12, so 4b − 9 = b + 21. Subtract b from both sides and add 9 to both sides: 3b = 30, so b = 10. Tank A held 4 × 10 = 40 liters. Check: after the pumping, Tank A holds 31 liters and Tank B holds 19, and 31 − 19 = 12.\n\nTutor tip: If the student entered 28, have them write each tank's amount after the pumping on its own line; if 10 or 31, have them underline what the question asks for (Tank A, at first); if 16, have them say how the pumping changes each tank.",
+      "commonTrap": "Students subtract the 9 liters from Tank A but forget to add them to Tank B, which gives 28.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 8",
+        "skill": "One quantity is a multiple of another; an amount moves from the larger to the smaller, after which the larger exceeds the smaller by a given amount; find the larger starting amount."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 8: one quantity is a whole-number multiple of another; an amount moves from the larger to the smaller, after which the larger exceeds the smaller by a given amount. Write the starting relation, write the relation after the move (both quantities change), substitute, solve, and find the larger starting amount. This item keeps those steps in the same order with two water tanks, its own multiple, amount moved and difference, as a numeric entry, with wrong answers from errors on its own numbers. Labeled loose because the presentation differs: the source walks the steps with drop-downs, and this item is one numeric entry.",
       "reviewStatus": "provisional",
       "originalAuthor": "Jed Levine",
       "revisedBy": [
         "Jed Levine",
         "Claude"
       ],
-      "revisionNotes": "Tags: ALG-SYS removed; ALG-LIN is now the only tag. The solution, common trap and the explanation for wrong answer 40 used two variables and substitution (s + L = 50, 3s = L + 10), which taught a systems route. Rewritten in one variable: the larger number is 50 − s, so 3s = (50 − s) + 10, 4s = 60, s = 15, larger 35. The wrong answer 40 path is rechecked (3s + 10 = 50 − s gives s = 10, larger 40). acceptableAnswers 35 and 35.0 and the stem are unchanged.",
       "createdAt": "2026-10-11T12:00:00Z",
+      "revisionNotes": "Strict same-skill rewrite (Dec 21), edited in place at version 2. The earlier version 2 (sum of two numbers and a multiple relation) had no transfer, so it dropped Form A Math Item 8's step in which a move changes both quantities before the second relation. New stem: Tank A holds 4 times Tank B; 9 liters move from A to B; then A holds 12 more than B. 4b − 9 = (b + 9) + 12 gives b = 10, and Tank A held 40 liters. acceptableAnswers 40 and 40.0. Common wrong answers 28 (does not add the 9 liters to Tank B), 16 (ignores the pumping), 10 (Tank B), 31 (Tank A after the pumping). One variable only, so the earlier ALG-SYS retag still holds; changeType is now substantive. Pearson source, match label (loose: the source uses drop-downs for each step, this item is one numeric entry) and originality note added. Earlier version 2 notes: Tags: ALG-SYS removed; ALG-LIN is now the only tag. The solution, common trap and the explanation for wrong answer 40 used two variables and substitution (s + L = 50, 3s = L + 10), which taught a systems route. Rewritten in one variable: the larger number is 50 − s, so 3s = (50 − s) + 10, 4s = 60, s = 15, larger 35. The wrong answer 40 path is rechecked (3s + 10 = 50 − s gives s = 10, larger 40). acceptableAnswers 35 and 35.0 and the stem are unchanged.",
       "contentVersion": 2,
-      "changeType": "feedback",
+      "changeType": "substantive",
       "auditFindings": [
-        "PROMPT:retag-alg-sys"
-      ]
+        "PROMPT:retag-alg-sys",
+        "SAME:bank:MATH-ALG-115:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key 40; 28, 16, 10 and 31 recompute from their named errors. Steps match Form A Math Item 8 in order, including the move that changes both quantities. Round 1 fix applied: matchType loose (drop-down steps to one numeric entry). No answer equals a source value. Non-blocking: in the PROMPT:retag-alg-sys ledger note, 'Superseded' after the semicolon should be lowercase."
+      }
     },
     {
       "id": "MATH-APP-001",

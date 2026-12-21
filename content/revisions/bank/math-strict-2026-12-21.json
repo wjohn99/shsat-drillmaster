@@ -1,0 +1,804 @@
+{
+  "track": "bank",
+  "description": "Strict same-skill rewrites, Dec 21, 2026: live bank math items that failed the Dec 18 step-by-step check against their cited official item (content/triage/RULES.md, same skill). Each keeps exactly the cited item's solving steps in order. MATH-APP-006 is a metadata re-cite only. Edits to MATH-ALG-002, MATH-ALG-006 and MATH-ALG-115 are in place in math.json (their version 2).",
+  "questions": [
+    {
+      "id": "MATH-ALG-032",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Which inequality gives every solution of 5x − 4 ≤ 6x + 3?",
+      "choices": [
+        {
+          "id": "MATH-ALG-032-v2-a",
+          "label": "A",
+          "text": "x ≤ −7",
+          "isCorrect": false,
+          "explanation": "This comes from collecting the x-terms on the left, −x ≤ 7, and dividing by −1 without reversing the inequality."
+        },
+        {
+          "id": "MATH-ALG-032-v2-b",
+          "label": "B",
+          "text": "x ≤ 7",
+          "isCorrect": false,
+          "explanation": "This comes from reading −x ≤ 7 as x ≤ 7, dropping the negative sign on x."
+        },
+        {
+          "id": "MATH-ALG-032-v2-c",
+          "label": "C",
+          "text": "x ≥ −1",
+          "isCorrect": false,
+          "explanation": "This comes from adding 3 instead of subtracting it: −4 + 3 = −1, so −1 ≤ x."
+        },
+        {
+          "id": "MATH-ALG-032-v2-d",
+          "label": "D",
+          "text": "x ≥ −7",
+          "isCorrect": true,
+          "explanation": "Correct. −4 ≤ x + 3, so −7 ≤ x, which is x ≥ −7."
+        }
+      ],
+      "solutionExplanation": "Subtract 5x from both sides: −4 ≤ x + 3. Subtract 3 from both sides: −7 ≤ x, which is the same as x ≥ −7. Check x = 0: 5(0) − 4 = −4 and 6(0) + 3 = 3, and −4 ≤ 3 is true.\n\nTutor tip: If the student chose A, have them collect the x-terms on the side with 6x so the x-coefficient stays positive, or say what dividing by −1 does to the sign; if B, have them write −x ≤ 7 and divide both sides by −1 as its own step; if C, have them name the operation that removes +3 from the right side.",
+      "commonTrap": "Students who move 6x to the left get −x ≤ 7 and forget that dividing by −1 reverses the inequality, which gives x ≤ −7 (choice A).",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 10",
+        "skill": "Solve a linear inequality with x on both sides whose x-coefficients differ by 1: collect the x-terms, then the constants."
+      },
+      "matchType": "close",
+      "originalityNote": "D 10: solve a linear inequality with x on both sides whose x-coefficients differ by 1, by collecting the x-terms and then the constants. This item keeps those steps in order with its own coefficients and negative constants and a non-strict inequality, and its wrong answers come from its own errors (not reversing after dividing by −1, dropping the sign of −x, and a sign slip on a constant), not the source's answer pattern. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (−4x + 12 > 28) had one x-term, so it dropped Form D Math Item 10's step of collecting x-terms from both sides and added a forced division by a negative. New stem 5x − 4 ≤ 6x + 3 has x on both sides with coefficients that differ by 1, so the steps are collect x-terms, then constants, with no required division; key x ≥ −7 (D). Wrong answers: x ≤ −7 (collects on the left and does not reverse after dividing by −1), x ≤ 7 (drops the sign of −x), x ≥ −1 (adds 3 instead of subtracting). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-032:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key D is x ≥ −7. Steps match Form D Math Item 10 in order (collect x-terms on the side with the larger coefficient, collect constants, read c ≤ x as x ≥ c); each wrong choice recomputes from its named error; no choice equals a source answer value and the key letter differs."
+      }
+    },
+    {
+      "id": "MATH-ALG-101",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN",
+        "NUM-FR"
+      ],
+      "stem": "What is the solution of the equation x/4 + 5 = 3(6 − x) − 4?",
+      "choices": [
+        {
+          "id": "MATH-ALG-101-v2-a",
+          "label": "A",
+          "text": "36/5",
+          "isCorrect": false,
+          "explanation": "This comes from multiplying only the 6 by 3: 18 − x − 4 = 14 − x. Then x/4 + x = 9, so 5x/4 = 9 and x = 36/5."
+        },
+        {
+          "id": "MATH-ALG-101-v2-b",
+          "label": "B",
+          "text": "76/13",
+          "isCorrect": false,
+          "explanation": "This comes from adding 5 to 14 instead of subtracting it: 13x/4 = 19, so x = 76/13."
+        },
+        {
+          "id": "MATH-ALG-101-v2-c",
+          "label": "C",
+          "text": "36/13",
+          "isCorrect": true,
+          "explanation": "Correct. x/4 + 3x = 9, so 13x/4 = 9 and x = 36/13."
+        },
+        {
+          "id": "MATH-ALG-101-v2-d",
+          "label": "D",
+          "text": "−36/11",
+          "isCorrect": false,
+          "explanation": "This comes from moving −3x to the left side without changing its sign: x/4 − 3x = 9, so −11x/4 = 9 and x = −36/11."
+        }
+      ],
+      "solutionExplanation": "Distribute the 3: 3(6 − x) − 4 = 18 − 3x − 4 = 14 − 3x, so x/4 + 5 = 14 − 3x. Add 3x to both sides and subtract 5 from both sides: x/4 + 3x = 9. Since 3x = 12x/4, the left side is 13x/4, so 13x/4 = 9. Multiply both sides by 4/13: x = 36/13.\n\nTutor tip: If the student chose A, have them draw arrows from the 3 to both terms in the parentheses; if B, have them name the operation that removes +5 from the left side; if D, have them say what must be done to both sides to remove −3x. In every case, have them substitute the answer into both sides to check.",
+      "commonTrap": "Students multiply only the 6 by 3 and keep −x, which leads to 36/5 (choice A).",
+      "pearsonSource": {
+        "form": "2023-24 Form A",
+        "item": "Item 101",
+        "skill": "Solve a linear equation that needs distribution, x on both sides, and combining a fractional x-term with a whole x-term."
+      },
+      "matchType": "close",
+      "originalityNote": "2023-24 Form A, Item 101: solve a linear equation with a fractional x-term on one side and a whole number times a group on the other; distribute, combine constants, collect the x-terms, collect the constants, combine the fractional and whole x-coefficients, and divide. This item keeps those steps in order with its own denominator, multiplier and constants, a key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (3(x − 4) = 2x + 5) had integer coefficients only, so it dropped 2023-24 Form A Item 101's step of combining a fractional x-term with a whole x-term. New stem x/4 + 5 = 3(6 − x) − 4 needs distribute, combine constants, collect x-terms, collect constants, combine x/4 + 3x = 13x/4, divide; key 36/13 (C). Wrong answers: 36/5 (multiplies only the 6), 76/13 (adds 5 instead of subtracting), −36/11 (moves −3x without changing its sign). Module 2 (six steps). Tags add NUM-FR. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-101:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key C is 36/13; 36/5, 76/13 and −36/11 recompute from their named errors. Steps match 2023-24 Form A Item 101 in order. Round 1 fixes applied: Module 2, and choice D's explanation now names the sign slip that produces −36/11."
+      }
+    },
+    {
+      "id": "MATH-ALG-102",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Which inequality is the solution of 7x + 10 < 8x − 4?",
+      "choices": [
+        {
+          "id": "MATH-ALG-102-v2-a",
+          "label": "A",
+          "text": "x < 14",
+          "isCorrect": false,
+          "explanation": "This comes from collecting the x-terms on the left, −x < −14, and dividing by −1 without reversing the inequality, or from reading 14 < x backward as x < 14."
+        },
+        {
+          "id": "MATH-ALG-102-v2-b",
+          "label": "B",
+          "text": "x > 6",
+          "isCorrect": false,
+          "explanation": "This comes from subtracting 4 instead of adding it: 10 − 4 = 6, so 6 < x."
+        },
+        {
+          "id": "MATH-ALG-102-v2-c",
+          "label": "C",
+          "text": "x > 14",
+          "isCorrect": true,
+          "explanation": "Correct. 10 < x − 4, so 14 < x, which is x > 14."
+        },
+        {
+          "id": "MATH-ALG-102-v2-d",
+          "label": "D",
+          "text": "x > 10",
+          "isCorrect": false,
+          "explanation": "This comes from adding 4 to the right side only, which leaves 10 < x. The 4 must be added to both sides."
+        }
+      ],
+      "solutionExplanation": "Subtract 7x from both sides: 10 < x − 4. Add 4 to both sides: 14 < x, which is the same as x > 14. Check x = 15: 7(15) + 10 = 115 and 8(15) − 4 = 116, and 115 < 116 is true.\n\nTutor tip: If the student chose A, have them read 14 < x aloud starting from x, or collect the x-terms on the side with 8x so the x-coefficient stays positive; if B, have them name the operation that removes −4 from the right side; if D, have them write the same operation under both sides of the inequality.",
+      "commonTrap": "Students reach 14 < x and rewrite it as x < 14 (choice A); 14 < x means x is greater than 14.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 10",
+        "skill": "Solve a linear inequality with x on both sides whose x-coefficients differ by 1: collect the x-terms, then the constants."
+      },
+      "matchType": "close",
+      "originalityNote": "D 10: solve a linear inequality with x on both sides whose x-coefficients differ by 1, by collecting the x-terms and then the constants. This item keeps those steps in order with its own coefficients and constants, a stem in its own words, a key in a different position, and wrong answers from its own errors (reading the result backward or not reversing after dividing by −1, subtracting instead of adding a constant, and changing one side only), not the source's answer pattern. Labeled close because it keeps the source's structure. Bank item MATH-ALG-032 cites the same source with different numbers and traps.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (−2x + 7 > 15) had one x-term, so it dropped Form D Math Item 10's step of collecting x-terms from both sides and added a forced division by a negative. New stem 7x + 10 < 8x − 4 has x on both sides with coefficients that differ by 1; steps are collect x-terms, then constants, giving 14 < x, read as x > 14 (key C). Wrong answers: x < 14 (reads 14 < x backward, or collects on the left and does not reverse after dividing by −1), x > 6 (subtracts 4 instead of adding), x > 10 (adds 4 to the right side only). Revised in review: the earlier draft skipped the reading of c < x as x > c and its stem followed the source's wording. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-102:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key C is x > 14; x < 14, x > 6 and x > 10 recompute from their named errors. Round 1 fixes applied: the larger x-coefficient is now on the right, so the solution ends 14 < x and must be read as x > 14, matching Form D Math Item 10's steps; the stem no longer follows the source's wording. No choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-ALG-109",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "ALG-LIN",
+        "NUM-FR"
+      ],
+      "stem": "Drag the solution of each equation into the box next to it.",
+      "dnd": {
+        "instruction": "Move the correct answer into each box. Not all answers will be used.",
+        "pool": [
+          {
+            "id": "MATH-ALG-109-v2-p1",
+            "text": "4",
+            "explanation": "Wrong for x/2 − 7 = 3(5 − x) + 6. It comes from subtracting 7 instead of adding it: 7x/2 = 21 − 7 = 14, so x = 4."
+          },
+          {
+            "id": "MATH-ALG-109-v2-p2",
+            "text": "8",
+            "explanation": "Correct for x/2 − 7 = 3(5 − x) + 6. The right side is 21 − 3x, so x/2 + 3x = 28, 7x/2 = 28 and x = 8."
+          },
+          {
+            "id": "MATH-ALG-109-v2-p3",
+            "text": "12",
+            "explanation": "Correct for x/3 − 8 = 2(7 − x) + 6. The right side is 20 − 2x, so x/3 + 2x = 28, 7x/3 = 28 and x = 12."
+          },
+          {
+            "id": "MATH-ALG-109-v2-p4",
+            "text": "14",
+            "explanation": "Wrong for x/2 − 7 = 3(5 − x) + 6. It comes from writing x/2 + 3x as 4x/2: then 2x = 28 and x = 14. In halves, 3x is 6x/2, so the sum is 7x/2."
+          },
+          {
+            "id": "MATH-ALG-109-v2-p5",
+            "text": "21",
+            "explanation": "Wrong for x/3 − 8 = 2(7 − x) + 6. It comes from multiplying only the 7 by 2: the right side becomes 20 − x, so 4x/3 = 28 and x = 21."
+          },
+          {
+            "id": "MATH-ALG-109-v2-p6",
+            "text": "28",
+            "explanation": "Wrong for x/3 − 8 = 2(7 − x) + 6. It comes from writing x/3 + 2x as 3x/3, which is x, so x = 28. In thirds, 2x is 6x/3, so the sum is 7x/3."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "x/2 − 7 = 3(5 − x) + 6"
+          },
+          {
+            "id": "z2",
+            "prompt": "x/3 − 8 = 2(7 − x) + 6"
+          }
+        ],
+        "correctMapping": {
+          "z1": "MATH-ALG-109-v2-p2",
+          "z2": "MATH-ALG-109-v2-p3"
+        }
+      },
+      "solutionExplanation": "x/2 − 7 = 3(5 − x) + 6: distribute to get 15 − 3x + 6 = 21 − 3x. Add 3x and 7 to both sides: x/2 + 3x = 28. Since 3x = 6x/2, the left side is 7x/2, so 7x/2 = 28 and x = 8.\n\nx/3 − 8 = 2(7 − x) + 6: distribute to get 14 − 2x + 6 = 20 − 2x. Add 2x and 8 to both sides: x/3 + 2x = 28. Since 2x = 6x/3, the left side is 7x/3, so 7x/3 = 28 and x = 12.\n\nTutor tip: If the student placed 14 or 28, have them rewrite the whole-number x-term as a fraction with the same denominator before adding; if 21, have them draw arrows from the 2 to both terms in the parentheses; if 4, have them write the step that moves −7 to the right side.",
+      "commonTrap": "Students add a fractional x-term and a whole x-term by adding only the numerators, so x/3 + 2x becomes 3x/3 and the answer becomes 28.",
+      "pearsonSource": {
+        "form": "2023-24 Form A",
+        "item": "Item 101",
+        "skill": "Solve a linear equation that needs distribution, x on both sides, and combining a fractional x-term with a whole x-term."
+      },
+      "matchType": "loose",
+      "originalityNote": "2023-24 Form A, Item 101: solve a linear equation with a fractional x-term on one side and a whole number times a group on the other; distribute, combine constants, collect the x-terms, collect the constants, combine the fractional and whole x-coefficients, and divide. Both equations in this item need every one of those steps in the same order, with their own denominators, multipliers and constants and integer solutions, presented as a drag-and-drop item with wrong tiles from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-ALG-101 cites the same source with different numbers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 had four short equations (two-step, both sides, fraction, distribution), none needing 2023-24 Form A Item 101's combined steps. Version 2 has two equations, x/2 − 7 = 3(5 − x) + 6 (x = 8) and x/3 − 8 = 2(7 − x) + 6 (x = 12), each needing distribute, combine constants, collect x-terms, collect constants, combine a fractional and a whole x-coefficient, divide. Pool of six tiles; wrong tiles: 4 (subtracts 7 instead of adding), 14 and 28 (add only numerators when combining x-terms), 21 (multiplies only the 7). Tags add NUM-FR. All pool IDs are new (MATH-ALG-109-v2-p1 to -p6); zones z1 and z2 keep their IDs with new equations, and zones z3 and z4 are removed. Pearson source, match label and originality note added. Module 2 (each equation needs six steps).",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-109:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Keys 8 and 12; tiles 4, 14, 21 and 28 recompute from their named errors. Both equations follow 2023-24 Form A Item 101's steps in order. Round 1 fix applied: Module 2."
+      }
+    },
+    {
+      "id": "MATH-ALG-116",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Which two inequalities describe every solution of 3x + 10 > x − 4(2 − 2x)? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-ALG-116-v2-a",
+          "label": "A",
+          "text": "x > 3",
+          "isCorrect": false,
+          "explanation": "This comes from collecting the x-terms on the left, −6x > −18, and dividing by −6 without reversing the inequality."
+        },
+        {
+          "id": "MATH-ALG-116-v2-b",
+          "label": "B",
+          "text": "x < 3",
+          "isCorrect": true,
+          "explanation": "Correct. 18 > 6x gives 3 > x, which is the same as x < 3."
+        },
+        {
+          "id": "MATH-ALG-116-v2-c",
+          "label": "C",
+          "text": "3 > x",
+          "isCorrect": true,
+          "explanation": "Correct. Dividing both sides of 18 > 6x by 6 gives 3 > x."
+        },
+        {
+          "id": "MATH-ALG-116-v2-d",
+          "label": "D",
+          "text": "x > −9/5",
+          "isCorrect": false,
+          "explanation": "This comes from writing −4 × (−2x) as −8x: the right side becomes −7x − 8, so 10x > −18 and x > −9/5."
+        },
+        {
+          "id": "MATH-ALG-116-v2-e",
+          "label": "E",
+          "text": "x < 1/3",
+          "isCorrect": false,
+          "explanation": "This comes from subtracting 8 instead of adding it: 10 − 8 = 2, so 2 > 6x and x < 1/3."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "Distribute −4: x − 8 + 8x, which simplifies to 9x − 8. So 3x + 10 > 9x − 8. Subtract 3x from both sides and add 8 to both sides: 18 > 6x. Divide both sides by 6: 3 > x. This is the same as x < 3, so choices B and C both describe every solution.\n\nTutor tip: If the student chose A, have them collect the x-terms on the side with 9x so they divide by a positive number; if D, have them write −4 × (−2x) as its own step and say its sign; if E, have them name the operation that removes −8 from the right side; if they chose only one of B and C, have them read 3 > x aloud starting from x.",
+      "commonTrap": "Students who collect the x-terms on the left reach −6x > −18 and keep the direction when dividing by −6, which gives x > 3 (choice A).",
+      "pearsonSource": {
+        "form": "2024-25 Form B",
+        "item": "Item 101",
+        "skill": "Solve a linear inequality that needs distributing a negative over a group with an x-term, combining x-terms, collecting x on both sides, and dividing by a positive."
+      },
+      "matchType": "loose",
+      "originalityNote": "2024-25 Form B, Item 101: solve a linear inequality in which a negative number multiplies a group that contains an x-term; distribute, combine the x-terms on that side, collect the x-terms from both sides, collect the constants, and divide by a positive number. This item keeps those steps in order with its own coefficients, the opposite inequality direction, and a select-two format in which both ways of writing the solution must be chosen, with wrong inequalities from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (−3(x − 2) > 18) had one x-term and needed a division by a negative, so it dropped 2024-25 Form B Item 101's steps of combining x-terms and collecting x from both sides, and added a forced flip. New stem 3x + 10 > x − 4(2 − 2x): distribute −4, combine x + 8x, collect x-terms, collect constants, divide by 6; 3 > x. Select-two keys B (x < 3) and C (3 > x), the two ways of writing the solution. Wrong answers: x > 3 (collects on the left and does not reverse after dividing by −6), x > −9/5 (writes −4 × (−2x) as −8x), x < 1/3 (subtracts 8 instead of adding it). Revised in review: the earlier draft's select-two values had wrong choices that one error could not single out. All choice IDs are new (-v2-a to -v2-e). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-116:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Keys B (x < 3) and C (3 > x); 18 > 6x gives 3 > x. Wrong choices recompute from their named errors: x > 3 (no reversal after dividing by −6), x > −9/5 (−4 × (−2x) written as −8x), x < 1/3 (subtracts 8 instead of adding). Steps match 2024-25 Form B Item 101 in order, including reading 3 > x as x < 3. Fixed in review: the earlier select-two values could not be singled out by one error, and a key sat at the source key letter D. No choice equals a source value."
+      }
+    },
+    {
+      "id": "MATH-APP-006",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Three friends split a restaurant bill. Amara pays $9.00 more than Ben. Carlos pays $6.00 less than Ben. Together, they pay $54.00. How much does Amara pay?",
+      "choices": [
+        {
+          "id": "MATH-APP-006-v2-a",
+          "label": "A",
+          "text": "$17.00",
+          "isCorrect": false,
+          "explanation": "This is Ben's share. Solving 3b + 3 = 54 gives b = 17, but the question asks for Amara's share."
+        },
+        {
+          "id": "MATH-APP-006-v2-b",
+          "label": "B",
+          "text": "$22.00",
+          "isCorrect": false,
+          "explanation": "This treats Carlos's −6 as +6: 3b + 15 = 54, so b = 13 and Amara pays 13 + 9 = $22.00."
+        },
+        {
+          "id": "MATH-APP-006-v2-c",
+          "label": "C",
+          "text": "$26.00",
+          "isCorrect": true,
+          "explanation": "Correct. Ben pays $17.00, so Amara pays $17.00 + $9.00 = $26.00."
+        },
+        {
+          "id": "MATH-APP-006-v2-d",
+          "label": "D",
+          "text": "$28.00",
+          "isCorrect": false,
+          "explanation": "This adds 3 to 54 instead of subtracting it: 3b = 57, so b = 19 and Amara pays 19 + 9 = $28.00."
+        }
+      ],
+      "solutionExplanation": "Let b be the amount Ben pays, in dollars. Amara pays b + 9, and Carlos pays b − 6. The total is b + (b + 9) + (b − 6) = 54, so 3b + 3 = 54. Subtract 3 from both sides: 3b = 51, so b = 17. Amara pays 17 + 9 = $26.00. Check: $17.00 + $26.00 + $11.00 = $54.00.\n\nTutor tip: If the student chose A, have them underline whose share the question asks for; if B, have them write each friend's share in terms of b on its own line before adding; if D, have them name the operation that removes +3 from the left side.",
+      "commonTrap": "Students solve for b and choose $17.00 (choice A) without going back to the question, which asks for Amara's share.",
+      "pearsonSource": {
+        "form": "2024-25 Form A",
+        "item": "Item 84",
+        "skill": "Write three amounts in terms of one base amount (one more than it, one less than it), use their total to solve for the base, then find the amount asked for."
+      },
+      "matchType": "close",
+      "originalityNote": "2024-25 Form A, Item 84: three amounts are each described relative to one base amount, one as more than it and one as less than it; write each in terms of a variable, set their sum equal to the total, solve for the base, then find the amount the question asks for, which is not the base. This item keeps those steps in order with a shared bill, its own differences and total, a key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). The cited Fall 2026 Form A Math Item 8 needs a transfer that changes both quantities, which this item does not have, and a re-cite to 2024-25 Form A Item 84 does not hold as written because that item's relations are one more-than and one less-than, while version 1 used a multiple. Version 2 follows Item 84's steps: Amara pays $9.00 more than Ben, Carlos pays $6.00 less, total $54.00; 3b + 3 = 54, b = 17, Amara pays $26.00 (key C). Wrong answers: $17.00 (Ben's share), $22.00 (treats −6 as +6), $28.00 (adds 3 instead of subtracting). Tutor tip added. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-006:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key C is $26.00; $17.00, $22.00 and $28.00 recompute from their named errors. Round 1: the metadata re-cite did not hold (multiple relation, no constants to combine); now rewritten to 2024-25 Form A Item 84's steps (one more-than and one less-than relation, combine constants, solve, add back the offset). No choice equals a source value; key position differs; close is right."
+      }
+    },
+    {
+      "id": "MATH-NUM-003",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-FAC"
+      ],
+      "stem": "The lockers in a school hallway are numbered 23 through 57, inclusive. Of these locker numbers, 3 are multiples of both 3 and 4. How many of the locker numbers are multiples of neither 3 nor 4?",
+      "choices": [
+        {
+          "id": "MATH-NUM-003-v2-a",
+          "label": "A",
+          "text": "14",
+          "isCorrect": false,
+          "explanation": "This subtracts both counts from 35 without adding back the overlap: 35 − 12 − 9 = 14. The 3 numbers that are multiples of both were removed twice."
+        },
+        {
+          "id": "MATH-NUM-003-v2-b",
+          "label": "B",
+          "text": "16",
+          "isCorrect": false,
+          "explanation": "This counts the lockers as 57 − 23 = 34 instead of 35, and 34 − 18 = 16. Counting from 23 through 57 includes both ends."
+        },
+        {
+          "id": "MATH-NUM-003-v2-c",
+          "label": "C",
+          "text": "17",
+          "isCorrect": true,
+          "explanation": "Correct. 35 − (12 + 9 − 3) = 35 − 18 = 17."
+        },
+        {
+          "id": "MATH-NUM-003-v2-d",
+          "label": "D",
+          "text": "18",
+          "isCorrect": false,
+          "explanation": "This is how many numbers are multiples of 3 or 4, 12 + 9 − 3 = 18. The question asks for the numbers that are multiples of neither."
+        }
+      ],
+      "solutionExplanation": "There are 57 − 23 + 1 = 35 locker numbers. The multiples of 3 run from 24 to 57, which is (57 − 24) ÷ 3 + 1 = 12 numbers. The multiples of 4 run from 24 to 56, which is (56 − 24) ÷ 4 + 1 = 9 numbers. The 3 numbers that are multiples of both were counted twice, so 12 + 9 − 3 = 18 numbers are multiples of 3 or 4. That leaves 35 − 18 = 17.\n\nTutor tip: If the student chose A, have them list the shared numbers (24, 36, 48) and count how many times each was removed; if B, have them count a short inclusive run, such as 23 through 25, by listing it; if D, have them reread the question and underline neither.",
+      "commonTrap": "Students subtract the multiples of 3 and the multiples of 4 from the total without adding back the 3 shared numbers, which gives 14 (choice A).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 35",
+        "skill": "Count the integers in an inclusive range that are multiples of neither of two numbers, given how many are multiples of both."
+      },
+      "matchType": "close",
+      "originalityNote": "A 35: count the integers in an inclusive range, count the multiples of each of two numbers, subtract the given overlap, and take the complement to find how many are multiples of neither. This item keeps those steps in order with numbered lockers, its own range, its own two divisors and its own given overlap, a key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure. Bank item MATH-NUM-216 counts multiples with a different target (exactly one property).",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "AC",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (how many two-digit integers are even) counted a range and halved it, which drops Form A Math Item 35's inclusion-exclusion and complement steps. New stem: lockers 23 through 57, 3 of them multiples of both 3 and 4; how many are multiples of neither. Steps: count the range (35), count multiples of 3 (12) and of 4 (9), subtract the given overlap (18), take the complement; key 17 (C). Wrong answers: 14 (overlap not added back), 16 (range counted as 34), 18 (answers multiples of 3 or 4). Tags add NUM-FAC. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added. Module 2 (range count, two multiple counts, overlap, complement).",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-003:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key C is 17 (35 − (12 + 9 − 3)); 14, 16 and 18 recompute from their named errors. Steps match Form A Math Item 35 in order. Round 1 fix applied: Module 2."
+      }
+    },
+    {
+      "id": "MATH-NUM-005",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "ALG-EXP"
+      ],
+      "stem": "Seven runners in a race wear bib numbers that are consecutive integers. The greatest bib number is g, and the least is s. Which expression, written in terms of g, is equal to (s + g)/2?",
+      "choices": [
+        {
+          "id": "MATH-NUM-005-v2-a",
+          "label": "A",
+          "text": "2g − 3",
+          "isCorrect": false,
+          "explanation": "This divides the 6 by 2 but not the 2g. Both terms of 2g − 6 must be divided by 2."
+        },
+        {
+          "id": "MATH-NUM-005-v2-b",
+          "label": "B",
+          "text": "g − 6",
+          "isCorrect": false,
+          "explanation": "This divides 2g by 2 but leaves the 6 unchanged. Both terms of 2g − 6 must be divided by 2."
+        },
+        {
+          "id": "MATH-NUM-005-v2-c",
+          "label": "C",
+          "text": "g − 7/2",
+          "isCorrect": false,
+          "explanation": "This writes the least number as g − 7. Seven consecutive integers span 6 steps, not 7, so s = g − 6."
+        },
+        {
+          "id": "MATH-NUM-005-v2-d",
+          "label": "D",
+          "text": "g − 3",
+          "isCorrect": true,
+          "explanation": "Correct. s = g − 6, so (s + g)/2 = (2g − 6)/2 = g − 3."
+        }
+      ],
+      "solutionExplanation": "The 7 bib numbers are consecutive, so the least is 6 less than the greatest: s = g − 6. Then s + g = (g − 6) + g = 2g − 6, and (2g − 6)/2 = g − 3.\n\nTutor tip: If the student chose C, have them list 7 consecutive numbers that end at 20 and find the least one; if A or B, have them divide each term of 2g − 6 by 2 on its own line.",
+      "commonTrap": "Students count 7 numbers as 7 steps and write s = g − 7, which leads to g − 7/2 (choice C).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 24",
+        "skill": "Write one end of a run of consecutive integers in terms of the other end and simplify the mean of the two ends."
+      },
+      "matchType": "close",
+      "originalityNote": "A 24: in a run of consecutive integers, write one end in terms of the other, add the two ends, and simplify half of the sum as an expression in one variable. This item keeps those steps in order with bib numbers, its own count of integers, the expression written in terms of the greatest number instead of the least, a key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "JL",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (the mean of five consecutive integers is 16) used a numeric mean as the middle, which drops Form A Math Item 24's step of writing one end in terms of the other and simplifying algebraically. New stem: seven consecutive bib numbers, greatest g and least s; (s + g)/2 in terms of g. Steps: s = g − 6, s + g = 2g − 6, divide by 2; key g − 3 (D). Wrong answers: 2g − 3 and g − 6 (divide only one term by 2), g − 7/2 (s = g − 7). Tags NUM-INT and ALG-EXP (DAT-STA removed; no data set). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added. The question sentence is worded in our own words, not the source's.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-005:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key D is g − 3; 2g − 3, g − 6 and g − 7/2 recompute from their named errors. Steps match Form A Math Item 24. Round 1 fix applied: the question sentence no longer tracks the source's wording."
+      }
+    },
+    {
+      "id": "MATH-NUM-101",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-EXP"
+      ],
+      "stem": "What is the value of (−3(−6)² + 17(−6) + 138) ÷ (−6)?",
+      "choices": [
+        {
+          "id": "MATH-NUM-101-v2-a",
+          "label": "A",
+          "text": "−24",
+          "isCorrect": false,
+          "explanation": "This comes from writing (−6)² as −36. Then −3 × (−36) = 108, 108 − 102 + 138 = 144, and 144 ÷ (−6) = −24."
+        },
+        {
+          "id": "MATH-NUM-101-v2-b",
+          "label": "B",
+          "text": "−22",
+          "isCorrect": false,
+          "explanation": "This comes from writing 17 × (−6) as +102. Then −108 + 102 + 138 = 132, and 132 ÷ (−6) = −22."
+        },
+        {
+          "id": "MATH-NUM-101-v2-c",
+          "label": "C",
+          "text": "−12",
+          "isCorrect": false,
+          "explanation": "This finds −72 correctly but divides by −6 as if it were 6. A negative number divided by a negative number is positive."
+        },
+        {
+          "id": "MATH-NUM-101-v2-d",
+          "label": "D",
+          "text": "12",
+          "isCorrect": true,
+          "explanation": "Correct. −108 − 102 + 138 = −72, and −72 ÷ (−6) = 12."
+        }
+      ],
+      "solutionExplanation": "Square first: (−6)² = 36. Multiply: −3 × 36 = −108 and 17 × (−6) = −102. Add inside the parentheses: −108 + (−102) + 138 = −72. Divide: −72 ÷ (−6) = 12.\n\nTutor tip: If the student chose A, have them write (−6)² as (−6) × (−6); if B, have them circle the sign of each factor in 17(−6) before multiplying; if C, have them say the sign rule for dividing two negative numbers.",
+      "commonTrap": "Students treat (−6)² as −36, which leads to −24 (choice A); the square of a negative number is positive.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 20",
+        "skill": "Evaluate an expression that squares a negative, multiplies by a negative coefficient, multiplies a positive by a negative, adds, and divides by a negative."
+      },
+      "matchType": "close",
+      "originalityNote": "D 20: evaluate a numeric expression that squares a negative number, multiplies it by a negative coefficient, multiplies a positive number by a negative number, adds a constant, and divides the sum by a negative number. This item keeps those steps in order with its own coefficients, base and constant, written with a division sign, a key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure. Bank item MATH-NUM-213 cites the same source with a different expression.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (18 − 3 × (4 − 6)²) squared a negative and then used only positive arithmetic, which drops Form D Math Item 20's negative products and its division by a negative. New stem (−3(−6)² + 17(−6) + 138) ÷ (−6): square, multiply by −3, multiply 17 by −6, add, divide by −6; key 12 (D). Wrong answers: −24 ((−6)² as −36), −22 (17 × (−6) as +102), −12 (sign of the final quotient). Tags add NUM-EXP. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-101:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key D is 12 (−108 − 102 + 138 = −72, −72 ÷ (−6) = 12). Steps match Form D Math Item 20 in order; −24, −22 and −12 each recompute from their named sign errors; no choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-NUM-102",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT"
+      ],
+      "stem": "Which expression is equivalent to |(−7) − (−12) − 9| − |5 − 15|?",
+      "choices": [
+        {
+          "id": "MATH-NUM-102-v2-a",
+          "label": "A",
+          "text": "|−28| − |−10|",
+          "isCorrect": false,
+          "explanation": "This comes from treating − (−12) as −12: −7 − 12 − 9 = −28. Subtracting a negative number is the same as adding its opposite."
+        },
+        {
+          "id": "MATH-NUM-102-v2-b",
+          "label": "B",
+          "text": "|14| − |−10|",
+          "isCorrect": false,
+          "explanation": "This changes the sign of the 9 along with the −12: −7 + 12 + 9 = 14. Only the subtraction of −12 becomes an addition; the 9 is still subtracted."
+        },
+        {
+          "id": "MATH-NUM-102-v2-c",
+          "label": "C",
+          "text": "|−4| − |−10|",
+          "isCorrect": true,
+          "explanation": "Correct. −7 + 12 − 9 = −4 and 5 − 15 = −10."
+        },
+        {
+          "id": "MATH-NUM-102-v2-d",
+          "label": "D",
+          "text": "|−4| − |−20|",
+          "isCorrect": false,
+          "explanation": "This finds 5 − 15 by adding 5 and 15 and keeping the negative sign. The difference 5 − 15 is −10."
+        }
+      ],
+      "solutionExplanation": "Simplify inside each pair of absolute value bars first. In the first pair, subtracting −12 is the same as adding 12: −7 + 12 − 9 = −4. In the second pair, 5 − 15 = −10. So the expression is equivalent to |−4| − |−10|.\n\nTutor tip: If the student chose A, have them rewrite − (−12) as + 12 before adding; if B, have them work through the first pair of bars one sign at a time; if D, have them place 5 and 15 on a number line and count the distance between them.",
+      "commonTrap": "Students read − (−12) as −12, which gives −28 inside the first bars (choice A).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 17",
+        "skill": "Write an equivalent absolute-value expression by simplifying inside each pair of bars, including subtracting a negative."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 17: write an equivalent expression of the form |a| − |b| by simplifying inside each pair of absolute value bars, where the first pair subtracts a negative number and the second is a plain subtraction. This item keeps those steps with its own numbers (the first pair also subtracts a positive number) and asks it as a four-choice question instead of a drag-and-drop item, with wrong answers from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-NUM-214 cites the same source with an ordering task.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 (|3 − 9| − |−4| × 2) had plain subtraction inside the bars and added a multiplication, which drops Form A Math Item 17's subtraction of a negative inside the bars. Form A 17 asks for the equivalent expression without evaluating it, so the new stem does the same: |(−7) − (−12) − 9| − |5 − 15|; key |−4| − |−10| (C). Wrong answers: |−28| − |−10| (− (−12) read as −12), |14| − |−10| (sign of the 9 also changed), |−4| − |−20| (5 − 15 found as −20). No wrong choice has the same value as the key (18, 4 and −16 against −6). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-102:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key C is |−4| − |−10|. Steps match Form A Math Item 17 (simplify inside each pair of bars, subtracting a negative in the first); each wrong choice recomputes from its named error and none has the key's value (18, 4, −16 against −6); no choice uses a source tile value; loose is right for the format change."
+      }
+    },
+    {
+      "id": "MATH-NUM-103",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT",
+        "NUM-INT"
+      ],
+      "stem": "A vertical number line shows heights, in feet, above and below the surface of a lake. Points A, B, C and D lie on it in that order. Point A is at −27 and point D is at 15. The distances between the points are in the ratio AB:BC:CD = 1:3:2. What is the distance from B to D, in feet?",
+      "choices": [
+        {
+          "id": "MATH-NUM-103-v2-a",
+          "label": "A",
+          "text": "35",
+          "isCorrect": true,
+          "explanation": "Correct. Each part is 42 ÷ 6 = 7 feet, and B to D is 3 + 2 = 5 parts, so 5 × 7 = 35."
+        },
+        {
+          "id": "MATH-NUM-103-v2-b",
+          "label": "B",
+          "text": "28",
+          "isCorrect": false,
+          "explanation": "This is the distance from A to C, 1 + 3 = 4 parts, or 4 × 7 = 28. The question asks for the distance from B to D."
+        },
+        {
+          "id": "MATH-NUM-103-v2-c",
+          "label": "C",
+          "text": "14",
+          "isCorrect": false,
+          "explanation": "This is the distance from C to D alone, 2 × 7 = 14. B to D also includes BC."
+        },
+        {
+          "id": "MATH-NUM-103-v2-d",
+          "label": "D",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This finds the whole length as 15 − 27 and drops the sign, so it uses 12 instead of 42. Then each part is 2 and 5 × 2 = 10."
+        }
+      ],
+      "solutionExplanation": "The whole distance from A to D is 15 − (−27) = 42 feet. The ratio has 1 + 3 + 2 = 6 parts, so each part is 42 ÷ 6 = 7 feet. B to D covers BC and CD, which is 3 + 2 = 5 parts, so BD = 5 × 7 = 35 feet.\n\nTutor tip: If the student chose D, have them find the distance from −27 to 0 and from 0 to 15 and add; if B or C, have them sketch the line, mark the parts, and shade the parts from B to D.",
+      "commonTrap": "Students find the whole length as 15 − 27 and drop the sign, which gives 12 instead of 42 and leads to 10 (choice D).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 39",
+        "skill": "Use a three-part ratio of consecutive segments and the endpoints on a number line to find the length of a two-part segment."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 39: on a number line with one negative and one positive endpoint, consecutive segments are in a three-part ratio; find the whole length, find the size of one part, and find the length that spans two consecutive segments. This item keeps those steps in order with a vertical line of heights, its own endpoints and ratio, the two-part length at the other end of the line, a key in a different position, and wrong answers from errors on its own numbers. Labeled loose because the presentation differs: the points are given in words, not in a figure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 21). Version 1 gave the fraction of the distance (3/4 of PQ), which drops Form A Math Item 39's step of turning a three-part ratio into part sizes. New stem: A at −27, D at 15, AB:BC:CD = 1:3:2; find BD. Steps: whole length 42, 6 parts of 7, BD = 5 parts = 35; key A. Wrong answers: 28 (AC instead of BD), 14 (CD alone), 10 (length found as 15 − 27 with the sign dropped, 12 ÷ 6 × 5). Revised in review: the earlier draft's ratio 3:1:2 made the key equal AB. Tags NUM-RAT and NUM-INT (NUM-FR removed). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label (loose) and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-103:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1221",
+        "reviewedAt": "2026-12-21",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key A is 35 (6 parts of 7, BD = 5 parts); 28 (AC), 14 (CD) and 10 (sign dropped, 12 ÷ 6 × 5) recompute. Round 1 fixes applied: ratio changed from 3:1:2, where the key equaled AB, to 1:3:2 (AB = 7, not a choice); matchType loose (points given in words, not a figure). No choice equals a source value; key letter differs."
+      }
+    }
+  ]
+}

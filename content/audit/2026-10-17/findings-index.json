@@ -2126,6 +2126,188 @@
    "severity": "medium",
    "classification": "item_similarity",
    "summary": "Original bank item was too close to Pearson Form A Math item 6. Replace it with the approved rewrite that distributes −2 across the second group."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-002:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-002"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: ours divides every term of a two-step equation; Form A Math Item 27 distributes a negative decimal over a group, undoes the constant and divides by the negative decimal. Ours drops distribution and the negative-decimal divisor."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-006:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-006"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: both set up two unknowns with a fixed difference and solve, but Form A Math Item 14 then changes both numbers and multiplies them; ours applies one rate to one number. Drops the adjust-both-then-combine step and the negative values."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-032:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-032"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form D Math Item 10 has x on both sides and must collect x-terms before isolating; ours has one x-term, so that step is gone, and ours forces a divide-by-negative flip the source does not require."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-101:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-101"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2023-24 Form A Item 101 needs distribution, x on both sides and combining a fractional x-term with a whole x-term; ours uses integers only and drops the fractional-coefficient step."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-102:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-102"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form D Math Item 10 collects x-terms from both sides; ours has one x-term plus a forced negative divisor."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-109:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-109"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2023-24 Form A Item 101 is one equation needing distribution, x on both sides and a fractional coefficient together; ours splits these into four easier equations, none needing the combined fractional-coefficient step."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-115:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-115"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 8 has a multiple relation plus a transfer that changes both quantities before the second relation; ours has a sum and a multiple relation with no change. Drops the transfer step."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-116:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-116"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2024-25 Form B Item 101 distributes, collects x from both sides and divides by a positive; ours distributes, has one x-term and divides by a negative with a flip. Drops collecting x from both sides and adds a flip the source does not require."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-006:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-006"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: cited Form A Math Item 8 needs a transfer that changes both quantities; ours has none. 2024-25 Form A Item 84 has the nearest steps (three amounts relative to one base, total, solve, find one) but uses a more-than and a less-than relation, while ours uses a multiple, so the item is rewritten to Item 84's steps."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-003:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-003"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 35 counts an inclusive range, counts multiples of two numbers, subtracts the overlap and takes the complement; ours counts the range and halves it. Drops inclusion-exclusion and the complement."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-005:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-005"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 24 writes the greatest of consecutive integers in terms of the least and simplifies the mean of the ends algebraically; ours uses a numeric mean as the middle. Drops the variable-expression step."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-101:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-101"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form D Math Item 20 squares a negative, multiplies by negatives, sums and divides by a negative; ours squares a negative and then uses positive arithmetic. Drops the negative products and the negative division."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-102:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-102"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 17 subtracts a negative inside the absolute value bars; ours has plain subtraction inside the bars and adds a multiplication."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-103:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-103"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 39 turns a three-part ratio into part sizes along a segment; ours is handed a fraction of the length. Drops the ratio-partition step."
   }
  ]
 }

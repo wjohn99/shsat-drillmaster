@@ -15,19 +15,19 @@
     "key": "MATH:bank:MATH-ALG-002:1",
     "disposition": "fixed",
     "revision": "bank:MATH-ALG-002@2",
-    "note": "Added solutionExplanation, commonTrap and per-choice explanations (the tracker version had none). Stem gets a question mark and consistent math spacing with a true minus sign. Old choice D (2x-3=10) solved to 6.5, the same as choice A, so it duplicated an error; replaced with 2x − 4 = 13 (x = 8.5), the divide-only-some-terms error. All four choice texts changed (spacing and minus signs, plus the new D), so all four get -v2 IDs. Key stays B (x = 7). Choice solutions are now 6.5, 7, 6, 8.5, all distinct."
+    "note": "Added solutionExplanation, commonTrap and per-choice explanations (the tracker version had none). Stem gets a question mark and consistent math spacing with a true minus sign. Old choice D (2x-3=10) solved to 6.5, the same as choice A, so it duplicated an error; replaced with 2x − 4 = 13 (x = 8.5), the divide-only-some-terms error. All four choice texts changed (spacing and minus signs, plus the new D), so all four get -v2 IDs. Key stays B (x = 7). Choice solutions are now 6.5, 7, 6, 8.5, all distinct. Superseded in place on Dec 21, 2026 by the strict same-skill rewrite (SAME:bank:MATH-ALG-002:1); the new version 2 still resolves this finding."
   },
   {
     "key": "MATH:bank:MATH-ALG-002:2",
     "disposition": "fixed",
     "revision": "bank:MATH-ALG-002@2",
-    "note": "Added solutionExplanation, commonTrap and per-choice explanations (the tracker version had none). Stem gets a question mark and consistent math spacing with a true minus sign. Old choice D (2x-3=10) solved to 6.5, the same as choice A, so it duplicated an error; replaced with 2x − 4 = 13 (x = 8.5), the divide-only-some-terms error. All four choice texts changed (spacing and minus signs, plus the new D), so all four get -v2 IDs. Key stays B (x = 7). Choice solutions are now 6.5, 7, 6, 8.5, all distinct."
+    "note": "Added solutionExplanation, commonTrap and per-choice explanations (the tracker version had none). Stem gets a question mark and consistent math spacing with a true minus sign. Old choice D (2x-3=10) solved to 6.5, the same as choice A, so it duplicated an error; replaced with 2x − 4 = 13 (x = 8.5), the divide-only-some-terms error. All four choice texts changed (spacing and minus signs, plus the new D), so all four get -v2 IDs. Key stays B (x = 7). Choice solutions are now 6.5, 7, 6, 8.5, all distinct. Superseded in place on Dec 21, 2026 by the strict same-skill rewrite (SAME:bank:MATH-ALG-002:1); the new version 2 still resolves this finding."
   },
   {
     "key": "MATH:bank:MATH-ALG-006:1",
     "disposition": "fixed",
     "revision": "bank:MATH-ALG-006@2",
-    "note": "Grade 8 scope rewrite. Version 1 (If x + y = 15 and x − y = 3, what is xy?) is a formal pair of simultaneous equations and stays preserved in its source batch. Version 2 is a sum/difference story solved with one variable: h + (h + 3) = 15 gives h = 6, and Omar earns 6 × $12 = $72. Objective changes from solving a system to writing and solving a one-variable equation from a story, so tags change from ALG-SYS to ALG-LIN (primary) and APP-FIN. Distractors come from named errors: even split ($90), answering for Lena ($108), and stopping at 2h = 12 ($144). New stem, choices, key and solution; all choices have -v2 IDs. Module stays 1 (one equation, two steps, then one multiplication). Clears the bank hold at clearedByContentVersion 2."
+    "note": "Grade 8 scope rewrite. Version 1 (If x + y = 15 and x − y = 3, what is xy?) is a formal pair of simultaneous equations and stays preserved in its source batch. Version 2 is a sum/difference story solved with one variable: h + (h + 3) = 15 gives h = 6, and Omar earns 6 × $12 = $72. Objective changes from solving a system to writing and solving a one-variable equation from a story, so tags change from ALG-SYS to ALG-LIN (primary) and APP-FIN. Distractors come from named errors: even split ($90), answering for Lena ($108), and stopping at 2h = 12 ($144). New stem, choices, key and solution; all choices have -v2 IDs. Module stays 1 (one equation, two steps, then one multiplication). Clears the bank hold at clearedByContentVersion 2. Superseded in place on Dec 21, 2026 by the strict same-skill rewrite (SAME:bank:MATH-ALG-006:1); the new version 2 still resolves this finding."
   },
   {
     "key": "MATH:bank:MATH-ALG-105:1",
@@ -201,7 +201,7 @@
     "key": "SCOPE:bank:MATH-ALG-006",
     "disposition": "fixed",
     "revision": "bank:MATH-ALG-006@2",
-    "note": "Grade 8 scope rewrite. Version 1 (If x + y = 15 and x − y = 3, what is xy?) is a formal pair of simultaneous equations and stays preserved in its source batch. Version 2 is a sum/difference story solved with one variable: h + (h + 3) = 15 gives h = 6, and Omar earns 6 × $12 = $72. Objective changes from solving a system to writing and solving a one-variable equation from a story, so tags change from ALG-SYS to ALG-LIN (primary) and APP-FIN. Distractors come from named errors: even split ($90), answering for Lena ($108), and stopping at 2h = 12 ($144). New stem, choices, key and solution; all choices have -v2 IDs. Module stays 1 (one equation, two steps, then one multiplication). Clears the bank hold at clearedByContentVersion 2."
+    "note": "Grade 8 scope rewrite. Version 1 (If x + y = 15 and x − y = 3, what is xy?) is a formal pair of simultaneous equations and stays preserved in its source batch. Version 2 is a sum/difference story solved with one variable: h + (h + 3) = 15 gives h = 6, and Omar earns 6 × $12 = $72. Objective changes from solving a system to writing and solving a one-variable equation from a story, so tags change from ALG-SYS to ALG-LIN (primary) and APP-FIN. Distractors come from named errors: even split ($90), answering for Lena ($108), and stopping at 2h = 12 ($144). New stem, choices, key and solution; all choices have -v2 IDs. Module stays 1 (one equation, two steps, then one multiplication). Clears the bank hold at clearedByContentVersion 2. Superseded in place on Dec 21, 2026 by the strict same-skill rewrite (SAME:bank:MATH-ALG-006:1); the new version 2 still resolves this finding."
   },
   {
     "key": "SCOPE:bank:MATH-GEO-001",
@@ -225,7 +225,7 @@
     "key": "PROMPT:retag-alg-sys",
     "disposition": "fixed",
     "revision": "bank:MATH-ALG-004@2",
-    "note": "MATH-ALG-004@2 and MATH-ALG-106@2 (metadata: ALG-SYS to ALG-LIN + APP-FIN) and MATH-ALG-115@2 (feedback: ALG-SYS removed, solution rewritten in one variable). MATH-ALG-005 already carries ALG-LIN and needs no change. ALG-107/108 carry ALG-FUN, not ALG-SYS, and are outside this key."
+    "note": "MATH-ALG-004@2 and MATH-ALG-106@2 (metadata: ALG-SYS to ALG-LIN + APP-FIN) and MATH-ALG-115@2 (feedback: ALG-SYS removed, solution rewritten in one variable; superseded in place on Dec 21, 2026 by the strict same-skill rewrite (SAME:bank:MATH-ALG-115:1); the new version 2 still resolves this finding. ALG-115's changeType is now substantive). MATH-ALG-005 already carries ALG-LIN and needs no change. ALG-107/108 carry ALG-FUN, not ALG-SYS, and are outside this key."
   },
   {
     "key": "MATH:bank:MATH-ALG-010:1",

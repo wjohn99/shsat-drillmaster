@@ -1,0 +1,86 @@
+[
+  {
+    "key": "SAME:bank:MATH-ALG-002:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-002@2",
+    "note": "Rewritten to the cited item's steps; existing version 2 edited in place (no version 3). New choice or answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-006:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-006@2",
+    "note": "Rewritten to the cited item's steps; existing version 2 edited in place (no version 3). New choice or answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-032:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-032@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-101:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-101@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-102:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-102@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-109:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-109@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-115:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-115@2",
+    "note": "Rewritten to the cited item's steps; existing version 2 edited in place (no version 3). New choice or answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-116:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-116@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-006:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-006@2",
+    "note": "Rewritten to 2024-25 Form A Item 84's steps at version 2 (one more-than and one less-than relation, total, solve, find a non-base amount). New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-003:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-003@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-005:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-005@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-101:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-101@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-102:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-102@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-103:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-103@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  }
+]
