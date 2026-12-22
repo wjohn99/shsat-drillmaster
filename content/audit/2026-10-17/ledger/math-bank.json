@@ -117,7 +117,7 @@
     "key": "MATH:bank:MATH-GEO-012:1",
     "disposition": "fixed",
     "revision": "bank:MATH-GEO-012@2",
-    "note": "Choice C said 'Percent increases on two dimensions multiply', but 50% × 50% = 25%, not the 125% area increase. Rewritten so the growth factors multiply (1.5 × 1.5 = 2.25), with 225% of the original distinguished from a 125% increase. Key D = 108 unchanged; (8 × 1.5) × (6 × 1.5) = 108 = 48 × 2.25."
+    "note": "Choice C said 'Percent increases on two dimensions multiply', but 50% × 50% = 25%, not the 125% area increase. Rewritten so the growth factors multiply (1.5 × 1.5 = 2.25), with 225% of the original distinguished from a 125% increase. Key D = 108 unchanged; (8 × 1.5) × (6 × 1.5) = 108 = 48 × 2.25. Superseded in place on Dec 22, 2026 by the strict same-skill rewrite (SAME:bank:MATH-GEO-012:1); the new version 2 still resolves this finding."
   },
   {
     "key": "MATH:bank:MATH-GEO-103:1",

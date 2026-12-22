@@ -134,7 +134,7 @@ describe("version separation", () => {
   it.each([
     ["MATH-ALG-004", "25", "20"],
     ["MATH-APP-011", "64", "60"],
-    ["MATH-GEO-010", "189", "126"],
+    ["MATH-GEO-010", "140", "126"],
   ])("%s keeps bank answer %s and diagnostic answer %s", (id, bankAnswer, diagnosticAnswer) => {
     const key = (q: Question | undefined) => q?.choices?.find((c) => c.isCorrect)?.text ?? "";
     expect(key(bank.get(id))).toContain(bankAnswer);

@@ -897,45 +897,52 @@
     {
       "id": "MATH-GEO-012",
       "subject": "MATH",
-      "module": "1",
+      "module": "2",
       "subtype": "MC4_A-D",
       "tags": [
         "GEO-ARV",
         "APP-PCT"
       ],
-      "stem": "A rectangle measures 8 meters by 6 meters. If the length and the width are each increased by 50%, what is the area of the new rectangle, in square meters?",
+      "stem": "A rectangular banner is 60 inches long and 20 inches wide. A new banner is made with a length 30% greater and a width 2 inches greater than the first banner. By what percent is the area of the new banner greater than the area of the first banner?",
       "choices": [
         {
-          "id": "MATH-GEO-012-a",
+          "id": "MATH-GEO-012-v2-s-a",
           "label": "A",
-          "text": "42",
+          "text": "25%",
           "isCorrect": false,
-          "explanation": "This is the perimeter of the new rectangle, 2(12 + 9) = 42, not its area."
+          "explanation": "This compares perimeters instead of areas: the perimeter grows from 2(60 + 20) = 160 to 2(78 + 22) = 200 inches, and 40 ÷ 160 = 25%."
         },
         {
-          "id": "MATH-GEO-012-b",
+          "id": "MATH-GEO-012-v2-s-b",
           "label": "B",
-          "text": "72",
+          "text": "30%",
           "isCorrect": false,
-          "explanation": "This comes from increasing the original area, 48, by 50%. It is also what students get if they increase only one dimension (12 × 6 = 72)."
+          "explanation": "This is the percent increase in the length alone. The width also grows."
         },
         {
-          "id": "MATH-GEO-012-c",
+          "id": "MATH-GEO-012-v2-s-c",
           "label": "C",
-          "text": "96",
+          "text": "40%",
           "isCorrect": false,
-          "explanation": "This comes from adding the two 50% increases to get a 100% increase in area, so the student doubles 48. Multiply the two growth factors instead: 1.5 × 1.5 = 2.25, so the new area is 225% of the original, which is a 125% increase."
+          "explanation": "This comes from adding the two percent increases, 30% + 10% = 40%. The area is length times width, so the new area has to be found first."
         },
         {
-          "id": "MATH-GEO-012-d",
+          "id": "MATH-GEO-012-v2-s-d",
           "label": "D",
-          "text": "108",
+          "text": "43%",
           "isCorrect": true,
-          "explanation": "Correct. The new length is 8 × 1.5 = 12 meters and the new width is 6 × 1.5 = 9 meters, so the new area is 12 × 9 = 108 square meters."
+          "explanation": "Correct. The area grows from 1,200 to 1,716 square inches, an increase of 516, and 516 ÷ 1,200 = 0.43 = 43%."
         }
       ],
-      "solutionExplanation": "Increase each dimension by 50% first. The new length is 8 + 0.5(8) = 12 meters, and the new width is 6 + 0.5(6) = 9 meters. The new area is 12 × 9 = 108 square meters. As a check, the area was multiplied by 1.5 × 1.5 = 2.25, and 48 × 2.25 = 108.",
-      "commonTrap": "Students apply the 50% increase to the area instead of to each side and get 72. Because both dimensions grow by a factor of 1.5, the area grows by a factor of 1.5 × 1.5 = 2.25.",
+      "solutionExplanation": "The first banner's area is 60 × 20 = 1,200 square inches. The new length is 60 + 0.3 × 60 = 78 inches, and the new width is 20 + 2 = 22 inches, so the new area is 78 × 22 = 1,716 square inches. The area grows by 1,716 − 1,200 = 516 square inches, and 516 ÷ 1,200 = 0.43, so the new area is 43% greater.\n\nTutor tip: If the student chose C, have them find both areas before finding any percent; if A, have them say whether the question is about the distance around the banner or the space it covers; if B, have them list every measurement that changes before computing.",
+      "commonTrap": "Students add the 30% increase in length and the 10% increase in width and choose 40% (choice C); the new area has to be found first.",
+      "pearsonSource": {
+        "form": "2024-25 Form B",
+        "item": "Item 113",
+        "skill": "A rectangle's length grows by a percent and its width by a fixed amount: find the original area, the new sides, the new area, the increase, and the increase as a percent of the original area."
+      },
+      "matchType": "close",
+      "originalityNote": "2024-25 Form B, Item 113: a rectangle's length grows by a percent and its width by a fixed amount; find the original area, the new sides, the new area, the increase, and the increase as a percent of the original area. This item keeps those steps in the same order with its own setting, sides, percent and fixed amount, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
       "reviewStatus": "provisional",
       "originalAuthor": "Aris Costea",
       "trackerReviewer": "",
@@ -943,13 +950,21 @@
         "Jed Levine",
         "Claude"
       ],
-      "revisionNotes": "Choice C said 'Percent increases on two dimensions multiply', but 50% × 50% = 25%, not the 125% area increase. Rewritten so the growth factors multiply (1.5 × 1.5 = 2.25), with 225% of the original distinguished from a 125% increase. Key D = 108 unchanged; (8 × 1.5) × (6 × 1.5) = 108 = 48 × 2.25.",
+      "revisionNotes": "Strict same-skill rewrite (Dec 22), edited in place at version 2. The earlier version 2 (an 8 by 6 meter rectangle with both sides increased by 50%, new area asked) changed both sides by the same percent and stopped at the new area, so it dropped 2024-25 Form B Item 113's steps of changing one side by a percent and the other by a fixed amount and finding the percent increase in area. New stem: a 60 by 20 inch banner; length 30% greater, width 2 inches greater; areas 1,200 and 1,716, increase 516, 43% (key D). Wrong answers: 25% (compares perimeters instead of areas), 30% (the length's change alone), 40% (adds the two percent changes). Revised in review: an earlier draft's choice A, 10% (the width's change alone), was the same kind of error as 30%. changeType is now substantive. New choice IDs -v2-s-a to -v2-s-d. Module 1 to 2 (six steps). Pearson source, match label and originality note added. Earlier version 2 notes: Choice C said 'Percent increases on two dimensions multiply', but 50% × 50% = 25%, not the 125% area increase. Rewritten so the growth factors multiply (1.5 × 1.5 = 2.25), with 225% of the original distinguished from a 125% increase. Key D = 108 unchanged; (8 × 1.5) × (6 × 1.5) = 108 = 48 × 2.25.",
       "createdAt": "2026-10-11T12:00:00Z",
       "contentVersion": 2,
-      "changeType": "feedback",
+      "changeType": "substantive",
       "auditFindings": [
-        "MATH:bank:MATH-GEO-012:1"
-      ]
+        "MATH:bank:MATH-GEO-012:1",
+        "SAME:bank:MATH-GEO-012:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key D is 43% (1,200 to 1,716, increase 516). 25% (perimeters 160 to 200), 30% (length alone) and 40% (adds 30% and 10%) recompute from distinct errors. Round 1 fix applied: 10% (width alone) was the same kind of error as 30% and is replaced by the perimeter error. Steps match 2024-25 Form B Item 113 in order; no choice equals a source value; key letter differs from the source's C."
+      }
     },
     {
       "id": "MATH-GEO-108",

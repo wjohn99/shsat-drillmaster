@@ -2308,6 +2308,175 @@
    "severity": "medium",
    "classification": "skill_match",
    "summary": "Strict same-skill check: Form A Math Item 39 turns a three-part ratio into part sizes along a segment; ours is handed a fraction of the length. Drops the ratio-partition step."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-004:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-004"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 12 halves a perimeter, splits it by a length-to-width ratio and stops at the sides; ours writes a perimeter equation from a multiple relation and adds an area step. Mislabeled (added step, different setup)."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-005:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-005"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form B Math Item 15 finds a radius from a circumference, finds that circle's area and a larger circle's area, and subtracts; ours stops at one area. Drops the second area and the subtraction."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-006:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-006"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form D Math Item 13 solves for x from two acute-angle expressions, evaluates both angles and picks the smallest; ours stops at x. Drops the evaluate-and-compare step."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-008:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-008"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 12 splits half a perimeter by a ratio and stops at the sides; ours solves an equation with expression sides and adds an area step. Mislabeled (added step, different setup)."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-009:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-009"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2023-24 Form A Item 94 turns a central angle into a fraction, scales a sector area up to the whole circle, finds r, then the circumference; ours takes a quarter of a whole-circle area. Drops the angle-to-fraction, scale-up and circumference steps."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-010:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-010"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 11 finds one triangular face's area and multiplies by the number of equal faces; ours scales a base and finds one triangle's area. Drops the sum-of-faces step."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-011:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-011"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2023-24 Form B Item 93 finds a side from an area, changes it, finds the new area and subtracts the areas; ours stops at the new area. Drops the difference step."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-012:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-012"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2024-25 Form B Item 113 changes one side by a percent and the other by a fixed amount and finds the percent increase in area; ours changes both by a percent and stops at the new area. Drops the percent-change-of-area step."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-013:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-013"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form D Math Item 8 subtracts a circle's area (radius from a diameter, with π) from a square and rounds to the nearest hundredth; ours subtracts a rectangle from a rectangle. Drops the circle-area and rounding steps."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-017:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-017"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form C Math Item 50 finds one circumference from a radius with 3.14 for π; ours adds a multiply-by-laps step. Mislabeled (added step)."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-018:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-018"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form C Math Item 20 handles a circle given by its radius and one given by an equal diameter, finds both areas and circumferences, and matches given values; ours finds one area from a diameter. Drops the circumference and the two-circle comparison."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-105:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-105"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: Form A Math Item 12 splits half a perimeter by a ratio; ours is given one side and adds an area step. Drops the ratio split and adds a step."
+  },
+  {
+   "key": "SAME:bank:MATH-GEO-107:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-GEO-107"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check: 2023-24 Form A Item 94 starts from a sector (central angle to fraction of the circle, scale up); ours starts from the whole circle's area. Drops the angle-to-fraction and scale-up steps."
   }
  ]
 }

@@ -82,5 +82,83 @@
     "disposition": "fixed",
     "revision": "bank:MATH-NUM-103@2",
     "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-004:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-004@2",
+    "note": "Rewritten to the cited item's steps at version 2 as drag-and-drop. New pool IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-005:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-005@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-006:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-006@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-008:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-008@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-009:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-009@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-010:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-010@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-011:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-011@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-012:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-012@2",
+    "note": "Rewritten to the cited item's steps; existing version 2 edited in place (no version 3). New choice or answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-013:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-013@2",
+    "note": "Rewritten to the cited item's steps at version 2 as numeric entry. Provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-017:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-017@2",
+    "note": "Rewritten at version 2 without the added laps step, so it has exactly the cited item's one step. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-018:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-018@2",
+    "note": "Rewritten to the cited item's steps at version 2 as drag-and-drop. New pool IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-105:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-105@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-GEO-107:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-GEO-107@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
   }
 ]

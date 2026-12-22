@@ -1,6 +1,6 @@
 {
   "track": "bank",
-  "description": "Strict same-skill rewrites, Dec 21, 2026: live bank math items that failed the Dec 18 step-by-step check against their cited official item (content/triage/RULES.md, same skill). Each keeps exactly the cited item's solving steps in order. MATH-APP-006 is a metadata re-cite only. Edits to MATH-ALG-002, MATH-ALG-006 and MATH-ALG-115 are in place in math.json (their version 2).",
+  "description": "Strict same-skill rewrites, Dec 21, 2026: live bank math items that failed the Dec 18 step-by-step check against their cited official item (content/triage/RULES.md, same skill). Each keeps exactly the cited item's solving steps in order. MATH-APP-006 is a metadata re-cite only. Edits to MATH-ALG-002, MATH-ALG-006 and MATH-ALG-115 are in place in math.json (their version 2). Dec 22, 2026 additions: thirteen geometry items from the same check (MATH-GEO-004 to MATH-GEO-107); the edit to MATH-GEO-012 is in place in math.json (its version 2).",
   "questions": [
     {
       "id": "MATH-ALG-032",
@@ -798,6 +798,884 @@
         "verdict": "pass",
         "issuesFound": 2,
         "notes": "Key A is 35 (6 parts of 7, BD = 5 parts); 28 (AC), 14 (CD) and 10 (sign dropped, 12 ÷ 6 × 5) recompute. Round 1 fixes applied: ratio changed from 3:1:2, where the key equaled AB, to 1:3:2 (AB = 7, not a choice); matchType loose (points given in words, not a figure). No choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-GEO-004",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "GEO-QUAD",
+        "NUM-RAT"
+      ],
+      "stem": "A rectangle is 132 centimeters around, and its length is to its width as 7 is to 4. Drag the rectangle's length and width into the boxes.",
+      "dnd": {
+        "instruction": "Move the correct answer into each box. Not all answers will be used.",
+        "pool": [
+          {
+            "id": "MATH-GEO-004-v2-p1",
+            "text": "6",
+            "explanation": "Wrong. This is the size of one part, 66 ÷ 11 = 6. The length is 7 parts and the width is 4 parts."
+          },
+          {
+            "id": "MATH-GEO-004-v2-p2",
+            "text": "21",
+            "explanation": "Wrong. This comes from dividing the perimeter by 4 instead of 2 before using the ratio: 132 ÷ 4 = 33, 33 ÷ 11 = 3, and 7 × 3 = 21."
+          },
+          {
+            "id": "MATH-GEO-004-v2-p3",
+            "text": "24",
+            "explanation": "Correct for the width: 4 × 6 = 24 centimeters."
+          },
+          {
+            "id": "MATH-GEO-004-v2-p4",
+            "text": "33",
+            "explanation": "Wrong. This treats the rectangle as a square, 132 ÷ 4 = 33. Sides in the ratio 7:4 are not equal."
+          },
+          {
+            "id": "MATH-GEO-004-v2-p5",
+            "text": "42",
+            "explanation": "Correct for the length: 7 × 6 = 42 centimeters."
+          },
+          {
+            "id": "MATH-GEO-004-v2-p6",
+            "text": "84",
+            "explanation": "Wrong. This comes from splitting the whole perimeter in the ratio 7:4 instead of half of it: 132 ÷ 11 = 12, and 7 × 12 = 84."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "Length, in centimeters"
+          },
+          {
+            "id": "z2",
+            "prompt": "Width, in centimeters"
+          }
+        ],
+        "correctMapping": {
+          "z1": "MATH-GEO-004-v2-p5",
+          "z2": "MATH-GEO-004-v2-p3"
+        }
+      },
+      "solutionExplanation": "The perimeter counts the length twice and the width twice, so one length plus one width is 132 ÷ 2 = 66 centimeters. The ratio 7:4 splits 66 into 7 + 4 = 11 equal parts, so each part is 66 ÷ 11 = 6 centimeters. The length is 7 × 6 = 42 centimeters and the width is 4 × 6 = 24 centimeters. Check: 2(42 + 24) = 132.\n\nTutor tip: If the student placed 84, have them write the perimeter as length + width + length + width before splitting it; if 21, have them say how many sides one length plus one width covers; if 33, have them check whether the sides are in the ratio 7:4; if 6, have them say how many parts the length is.",
+      "commonTrap": "Students split the whole perimeter, 132, in the ratio 7:4 instead of half of it, which gives a length of 84.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 12",
+        "skill": "Find a rectangle's length and width from its perimeter and the ratio of length to width: halve the perimeter, add the ratio terms, find one part, multiply by each term."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 12: find a rectangle's length and width from its perimeter and the ratio of length to width, by halving the perimeter, adding the ratio terms, finding the size of one part, and multiplying it by each term. This item keeps those steps in the same order with its own perimeter and ratio, presented as drag-and-drop with one box for the length and one for the width, and its wrong tiles come from errors on its own numbers. Labeled loose because the presentation differs. Bank items MATH-GEO-008 and MATH-GEO-105 cite the same source with different numbers and formats.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "AC",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a yard whose length is 3 times its width, enclosed by 72 feet of fencing, area asked) wrote a perimeter equation from a multiple relation and added an area step, while Form A Math Item 12 splits half the perimeter by a ratio and stops at the sides. Version 2: a rectangle with perimeter 132 centimeters and length to width 7:4; 66 ÷ 11 = 6, length 42, width 24. Format changes from four-choice to drag-and-drop (zone z1 length, zone z2 width) so both sides are answered, as in the source. Wrong tiles: 6 (one part), 21 (divides the perimeter by 4 first), 33 (treats the rectangle as a square), 84 (splits the whole perimeter). Tags GEO-QUAD and NUM-RAT; GEO-ARV removed because there is no area. Module 1 to 2 (four steps). All pool IDs are new (MATH-GEO-004-v2-p1 to -p6); the version 1 choices are removed. The diagnostic copy of this ID is a separate record and is not changed. Pearson source, match label and originality note added. Stem reworded in review: it gives the perimeter as the distance around and the ratio in words, so its opening differs from MATH-GEO-008's and MATH-GEO-105's.",
+      "createdAt": "2026-10-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-004:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Keys 42 (length) and 24 (width): 132 ÷ 2 = 66, 66 ÷ 11 = 6. Tiles 6, 21, 33 and 84 recompute from their named errors. Steps match Form A Math Item 12 in order. Fix applied in review: the stem opening had come to copy MATH-GEO-008's; it now gives the distance around and the ratio in words, echoing neither the source nor the other items citing it. No tile equals a source value; loose is right."
+      }
+    },
+    {
+      "id": "MATH-GEO-008",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "GEO-QUAD",
+        "NUM-RAT"
+      ],
+      "stem": "The length and width of a rectangle are in the ratio 4:3, and the rectangle's perimeter is 140 inches. Which two measurements, in inches, are the length and the width of the rectangle? Select two answers.",
+      "choices": [
+        {
+          "id": "MATH-GEO-008-v2-a",
+          "label": "A",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This is the size of one part, 70 ÷ 7 = 10. The length is 4 parts and the width is 3 parts."
+        },
+        {
+          "id": "MATH-GEO-008-v2-b",
+          "label": "B",
+          "text": "15",
+          "isCorrect": false,
+          "explanation": "This comes from dividing the perimeter by 4 instead of 2 before using the ratio: 140 ÷ 4 = 35, 35 ÷ 7 = 5, and 3 × 5 = 15."
+        },
+        {
+          "id": "MATH-GEO-008-v2-c",
+          "label": "C",
+          "text": "30",
+          "isCorrect": true,
+          "explanation": "Correct. This is the width, 3 × 10 = 30 inches."
+        },
+        {
+          "id": "MATH-GEO-008-v2-d",
+          "label": "D",
+          "text": "40",
+          "isCorrect": true,
+          "explanation": "Correct. This is the length, 4 × 10 = 40 inches."
+        },
+        {
+          "id": "MATH-GEO-008-v2-e",
+          "label": "E",
+          "text": "80",
+          "isCorrect": false,
+          "explanation": "This comes from splitting the whole perimeter in the ratio 4:3 instead of half of it: 140 ÷ 7 = 20, and 4 × 20 = 80."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "solutionExplanation": "One length plus one width is half the perimeter, 140 ÷ 2 = 70 inches. The ratio 4:3 splits 70 into 4 + 3 = 7 equal parts, so each part is 70 ÷ 7 = 10 inches. The length is 4 × 10 = 40 inches and the width is 3 × 10 = 30 inches, choices D and C. Check: 2(40 + 30) = 140.\n\nTutor tip: If the student chose E, have them write the perimeter as length + width + length + width before splitting it; if B, have them say how many sides one length plus one width covers; if A, have them say how many parts the length and the width each are.",
+      "commonTrap": "Students split the whole perimeter, 140, in the ratio 4:3 instead of half of it, which gives a length of 80 (choice E).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 12",
+        "skill": "Find a rectangle's length and width from its perimeter and the ratio of length to width: halve the perimeter, add the ratio terms, find one part, multiply by each term."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 12: find a rectangle's length and width from its perimeter and the ratio of length to width, by halving the perimeter, adding the ratio terms, finding the size of one part, and multiplying it by each term. This item keeps those steps in the same order with its own perimeter and ratio, as a select-two item in which the length and the width are chosen separately, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank items MATH-GEO-004 and MATH-GEO-105 cite the same source with different numbers and formats.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "AC",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (length (2x + 3), width x, perimeter 36, area asked) solved a perimeter equation with expression sides and added an area step, while Form A Math Item 12 splits half the perimeter by a ratio and stops at the sides. Version 2: perimeter 140 inches, length to width 4:3; 70 ÷ 7 = 10, length 40, width 30. Format changes from four-choice to select-two so both sides are answered, as in the source; keys C (30) and D (40). Wrong answers: 10 (one part), 15 (divides the perimeter by 4 first), 80 (splits the whole perimeter). Tags GEO-QUAD and NUM-RAT; ALG-LIN removed because there is no equation with expression sides. Module stays 2 (four steps). All choice IDs are new (-v2-a to -v2-e). The diagnostic copy of this ID is a separate record and is not changed. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-008:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Keys C (30) and D (40): 140 ÷ 2 = 70, 70 ÷ 7 = 10. 10, 15 and 80 recompute from their named errors. Steps match Form A Math Item 12 in order. No choice equals a source value; source key letter B is not a key; loose is right for select-two."
+      }
+    },
+    {
+      "id": "MATH-GEO-105",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-QUAD",
+        "NUM-RAT"
+      ],
+      "stem": "The four sides of a rectangle add up to 126 meters, and its length and width are in the ratio 5:4. What are the length and the width of the rectangle?",
+      "choices": [
+        {
+          "id": "MATH-GEO-105-v2-a",
+          "label": "A",
+          "text": "Length 17.5 meters, width 14 meters",
+          "isCorrect": false,
+          "explanation": "This comes from dividing the perimeter by 4 instead of 2 before using the ratio: 126 ÷ 4 = 31.5 and 31.5 ÷ 9 = 3.5, so the sides come out as 5 × 3.5 and 4 × 3.5."
+        },
+        {
+          "id": "MATH-GEO-105-v2-b",
+          "label": "B",
+          "text": "Length 28 meters, width 35 meters",
+          "isCorrect": false,
+          "explanation": "This matches the ratio terms to the wrong sides. The length is 5 parts and the width is 4 parts, so the length is the longer side."
+        },
+        {
+          "id": "MATH-GEO-105-v2-c",
+          "label": "C",
+          "text": "Length 35 meters, width 28 meters",
+          "isCorrect": true,
+          "explanation": "Correct. Each part is 63 ÷ 9 = 7 meters, so the length is 5 × 7 = 35 meters and the width is 4 × 7 = 28 meters."
+        },
+        {
+          "id": "MATH-GEO-105-v2-d",
+          "label": "D",
+          "text": "Length 70 meters, width 56 meters",
+          "isCorrect": false,
+          "explanation": "This comes from splitting the whole perimeter in the ratio 5:4 instead of half of it: 126 ÷ 9 = 14, so the sides come out as 5 × 14 and 4 × 14."
+        }
+      ],
+      "solutionExplanation": "One length plus one width is half the perimeter, 126 ÷ 2 = 63 meters. The ratio 5:4 splits 63 into 5 + 4 = 9 equal parts, so each part is 63 ÷ 9 = 7 meters. The length is 5 × 7 = 35 meters and the width is 4 × 7 = 28 meters. Check: 2(35 + 28) = 126.\n\nTutor tip: If the student chose D, have them write the perimeter as length + width + length + width before splitting it; if A, have them say how many sides one length plus one width covers; if B, have them say which term of the ratio goes with the length.",
+      "commonTrap": "Students split the whole perimeter, 126, in the ratio 5:4 instead of half of it, which gives a length of 70 meters and a width of 56 meters (choice D).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 12",
+        "skill": "Find a rectangle's length and width from its perimeter and the ratio of length to width: halve the perimeter, add the ratio terms, find one part, multiply by each term."
+      },
+      "matchType": "close",
+      "originalityNote": "A 12: find a rectangle's length and width from its perimeter and the ratio of length to width, by halving the perimeter, adding the ratio terms, finding the size of one part, and multiplying it by each term. This item keeps those steps in the same order with its own perimeter and ratio, its key in a different position, and wrong answers from errors on its own numbers, not the source's answer pattern. Labeled close because it keeps the source's structure. Bank items MATH-GEO-004 and MATH-GEO-008 cite the same source with different numbers and formats.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (perimeter 36 centimeters and length 10 centimeters, area asked) gave one side and added an area step, so it dropped Form A Math Item 12's ratio split. Version 2: perimeter 126 meters, length to width 5:4; 63 ÷ 9 = 7, length 35, width 28 (key C). Wrong answers: length 17.5 and width 14 (divides the perimeter by 4 first), length 28 and width 35 (ratio terms on the wrong sides), length 70 and width 56 (splits the whole perimeter). Tags GEO-QUAD and NUM-RAT; GEO-ARV removed because there is no area. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added. Stem opening reworded in review so it does not match the other items citing this source.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-105:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key C is 35 by 28 (63 ÷ 9 = 7). 17.5 by 14, 28 by 35 and 70 by 56 recompute. Only the stem opening changed in round 2; steps and numbers are unchanged, and the new opening echoes neither Form A Math Item 12's wording nor the other items citing it."
+      }
+    },
+    {
+      "id": "MATH-GEO-005",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-CRC",
+        "GEO-ARV"
+      ],
+      "stem": "A circular park has a radius of 13 meters. A circular pond with a circumference of 10π meters is in the middle of the park, and the rest of the park is grass. What is the area of the grass, in square meters?",
+      "choices": [
+        {
+          "id": "MATH-GEO-005-v2-a",
+          "label": "A",
+          "text": "64π",
+          "isCorrect": false,
+          "explanation": "This comes from subtracting the radii before squaring: π(13 − 5)² = π(8²) = 64π. Each area has to be found first and then subtracted."
+        },
+        {
+          "id": "MATH-GEO-005-v2-b",
+          "label": "B",
+          "text": "69π",
+          "isCorrect": false,
+          "explanation": "This comes from using 10, the pond's diameter, as its radius: 169π − π(10²) = 169π − 100π = 69π."
+        },
+        {
+          "id": "MATH-GEO-005-v2-c",
+          "label": "C",
+          "text": "144π",
+          "isCorrect": true,
+          "explanation": "Correct. The pond's radius is 5 meters, so the grass covers 169π − 25π = 144π square meters."
+        },
+        {
+          "id": "MATH-GEO-005-v2-d",
+          "label": "D",
+          "text": "159π",
+          "isCorrect": false,
+          "explanation": "This comes from subtracting the pond's circumference instead of its area: 169π − 10π = 159π."
+        }
+      ],
+      "solutionExplanation": "The pond's circumference is 2πr = 10π, so its radius is 5 meters. The park's area is π(13²) = 169π square meters, and the pond's area is π(5²) = 25π square meters. The grass covers 169π − 25π = 144π square meters.\n\nTutor tip: If the student chose B, have them write 2πr = 10π and solve for r before finding any area; if A, have them find each area on its own line before subtracting; if D, have them say whether 10π measures a length or an area.",
+      "commonTrap": "Students use 10, the pond's diameter, as its radius, which gives 169π − 100π = 69π (choice B).",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 15",
+        "skill": "Find the area of a larger circle not covered by a smaller circle inside it, when the larger is given by its radius and the smaller by its circumference: radius from circumference, both areas, subtract."
+      },
+      "matchType": "close",
+      "originalityNote": "B 15: a larger circle is given by its radius and a smaller circle inside it by its circumference; find the smaller radius from the circumference, find both areas, and subtract to get the uncovered area in terms of π. This item keeps those steps in the same order with its own setting, radius and circumference, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Aris Costea",
+      "trackerReviewer": "BA",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a pool with circumference 10π meters, area asked) found one circle's area, so it dropped Form B Math Item 15's steps of finding a second circle's area and subtracting. Version 2: a park of radius 13 meters with a pond of circumference 10π meters in the middle; pond radius 5, grass area 169π − 25π = 144π (key C). Wrong answers: 64π (subtracts the radii before squaring), 69π (uses the pond's diameter as its radius), 159π (subtracts the circumference instead of the area). Tags add GEO-ARV. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-005:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key C is 144π (pond radius 5, 169π − 25π). 64π, 69π and 159π recompute from distinct named errors. Steps match Form B Math Item 15 in order (radius from circumference, both areas, subtract). New setting; no choice equals a source value; key letter differs from the source's D."
+      }
+    },
+    {
+      "id": "MATH-GEO-006",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-ANG",
+        "GEO-TRI",
+        "ALG-LIN"
+      ],
+      "stem": "In triangle JKL, angle K is a right angle. Angle J measures (4x − 7)°, and angle L measures (x + 17)°. How many degrees are in the smallest angle of triangle JKL?",
+      "choices": [
+        {
+          "id": "MATH-GEO-006-v2-a",
+          "label": "A",
+          "text": "16°",
+          "isCorrect": false,
+          "explanation": "This is the value of x. The angle measures come from substituting 16 into each expression."
+        },
+        {
+          "id": "MATH-GEO-006-v2-b",
+          "label": "B",
+          "text": "33°",
+          "isCorrect": true,
+          "explanation": "Correct. With x = 16, angle J is 57° and angle L is 33°, and 33° is the smallest of 57°, 33° and 90°."
+        },
+        {
+          "id": "MATH-GEO-006-v2-c",
+          "label": "C",
+          "text": "51°",
+          "isCorrect": false,
+          "explanation": "This comes from setting the sum of angles J and L equal to 180 instead of 90: 5x + 10 = 180 gives x = 34, and the angles come out as 129° and 51°."
+        },
+        {
+          "id": "MATH-GEO-006-v2-d",
+          "label": "D",
+          "text": "57°",
+          "isCorrect": false,
+          "explanation": "This is angle J, the larger of the two angles given as expressions."
+        }
+      ],
+      "solutionExplanation": "The angles of a triangle add up to 180°, and angle K is 90°, so angles J and L add up to 90°. Then (4x − 7) + (x + 17) = 90, so 5x + 10 = 90, 5x = 80 and x = 16. Angle J measures 4(16) − 7 = 57°, and angle L measures 16 + 17 = 33°. The smallest angle measures 33°. Check: 57 + 33 + 90 = 180.\n\nTutor tip: If the student chose A, have them circle what the question asks for before solving; if C, have them write all three angles in the sum, including the 90° angle; if D, have them list all three angle measures and point to the smallest.",
+      "commonTrap": "Students solve for x and choose 16° (choice A), but x is not an angle measure; both expressions have to be evaluated.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 13",
+        "skill": "In a right triangle whose acute angles are linear expressions in x, use their 90° sum to solve for x, evaluate both angles, and choose the smallest angle."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 13: a right triangle whose two acute angles are given as linear expressions in x; use the fact that they add up to 90°, solve for x, evaluate both expressions, and choose the smallest angle. This item keeps those steps in the same order with its own expressions and labels, gives the triangle in words rather than a figure (the app does not show geometry figures, and the words give the same facts), and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "AC",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (angles 90°, 2x° and x°, x asked) stopped at x, so it dropped Form D Math Item 13's steps of evaluating both angle expressions and choosing the smallest angle. Version 2: right angle at K, angle J (4x − 7)° and angle L (x + 17)°; 5x + 10 = 90, x = 16, angles 57° and 33°, smallest 33° (key B). Wrong answers: 16° (the value of x), 51° (sets the sum of J and L equal to 180), 57° (the larger expression angle). The source shows its triangle in a figure; this item gives the same facts in words, as other bank geometry items do. Tags add ALG-LIN. Module 1 to 2 (solve, evaluate both angles, compare). All choice IDs are new (-v2-a to -v2-d). The diagnostic copy of this ID is a separate record and is not changed. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-006:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key B is 33° (5x + 10 = 90, x = 16, angles 57° and 33°). 16°, 51° and 57° recompute from distinct named errors. Steps match Form D Math Item 13 in order (90° sum, solve, evaluate both, pick smallest); the words give exactly the figure's facts. No choice equals a source value; key letter differs from the source's A."
+      }
+    },
+    {
+      "id": "MATH-GEO-009",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-CRC",
+        "NUM-FR"
+      ],
+      "stem": "A sector of a circle has a central angle of 40° and an area of 25π square centimeters. How many centimeters long is the circumference of the whole circle?",
+      "choices": [
+        {
+          "id": "MATH-GEO-009-v2-a",
+          "label": "A",
+          "text": "10π",
+          "isCorrect": false,
+          "explanation": "This comes from treating 25π as the area of the whole circle: r² = 25, so r = 5 and 2π(5) = 10π. The sector is only 40/360 = 1/9 of the circle."
+        },
+        {
+          "id": "MATH-GEO-009-v2-b",
+          "label": "B",
+          "text": "15π",
+          "isCorrect": false,
+          "explanation": "This comes from using πr instead of 2πr for the circumference: π(15) = 15π."
+        },
+        {
+          "id": "MATH-GEO-009-v2-c",
+          "label": "C",
+          "text": "30π",
+          "isCorrect": true,
+          "explanation": "Correct. The whole circle has an area of 9 × 25π = 225π, so r = 15 and the circumference is 2π(15) = 30π."
+        },
+        {
+          "id": "MATH-GEO-009-v2-d",
+          "label": "D",
+          "text": "225π",
+          "isCorrect": false,
+          "explanation": "This is the area of the whole circle, in square centimeters. Its radius still has to be used to find the circumference."
+        }
+      ],
+      "solutionExplanation": "A 40° sector is 40/360 = 1/9 of the circle, so the whole circle has an area of 9 × 25π = 225π square centimeters. Then πr² = 225π, so r² = 225 and r = 15 centimeters. The circumference is 2πr = 2π(15) = 30π centimeters.\n\nTutor tip: If the student chose A, have them write what fraction of the circle a 40° sector is before using the area; if B, have them write the circumference formula before substituting; if D, have them reread what the question asks for.",
+      "commonTrap": "Students treat the sector's area as the area of the whole circle, which gives r = 5 and a circumference of 10π (choice A).",
+      "pearsonSource": {
+        "form": "2023-24 Form A",
+        "item": "Item 94",
+        "skill": "Find a circle's circumference from a sector's central angle and area: write the angle as a fraction of 360°, scale the sector area up to the whole circle, find the radius, then the circumference."
+      },
+      "matchType": "loose",
+      "originalityNote": "2023-24 Form A, Item 94: a sector with a given central angle and a given area in terms of π; write the angle as a fraction of 360°, scale the sector area up to the whole circle, find the radius, and find the circumference. This item keeps those steps in the same order with its own angle and area, gives the sector in words rather than a figure (the app does not show geometry figures), and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-GEO-107 cites the same source with a different angle, area and set of wrong answers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "AC",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (one quarter of a circle with radius 6 inches, area asked) took a fraction of a whole-circle area, so it dropped 2023-24 Form A Item 94's steps of turning a central angle into a fraction, scaling a sector's area up to the whole circle, finding the radius and finding the circumference. Version 2: a 40° sector with area 25π; whole circle 225π, r = 15, circumference 30π (key C). Wrong answers: 10π (treats the sector's area as the whole circle's), 15π (πr instead of 2πr), 225π (stops at the whole circle's area). The source shows its sector in a figure; this item gives the same facts in words. Tags add NUM-FR. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-009:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key C is 30π (40° is 1/9, 225π, r = 15). 10π, 15π and 225π recompute from distinct named errors. Steps match 2023-24 Form A Item 94 in order; the words give exactly the figure's facts. No choice equals a source value; key letter differs from the source's second position."
+      }
+    },
+    {
+      "id": "MATH-GEO-107",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-CRC",
+        "NUM-FR"
+      ],
+      "stem": "In a circle, a sector with a central angle of 72° has an area of 80π square inches. How long is the circle's circumference, in inches?",
+      "choices": [
+        {
+          "id": "MATH-GEO-107-v2-a",
+          "label": "A",
+          "text": "40π",
+          "isCorrect": true,
+          "explanation": "Correct. The whole circle has an area of 5 × 80π = 400π, so r = 20 and the circumference is 2π(20) = 40π."
+        },
+        {
+          "id": "MATH-GEO-107-v2-b",
+          "label": "B",
+          "text": "160π",
+          "isCorrect": false,
+          "explanation": "This comes from using 80, the number in the sector's area, as the radius: 2π(80) = 160π."
+        },
+        {
+          "id": "MATH-GEO-107-v2-c",
+          "label": "C",
+          "text": "400π",
+          "isCorrect": false,
+          "explanation": "This is the area of the whole circle, in square inches. Its radius still has to be used to find the circumference."
+        },
+        {
+          "id": "MATH-GEO-107-v2-d",
+          "label": "D",
+          "text": "800π",
+          "isCorrect": false,
+          "explanation": "This comes from using r² = 400 as the radius: 2π(400) = 800π. The radius is the square root of 400, which is 20."
+        }
+      ],
+      "solutionExplanation": "A 72° sector is 72/360 = 1/5 of the circle, so the whole circle has an area of 5 × 80π = 400π square inches. Then πr² = 400π, so r² = 400 and r = 20 inches. The circumference is 2πr = 2π(20) = 40π inches.\n\nTutor tip: If the student chose B, have them say what the 80π in the stem measures before using any formula; if C, have them reread what the question asks for; if D, have them write r² = 400 and r = 20 as separate lines.",
+      "commonTrap": "Students use r² = 400 as the radius, which gives 2π(400) = 800π (choice D).",
+      "pearsonSource": {
+        "form": "2023-24 Form A",
+        "item": "Item 94",
+        "skill": "Find a circle's circumference from a sector's central angle and area: write the angle as a fraction of 360°, scale the sector area up to the whole circle, find the radius, then the circumference."
+      },
+      "matchType": "loose",
+      "originalityNote": "2023-24 Form A, Item 94: a sector with a given central angle and a given area in terms of π; write the angle as a fraction of 360°, scale the sector area up to the whole circle, find the radius, and find the circumference. This item keeps those steps in the same order with its own angle and area, gives the sector in words rather than a figure (the app does not show geometry figures), and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-GEO-009 cites the same source with a different angle, area and set of wrong answers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a circle with area 49π square inches, circumference asked) started from the whole circle's area, so it dropped 2023-24 Form A Item 94's steps of turning a central angle into a fraction and scaling a sector's area up to the whole circle. Version 2: a 72° sector with area 80π; whole circle 400π, r = 20, circumference 40π (key A). Wrong answers: 160π (uses 80, the number in the sector's area, as the radius), 400π (stops at the whole circle's area), 800π (uses r² as the radius). Revised in review for key balance: the earlier choices 8π and 20π were replaced and the key moved from C to A; a later draft's 80π (diameter in 2πr) was replaced because it equals the sector area given in the stem. The source shows its sector in a figure; this item gives the same facts in words. Tags add NUM-FR. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-107:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key A is 40π (72° is 1/5, 400π, r = 20). 160π (80 used as the radius), 400π (stops at the whole area) and 800π (r² used as the radius) recompute from distinct errors. Fixes applied in review: key moved off C for batch balance, and 80π (2πd) replaced because it also equals the sector area given in the stem. Steps match 2023-24 Form A Item 94 in order; no choice equals a source value; key letter differs from the source's second position."
+      }
+    },
+    {
+      "id": "MATH-GEO-010",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-3D",
+        "GEO-ARV",
+        "GEO-TRI"
+      ],
+      "stem": "A pyramid has a square base that measures 10 centimeters on each side, and each of its triangular faces has the same area. The height of each triangular face, measured from the top of the pyramid to the middle of a side of the base, is 7 centimeters. What is the surface area of the pyramid, not including the base, in square centimeters?",
+      "choices": [
+        {
+          "id": "MATH-GEO-010-v2-a",
+          "label": "A",
+          "text": "140",
+          "isCorrect": true,
+          "explanation": "Correct. Each face has an area of ½ × 10 × 7 = 35, and 4 × 35 = 140."
+        },
+        {
+          "id": "MATH-GEO-010-v2-b",
+          "label": "B",
+          "text": "175",
+          "isCorrect": false,
+          "explanation": "This counts 5 triangular faces: 5 × 35 = 175. A square base has 4 sides, so there are 4 triangular faces."
+        },
+        {
+          "id": "MATH-GEO-010-v2-c",
+          "label": "C",
+          "text": "240",
+          "isCorrect": false,
+          "explanation": "This adds the area of the base: 140 + 10 × 10 = 240. The question leaves out the base."
+        },
+        {
+          "id": "MATH-GEO-010-v2-d",
+          "label": "D",
+          "text": "280",
+          "isCorrect": false,
+          "explanation": "This comes from leaving out the ½ in the triangle area formula: 4 × (10 × 7) = 280."
+        }
+      ],
+      "solutionExplanation": "Each triangular face has a base of 10 centimeters (one side of the square) and a height of 7 centimeters, so its area is ½ × 10 × 7 = 35 square centimeters. A square base has 4 sides, so the pyramid has 4 triangular faces. The base is not included, so the surface area is 4 × 35 = 140 square centimeters.\n\nTutor tip: If the student chose B, have them match one face to each side of the base and count; if C, have them underline the words that say what to leave out; if D, have them write the triangle area formula before substituting.",
+      "commonTrap": "Students add the square base to the four faces, which gives 140 + 100 = 240 (choice C).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 11",
+        "skill": "Find the total area of a pyramid's equal triangular faces, not counting the base: one face's area from its base and height, times the number of faces."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 11: a pyramid with a square base whose triangular faces all have the same area, with a side of the base and the height of a face given; find one face's area as one half times base times height, multiply by the number of faces, and leave out the base. This item keeps those steps in the same order with its own side length and face height, gives the solid in words rather than a figure (the app does not show geometry figures), puts the key in a different position, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "AC",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a triangle whose base is tripled, new area asked) found one triangle's area, so it dropped Form A Math Item 11's steps of multiplying one face's area by the number of equal faces and leaving out the base. Version 2: a pyramid with a square base of side 10 centimeters and triangular faces of height 7 centimeters; one face ½ × 10 × 7 = 35, four faces 140, base not included (key A). Wrong answers: 175 (counts 5 faces), 240 (adds the base), 280 (leaves out the ½). Revised in review: an earlier draft used a hexagonal base and asked only for the faces, which dropped the leave-out-the-base step. The source shows its pyramid in a figure; this item gives the same facts in words. Tags GEO-3D, GEO-ARV and GEO-TRI. Module stays 1 (one face's area, then multiply). All choice IDs are new (-v2-a to -v2-d). The version-separation test in src/test/contentRevisions.test.ts now expects the bank key 140; the diagnostic copy of this ID keeps its own key, 126. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-010:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key A is 140 (one face ½ × 10 × 7 = 35, four faces). 175 (five faces), 240 (adds the 100 base) and 280 (no ½) recompute. Round 1 fix applied: the hexagonal base asked only for the faces, which dropped Form A Math Item 11's leave-out-the-base step; now a square base with the base excluded, as in the source. No choice equals a source value; key letter differs from the source's B. Test expects 140."
+      }
+    },
+    {
+      "id": "MATH-GEO-011",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-ARV",
+        "GEO-QUAD"
+      ],
+      "stem": "Square P has an area of 121 square centimeters. Each side of square Q is 5 centimeters shorter than each side of square P. How much greater is the area of square P than the area of square Q, in square centimeters?",
+      "choices": [
+        {
+          "id": "MATH-GEO-011-v2-a",
+          "label": "A",
+          "text": "20",
+          "isCorrect": false,
+          "explanation": "This is the difference of the perimeters, 4 × 11 − 4 × 6 = 44 − 24 = 20. The question compares areas."
+        },
+        {
+          "id": "MATH-GEO-011-v2-b",
+          "label": "B",
+          "text": "25",
+          "isCorrect": false,
+          "explanation": "This comes from squaring the difference in the side lengths, 5² = 25. The areas have to be found first and then subtracted."
+        },
+        {
+          "id": "MATH-GEO-011-v2-c",
+          "label": "C",
+          "text": "36",
+          "isCorrect": false,
+          "explanation": "This is the area of square Q, 6² = 36. The question asks how much greater square P's area is."
+        },
+        {
+          "id": "MATH-GEO-011-v2-d",
+          "label": "D",
+          "text": "85",
+          "isCorrect": true,
+          "explanation": "Correct. Square P's side is 11 centimeters and square Q's side is 6 centimeters, so the difference in area is 121 − 36 = 85."
+        }
+      ],
+      "solutionExplanation": "Square P's side is 11 centimeters, because 11 × 11 = 121. Square Q's side is 11 − 5 = 6 centimeters, so its area is 6 × 6 = 36 square centimeters. The area of square P is 121 − 36 = 85 square centimeters greater.\n\nTutor tip: If the student chose A, have them say whether the question is about the distance around each square or the space inside it; if B, have them find square Q's area before comparing; if C, have them underline what the question asks for.",
+      "commonTrap": "Students square the 5-centimeter difference in the sides and choose 25 (choice B); the two areas have to be found and then subtracted.",
+      "pearsonSource": {
+        "form": "2023-24 Form B",
+        "item": "Item 93",
+        "skill": "Two squares whose sides differ by a given length, with one area given: find that side from the area, change it by the given length, find the other area, and subtract the areas."
+      },
+      "matchType": "close",
+      "originalityNote": "2023-24 Form B, Item 93: two squares whose side lengths differ by a given amount, with the area of one given; find that square's side from its area, change the side by the given amount, find the other square's area, and subtract the two areas. This item keeps those steps in the same order with its own area and side difference, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Aris Costea",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a square with area 25 whose sides are doubled, new area asked) stopped at the new area, so it dropped 2023-24 Form B Item 93's last step, the difference of the two areas. Version 2: square P has area 121 square centimeters and square Q's sides are 5 centimeters shorter; sides 11 and 6, areas 121 and 36, difference 85 (key D). Wrong answers: 20 (difference of the perimeters), 25 (squares the side difference), 36 (square Q's area). Revised in review for key balance: the earlier choice 135 (adds 5 to the side) was replaced, the key moved from C to D, and the squares were renamed P and Q so they are not confused with answer letters. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-011:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key D is 85 (sides 11 and 6, 121 − 36). 20 (perimeters 44 − 24), 25 (5²) and 36 (square Q's area) recompute from distinct errors. Round 1 changes applied: key moved off C for batch balance and squares renamed P and Q so they are not confused with answer letters. Steps match 2023-24 Form B Item 93 in order; no choice equals a source value; key letter differs from the source's B."
+      }
+    },
+    {
+      "id": "MATH-GEO-013",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "GEO-ARV",
+        "GEO-CRC"
+      ],
+      "stem": "A square window measures 5 feet on each side. A circular stained-glass panel with a diameter of 1.2 feet is set in the center of the window, and the rest of the window is clear glass. What is the area of the clear glass, in square feet? Round your answer to the nearest hundredth.",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "23.87"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "20.48",
+          "explanation": "This comes from using the diameter, 1.2, as the radius: 25 − 3.14 × 1.2² = 25 − 4.5216 = 20.4784, which rounds to 20.48."
+        },
+        {
+          "answer": "21.23",
+          "explanation": "This comes from subtracting the panel's circumference instead of its area: 25 − 3.14 × 1.2 = 25 − 3.768 = 21.232, which rounds to 21.23."
+        },
+        {
+          "answer": "23.86",
+          "explanation": "This comes from dropping the digits after the hundredths place instead of rounding: 23.8696 becomes 23.86. The thousandths digit is 9, so the answer rounds up to 23.87."
+        },
+        {
+          "answer": "1.13",
+          "explanation": "This is the area of the stained-glass panel, about 1.13 square feet. The question asks for the clear glass around it."
+        }
+      ],
+      "solutionExplanation": "The window's area is 5 × 5 = 25 square feet. The panel's radius is half its diameter, 1.2 ÷ 2 = 0.6 foot, so its area is π(0.6²) = 0.36π square feet. Using 3.14 for π, 0.36 × 3.14 = 1.1304. The clear glass covers 25 − 1.1304 = 23.8696 square feet, which rounds to 23.87. Using more digits of π gives 23.869, and using 22/7 gives 23.869 as well, so both also round to 23.87.\n\nTutor tip: If the student entered 20.48, have them write r = 1.2 ÷ 2 before using the area formula; if 21.23, have them say whether their formula gives a length or an area; if 23.86, have them circle the thousandths digit before rounding; if 1.13, have them shade the region the question asks about on a quick sketch.",
+      "commonTrap": "Students use the diameter, 1.2, as the radius in πr², which gives 20.48.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 8",
+        "skill": "Find the area of a square left after a circle of given diameter in its center is removed, to the nearest hundredth: square area, radius from diameter, circle area with π, subtract, round."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 8: a circle of given diameter sits in the center of a square of given side and is taken out of the region; find the square's area, the circle's radius and area, subtract, and round to the nearest hundredth. This item keeps those steps in the same order with its own setting, side and diameter, as a numeric entry, gives the figure in words (the app does not show geometry figures), and its common wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Aris Costea",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a 12 by 10 centimeter rectangle with a 4 by 3 centimeter rectangle cut from a corner) subtracted a rectangle from a rectangle, so it dropped Form D Math Item 8's steps of finding a circle's area from its diameter with π and rounding. Version 2: a square window 5 feet on a side with a circular panel of diameter 1.2 feet set in its center; 25 − 0.36π is about 23.87 whether π is taken as 3.14, 22/7 or to more digits. Format changes from four-choice to numeric entry, as in the source; acceptableAnswers 23.87. Common wrong answers: 20.48 (diameter as the radius), 21.23 (subtracts the circumference), 23.86 (drops digits instead of rounding), 1.13 (the panel's area). Revised in review: an earlier draft used a 2.4-foot diameter, whose answer rounded differently with 22/7. The source shows its figure; this item gives the same facts in words. Tags add GEO-CRC. Module 1 to 2 (five steps). The version 1 choices are removed. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-013:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key 23.87: 25 − 0.36π is 23.8696 with 3.14, 23.8690 with π and 23.8686 with 22/7, all rounding to 23.87. 20.48, 21.23, 23.86 and 1.13 recompute and hold with 3.14 or π. Round 1 fix applied: the 2.4-foot diameter gave 20.47 with 22/7, a second defensible answer. Steps match Form D Math Item 8 in order; no value equals a source value."
+      }
+    },
+    {
+      "id": "MATH-GEO-017",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-CRC"
+      ],
+      "stem": "Nadia is gluing ribbon along the rim of a circular mirror with a radius of 7 inches. The ribbon goes once around the mirror with no overlap. How many inches of ribbon does she need? Use 3.14 as an approximation for π.",
+      "choices": [
+        {
+          "id": "MATH-GEO-017-v2-a",
+          "label": "A",
+          "text": "43.96",
+          "isCorrect": true,
+          "explanation": "Correct. The circumference is 2 × 3.14 × 7 = 43.96 inches."
+        },
+        {
+          "id": "MATH-GEO-017-v2-b",
+          "label": "B",
+          "text": "87.92",
+          "isCorrect": false,
+          "explanation": "This comes from using the diameter, 14, as the radius: 2 × 3.14 × 14 = 87.92."
+        },
+        {
+          "id": "MATH-GEO-017-v2-c",
+          "label": "C",
+          "text": "153.86",
+          "isCorrect": false,
+          "explanation": "This is the area of the mirror, 3.14 × 7² = 153.86 square inches. The ribbon's length is the distance around the circle."
+        },
+        {
+          "id": "MATH-GEO-017-v2-d",
+          "label": "D",
+          "text": "307.72",
+          "isCorrect": false,
+          "explanation": "This comes from squaring the radius in the circumference formula: 2 × 3.14 × 7² = 307.72."
+        }
+      ],
+      "solutionExplanation": "The ribbon's length is the circumference of the mirror: C = 2πr, which is about 2 × 3.14 × 7 = 43.96 inches.\n\nTutor tip: If the student chose B, have them label the radius and the diameter on a quick sketch; if C or D, have them say whether the ribbon measures a length or an area before choosing a formula.",
+      "commonTrap": "Students use the area formula, πr², because the mirror is a flat region, which gives 153.86 (choice C).",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 50",
+        "skill": "Find a circle's circumference from its radius, using 3.14 for π."
+      },
+      "matchType": "close",
+      "originalityNote": "C 50: find the distance around a circle from its radius, using 3.14 for π. This item keeps that single step with its own setting and radius, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Aris Costea",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (4 laps of a circular track with radius 35 meters) added a multiply-by-laps step that Form C Math Item 50 does not need; the source finds one circumference from a radius with 3.14 for π. Version 2: ribbon once around a mirror of radius 7 inches; 2 × 3.14 × 7 = 43.96 (key A). Wrong answers: 87.92 (diameter as the radius), 153.86 (the area), 307.72 (squares the radius in the circumference formula). Choices are decimals, as in the source, because the stem gives 3.14 for π. Module stays 1 (one step). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-017:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key A is 43.96 (2 × 3.14 × 7). 87.92, 153.86 and 307.72 recompute from distinct named errors. One step, as in Form C Math Item 50; new setting; no choice equals a source value; key letter differs from the source's B."
+      }
+    },
+    {
+      "id": "MATH-GEO-018",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "GEO-CRC"
+      ],
+      "stem": "Circle P has a radius of 6 centimeters. The diameter of circle Q is the same length as the radius of circle P. Drag the circle that has each measurement into its box.",
+      "dnd": {
+        "instruction": "Move the correct answer into each box. Not all answers will be used.",
+        "pool": [
+          {
+            "id": "MATH-GEO-018-v2-p1",
+            "text": "Circle P",
+            "explanation": "Correct for the circumference box. Circle P's radius is 6, so its circumference is 2π(6) = 12π and its area is 36π. A student who reads circle P's 6 as a diameter gets an area of 9π and puts circle P in the area box."
+          },
+          {
+            "id": "MATH-GEO-018-v2-p2",
+            "text": "Circle Q",
+            "explanation": "Correct for the area box. Circle Q's diameter is 6, so its radius is 3, its area is π(3²) = 9π and its circumference is 6π. A student who uses 6 as circle Q's radius gets a circumference of 12π and puts circle Q in the circumference box."
+          },
+          {
+            "id": "MATH-GEO-018-v2-p3",
+            "text": "Neither circle",
+            "explanation": "Wrong for both boxes. A student who uses 6 as circle Q's radius finds no circle with an area of 9π, and a student who uses πr for the circumference finds no circle with a circumference of 12π."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "Area = 9π square centimeters"
+          },
+          {
+            "id": "z2",
+            "prompt": "Circumference = 12π centimeters"
+          }
+        ],
+        "correctMapping": {
+          "z1": "MATH-GEO-018-v2-p2",
+          "z2": "MATH-GEO-018-v2-p1"
+        }
+      },
+      "solutionExplanation": "Circle P has a radius of 6 centimeters, so its area is π(6²) = 36π square centimeters and its circumference is 2π(6) = 12π centimeters. Circle Q has a diameter of 6 centimeters, so its radius is 3 centimeters, its area is π(3²) = 9π square centimeters and its circumference is 2π(3) = 6π centimeters. An area of 9π belongs to circle Q, and a circumference of 12π belongs to circle P.\n\nTutor tip: If the student placed circle P in the area box, have them label circle P's 6 as a radius on a sketch; if circle Q in the circumference box, have them write circle Q's radius, 6 ÷ 2 = 3, before using any formula; if Neither circle, have them find all four measurements in a small table before matching.",
+      "commonTrap": "Students use circle Q's diameter, 6, as its radius, so circle Q's area looks like 36π and no circle seems to have an area of 9π.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 20",
+        "skill": "Two circles, one given by a radius and one by a diameter of the same length: find each circle's area and circumference and decide which circle, if either, has each given measurement."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 20: two circles, one given by its radius and one whose diameter has the same length as that radius; find the area and circumference of each and decide which circle, if either, has each given measurement. This item keeps those steps with its own length and its own measurements to match, gives the circles in words rather than a figure (the app does not show geometry figures), and uses drag-and-drop with a Neither tile in place of a one-choice-per-row table, so its wrong placements come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Aris Costea",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 22). Version 1 (a garden with diameter 18 feet, area asked) found one area from a diameter, so it dropped Form C Math Item 20's steps of finding the area and circumference of two circles, one given by a radius and one by a diameter of the same length, and matching given values to each circle. Version 2: circle P has radius 6 centimeters; circle Q's diameter equals that radius. Circle P: area 36π, circumference 12π. Circle Q: area 9π, circumference 6π. The area 9π goes to circle Q and the circumference 12π to circle P. Format changes from four-choice to drag-and-drop with a Neither circle tile, the app's closest format to the source's one-choice-per-row table. The source shows its circles in a figure; this item gives the same facts in words. Module 1 to 2 (radius from diameter, four measurements, match). All pool IDs are new (MATH-GEO-018-v2-p1 to -p3); the version 1 choices are removed. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-GEO-018:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-geo-1222",
+        "reviewedAt": "2026-12-22",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Area 9π goes to circle Q (radius 3) and circumference 12π to circle P (radius 6); every wrong placement traces to a named error. Steps match Form C Math Item 20 (radius and equal diameter, four measurements, match); the words give exactly the figure's facts, and the source's area and circumference rows go to the opposite circles here. Drag-and-drop with a Neither tile is a fair stand-in for the one-choice-per-row table; loose is right."
       }
     }
   ]
