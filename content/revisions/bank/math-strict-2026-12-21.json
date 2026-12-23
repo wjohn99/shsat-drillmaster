@@ -1,6 +1,6 @@
 {
   "track": "bank",
-  "description": "Strict same-skill rewrites, Dec 21, 2026: live bank math items that failed the Dec 18 step-by-step check against their cited official item (content/triage/RULES.md, same skill). Each keeps exactly the cited item's solving steps in order. MATH-APP-006 is a metadata re-cite only. Edits to MATH-ALG-002, MATH-ALG-006 and MATH-ALG-115 are in place in math.json (their version 2). Dec 22, 2026 additions: thirteen geometry items from the same check (MATH-GEO-004 to MATH-GEO-107); the edit to MATH-GEO-012 is in place in math.json (its version 2).",
+  "description": "Strict same-skill rewrites, Dec 21, 2026: live bank math items that failed the Dec 18 step-by-step check against their cited official item (content/triage/RULES.md, same skill). Each keeps exactly the cited item's solving steps in order. MATH-APP-006 is a metadata re-cite only. Edits to MATH-ALG-002, MATH-ALG-006 and MATH-ALG-115 are in place in math.json (their version 2). Dec 22, 2026 additions: thirteen geometry items from the same check (MATH-GEO-004 to MATH-GEO-107); the edit to MATH-GEO-012 is in place in math.json (its version 2). Dec 23, 2026 additions: twenty-three items from the same check (MATH-ALG-007 to MATH-NUM-117, across algebra, applications, data and number); MATH-NUM-013 is a metadata re-cite only, and the edit to MATH-NUM-106 is in place in math.json (its version 2).",
   "questions": [
     {
       "id": "MATH-ALG-032",
@@ -1676,6 +1676,1568 @@
         "verdict": "pass",
         "issuesFound": 0,
         "notes": "Area 9π goes to circle Q (radius 3) and circumference 12π to circle P (radius 6); every wrong placement traces to a named error. Steps match Form C Math Item 20 (radius and equal diameter, four measurements, match); the words give exactly the figure's facts, and the source's area and circumference rows go to the opposite circles here. Drag-and-drop with a Neither tile is a fair stand-in for the one-choice-per-row table; loose is right."
+      }
+    },
+    {
+      "id": "MATH-ALG-007",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-EXP"
+      ],
+      "stem": "For every value of x, 3(8 − 5x) − (2 − 7x) is equal to which expression?",
+      "choices": [
+        {
+          "id": "MATH-ALG-007-v2-a",
+          "label": "A",
+          "text": "18 + 6x",
+          "isCorrect": false,
+          "explanation": "This multiplies the second group by 3 as well: 24 − 15x − 6 + 21x = 18 + 6x. The 3 multiplies only (8 − 5x)."
+        },
+        {
+          "id": "MATH-ALG-007-v2-b",
+          "label": "B",
+          "text": "22 + 2x",
+          "isCorrect": false,
+          "explanation": "This multiplies only the 8 by 3: 24 − 5x − 2 + 7x = 22 + 2x. The 3 multiplies both terms inside the parentheses."
+        },
+        {
+          "id": "MATH-ALG-007-v2-c",
+          "label": "C",
+          "text": "22 − 8x",
+          "isCorrect": true,
+          "explanation": "Correct. 24 − 15x − 2 + 7x = 22 − 8x."
+        },
+        {
+          "id": "MATH-ALG-007-v2-d",
+          "label": "D",
+          "text": "22 − 22x",
+          "isCorrect": false,
+          "explanation": "This subtracts the 2 but does not change the sign of −7x: 24 − 15x − 2 − 7x = 22 − 22x. Subtracting (2 − 7x) subtracts 2 and adds 7x."
+        }
+      ],
+      "solutionExplanation": "Multiply each term in the first parentheses by 3: 3(8 − 5x) = 24 − 15x. Subtracting (2 − 7x) subtracts each of its terms, so −(2 − 7x) = −2 + 7x. Combine the constants and the x-terms: 24 − 2 = 22 and −15x + 7x = −8x. The expression is 22 − 8x.\n\nTutor tip: If the student chose D, have them rewrite −(2 − 7x) as −1(2 − 7x) and distribute the −1; if B, have them draw an arrow from the 3 to each term inside its parentheses; if A, have them say which parentheses the 3 is attached to.",
+      "commonTrap": "Students subtract the 2 but leave −7x as it is, which gives 22 − 22x (choice D).",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 26",
+        "skill": "Simplify a positive number times a binomial minus a second binomial: distribute the number, distribute the subtraction, then combine like terms."
+      },
+      "matchType": "close",
+      "originalityNote": "B 26: simplify a positive number times a binomial minus a second binomial, by distributing the number, distributing the subtraction across the second binomial, and combining constants and x-terms. This item keeps those steps in the same order with its own coefficients and constants, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "BA",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (5(2x − 3) + 4x) multiplied one binomial and added a single term, so it dropped Form B Math Item 26's step of subtracting a whole binomial. New stem 3(8 − 5x) − (2 − 7x); key 22 − 8x (C). Wrong answers: 18 + 6x (also multiplies the second group by 3), 22 + 2x (multiplies only the 8 by 3), 22 − 22x (does not change the sign of −7x). Module 1 to 2 (three steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-007:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key C is 22 − 8x. 18 + 6x, 22 + 2x and 22 − 22x recompute from their named errors. Steps match Form B Math Item 26 in order (distribute the number, distribute the subtraction over the second binomial, combine). No choice equals a source value; key letter differs from the source's B."
+      }
+    },
+    {
+      "id": "MATH-ALG-022",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-EXP"
+      ],
+      "stem": "If n = −3, what is the value of |n³ + n² − 4n| − |3n + 4n|?",
+      "choices": [
+        {
+          "id": "MATH-ALG-022-v2-a",
+          "label": "A",
+          "text": "−15",
+          "isCorrect": true,
+          "explanation": "Correct. |−27 + 9 + 12| − |−9 − 12| = |−6| − |−21| = 6 − 21 = −15."
+        },
+        {
+          "id": "MATH-ALG-022-v2-b",
+          "label": "B",
+          "text": "−9",
+          "isCorrect": false,
+          "explanation": "This reads n³ as 3n, so the first part is |−9 + 9 + 12| = 12, and 12 − 21 = −9. The exponent 3 means (−3)(−3)(−3) = −27."
+        },
+        {
+          "id": "MATH-ALG-022-v2-c",
+          "label": "C",
+          "text": "15",
+          "isCorrect": false,
+          "explanation": "This drops the absolute value bars: −6 − (−21) = 15. The absolute values are 6 and 21, so the result is 6 − 21."
+        },
+        {
+          "id": "MATH-ALG-022-v2-d",
+          "label": "D",
+          "text": "27",
+          "isCorrect": false,
+          "explanation": "This treats (−3)³ as 27: |27 + 9 + 12| − 21 = 48 − 21 = 27. A negative number raised to an odd power is negative."
+        }
+      ],
+      "solutionExplanation": "Substitute n = −3. In the first bars, n³ = (−3)³ = −27, n² = (−3)² = 9, and −4n = −4(−3) = 12, so the sum is −27 + 9 + 12 = −6 and its absolute value is 6. In the second bars, 3n + 4n = −9 + (−12) = −21, whose absolute value is 21. Then 6 − 21 = −15.\n\nTutor tip: If the student chose D, have them count the negative factors in (−3)(−3)(−3); if C, have them write the value of each pair of bars before subtracting; if B, have them write n³ as n × n × n before substituting.",
+      "commonTrap": "Students treat (−3)³ as positive 27, which makes the first absolute value 48 and gives 27 (choice D).",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 14",
+        "skill": "Substitute a negative integer into odd and even powers inside one pair of absolute value bars and into linear terms inside another, take each absolute value, and subtract."
+      },
+      "matchType": "close",
+      "originalityNote": "C 14: substitute a negative integer into an expression with odd and even powers inside one pair of absolute value bars and linear terms inside a second pair, take each absolute value, and subtract. This item keeps those steps in the same order with its own value, its own terms inside each pair of bars, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Benjamin",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 ((x³y⁴)/(xy) at x = −2, y = 2) applied a quotient-of-powers rule and then substituted into an even power only, so it dropped Form C Math Item 14's odd-power sign and absolute value steps and added an exponent-rule step. New stem |n³ + n² − 4n| − |3n + 4n| at n = −3; 6 − 21 = −15, key A. Wrong answers: −9 (reads n³ as 3n), 15 (drops the absolute value bars), 27 (treats (−3)³ as positive). Tags NUM-INT and NUM-EXP (ALG-EXP removed; no simplifying). Module 1 to 2 (five steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-022:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key A is −15 (6 − 21). −9, 15 and 27 recompute from their named errors. Steps match Form C Math Item 14 in order. Choice C (15) is one error: with both inner values negative, dropping the bars and losing the sign of the final difference are the same slip, so it is not two choices from one error. No choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-ALG-105",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Before a concert, the north parking lot at a stadium held 3 times as many cars as the south lot. When 14 cars were moved from the north lot to the south lot, the north lot ended up with 6 more cars than the south lot. How many cars did the north lot hold before any were moved?",
+      "choices": [
+        {
+          "id": "MATH-ALG-105-v2-a",
+          "label": "A",
+          "text": "17",
+          "isCorrect": false,
+          "explanation": "This is the number of cars the south lot held at first. The question asks about the north lot, which held 3 × 17 = 51."
+        },
+        {
+          "id": "MATH-ALG-105-v2-b",
+          "label": "B",
+          "text": "30",
+          "isCorrect": false,
+          "explanation": "This takes the 14 cars away from the north lot but does not add them to the south lot: 3s − 14 = s + 6 gives s = 10 and 3s = 30."
+        },
+        {
+          "id": "MATH-ALG-105-v2-c",
+          "label": "C",
+          "text": "33",
+          "isCorrect": false,
+          "explanation": "This adds the 6 to the north lot instead of the south lot: 3s − 14 + 6 = s + 14 gives s = 11 and 3s = 33. The north lot is the one with 6 more."
+        },
+        {
+          "id": "MATH-ALG-105-v2-d",
+          "label": "D",
+          "text": "51",
+          "isCorrect": true,
+          "explanation": "Correct. The south lot held 17 cars and the north lot held 3 × 17 = 51. After the move, 51 − 14 = 37 and 17 + 14 = 31, and 37 is 6 more than 31."
+        }
+      ],
+      "solutionExplanation": "Let s be the number of cars in the south lot at first, so the north lot held 3s. After 14 cars move, the north lot has 3s − 14 and the south lot has s + 14. The north lot then has 6 more, so 3s − 14 = (s + 14) + 6. This gives 3s − 14 = s + 20, so 2s = 34 and s = 17. The north lot held 3 × 17 = 51 cars at first.\n\nTutor tip: If the student chose B, have them write each lot's new count before setting up the equation; if C, have them say which lot has more cars after the move; if A, have them reread which lot and which moment the question asks about.",
+      "commonTrap": "Students subtract the 14 cars from the north lot but forget to add them to the south lot, which gives 30 (choice B).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 8",
+        "skill": "Two amounts where one is a multiple of the other; a transfer from one to the other leaves a stated difference. Write the multiple relation, write the after-transfer relation with both amounts changed, substitute, solve, and find the larger starting amount."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 8: one amount is a multiple of another; a transfer from the first to the second leaves the first a stated amount larger. Write the multiple relation, write the after-transfer relation with both amounts changed, substitute, solve, and report the first amount's starting value. This item keeps those steps in the same order with its own setting, multiple, transfer and difference, as four-choice multiple choice instead of drop-down menus, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-ALG-115 cites the same source with a different setting, multiple and format.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (y = x + 3 and 2x + y = 18, find y) gave both equations, so it dropped Form A Math Item 8's steps of translating a multiple relation and a before-and-after transfer into equations. New stem: a north parking lot with 3 times the cars of a south lot; 14 cars move north to south; the north lot then has 6 more. s = 17, key 51 (D). Wrong answers: 17 (the south lot's count), 30 (moves the cars out of one lot only), 33 (puts the 6 on the wrong lot). Tag ALG-SYS replaced by ALG-LIN (one-variable story). Module 1 to 2 (five steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-105:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key D is 51 (s = 17). 17, 30 and 33 recompute from their named errors. Steps match Form A Math Item 8 in order, including the transfer that changes both amounts; loose is right for drop-downs to four-choice. No choice equals a source value. Scope: version 2 is a two-quantity story solved in one variable, so the grade8-holds.json reason (formal substitution system) no longer describes it; the hold (clearedByContentVersion null) is Jed's call and was not changed."
+      }
+    },
+    {
+      "id": "MATH-ALG-108",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-INT",
+        "ALG-EXP"
+      ],
+      "stem": "A sequence follows this rule: to get the next term, multiply the current term by 4 and then subtract 8. The 6th term of the sequence is 56. What is the difference when the 4th term is subtracted from the 7th term?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "210",
+          "210.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "200",
+          "explanation": "This goes back only one term, to the 5th term, 16: 216 − 16 = 200. The question subtracts the 4th term, 6."
+        },
+        {
+          "answer": "216",
+          "explanation": "This is the 7th term, 4 × 56 − 8 = 216. The 4th term still has to be subtracted."
+        },
+        {
+          "answer": "215",
+          "explanation": "This undoes \"subtract 8\" by subtracting 8 again: (56 − 8) ÷ 4 = 12 and (12 − 8) ÷ 4 = 1, so 216 − 1 = 215. Working backward, add 8 and then divide by 4."
+        }
+      ],
+      "solutionExplanation": "Go forward one term: the 7th term is 4 × 56 − 8 = 216. Go backward by undoing the rule in reverse order, adding 8 and then dividing by 4. The 5th term is (56 + 8) ÷ 4 = 16, and the 4th term is (16 + 8) ÷ 4 = 6. Check: 4 × 6 − 8 = 16 and 4 × 16 − 8 = 56. The difference is 216 − 6 = 210.\n\nTutor tip: If the student entered 215, have them check a backward step by running the rule forward on their answer; if 200, have them list the terms from the 4th to the 7th; if 216, have them reread what the question asks for.",
+      "commonTrap": "Students work backward with the same operation the rule uses, subtracting 8 again instead of adding it, and get 215.",
+      "pearsonSource": {
+        "form": "2024-25 Form A",
+        "item": "Item 75",
+        "skill": "A sequence rule multiplies and then adds a constant; from one given term, apply the rule forward one term, undo it backward two terms (undo the addition, then the multiplication), and subtract the earlier term from the later one."
+      },
+      "matchType": "loose",
+      "originalityNote": "2024-25 Form A, Item 75: a sequence rule multiplies the previous term and then adds a constant; from one given term, apply the rule forward one term, undo it two terms backward (undo the addition, then the multiplication), and subtract the earlier term from the later one. This item keeps those steps in the same order with its own multiplier, constant (a subtraction), given term and term positions, as numeric entry instead of multiple choice, and its common wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (multiply by −2 each time; the 5th term is 48; find the 1st) undid a single multiplication only, so it dropped 2024-25 Form A Item 75's forward step, its two-operation inverse and the final difference. New stem: next term = 4 × current − 8; the 6th term is 56; 7th term 216, 5th 16, 4th 6; acceptableAnswers 210. Common wrong answers: 200 (goes back only to the 5th term), 216 (stops at the 7th term), 215 (undoes the subtraction by subtracting). Tags NUM-INT and ALG-EXP (ALG-FUN removed). Version 1 common wrong answers removed. Module 2 unchanged. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-ALG-108:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key 210 (7th term 216, 4th term 6). 200, 216 and 215 recompute from their named errors. Steps match 2024-25 Form A Item 75 in order (forward one term, undo the rule two terms back, subtract). For Jed: the grade8-holds.json hold clears at contentVersion 2, which was set for the pending repeating-pattern draft (A 42); this different version 2 (a multiply-then-subtract rule from a 2024-25 official test) will clear it when it lands. Hold not changed."
+      }
+    },
+    {
+      "id": "MATH-APP-010",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-PCT"
+      ],
+      "stem": "The materials for a painting cost $48.00, and the painting's price is 175% more than that cost. At checkout, a 5% sales tax is added to the price. What is the total a buyer pays for the painting?",
+      "choices": [
+        {
+          "id": "MATH-APP-010-v2-a",
+          "label": "A",
+          "text": "$88.20",
+          "isCorrect": false,
+          "explanation": "This multiplies the cost by 1.75 instead of 2.75: 48 × 1.75 = 84 and 84 × 1.05 = 88.20. A price 175% more than the cost is the cost plus 175% of the cost."
+        },
+        {
+          "id": "MATH-APP-010-v2-b",
+          "label": "B",
+          "text": "$132.00",
+          "isCorrect": false,
+          "explanation": "This is the painting's price, 48 × 2.75 = 132.00, before the 5% sales tax is added."
+        },
+        {
+          "id": "MATH-APP-010-v2-c",
+          "label": "C",
+          "text": "$134.40",
+          "isCorrect": false,
+          "explanation": "This adds the two percents, 175% + 5% = 180%, and finds 48 × 2.8 = 134.40. The tax is 5% of the price, not 5% of the cost."
+        },
+        {
+          "id": "MATH-APP-010-v2-d",
+          "label": "D",
+          "text": "$138.60",
+          "isCorrect": true,
+          "explanation": "Correct. 48 × 2.75 = 132 and 132 × 1.05 = 138.60."
+        }
+      ],
+      "solutionExplanation": "A price 175% more than the cost is 100% + 175% = 275% of the cost: 48 × 2.75 = $132.00. A 5% tax makes the total 105% of the price: 132 × 1.05 = $138.60.\n\nTutor tip: If the student chose A, have them say what percent of the cost a price 175% more than the cost is; if B, have them list every charge the buyer pays; if C, have them say which amount the 5% tax is taken of.",
+      "commonTrap": "Students multiply the cost by 1.75, treating 175% more than the cost as 175% of the cost, and get $88.20 (choice A).",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 19",
+        "skill": "Increase a cost by a percent greater than 100% to get a price, then add a sales tax percent to that price."
+      },
+      "matchType": "close",
+      "originalityNote": "D 19: increase a cost by a percent greater than 100% to set a price, then add a sales tax percent to that price. This item keeps those two percent steps in the same order with its own setting, cost and percents, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "BA",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (a $40.00 jacket marked up 60%, then a $10.00 coupon) replaced the second percent change with a flat subtraction, so it dropped Form D Math Item 19's second percent step. New stem: $48.00 of materials, a price 175% more than that cost, 5% sales tax added at checkout (worded in its own sentence order, not the source's); 132.00 then 138.60, key D. Wrong answers: $88.20 (multiplies by 1.75 instead of 2.75), $132.00 (leaves out the tax), $134.40 (adds the two percents). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-010:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key D is $138.60 (48 × 2.75 × 1.05). $88.20, $132.00 and $134.40 recompute from their named errors. Steps match Form D Math Item 19 in order. Round 1 fix applied: the stem no longer follows D 19's sentence pattern. No choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-APP-014",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD",
+        "NUM-RAT"
+      ],
+      "stem": "A bakery must pack 320 muffins into boxes. The staff packed the first 40 muffins in 20 minutes. Working at the same rate, how many more hours will it take them to pack the rest of the muffins?",
+      "choices": [
+        {
+          "id": "MATH-APP-014-v2-a",
+          "label": "A",
+          "text": "2 1/3 hours",
+          "isCorrect": true,
+          "explanation": "Correct. The 280 muffins left take 280 × 1/2 = 140 minutes, and 140 ÷ 60 = 2 1/3 hours."
+        },
+        {
+          "id": "MATH-APP-014-v2-b",
+          "label": "B",
+          "text": "2 2/3 hours",
+          "isCorrect": false,
+          "explanation": "This is the time for all 320 muffins, 160 minutes. The first 40 are already packed, so only 280 are left."
+        },
+        {
+          "id": "MATH-APP-014-v2-c",
+          "label": "C",
+          "text": "7 hours",
+          "isCorrect": false,
+          "explanation": "This counts 280 ÷ 40 = 7 groups of 40 muffins but treats each group as taking an hour. Each group takes 20 minutes."
+        },
+        {
+          "id": "MATH-APP-014-v2-d",
+          "label": "D",
+          "text": "9 1/3 hours",
+          "isCorrect": false,
+          "explanation": "This multiplies by 40/20 instead of 20/40: 280 × 2 = 560 minutes. The staff packs 2 muffins a minute, so each muffin takes 1/2 minute."
+        }
+      ],
+      "solutionExplanation": "The staff packs 40 muffins in 20 minutes, so each muffin takes 20 ÷ 40 = 1/2 minute. The first 40 are done, so 320 − 40 = 280 muffins are left. They take 280 × 1/2 = 140 minutes. In hours, 140 ÷ 60 = 2 1/3 hours.\n\nTutor tip: If the student chose B, have them underline \"more\" and find how many muffins are left first; if D, have them write the rate with units (minutes per muffin) before multiplying; if C, have them say how long one group of 40 muffins takes.",
+      "commonTrap": "Students find the time for all 320 muffins instead of the 280 that are left and choose 2 2/3 hours (choice B).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 33",
+        "skill": "From the time taken for the first part of a job, find the rate, subtract the part already done, find the time for the rest, and convert minutes to hours."
+      },
+      "matchType": "close",
+      "originalityNote": "A 33: from the time taken for the first part of a job, find the rate, subtract the part already done, find the time for the rest, and convert minutes to hours. This item keeps those steps in the same order with its own setting, amounts and time, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "BA",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (a pump fills a 480-gallon pool at 60 gallons every 15 minutes; minutes to fill it) found a rate and a total time, so it dropped Form A Math Item 33's steps of subtracting the part already done and converting minutes to hours. New stem: 320 muffins, the first 40 packed in 20 minutes; 280 left, 140 minutes, key 2 1/3 hours (A). Wrong answers: 2 2/3 hours (time for all 320), 7 hours (treats each group of 40 as an hour), 9 1/3 hours (inverts the rate). Tags add NUM-RAT. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-014:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key A is 2 1/3 hours (280 muffins × 1/2 minute = 140 minutes). 2 2/3, 7 and 9 1/3 hours recompute from their named errors. Steps match Form A Math Item 33 in order (rate, part left, time, minutes to hours). Checked against the source's printed choices (2 1/6, 3 1/4, 3 3/4, 7 1/2 hr): no match; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-APP-103",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "APP-PCT",
+        "NUM-FR"
+      ],
+      "stem": "A deli sells potato salad for $6.40 per pound. Ms. Ortiz orders 2½ pounds for a party and adds a 15% tip for the delivery driver, based on the cost of the salad. What is the total amount she pays, in dollars?",
+      "ee": {
+        "instruction": "Enter your answer as a number.",
+        "acceptableAnswers": [
+          "18.40",
+          "18.4"
+        ],
+        "inputPrefix": "$"
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "14.72",
+          "explanation": "This uses 2 pounds instead of 2½: 2 × 6.40 = 12.80 and 12.80 × 1.15 = 14.72."
+        },
+        {
+          "answer": "16.00",
+          "explanation": "This is the cost of the salad, 2.5 × 6.40 = 16.00, before the 15% tip is added."
+        },
+        {
+          "answer": "2.40",
+          "explanation": "This is the tip alone, 0.15 × 16.00 = 2.40. The question asks for the salad and the tip together."
+        }
+      ],
+      "solutionExplanation": "The salad costs 2½ × $6.40 = 2.5 × 6.40 = $16.00. The tip is 15% of that, so the total is 115% of $16.00: 16.00 × 1.15 = $18.40.\n\nTutor tip: If the student entered 14.72, have them write 2½ as 2.5 before multiplying; if 16.00, have them list everything Ms. Ortiz pays for; if 2.40, have them reread what the total includes.",
+      "commonTrap": "Students multiply the price by 2 and drop the ½ pound, which gives 14.72.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 20",
+        "skill": "Multiply a mixed-number quantity by a unit price, then add a percent of that cost."
+      },
+      "matchType": "loose",
+      "originalityNote": "B 20: multiply a mixed-number quantity by a unit price, then add a percent of that cost to find the total. This item keeps those steps in the same order with its own setting, quantity, price and percent (a tip instead of a tax), as numeric entry instead of multiple choice, and its common wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (a $36.00 dinner bill plus a 15% tip) started from a given bill, so it dropped Form B Math Item 20's step of multiplying a mixed-number quantity by a unit price. New stem: 2½ pounds at $6.40 per pound plus a 15% tip; 16.00 then 18.40; acceptableAnswers 18.40 and 18.4, with a $ prefix. Common wrong answers: 14.72 (drops the ½ pound), 16.00 (leaves out the tip), 2.40 (the tip alone). Tags add NUM-FR. Version 1 common wrong answers removed. Module 1 unchanged. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-103:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 18.40 (2.5 × 6.40 × 1.15). 14.72, 16.00 and 2.40 recompute from their named errors. Steps match Form B Math Item 20 in order. The app compares numbers and strips $, so 18.4, 18.40 and $18.40 all match. No answer equals a source value."
+      }
+    },
+    {
+      "id": "MATH-APP-107",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD"
+      ],
+      "stem": "A ferry crosses a lake at a constant speed of 12 kilometers per hour. The crossing is 9 kilometers long. How many minutes does the crossing take?",
+      "choices": [
+        {
+          "id": "MATH-APP-107-v2-a",
+          "label": "A",
+          "text": "45",
+          "isCorrect": true,
+          "explanation": "Correct. 9 ÷ 12 = 0.75 hour, and 0.75 × 60 = 45 minutes."
+        },
+        {
+          "id": "MATH-APP-107-v2-b",
+          "label": "B",
+          "text": "75",
+          "isCorrect": false,
+          "explanation": "This reads 0.75 hour as 75 minutes. An hour has 60 minutes, so 0.75 hour is 0.75 × 60 = 45 minutes."
+        },
+        {
+          "id": "MATH-APP-107-v2-c",
+          "label": "C",
+          "text": "80",
+          "isCorrect": false,
+          "explanation": "This divides the speed by the distance: 12 ÷ 9 = 1 1/3, and 1 1/3 × 60 = 80. Time is distance divided by speed."
+        },
+        {
+          "id": "MATH-APP-107-v2-d",
+          "label": "D",
+          "text": "108",
+          "isCorrect": false,
+          "explanation": "This multiplies the distance by the speed: 9 × 12 = 108. That product does not give a time."
+        }
+      ],
+      "solutionExplanation": "Time equals distance divided by speed: 9 ÷ 12 = 3/4 hour. To change hours to minutes, multiply by 60: 3/4 × 60 = 45 minutes.\n\nTutor tip: If the student chose B, have them say how many minutes are in half an hour and then in three quarters of an hour; if C, have them check the units of their division (kilometers per hour divided by kilometers); if D, have them write distance = speed × time and solve it for time.",
+      "commonTrap": "Students find 0.75 hour and then read it as 75 minutes (choice B).",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 9",
+        "skill": "Find a travel time in hours from a distance and a constant speed, then convert the time to minutes."
+      },
+      "matchType": "close",
+      "originalityNote": "C 9: find a travel time in hours from a distance and a constant speed, then convert it to minutes. This item keeps those steps in the same order with its own setting, distance and speed, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (drag-and-drop: three travel situations asking for a time, a distance and a speed) solved distance = speed × time three ways with no unit change, so it dropped Form C Math Item 9's step of converting hours to minutes and added two other solves. New stem: a ferry crosses 9 kilometers at 12 kilometers per hour; 3/4 hour, key 45 minutes (A). Wrong answers: 75 (reads 0.75 hour as 75 minutes), 80 (divides speed by distance), 108 (multiplies distance by speed). Format changes from drag-and-drop to four-choice, as in the source; the version 1 pool is removed. Module 1 unchanged. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-107:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key A is 45 (9 ÷ 12 = 3/4 hour). 75, 80 and 108 recompute from their named errors. Steps match Form C Math Item 9 in order. No choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-APP-108",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-FIN"
+      ],
+      "stem": "Dev borrows $800 from his aunt and agrees to pay 3% simple interest per year on the amount he borrowed. After how many years will the interest he owes reach $168?",
+      "choices": [
+        {
+          "id": "MATH-APP-108-v2-a",
+          "label": "A",
+          "text": "0.7",
+          "isCorrect": false,
+          "explanation": "This writes 3% as 0.3, so the interest each year would be 800 × 0.3 = 240, and 168 ÷ 240 = 0.7. As a decimal, 3% is 0.03."
+        },
+        {
+          "id": "MATH-APP-108-v2-b",
+          "label": "B",
+          "text": "7",
+          "isCorrect": true,
+          "explanation": "Correct. The interest is 800 × 0.03 = $24 each year, and 168 ÷ 24 = 7 years."
+        },
+        {
+          "id": "MATH-APP-108-v2-c",
+          "label": "C",
+          "text": "21",
+          "isCorrect": false,
+          "explanation": "This finds that $168 is 21% of $800 and stops. At 3% a year, 21% takes 21 ÷ 3 = 7 years."
+        },
+        {
+          "id": "MATH-APP-108-v2-d",
+          "label": "D",
+          "text": "56",
+          "isCorrect": false,
+          "explanation": "This divides 168 by 3, the rate, without finding 3% of $800 first: 168 ÷ 3 = 56."
+        }
+      ],
+      "solutionExplanation": "Simple interest grows by the same amount each year. Each year the interest is 3% of $800: 800 × 0.03 = $24. To reach $168, it takes 168 ÷ 24 = 7 years. Check: 800 × 0.03 × 7 = 168.\n\nTutor tip: If the student chose A, have them write 3% as 3/100 before changing it to a decimal; if C, have them say what percent of $800 is added each year; if D, have them find the dollar amount of interest for one year first.",
+      "commonTrap": "Students divide 168 by the rate, 3, without first finding 3% of $800, and get 56 (choice D).",
+      "pearsonSource": {
+        "form": "2023-24 Form A",
+        "item": "Item 58",
+        "skill": "Simple interest worked backward: find one year's interest from the principal and rate, then divide the given total interest by it to find the number of years."
+      },
+      "matchType": "loose",
+      "originalityNote": "2023-24 Form A, Item 58: simple interest worked backward, by finding one year's interest from the principal and rate and dividing the given total interest by it to find the number of years. This item keeps those steps in the same order with its own setting (a loan instead of a deposit), principal, rate and interest, as four-choice multiple choice instead of a grid-in, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-APP-007 cites the same source with a comparison of two accounts.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 ($600 at 4% for 3 years; interest earned) computed interest forward, so it reversed 2023-24 Form A Item 58's step of solving for the number of years. New stem: $800 borrowed at 3% simple interest; $24 a year; $168 of interest after 7 years, key B. Wrong answers: 0.7 (writes 3% as 0.3), 21 (stops at 168 as a percent of 800), 56 (divides 168 by 3 without finding 3% of 800). Module 1 unchanged. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-108:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key B is 7 (168 ÷ 24). 0.7, 21 and 56 recompute from their named errors. Steps match 2023-24 Form A Item 58 in order (one year's interest, then divide). No choice equals a source value (5)."
+      }
+    },
+    {
+      "id": "MATH-APP-109",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "APP-FIN",
+        "APP-PLG"
+      ],
+      "stem": "A kayak rental costs $9.00 for 3 hours. The cost is a fee of $5.00, which covers the first hour, plus $2.00 for each hour after the first hour. Find each missing value by dragging the correct number into each box.",
+      "dnd": {
+        "instruction": "Move the correct answer into each box. Not all answers will be used.",
+        "pool": [
+          {
+            "id": "MATH-APP-109-v2-p1",
+            "text": "8",
+            "explanation": "Correct for a total cost of $19.00: (19 − 5) ÷ 2 = 7 hours after the first, so 8 hours in all."
+          },
+          {
+            "id": "MATH-APP-109-v2-p2",
+            "text": "9.5",
+            "explanation": "Wrong. This divides $19.00 by $2.00 without taking out the $5.00 fee for the first hour: 19 ÷ 2 = 9.5."
+          },
+          {
+            "id": "MATH-APP-109-v2-p3",
+            "text": "10",
+            "explanation": "Correct for a total cost of $23.00: (23 − 5) ÷ 2 = 9 hours after the first, so 10 hours in all."
+          },
+          {
+            "id": "MATH-APP-109-v2-p4",
+            "text": "11",
+            "explanation": "Correct for 4 hours: $5.00 + 3 × $2.00 = $11.00."
+          },
+          {
+            "id": "MATH-APP-109-v2-p5",
+            "text": "13",
+            "explanation": "Wrong. This charges $2.00 for all 4 hours on top of the $5.00 fee: 5 + 4 × 2 = 13. The $5.00 already covers the first hour."
+          },
+          {
+            "id": "MATH-APP-109-v2-p6",
+            "text": "17",
+            "explanation": "Correct for 7 hours: $5.00 + 6 × $2.00 = $17.00."
+          },
+          {
+            "id": "MATH-APP-109-v2-p7",
+            "text": "21",
+            "explanation": "Wrong. This treats the cost as proportional to time: 3 hours cost $9.00, or $3.00 an hour, so 7 hours would cost $21.00. The $5.00 fee is charged only once."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "Total cost, in dollars, for 4 hours"
+          },
+          {
+            "id": "z2",
+            "prompt": "Rental time, in hours, for a total cost of $19.00"
+          },
+          {
+            "id": "z3",
+            "prompt": "Total cost, in dollars, for 7 hours"
+          },
+          {
+            "id": "z4",
+            "prompt": "Rental time, in hours, for a total cost of $23.00"
+          }
+        ],
+        "correctMapping": {
+          "z1": "MATH-APP-109-v2-p4",
+          "z2": "MATH-APP-109-v2-p1",
+          "z3": "MATH-APP-109-v2-p6",
+          "z4": "MATH-APP-109-v2-p3"
+        }
+      },
+      "solutionExplanation": "Total cost = 5 + 2 × (hours − 1). For 4 hours: 5 + 2 × 3 = $11.00. For 7 hours: 5 + 2 × 6 = $17.00. To go from a cost to a time, undo the rule: subtract the $5.00 fee, divide by $2.00, and add back the first hour. For $19.00: (19 − 5) ÷ 2 + 1 = 8 hours. For $23.00: (23 − 5) ÷ 2 + 1 = 10 hours. Check with the example: 5 + 2 × 2 = $9.00 for 3 hours.\n\nTutor tip: If the student placed 13, have them test their rule on the 3-hour example; if 9.5, have them say what the first $5.00 pays for; if 21, have them compare the cost per hour for 3 hours and for 7 hours.",
+      "commonTrap": "Students charge $2.00 for every hour, including the first, and place 13 for 4 hours.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 46",
+        "skill": "A cost is a base fee plus a fixed amount for each unit over the first unit; complete a table by finding costs from amounts and amounts from costs."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 46: a cost is a base fee plus a fixed amount for each unit over the first, with one example given; find two costs from amounts and two amounts from costs. This item keeps those steps with its own setting (rental time instead of weight), fee, rate and example, as drag-and-drop boxes with prompts instead of a table, and its wrong tiles come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (Rosa earns $14 an hour for 40 hours and 1.5 times that for overtime; pay for 46 hours) computed pay forward only, so it dropped Form D Math Item 46's step of working backward from a cost to an amount. New stem: a kayak rental, $5.00 for the first hour plus $2.00 for each later hour, with a 3-hour example; zones z1 (4 hours, 11), z2 ($19.00, 8 hours), z3 (7 hours, 17), z4 ($23.00, 10 hours). Wrong tiles: 9.5 (ignores the fee working backward), 13 (charges the first hour twice), 21 (treats cost as proportional to time). Format changes from four-choice to drag-and-drop, as in the source; all pool IDs are new (MATH-APP-109-v2-p1 to -p7) and the version 1 choices are removed. Tags add APP-PLG. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-109:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Keys 11, 8, 17 and 10. Tiles 9.5, 13 and 21 each recompute from one distinct error. Steps match Form D Math Item 46 in the same order (cost, amount, cost, amount). Round 1 fix applied: the stem now says 'Find each missing value'. No tile equals a source tile or a stem number."
+      }
+    },
+    {
+      "id": "MATH-APP-111",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-FR",
+        "APP-PLG"
+      ],
+      "stem": "If p = 2, q = 7, and r = 4, what is the value of (p/r) ÷ (q/r) + r/q?",
+      "ee": {
+        "instruction": "Enter your answer as a fraction in simplest form.",
+        "acceptableAnswers": [
+          "6/7"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "2/7",
+          "explanation": "This is (2/4) ÷ (7/4) = 2/7, the quotient alone. The r/q = 4/7 still has to be added."
+        },
+        {
+          "answer": "3/7",
+          "explanation": "This adds the numerators and the denominators: (2 + 4)/(7 + 7) = 6/14 = 3/7. Fractions with a common denominator add only their numerators."
+        },
+        {
+          "answer": "81/56",
+          "explanation": "This multiplies 2/4 by 7/4 instead of by its reciprocal, 4/7: 7/8 + 4/7 = 81/56. Dividing by a fraction means multiplying by its reciprocal."
+        }
+      ],
+      "solutionExplanation": "Substitute: (2/4) ÷ (7/4) + 4/7. Divide first by multiplying by the reciprocal: (2/4) × (4/7) = 8/28 = 2/7. Then add: 2/7 + 4/7 = 6/7.\n\nTutor tip: If the student entered 81/56, have them say what \"multiply by the reciprocal\" does to the second fraction; if 3/7, have them shade 2/7 and 4/7 of the same bar; if 2/7, have them circle every operation in the expression before starting.",
+      "commonTrap": "Students add numerators and denominators, (2 + 4)/(7 + 7), and enter 3/7.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 50",
+        "skill": "Substitute values into an expression that divides one fraction by another and then adds a fraction; divide by multiplying by the reciprocal, then add fractions with a common denominator."
+      },
+      "matchType": "close",
+      "originalityNote": "A 50: substitute values into an expression that divides one fraction of the variables by another and then adds a fraction; divide by multiplying by the reciprocal, then add two fractions with a common denominator. This item keeps those steps in the same order with its own values and its own arrangement of the letters, as fraction entry like the source, and its common wrong answers come from errors on its own numbers. Labeled close because it keeps the source's structure. Bank item MATH-APP-112 cites the same source with different values, a different arrangement and four choices.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (d = 16t² at t = 3) squared and multiplied whole numbers, so it dropped Form A Math Item 50's steps of dividing by a fraction and adding fractions. New stem: (p/r) ÷ (q/r) + r/q at p = 2, q = 7, r = 4; 2/7 + 4/7; acceptableAnswers 6/7. Common wrong answers: 2/7 (stops at the quotient), 3/7 (adds numerators and denominators), 81/56 (multiplies without the reciprocal). Format changes from four-choice to fraction entry, as in the source; the version 1 choices are removed. Tags NUM-FR and APP-PLG. Module 1 to 2 (three steps). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-111:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key 6/7 (2/7 + 4/7). 2/7, 3/7 and 81/56 recompute from their named errors. Steps match Form A Math Item 50 in order (divide by a fraction, then add) with a different arrangement of the letters. The instruction asks for simplest form, as the source does, so 6/7 alone is enough. No answer equals the source's 7/5."
+      }
+    },
+    {
+      "id": "MATH-APP-112",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR",
+        "APP-PLG"
+      ],
+      "stem": "What is the value of z/x + (z/x) ÷ (z/y) when x = 7, y = 9, and z = 2?",
+      "choices": [
+        {
+          "id": "MATH-APP-112-v2-a",
+          "label": "A",
+          "text": "22/63",
+          "isCorrect": false,
+          "explanation": "This multiplies 2/7 by 2/9 instead of by the reciprocal of 2/9: 2/7 + 4/63 = 18/63 + 4/63 = 22/63."
+        },
+        {
+          "id": "MATH-APP-112-v2-b",
+          "label": "B",
+          "text": "11/14",
+          "isCorrect": false,
+          "explanation": "This adds the numerators and the denominators: (2 + 9)/(7 + 7) = 11/14. Fractions with a common denominator add only their numerators."
+        },
+        {
+          "id": "MATH-APP-112-v2-c",
+          "label": "C",
+          "text": "9/7",
+          "isCorrect": false,
+          "explanation": "This is (2/7) ÷ (2/9) = 9/7, the quotient alone. The first term, z/x = 2/7, still has to be added."
+        },
+        {
+          "id": "MATH-APP-112-v2-d",
+          "label": "D",
+          "text": "11/7",
+          "isCorrect": true,
+          "explanation": "Correct. (2/7) × (9/2) = 9/7, and 2/7 + 9/7 = 11/7."
+        }
+      ],
+      "solutionExplanation": "Substitute: 2/7 + (2/7) ÷ (2/9). Division comes before addition, even though the addition is written first. Divide by multiplying by the reciprocal of 2/9: (2/7) × (9/2) = 18/14 = 9/7. Then add: 2/7 + 9/7 = 11/7.\n\nTutor tip: If the student chose A, have them rewrite the division as multiplication by the reciprocal before computing; if B, have them add 2/7 and 9/7 on a number line marked in sevenths; if C, have them circle both operations and say which one is still left.",
+      "commonTrap": "Students multiply 2/7 by 2/9 without flipping the second fraction and choose 22/63 (choice A).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 50",
+        "skill": "Substitute values into an expression that divides one fraction by another and then adds a fraction; divide by multiplying by the reciprocal, then add fractions with a common denominator."
+      },
+      "matchType": "loose",
+      "originalityNote": "A 50: substitute values into an expression that divides one fraction of the variables by another and then adds a fraction; divide by multiplying by the reciprocal, then add two fractions with a common denominator. This item keeps those steps in the same order with its own values and its own form of the expression (the added fraction is written first and the quotient second, with a division sign instead of a stacked fraction), as four-choice multiple choice instead of fraction entry, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-APP-111 cites the same source with different values and an entry box.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (A = P(1 + rt) at P = 500, r = 0.05, t = 4) used decimal order of operations, so it dropped Form A Math Item 50's steps of dividing by a fraction and adding fractions. New stem: z/x + (z/x) ÷ (z/y) at x = 7, y = 9, z = 2; 2/7 + 9/7 = 11/7, key D. Wrong answers: 22/63 (multiplies without the reciprocal), 11/14 (adds numerators and denominators), 9/7 (stops at the quotient). Tags NUM-FR and APP-PLG (APP-FIN removed). Module 2 unchanged. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-APP-112:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key D is 11/7 (2/7 + 9/7). 22/63, 11/14 and 9/7 recompute from their named errors. Steps match Form A Math Item 50 in order: the division is still done before the addition, even though the addition is written first. Round 1 fix applied: x is no longer the source's 5, and the expression no longer copies the source's form. Working in sevenths like MATH-APP-111 is acceptable: the expressions, keys and formats differ, and no answer value is shared."
+      }
+    },
+    {
+      "id": "MATH-DAT-102",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "A swim coach recorded the number of laps each of 10 swimmers completed during practice.\n\n52, 12, 30, 56, 16, 39, 29, 42, 41, 53\n\nThe coach will make a box plot of these data. Which list gives the minimum, first quartile, median, third quartile and maximum that the box plot shows?",
+      "choices": [
+        {
+          "id": "MATH-DAT-102-v2-a",
+          "label": "A",
+          "text": "12, 29, 40, 52, 56",
+          "isCorrect": true,
+          "explanation": "Correct. In order the data are 12, 16, 29, 30, 39, 41, 42, 52, 53, 56. The median is (39 + 41) ÷ 2 = 40, the lower half has middle value 29, and the upper half has middle value 52."
+        },
+        {
+          "id": "MATH-DAT-102-v2-b",
+          "label": "B",
+          "text": "12, 26, 40, 48, 56",
+          "isCorrect": false,
+          "explanation": "This puts each quartile halfway between an end and the median: (12 + 40) ÷ 2 = 26 and (40 + 56) ÷ 2 = 48. A quartile is the median of the lower or upper half of the data."
+        },
+        {
+          "id": "MATH-DAT-102-v2-c",
+          "label": "C",
+          "text": "12, 29, 39, 52, 56",
+          "isCorrect": false,
+          "explanation": "This uses only the 5th value, 39, as the median. With 10 values, the median is the mean of the 5th and 6th values, (39 + 41) ÷ 2 = 40."
+        },
+        {
+          "id": "MATH-DAT-102-v2-d",
+          "label": "D",
+          "text": "12, 29, 37, 52, 56",
+          "isCorrect": false,
+          "explanation": "This uses the mean, 370 ÷ 10 = 37, as the center line. A box plot shows the median, 40."
+        }
+      ],
+      "solutionExplanation": "Order the data: 12, 16, 29, 30, 39, 41, 42, 52, 53, 56. The minimum is 12 and the maximum is 56. With 10 values, the median is the mean of the 5th and 6th values: (39 + 41) ÷ 2 = 40. The first quartile is the median of the lower five values (12, 16, 29, 30, 39), which is 29. The third quartile is the median of the upper five values (41, 42, 52, 53, 56), which is 52.\n\nTutor tip: If the student chose B, have them circle the lower half of the ordered list and find its middle value; if C, have them count how many values are on each side of their median; if D, have them say which measure of center a box plot marks.",
+      "commonTrap": "Students take the 5th value, 39, as the median instead of averaging the two middle values (choice C).",
+      "pearsonSource": {
+        "form": "2023-24 Form B",
+        "item": "Item 79",
+        "skill": "Order a data set with an even number of values, find the minimum, maximum, median (mean of the two middle values) and both quartiles (medians of the halves), and choose the box plot they describe."
+      },
+      "matchType": "loose",
+      "originalityNote": "2023-24 Form B, Item 79: order a data set with an even number of values, find the minimum, maximum, median and both quartiles, and choose the box plot that matches. This item keeps those steps in the same order with its own setting and whole-number data, gives each choice as the five values a box plot shows instead of a drawn box plot (the app does not draw box plots), and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (the median of six book counts) stopped at the median, so it dropped 2023-24 Form B Item 79's steps of finding the quartiles and the extremes and matching the box plot. New stem: laps for 10 swimmers; five-number summary 12, 29, 40, 52, 56, key A. Wrong answers: quartiles halfway between the ends and the median (26, 48), the 5th value alone as the median (39), the mean as the center (37). Module 1 to 2 (five steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-DAT-102:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key A is 12, 29, 40, 52, 56. B (26, 48), C (39) and D (37, the mean) recompute from their named errors. Steps match 2023-24 Form B Item 79 in order. The minimum, maximum and quartiles are data values in every list because a five-number summary must contain them; that is unavoidable in this format and gives nothing away."
+      }
+    },
+    {
+      "id": "MATH-DAT-108",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A club must pick 2 of its 8 volunteers to serve as co-leaders of a bake sale, and it must pick 1 of 5 Saturdays for the sale. How many different ways can the club pick the pair of co-leaders and the date?",
+      "choices": [
+        {
+          "id": "MATH-DAT-108-v2-a",
+          "label": "A",
+          "text": "28",
+          "isCorrect": false,
+          "explanation": "This is the number of pairs of co-leaders, 8 × 7 ÷ 2 = 28. Each pair can go with any of the 5 Saturdays."
+        },
+        {
+          "id": "MATH-DAT-108-v2-b",
+          "label": "B",
+          "text": "140",
+          "isCorrect": true,
+          "explanation": "Correct. There are 8 × 7 ÷ 2 = 28 pairs and 5 dates, so 28 × 5 = 140 ways."
+        },
+        {
+          "id": "MATH-DAT-108-v2-c",
+          "label": "C",
+          "text": "160",
+          "isCorrect": false,
+          "explanation": "This uses 8 choices for the second co-leader instead of 7: 8 × 8 ÷ 2 = 32, and 32 × 5 = 160. The first co-leader cannot be picked again."
+        },
+        {
+          "id": "MATH-DAT-108-v2-d",
+          "label": "D",
+          "text": "280",
+          "isCorrect": false,
+          "explanation": "This counts each pair twice: 8 × 7 × 5 = 280. Picking Ana then Ben gives the same pair of co-leaders as Ben then Ana."
+        }
+      ],
+      "solutionExplanation": "Count the pairs of co-leaders first. There are 8 choices for one co-leader and 7 for the other, or 8 × 7 = 56 ordered picks. Each pair is counted twice in that list, so there are 56 ÷ 2 = 28 pairs. Each pair can go with any of the 5 Saturdays, so there are 28 × 5 = 140 ways.\n\nTutor tip: If the student chose D, have them list the pairs from 3 volunteers and compare the count with 3 × 2; if C, have them say how many volunteers are left after the first pick; if A, have them reread how many things the club must pick.",
+      "commonTrap": "Students multiply 8 × 7 × 5 without dividing by 2, counting each pair of co-leaders twice, and choose 280 (choice D).",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 31",
+        "skill": "Count the unordered pairs chosen from a group (ordered count divided by 2), then multiply by the number of choices for a second, independent selection."
+      },
+      "matchType": "close",
+      "originalityNote": "B 31: count the unordered pairs chosen from a group, by dividing the ordered count by 2, and multiply by the number of choices for a second, independent selection. This item keeps those steps in the same order with its own setting and counts, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (a locker code of one letter and two digits) multiplied independent choices only, so it dropped Form B Math Item 31's step of counting a pair where order does not matter. New stem: 2 co-leaders from 8 volunteers and 1 of 5 Saturdays; 28 pairs, key 140 (B). Wrong answers: 28 (leaves out the dates), 160 (uses 8 choices for the second co-leader), 280 (counts each pair twice). Module 1 to 2 (three steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-DAT-108:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key B is 140 (28 pairs × 5). 28, 160 and 280 recompute from their named errors. Steps match Form B Math Item 31 in order (ordered count, divide by 2, multiply by the second choice). No choice equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-DAT-112",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FAC",
+        "DAT-PROB"
+      ],
+      "stem": "Look at every whole number from 31 through 93, counting 31 and 93 themselves. Six of these numbers can be divided evenly by both 2 and 5. Of all the numbers from 31 through 93, how many are multiples of neither 2 nor 5?",
+      "choices": [
+        {
+          "id": "MATH-DAT-112-v2-a",
+          "label": "A",
+          "text": "20",
+          "isCorrect": false,
+          "explanation": "This subtracts 31 + 12 = 43 without taking out the 6 numbers counted twice: 63 − 43 = 20."
+        },
+        {
+          "id": "MATH-DAT-112-v2-b",
+          "label": "B",
+          "text": "25",
+          "isCorrect": false,
+          "explanation": "This counts the numbers as 93 − 31 = 62 instead of 63, so 62 − 37 = 25. Counting both ends gives 93 − 31 + 1 = 63."
+        },
+        {
+          "id": "MATH-DAT-112-v2-c",
+          "label": "C",
+          "text": "26",
+          "isCorrect": true,
+          "explanation": "Correct. 31 + 12 − 6 = 37 numbers are multiples of 2 or 5, and 63 − 37 = 26 are multiples of neither."
+        },
+        {
+          "id": "MATH-DAT-112-v2-d",
+          "label": "D",
+          "text": "37",
+          "isCorrect": false,
+          "explanation": "This is the count of numbers that are multiples of 2 or 5, 31 + 12 − 6 = 37. The question asks for the numbers that are multiples of neither."
+        }
+      ],
+      "solutionExplanation": "There are 93 − 31 + 1 = 63 numbers. The multiples of 2 run from 32 to 92, which is 31 numbers. The multiples of 5 run from 35 to 90, which is 12 numbers. The 6 multiples of both are in both counts, so 31 + 12 − 6 = 37 numbers are multiples of 2 or 5. That leaves 63 − 37 = 26 numbers that are multiples of neither.\n\nTutor tip: If the student chose A, have them list the multiples of 10 and check which counts include them; if B, have them count the whole numbers from 1 to 5 by subtracting and then by listing; if D, have them reread whether the question asks for \"either\" or \"neither.\"",
+      "commonTrap": "Students subtract both counts of multiples without taking out the 6 numbers counted twice and choose 20 (choice A).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 35",
+        "skill": "In an inclusive range of consecutive integers, with the number of common multiples of two numbers given, count the integers, count the multiples of each number, subtract the overlap, and take the complement to find how many are multiples of neither."
+      },
+      "matchType": "close",
+      "originalityNote": "A 35: in an inclusive range of consecutive integers, with the number of common multiples of two numbers given, count the integers, count the multiples of each number, subtract the overlap, and take the complement to find how many are multiples of neither. This item keeps those steps in the same order with its own range and divisors, stays a plain number question like the source, has its key in a different position, and its wrong answers come from errors on its own numbers. Labeled close because it keeps the source's structure. Bank item MATH-NUM-003 cites the same source with a different range, divisors and setting.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (a spinner numbered 1 to 8; probability of even or a multiple of 3) listed a small set and counted the union, so it dropped Form A Math Item 35's steps of counting an inclusive range and taking the complement. New stem: whole numbers 31 through 93 inclusive, 6 of them divisible by both 2 and 5 (worded in its own sentence order, not the source's); 63 − (31 + 12 − 6) = 26, key C. Wrong answers: 20 (does not subtract the overlap), 25 (counts 62 numbers), 37 (the \"either\" count). Tags NUM-FAC and DAT-PROB; the answer is now a count, not a probability. Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-DAT-112:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key C is 26 (63 − (31 + 12 − 6)). 20, 25 and 37 recompute from their named errors. Steps match Form A Math Item 35 in order. Round 1 fixes applied: the given overlap is no longer the source's four, and no choice repeats MATH-NUM-003's choice values (14, 16, 17, 18). No choice equals a source value (5, 6, 13, 15) or a stem number; key letter differs. Bare like its source."
+      }
+    },
+    {
+      "id": "MATH-DAT-114",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "tags": [
+        "DAT-GR",
+        "NUM-INT"
+      ],
+      "stem": "The bar graph shows how many crates of five kinds of fruit a market received. Each crate of apples or pears holds 30 pieces of fruit, each crate of plums or limes holds 60 pieces, and each crate of peaches holds 45 pieces.\n\nOf which fruit did the market receive the greatest number of pieces?",
+      "cgt": {
+        "visual": {
+          "type": "barChart",
+          "title": "Crates of Fruit Received",
+          "categories": [
+            "Apples",
+            "Pears",
+            "Plums",
+            "Limes",
+            "Peaches"
+          ],
+          "values": [
+            12,
+            11,
+            7,
+            3,
+            10
+          ],
+          "valueSuffix": " crates"
+        }
+      },
+      "choices": [
+        {
+          "id": "MATH-DAT-114-v2-a",
+          "label": "A",
+          "text": "Apples",
+          "isCorrect": false,
+          "explanation": "Apples have the tallest bar, but each crate holds only 30 pieces: 12 × 30 = 360 pieces."
+        },
+        {
+          "id": "MATH-DAT-114-v2-b",
+          "label": "B",
+          "text": "Plums",
+          "isCorrect": false,
+          "explanation": "Plums and limes have the largest crates, and plums have the taller of those two bars, but 7 × 60 = 420 pieces is less than the 450 pieces of peaches."
+        },
+        {
+          "id": "MATH-DAT-114-v2-c",
+          "label": "C",
+          "text": "Limes",
+          "isCorrect": false,
+          "explanation": "Limes have the fewest pieces, 3 × 60 = 180. The question asks for the greatest number."
+        },
+        {
+          "id": "MATH-DAT-114-v2-d",
+          "label": "D",
+          "text": "Peaches",
+          "isCorrect": true,
+          "explanation": "Correct. 10 × 45 = 450 pieces, more than apples (360), pears (330), plums (420) or limes (180)."
+        }
+      ],
+      "solutionExplanation": "Multiply each bar by the number of pieces in one crate of that fruit. Apples: 12 × 30 = 360. Pears: 11 × 30 = 330. Plums: 7 × 60 = 420. Limes: 3 × 60 = 180. Peaches: 10 × 45 = 450. The greatest number of pieces is 450, for peaches.\n\nTutor tip: If the student chose A, have them say what one unit on the graph stands for and whether it is the same for every fruit; if B, have them finish the multiplication for every bar before comparing; if C, have them reread the word \"greatest\" in the question.",
+      "commonTrap": "Students pick the tallest bar, apples, without multiplying by the pieces in each crate (choice A).",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 41",
+        "skill": "Read five bars on a bar graph, multiply each by the per-unit amount given for its category (some categories share an amount), and choose the category with the greatest product."
+      },
+      "matchType": "close",
+      "originalityNote": "A 41: read five bars on a bar graph, multiply each by the per-unit amount given for its category, with some categories sharing an amount, and choose the category with the greatest product. This item keeps those steps in the same order with its own setting, bar heights and per-unit amounts, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (favorite sports of 40 students; fraction choosing basketball or baseball) read and added two bars, so it dropped Form A Math Item 41's steps of multiplying each bar by a per-unit amount and comparing five products. New stem and bar graph: crates of apples (12), pears (11), plums (7), limes (3) and peaches (10), with 30, 30, 60, 60 and 45 pieces per crate; products 360, 330, 420, 180, 450; key Peaches (D). Wrong answers: Apples (tallest bar), Plums (the taller bar of the two fruits with the largest crates), Limes (fewest pieces, misreads \"greatest\"). Tags DAT-GR and NUM-INT (NUM-FR removed). Module 1 unchanged. Test fixture in src/test/figureDisplay.test.tsx updated to the new bar labels. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-DAT-114:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key D is Peaches (450 pieces; 360, 330, 420, 180 for the others). Apples (tallest bar), Plums (taller bar of the two largest crates) and Limes (least) are distinct errors. Steps match Form A Math Item 41 in order, with categories sharing amounts as in the source but a different winning pattern. Test fixture change matches the new bar labels."
+      }
+    },
+    {
+      "id": "MATH-NUM-007",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-EXP"
+      ],
+      "stem": "Which expression is equal to (3⁷ × 3⁵) ÷ 3³?",
+      "choices": [
+        {
+          "id": "MATH-NUM-007-v2-a",
+          "label": "A",
+          "text": "3⁴",
+          "isCorrect": false,
+          "explanation": "This divides the exponents: 3¹² ÷ 3³ is taken as 3¹²÷³ = 3⁴. When powers of the same base are divided, the exponents are subtracted."
+        },
+        {
+          "id": "MATH-NUM-007-v2-b",
+          "label": "B",
+          "text": "3⁹",
+          "isCorrect": true,
+          "explanation": "Correct. 3⁷ × 3⁵ = 3¹², and 3¹² ÷ 3³ = 3⁹."
+        },
+        {
+          "id": "MATH-NUM-007-v2-c",
+          "label": "C",
+          "text": "3¹⁵",
+          "isCorrect": false,
+          "explanation": "This adds all three exponents, 7 + 5 + 3 = 15, as if 3³ were multiplied. Dividing by 3³ subtracts 3 from the exponent."
+        },
+        {
+          "id": "MATH-NUM-007-v2-d",
+          "label": "D",
+          "text": "3³²",
+          "isCorrect": false,
+          "explanation": "This multiplies the first two exponents, 7 × 5 = 35, and then subtracts 3. When powers of the same base are multiplied, the exponents are added."
+        }
+      ],
+      "solutionExplanation": "Multiply first: powers of the same base multiply by adding exponents, so 3⁷ × 3⁵ = 3⁷⁺⁵ = 3¹². Then divide: powers of the same base divide by subtracting exponents, so 3¹² ÷ 3³ = 3¹²⁻³ = 3⁹.\n\nTutor tip: If the student chose A or D, have them write 3² × 3³ as a string of 3s and count them, then do the same for a quotient; if C, have them say what the ÷ sign does to the exponent.",
+      "commonTrap": "Students divide the exponents, 12 ÷ 3, instead of subtracting them and choose 3⁴ (choice A).",
+      "pearsonSource": {
+        "form": "2019-20 Form B",
+        "item": "Item 79",
+        "skill": "Simplify a product of two powers of one base divided by a third power of the same base: add exponents for the product, then subtract for the quotient."
+      },
+      "matchType": "close",
+      "originalityNote": "2019-20 Form B, Item 79: simplify a product of two powers of one base divided by a third power of the same base, by adding exponents for the product and then subtracting for the quotient. This item keeps those steps in the same order with its own base and exponents, written with a division sign instead of a stacked fraction, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (3⁶ ÷ 9²) rewrote a base and applied only the quotient rule, so it dropped 2019-20 Form B Item 79's product step and added a base-rewriting step. New stem (3⁷ × 3⁵) ÷ 3³; key 3⁹ (B). Wrong answers: 3⁴ (divides exponents), 3¹⁵ (adds all exponents), 3³² (multiplies the product's exponents). Module 2 to 1 (two steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-007:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key B is 3⁹. 3⁴, 3¹⁵ and 3³² recompute from their named errors. Steps match 2019-20 Form B Item 79 in order (add exponents, then subtract). No choice equals a source value; key letter differs. Two of the three error kinds also appear among the source's choices, but on our own numbers and not one for one."
+      }
+    },
+    {
+      "id": "MATH-NUM-010",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-EXP",
+        "NUM-RAT"
+      ],
+      "stem": "In a board game, 1 gold coin is worth 32 silver coins, and 1 silver coin is worth 16 copper coins. If 1 gold coin is worth 2ᵏ copper coins, what is the value of k?",
+      "choices": [
+        {
+          "id": "MATH-NUM-010-v2-a",
+          "label": "A",
+          "text": "9",
+          "isCorrect": true,
+          "explanation": "Correct. 32 × 16 = 512, and 512 = 2⁹."
+        },
+        {
+          "id": "MATH-NUM-010-v2-b",
+          "label": "B",
+          "text": "20",
+          "isCorrect": false,
+          "explanation": "This writes 32 = 2⁵ and 16 = 2⁴ and multiplies the exponents, 5 × 4 = 20. Multiplying the powers adds the exponents: 5 + 4 = 9."
+        },
+        {
+          "id": "MATH-NUM-010-v2-c",
+          "label": "C",
+          "text": "256",
+          "isCorrect": false,
+          "explanation": "This reads 2ᵏ as 2 × k: 512 ÷ 2 = 256. In 2ᵏ, k counts how many 2s are multiplied."
+        },
+        {
+          "id": "MATH-NUM-010-v2-d",
+          "label": "D",
+          "text": "512",
+          "isCorrect": false,
+          "explanation": "This is the number of copper coins, 32 × 16 = 512. The question asks for the exponent k in 2ᵏ = 512."
+        }
+      ],
+      "solutionExplanation": "A gold coin is worth 32 silver coins, and each silver coin is worth 16 copper coins, so a gold coin is worth 32 × 16 = 512 copper coins. Doubling from 2 gives 2, 4, 8, 16, 32, 64, 128, 256, 512, so 512 = 2⁹ and k = 9.\n\nTutor tip: If the student chose B, have them write 2⁵ × 2⁴ as a string of 2s and count them; if C, have them say what the small raised k means; if D, have them reread what the question asks for.",
+      "commonTrap": "Students write 32 = 2⁵ and 16 = 2⁴ and multiply the exponents to get 20 (choice B).",
+      "pearsonSource": {
+        "form": "2023-24 Form B",
+        "item": "Item 99",
+        "skill": "Multiply two given conversion facts to convert one unit to another, write the product as a power of 2, and read the exponent."
+      },
+      "matchType": "close",
+      "originalityNote": "2023-24 Form B, Item 99: multiply two given conversion facts to convert one unit to another, write the product as a power of 2, and read the exponent. This item keeps those steps in the same order with its own setting and conversion numbers, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure. Bank item MATH-NUM-112 cites the same source with a different setting and numbers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (4³ × 2²) rewrote a base and applied power-of-a-power and product rules, so it added exponent-rule steps that 2023-24 Form B Item 99 does not use and dropped its multiplication of two conversion facts. New stem: 1 gold coin = 32 silver coins, 1 silver coin = 16 copper coins, 1 gold coin = 2ᵏ copper coins; 512 = 2⁹, key 9 (A). Wrong answers: 20 (multiplies the exponents), 256 (reads 2ᵏ as 2 × k), 512 (stops at the number of copper coins). Tags add NUM-RAT. Module 1 unchanged. All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-010:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key A is 9 (32 × 16 = 512). 20, 256 and 512 recompute from their named errors. Steps match 2023-24 Form B Item 99 in order (multiply the two facts, write as a power of 2). No choice equals a source value (4, 7, 8, 64); key letter differs. Error kinds shared with MATH-NUM-112 are fine across items. Non-blocking: 16 also appears in the source, in the other fact's position."
+      }
+    },
+    {
+      "id": "MATH-NUM-013",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "On a map, 2 inches represents 15 miles. Two cities are 7 inches apart on the map. What is the actual distance between the two cities?",
+      "choices": [
+        {
+          "id": "MATH-NUM-013-a",
+          "label": "A",
+          "text": "20 miles",
+          "isCorrect": false,
+          "explanation": "This comes from adding instead of using a ratio: 7 inches is 5 inches more than 2 inches, so the student adds 5 to 15. Map scales are multiplicative."
+        },
+        {
+          "id": "MATH-NUM-013-b",
+          "label": "B",
+          "text": "52.5 miles",
+          "isCorrect": true,
+          "explanation": "Correct. Each inch represents 15 ÷ 2 = 7.5 miles, so 7 inches represents 7 × 7.5 = 52.5 miles."
+        },
+        {
+          "id": "MATH-NUM-013-c",
+          "label": "C",
+          "text": "105 miles",
+          "isCorrect": false,
+          "explanation": "This comes from treating the scale as 1 inch to 15 miles: 7 × 15 = 105. The scale is 2 inches to 15 miles, so the result must be divided by 2."
+        },
+        {
+          "id": "MATH-NUM-013-d",
+          "label": "D",
+          "text": "210 miles",
+          "isCorrect": false,
+          "explanation": "This comes from multiplying all three numbers in the problem: 2 × 7 × 15 = 210. The 2 inches belongs in the denominator of the scale."
+        }
+      ],
+      "solutionExplanation": "Set up a proportion: 2/15 = 7/d, where d is the actual distance in miles. Cross multiply: 2d = 105, so d = 52.5 miles. Or find the unit rate: 15 ÷ 2 = 7.5 miles per inch, and 7 × 7.5 = 52.5 miles.\n\nTutor tip: If the student chose C, have them say how many miles one inch stands for; if D, have them write the scale as a fraction, miles over inches, before multiplying; if A, have them check whether 4 inches would stand for twice 15 miles or for 15 + 2 miles.",
+      "commonTrap": "Students skip the \"2 inches\" in the scale and multiply 7 × 15 = 105. The scale is not 1 inch to 15 miles, so the product must be divided by 2.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 8",
+        "skill": "Find a unit rate from a given rate (an amount per a number of units), then apply it to a new number of units."
+      },
+      "matchType": "close",
+      "originalityNote": "B 8: find a unit rate from a given rate stated as an amount per a number of units, then apply it to a new number of units. This item keeps those two steps in the same order with its own setting (a map scale), rate and distance, its key in a different position, and wrong answers from errors on its own numbers. Labeled close because it keeps the source's structure.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": "",
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill re-cite (Dec 23), metadata only. The bank map cited Fall 2026 Form A Math Item 1, which finds one unit rate and stops; this item finds the unit rate and then applies it to a second distance, a step that item does not have. Form B Math Item 8 has exactly these two steps in this order (find the unit rate, apply it to a new amount), so the item is re-cited there. Stem, choices, key B (52.5 miles) and choice IDs are unchanged. Checked against Form B Item 8: different setting type, no choice equals one of its answer values, and the key letter differs. Wrong answers: 20 miles (adds instead of scaling), 105 miles (treats the scale as 1 inch to 15 miles), 210 miles (multiplies all three numbers). A Tutor tip paragraph is added to the solution. Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "metadata",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-013:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Re-cite checked: Form B Math Item 8 finds a unit rate and applies it to a new amount, the same two steps in the same order as this item. Key B is 52.5 miles. 105 (drops the 2) and 210 (multiplies by the 2) are distinct errors, and 20 is the additive error. No choice equals a B 8 value (5, 12, 13, 14); key letter differs."
+      }
+    },
+    {
+      "id": "MATH-NUM-109",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-EXP"
+      ],
+      "stem": "What is the result when −7(−5)² + 12(−5) + 110 is divided by −5?",
+      "choices": [
+        {
+          "id": "MATH-NUM-109-v2-a",
+          "label": "A",
+          "text": "−45",
+          "isCorrect": false,
+          "explanation": "This takes (−5)² as −25, so −7(−25) = 175 and 175 − 60 + 110 = 225; then 225 ÷ (−5) = −45. A negative number squared is positive."
+        },
+        {
+          "id": "MATH-NUM-109-v2-b",
+          "label": "B",
+          "text": "−25",
+          "isCorrect": false,
+          "explanation": "This gets the numerator, −125, but divides as if the signs were different: −125 ÷ (−5) is positive 25."
+        },
+        {
+          "id": "MATH-NUM-109-v2-c",
+          "label": "C",
+          "text": "1",
+          "isCorrect": false,
+          "explanation": "This takes 12(−5) as 60, so −175 + 60 + 110 = −5 and −5 ÷ (−5) = 1. A positive number times a negative number is negative."
+        },
+        {
+          "id": "MATH-NUM-109-v2-d",
+          "label": "D",
+          "text": "25",
+          "isCorrect": true,
+          "explanation": "Correct. −175 − 60 + 110 = −125, and −125 ÷ (−5) = 25."
+        }
+      ],
+      "solutionExplanation": "Square first: (−5)² = 25. Then multiply: −7 × 25 = −175 and 12 × (−5) = −60. Add: −175 + (−60) + 110 = −125. Divide by −5: −125 ÷ (−5) = 25, since a negative divided by a negative is positive.\n\nTutor tip: If the student chose A, have them write (−5)² as (−5)(−5); if C, have them say the sign of a positive times a negative; if B, have them say the sign of a negative divided by a negative.",
+      "commonTrap": "Students treat (−5)² as −25 and choose −45 (choice A).",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 20",
+        "skill": "Evaluate a numerical expression that squares a negative number, multiplies it by a negative coefficient, multiplies a positive coefficient by the same negative number, adds a constant, and divides the sum by that negative number."
+      },
+      "matchType": "loose",
+      "originalityNote": "D 20: evaluate a numerical expression that squares a negative number, multiplies the square by a negative coefficient, multiplies a positive coefficient by the same negative number, adds a constant, and divides the sum by that negative number. This item keeps those steps in the same order with its own numbers, asks for the result of a division in words instead of showing a stacked fraction, has its key in a different position, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-NUM-101 cites the same source with different numbers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 ((−3)² − 3²) compared two squares, so it dropped Form D Math Item 20's steps of multiplying by negative numbers and dividing by a negative number. New stem: the result when −7(−5)² + 12(−5) + 110 is divided by −5; numerator −125, key 25 (D). Wrong answers: −45 (takes (−5)² as −25), −25 (wrong sign in the division), 1 (takes 12(−5) as 60). Module 1 to 2 (four steps). All choice IDs are new (-v2-a to -v2-d). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-109:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Key D is 25 (−125 ÷ −5). −45, −25 and 1 recompute from their named errors. Steps match Form D Math Item 20 in order. No choice equals a source value (−76, −4, 4, 148) or a MATH-NUM-101 value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-NUM-112",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-EXP",
+        "NUM-RAT"
+      ],
+      "stem": "A full shelf in a supply room holds 32 boxes, and each box holds 64 pencils. The number of pencils on a full shelf can be written as 2ⁿ. What is the value of n?",
+      "ee": {
+        "instruction": "Enter your answer as a whole number.",
+        "acceptableAnswers": [
+          "11",
+          "11.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "6",
+          "explanation": "This uses only the pencils in one box, 64 = 2⁶. The shelf holds 32 boxes, so it holds 32 × 64 pencils."
+        },
+        {
+          "answer": "30",
+          "explanation": "This writes 32 = 2⁵ and 64 = 2⁶ and multiplies the exponents, 5 × 6 = 30. Multiplying the powers adds the exponents: 5 + 6 = 11."
+        },
+        {
+          "answer": "1024",
+          "explanation": "This reads 2ⁿ as 2 × n: 2,048 ÷ 2 = 1,024. In 2ⁿ, n counts how many 2s are multiplied."
+        }
+      ],
+      "solutionExplanation": "A full shelf holds 32 × 64 = 2,048 pencils. Doubling from 2 gives 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024, 2,048, so 2,048 = 2¹¹ and n = 11.\n\nTutor tip: If the student entered 6, have them say how many pencils are on the whole shelf; if 30, have them write 2⁵ × 2⁶ as a string of 2s and count them; if 1,024, have them say what the small raised n means.",
+      "commonTrap": "Students write 32 = 2⁵ and 64 = 2⁶ and multiply the exponents, entering 30.",
+      "pearsonSource": {
+        "form": "2023-24 Form B",
+        "item": "Item 99",
+        "skill": "Multiply two given unit facts to find a total, write the product as a power of 2, and read the exponent."
+      },
+      "matchType": "loose",
+      "originalityNote": "2023-24 Form B, Item 99: multiply two given unit facts to find a total, write the product as a power of 2, and read the exponent. This item keeps those steps in the same order with its own setting and numbers, as numeric entry instead of multiple choice, and its common wrong answers come from errors on its own numbers. Labeled loose because the presentation differs. Bank item MATH-NUM-010 cites the same source with a different setting and numbers.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (2ⁿ = 8 × 4³) rewrote bases and applied power-of-a-power and product rules, so it added exponent-rule steps that 2023-24 Form B Item 99 does not use. New stem: 32 boxes of 64 pencils, written as 2ⁿ; 2,048 = 2¹¹; acceptableAnswers 11. Common wrong answers: 6 (one box only), 30 (multiplies the exponents), 1024 (reads 2ⁿ as 2 × n). Tags add NUM-RAT. Version 1 common wrong answers removed. Module 2 to 1 (two steps). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-112:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key 11 (32 × 64 = 2,048 = 2¹¹). 6, 30 and 1024 recompute from their named errors. Steps match 2023-24 Form B Item 99 in order. Round 1 fix applied: the source's 16 is gone, and so is the stem pairing with 64. No answer equals a source value (4, 7, 8, 64); key differs from MATH-NUM-010's 9."
+      }
+    },
+    {
+      "id": "MATH-NUM-117",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "A whole number is greater than 500 and less than 530. It is a multiple of 6 and also a multiple of 15. What is the number?",
+      "ee": {
+        "instruction": "Enter your answer as a whole number.",
+        "acceptableAnswers": [
+          "510",
+          "510.0"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "504",
+          "explanation": "This is a multiple of 6 (6 × 84 = 504) but not of 15. The number has to be a multiple of both."
+        },
+        {
+          "answer": "480",
+          "explanation": "This is the multiple of 30 just below 500, and 480 is not greater than 500. The next multiple of 30, 510, is the one between 500 and 530."
+        },
+        {
+          "answer": "30",
+          "explanation": "This is the least common multiple of 6 and 15. The question asks for its multiple between 500 and 530."
+        }
+      ],
+      "solutionExplanation": "A number that is a multiple of both 6 and 15 is a multiple of their least common multiple. The multiples of 15 are 15, 30, 45, ..., and 30 is the first one divisible by 6, so the least common multiple is 30. The multiples of 30 near the range are 480, 510 and 540. Only 510 is greater than 500 and less than 530.\n\nTutor tip: If the student entered 504, have them divide their answer by 6 and by 15; if 480, have them compare their answer with 500 and find the next multiple of 30; if 30, have them reread the two limits in the question.",
+      "commonTrap": "Students check only one of the two numbers, often 6, and enter a number such as 504.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 37",
+        "skill": "Find the least common multiple of two numbers, then find its multiple that lies in a given range."
+      },
+      "matchType": "close",
+      "originalityNote": "D 37: find the least common multiple of two numbers, then find its multiple that lies in a given range. This item keeps those steps in the same order with its own divisors and range, as numeric entry like the source, and its common wrong answers come from errors on its own numbers. Labeled close because it keeps the source's structure. Bank item MATH-NUM-118 cites the same source with three divisors and a story setting.",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
+      "revisedBy": [
+        "Jed Levine",
+        "Claude"
+      ],
+      "revisionNotes": "Strict same-skill rewrite (Dec 23). Version 1 (select two statements that must be true of a number divisible by 6 and 15) found the least common multiple and then reasoned about divisors of every common multiple, so it added a must-be-true step and dropped Form D Math Item 37's range. New stem: a whole number greater than 500 and less than 530 that is a multiple of both 6 and 15; least common multiple 30; acceptableAnswers 510. Common wrong answers: 504 (a multiple of 6 only), 480 (the multiple of 30 just below 500), 30 (stops at the least common multiple). Format changes from select-two to numeric entry, as in the source; the version 1 choices are removed. Module 2 to 1 (two steps). Pearson source, match label and originality note added.",
+      "createdAt": "2026-10-11T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "substantive",
+      "auditFindings": [
+        "SAME:bank:MATH-NUM-117:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Key 510 (least common multiple 30). 504, 480 and 30 each recompute from one distinct error. Steps match Form D Math Item 37 in order. Round 1 fixes applied: the stem no longer reuses D 37's sentence, and 540 (two errors) is replaced by 480. No answer equals the source's 640."
       }
     }
   ]

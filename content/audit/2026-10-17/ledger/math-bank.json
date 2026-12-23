@@ -177,13 +177,13 @@
     "key": "MATH:bank:MATH-NUM-106:1",
     "disposition": "fixed",
     "revision": "bank:MATH-NUM-106@2",
-    "note": "Choice A said 0.4 to 0.0004 moves the decimal four places; it moves three (0.4 ÷ 1,000), and the explanation keeps the contrast that dividing by 100 moves it two places to 0.004. The stem did not say whether 0.4% was by mass or volume while asking for milliliters of salt; it now reads 'A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt...', and the solution's unit is grams. Choice texts (0.1, 1, 10, 100) carry no units and are unchanged, so IDs are kept; key B = 1 (gram). No volume language remains."
+    "note": "Choice A said 0.4 to 0.0004 moves the decimal four places; it moves three (0.4 ÷ 1,000), and the explanation keeps the contrast that dividing by 100 moves it two places to 0.004. The stem did not say whether 0.4% was by mass or volume while asking for milliliters of salt; it now reads 'A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt...', and the solution's unit is grams. Choice texts (0.1, 1, 10, 100) carry no units and are unchanged, so IDs are kept; key B = 1 (gram). No volume language remains. Superseded in place on Dec 23, 2026 by the strict same-skill rewrite (SAME:bank:MATH-NUM-106:1); the new version 2 still resolves this finding."
   },
   {
     "key": "MATH:bank:MATH-NUM-106:2",
     "disposition": "fixed",
     "revision": "bank:MATH-NUM-106@2",
-    "note": "Choice A said 0.4 to 0.0004 moves the decimal four places; it moves three (0.4 ÷ 1,000), and the explanation keeps the contrast that dividing by 100 moves it two places to 0.004. The stem did not say whether 0.4% was by mass or volume while asking for milliliters of salt; it now reads 'A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt...', and the solution's unit is grams. Choice texts (0.1, 1, 10, 100) carry no units and are unchanged, so IDs are kept; key B = 1 (gram). No volume language remains."
+    "note": "Choice A said 0.4 to 0.0004 moves the decimal four places; it moves three (0.4 ÷ 1,000), and the explanation keeps the contrast that dividing by 100 moves it two places to 0.004. The stem did not say whether 0.4% was by mass or volume while asking for milliliters of salt; it now reads 'A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt...', and the solution's unit is grams. Choice texts (0.1, 1, 10, 100) carry no units and are unchanged, so IDs are kept; key B = 1 (gram). No volume language remains. Superseded in place on Dec 23, 2026 by the strict same-skill rewrite (SAME:bank:MATH-NUM-106:1); the new version 2 still resolves this finding."
   },
   {
     "key": "MATH:bank:MATH-NUM-110:1",

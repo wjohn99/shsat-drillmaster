@@ -14,9 +14,9 @@ describe("figure display", () => {
     const question = loadRevisedBank().questions.find((item) => item.id === "MATH-DAT-114");
     expect(question?.cgt?.visual.type).toBe("barChart");
     render(<CgtBlock spec={question!.cgt!} />);
-    expect(screen.getByText("4 students")).toBeTruthy();
-    expect(screen.getByText("18 students")).toBeTruthy();
-    const bar = screen.getByText("4 students").previousElementSibling;
+    expect(screen.getByText("3 crates")).toBeTruthy();
+    expect(screen.getByText("12 crates")).toBeTruthy();
+    const bar = screen.getByText("3 crates").previousElementSibling;
     expect(bar?.textContent).toBe("");
   });
 

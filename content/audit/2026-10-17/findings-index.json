@@ -2477,6 +2477,305 @@
    "severity": "medium",
    "classification": "skill_match",
    "summary": "Strict same-skill check: 2023-24 Form A Item 94 starts from a sector (central angle to fraction of the circle, scale up); ours starts from the whole circle's area. Drops the angle-to-fraction and scale-up steps."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-007:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-007"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form B Math Item 26: Source distributes over two groups, one of them subtracted, then combines x terms and constants. Ours distributes one positive factor and adds a single term. Drops the subtracted-binomial step."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-022:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-022"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form C Math Item 14: Source substitutes a negative into odd and even powers inside absolute-value bars and subtracts the results. Ours applies a quotient-of-powers rule then substitutes into an even power only. Drops odd-power sign and absolute value; adds an exponent-rule step."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-105:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-105"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 8: Source translates a verbal relation and a before/after transfer into two equations, then substitutes. Ours gives both equations; drops both translation steps and the transfer adjustment."
+  },
+  {
+   "key": "SAME:bank:MATH-ALG-108:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-ALG-108"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against 2024-25 Form A Item 75: Source runs a two-operation rule forward one term and backward two terms (undo add, then undo multiply) and subtracts terms. Ours undoes a single multiply rule only. Drops forward step, two-operation inverse and final difference."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-010:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-010"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form D Math Item 19: Source chains two percent multipliers; ours replaces the second with a flat subtraction. Drops the second percent step."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-014:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-014"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 33: Source: rate, subtract the part done, time for the remainder, convert minutes to hours. Ours: rate then total time. Drops the remainder and unit-conversion steps."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-103:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-103"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form B Math Item 20: Source first multiplies a mixed-number quantity by a unit price, then adds a percent. Ours starts from a given bill. Drops the quantity-times-unit-price step."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-107:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-107"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form C Math Item 9: Source finds time from distance and speed, then converts hours to minutes. Ours solves d = rt three ways with no unit conversion. Drops the conversion step."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-108:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-108"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against 2023-24 Form A Item 58: Source works backward: given interest, find the number of years. Ours computes interest forward. Drops (reverses) the solve-for-time step."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-109:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-109"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form D Math Item 46: Source is a base-plus-per-unit cost read both ways (cost from weight and weight from cost). Ours computes pay forward only. Drops the solve-backward step."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-111:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-111"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 50: Source substitutes into a complex fraction: divide fractions by a fraction, then add fractions. Ours squares and multiplies whole numbers. Drops fraction division and addition."
+  },
+  {
+   "key": "SAME:bank:MATH-APP-112:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-APP-112"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 50: Same source as APP-111; ours is decimal order of operations with no fraction division or fraction addition."
+  },
+  {
+   "key": "SAME:bank:MATH-DAT-102:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-DAT-102"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against 2023-24 Form B Item 79: Source orders an even-count list, finds min, max, median and both quartiles, then matches a box plot. Ours stops at the median. Drops quartiles and box-plot matching."
+  },
+  {
+   "key": "SAME:bank:MATH-DAT-108:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-DAT-108"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form B Math Item 31: Source counts unordered pairs (divide ordered count by 2) and then multiplies by a second choice. Ours multiplies independent choices only. Drops the order-does-not-matter step."
+  },
+  {
+   "key": "SAME:bank:MATH-DAT-112:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-DAT-112"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 35: Source: count an inclusive range, count each multiple set, subtract the overlap, then take the complement (neither). Ours: list a small set and count the union. Drops the range count and complement."
+  },
+  {
+   "key": "SAME:bank:MATH-DAT-114:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-DAT-114"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 41: Outside reviewer finding confirmed: source multiplies each bar by a per-unit amount and compares five categories; ours reads and adds two bars."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-007:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-007"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against 2019-20 Form B Item 79: Source applies the product rule then the quotient rule with one base. Ours applies only the quotient rule (after a base rewrite). Drops the product step; adds base rewriting."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-010:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-010"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against 2023-24 Form B Item 99: Source multiplies two unit facts and writes the result as a power of 2. Ours rewrites a base and applies power-of-power and product rules. Adds exponent-rule steps; drops the multiplication from context."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-013:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-013"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form A Math Item 1: Source finds one unit rate (drawing length per real unit). Ours finds the rate and then scales to a second distance. Adds the scale-up step. Fall Form B Item 8 has exactly rate-then-apply. Re-cited to Form B Math Item 8, whose steps match."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-106:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-106"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form C Math Item 44: Source takes a percent of a number and then adds and subtracts it for a range. Ours stops at the percent. Drops the plus-or-minus step."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-109:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-109"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form D Math Item 20: Same source as NUM-101; ours compares two squares with no negative products or division."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-112:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-112"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against 2023-24 Form B Item 99: Source multiplies two numbers and recognizes the power of 2. Ours rewrites bases and applies power-of-power and product rules. Adds exponent-rule steps."
+  },
+  {
+   "key": "SAME:bank:MATH-NUM-117:1",
+   "source": "strict-same-skill-2026-12-17",
+   "track": "bank",
+   "ids": [
+    "MATH-NUM-117"
+   ],
+   "recommendation": "rewrite",
+   "required": true,
+   "severity": "medium",
+   "classification": "skill_match",
+   "summary": "Strict same-skill check against Form D Math Item 37: Source finds the LCM and the multiple in a range. Ours finds the LCM and then reasons which divisors every common multiple has. Adds a must-be-true divisibility step; drops the range."
   }
  ]
 }

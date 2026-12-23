@@ -160,5 +160,143 @@
     "disposition": "fixed",
     "revision": "bank:MATH-GEO-107@2",
     "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-007:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-007@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-022:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-022@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-105:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-105@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-ALG-108:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-ALG-108@2",
+    "note": "Rewritten to the cited item's steps at version 2 as numeric entry. New answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-010:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-010@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-014:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-014@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-103:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-103@2",
+    "note": "Rewritten to the cited item's steps at version 2 as numeric entry. New answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-107:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-107@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-108:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-108@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-109:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-109@2",
+    "note": "Rewritten to the cited item's steps at version 2 as drag-and-drop. New pool IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-111:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-111@2",
+    "note": "Rewritten to the cited item's steps at version 2 as numeric entry. New answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-APP-112:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-APP-112@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-DAT-102:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-DAT-102@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-DAT-108:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-DAT-108@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-DAT-112:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-DAT-112@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-DAT-114:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-DAT-114@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-007:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-007@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-010:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-010@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-013:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-013@2",
+    "note": "Re-cited to Fall 2026 Form B Math Item 8 at version 2 (metadata only): its steps, find the unit rate and apply it to a new amount, match this item's. Stem, choices and key unchanged; provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-106:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-106@2",
+    "note": "Rewritten to the cited item's steps; existing version 2 edited in place (no version 3). New choice IDs (-v2-s-a to -v2-s-d), provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-109:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-109@2",
+    "note": "Rewritten to the cited item's steps at version 2. New choice IDs, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-112:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-112@2",
+    "note": "Rewritten to the cited item's steps at version 2 as numeric entry. New answer content, provisional, awaiting independent review and Jed."
+  },
+  {
+    "key": "SAME:bank:MATH-NUM-117:1",
+    "disposition": "fixed",
+    "revision": "bank:MATH-NUM-117@2",
+    "note": "Rewritten to the cited item's steps at version 2 as numeric entry. New answer content, provisional, awaiting independent review and Jed."
   }
 ]

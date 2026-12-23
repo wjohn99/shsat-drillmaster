@@ -1026,58 +1026,75 @@
     {
       "id": "MATH-NUM-106",
       "subject": "MATH",
-      "module": "1",
+      "module": "2",
       "subtype": "MC4_A-D",
       "tags": [
+        "APP-PCT",
         "NUM-FR"
       ],
-      "stem": "A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt are in the sample?",
+      "stem": "A vitamin tablet is supposed to contain 340 milligrams of calcium. The maker allows the actual amount to differ from 340 milligrams by up to 2.5% in either direction. Which range gives every amount of calcium the maker allows?",
       "choices": [
         {
-          "id": "MATH-NUM-106-a",
+          "id": "MATH-NUM-106-v2-s-a",
           "label": "A",
-          "text": "0.1",
+          "text": "255 to 425 milligrams",
           "isCorrect": false,
-          "explanation": "This moves the decimal point three places, writing 0.4% as 0.0004. Then 0.0004 × 250 = 0.1. Changing a percent to a decimal means dividing by 100, which moves the decimal point only two places, to 0.004."
+          "explanation": "This writes 2.5% as 0.25, so the change is 340 × 0.25 = 85 milligrams. As a decimal, 2.5% is 0.025."
         },
         {
-          "id": "MATH-NUM-106-b",
+          "id": "MATH-NUM-106-v2-s-b",
           "label": "B",
-          "text": "1",
+          "text": "331.5 to 348.5 milligrams",
           "isCorrect": true,
-          "explanation": "Correct. 0.4% = 0.004, and 0.004 × 250 = 1."
+          "explanation": "Correct. 2.5% of 340 is 8.5, and 340 − 8.5 = 331.5 and 340 + 8.5 = 348.5."
         },
         {
-          "id": "MATH-NUM-106-c",
+          "id": "MATH-NUM-106-v2-s-c",
           "label": "C",
-          "text": "10",
+          "text": "335.75 to 344.25 milligrams",
           "isCorrect": false,
-          "explanation": "This writes 0.4% as 0.04, which is 4%. Then 0.04 × 250 = 10."
+          "explanation": "This splits the 2.5% between the two directions, using 1.25% of 340, or 4.25, on each side. The amount may differ by the full 2.5% either way."
         },
         {
-          "id": "MATH-NUM-106-d",
+          "id": "MATH-NUM-106-v2-s-d",
           "label": "D",
-          "text": "100",
+          "text": "337.5 to 342.5 milligrams",
           "isCorrect": false,
-          "explanation": "This ignores the percent sign and uses 0.4. Then 0.4 × 250 = 100, which is 40% of the sample."
+          "explanation": "This treats 2.5% as 2.5 milligrams. The allowed change is 2.5% of 340, which is 8.5 milligrams."
         }
       ],
-      "solutionExplanation": "To change a percent to a decimal, divide by 100: 0.4% = 0.4 ÷ 100 = 0.004. The salt is 0.4% of the sample's mass, so the salt has a mass of 0.004 × 250 = 1 gram.",
-      "commonTrap": "Students treat 0.4% as 0.4 and multiply to get 100. The percent sign means \"out of 100,\" so 0.4% must be divided by 100 first.",
+      "solutionExplanation": "Find 2.5% of 340: 0.025 × 340 = 8.5 milligrams. The amount can be 8.5 milligrams less or 8.5 milligrams more than 340. The lowest allowed amount is 340 − 8.5 = 331.5 milligrams, and the highest is 340 + 8.5 = 348.5 milligrams.\n\nTutor tip: If the student chose A, have them write 2.5% as 2.5/100 and then as a decimal; if C, have them reread \"in either direction\" and say how far each end is from 340; if D, have them say whether 2.5% of a larger amount would be more or less than 2.5 milligrams.",
+      "commonTrap": "Students use 2.5 milligrams as the allowed change instead of 2.5% of 340 and choose 337.5 to 342.5 milligrams (choice D).",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 44",
+        "skill": "Find a percent of a target value, then subtract it from and add it to the target to find the least and greatest allowed values."
+      },
+      "matchType": "loose",
+      "originalityNote": "C 44: find a percent of a target value, then subtract it from and add it to the target to give the least and greatest allowed values. This item keeps those steps in the same order with its own setting, target and percent, as four-choice multiple choice with ranges instead of two drop-down menus, and its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
       "reviewStatus": "provisional",
       "originalAuthor": "Jed Levine",
+      "trackerReviewer": null,
       "revisedBy": [
         "Jed Levine",
         "Claude"
       ],
-      "revisionNotes": "Choice A said 0.4 to 0.0004 moves the decimal four places; it moves three (0.4 ÷ 1,000), and the explanation keeps the contrast that dividing by 100 moves it two places to 0.004. The stem did not say whether 0.4% was by mass or volume while asking for milliliters of salt; it now reads 'A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt...', and the solution's unit is grams. Choice texts (0.1, 1, 10, 100) carry no units and are unchanged, so IDs are kept; key B = 1 (gram). No volume language remains.",
+      "revisionNotes": "Strict same-skill rewrite (Dec 23), edited in place at version 2. The earlier version 2 (0.4% of a 250-gram saltwater sample) stopped at the percent of a number, so it dropped Form C Math Item 44's step of subtracting and adding that amount to give a range. New stem: a 340-milligram target allowed to vary by 2.5% either way; 8.5 milligrams; 331.5 to 348.5 milligrams, key B. Wrong answers: 255 to 425 (writes 2.5% as 0.25), 335.75 to 344.25 (splits the percent between the two sides), 337.5 to 342.5 (treats 2.5% as 2.5 milligrams). Tags APP-PCT and NUM-FR. Module 1 to 2 (three steps). New choice IDs -v2-s-a to -v2-s-d. Pearson source, match label and originality note added. Earlier version 2 notes: Choice A said 0.4 to 0.0004 moves the decimal four places; it moves three (0.4 ÷ 1,000), and the explanation keeps the contrast that dividing by 100 moves it two places to 0.004. The stem did not say whether 0.4% was by mass or volume while asking for milliliters of salt; it now reads 'A 250-gram saltwater sample is 0.4% salt by mass. How many grams of salt...', and the solution's unit is grams. Choice texts (0.1, 1, 10, 100) carry no units and are unchanged, so IDs are kept; key B = 1 (gram). No volume language remains.",
       "createdAt": "2026-10-11T12:00:00Z",
       "contentVersion": 2,
       "changeType": "substantive",
       "auditFindings": [
         "MATH:bank:MATH-NUM-106:1",
-        "MATH:bank:MATH-NUM-106:2"
-      ]
+        "MATH:bank:MATH-NUM-106:2",
+        "SAME:bank:MATH-NUM-106:1"
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-strict-math-1223",
+        "reviewedAt": "2026-12-23",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Key B is 331.5 to 348.5 milligrams (2.5% of 340 = 8.5). A, C and D recompute from their named errors. Steps match Form C Math Item 44 in order (percent of the target, subtract and add). No choice equals a source value. Non-blocking: because the edit stays at version 2, earlier attempts on the saltwater version 2 can resolve to the new choices through the trailing-letter fallback, as noted for MATH-ALG-002."
+      }
     },
     {
       "id": "MATH-ALG-114",
