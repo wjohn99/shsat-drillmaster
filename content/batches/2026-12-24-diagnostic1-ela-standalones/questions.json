@@ -1,0 +1,324 @@
+{
+  "batch": "2026-12-24-diagnostic1-ela-standalones",
+  "description": "Diagnostic 1 (SHSAT, Grade 8 students seeking Grade 9 entry), ELA standalone revising and editing items, blueprint slots 47 to 50 (ELA-RE-607 to ELA-RE-610), in diagnostic order. 47: drag-to-box (INDY-DND, singlePlacement), drag the one flawed sentence of a four-sentence paragraph (a dangling participial phrase) into the box. 48: MC, a dangling participial phrase hidden among long, correct sentences, two of which open with look-alike phrases. 49: MC, combine three short sentences (wrong choices use a false cause, bury the main idea, or misplace a contrast). 50: MC, the pair of revisions (one subject-verb agreement fix and one comma fix) that corrects a paragraph; each wrong pair has one right half. Mix: 3 hard, 1 very hard (50). MC keys B, D, A (never the source's key; the key is never the uniquely longest choice). All paragraphs and sentences are invented and make no real-world claims. Written by Claude (writer only). Provisional until independent review, Jed's spot check and a second team member's review. Not committed.",
+  "diagnostic": {
+    "form": "Diagnostic 1",
+    "subject": "ELA",
+    "slots": "47-50",
+    "sets": [
+      "SA"
+    ],
+    "blueprint": "scratchpad blueprint/blueprint.md section 3; slots.json slots 47 to 50",
+    "idNote": "IDs ELA-RE-607 to 610 were unused in content/ and src/data on 2026-12-24 (ELA-RE-601 to 606 are the E7 set). Standalones have no passage; each paragraph or set of sentences is in the stem, as in the bank's standalone revising items.",
+    "dndNote": "ELA-RE-607 copies the bank's drag-a-sentence-into-a-box encoding (ELA-RE-108 and ELA-RE-114: singlePlacement true, zone prompts) with the official item's layout: four pool items (Sentence 1 to Sentence 4), one block zone, and correctMapping from that zone to the flawed sentence.",
+    "sourceKeyNote": "Source keys for the key-letter check (writer's solve): B Standalone 3 sentence 2; D Standalone 1 A (sentence 1); D Standalone 4 C; C Standalone 3 D (ELA-RE-610 re-cited from B Standalone 4 on review: B SA4 tests a tense shift, C SA3 subject-verb agreement). A Standalone 3 (pronoun error, sentence 4) was not cited; see ELA-RE-607's originalityNote."
+  },
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "factCheck": [
+    "No real-world claims. The Harbor Swim, the Elmwood Rowing Club, the Mill Creek bridge and Ms. Okafor's class are invented, and no item depends on an outside fact. Topic check against the cited official items and the bank items that cite the same sources (ELA-REB-004 cites B Standalone 4, a tense-shift item unlike ELA-RE-610, which cites C Standalone 3; none for the others): no shared topic, setting or distinctive wording."
+  ],
+  "questions": [
+    {
+      "id": "ELA-RE-607",
+      "subtype": "INDY-DND",
+      "tags": [
+        "RE-MOD"
+      ],
+      "stem": "Read the paragraph.\n\n(1) The Harbor Swim, a two-mile race across the bay, draws hundreds of swimmers from towns all along the coast every August. (2) Because the water stays cold even at the end of summer, many of the racers wear wetsuits and train for months in indoor pools. (3) The course begins at the old ferry dock and ends on a sandy beach on the far side of the bay, where volunteers wait with blankets and warm drinks. (4) Shivering in the wind after more than an hour in the water, the warm blankets are a welcome sight as each racer stumbles up onto the sand.\n\nOne sentence in the paragraph is constructed incorrectly. Which sentence is it?",
+      "dnd": {
+        "instruction": "Drag one sentence number into the box. Only one sentence has an error.",
+        "pool": [
+          {
+            "id": "ELA-RE-607-s1",
+            "text": "Sentence 1",
+            "explanation": "No error. The phrase set off by commas, \"a two-mile race across the bay,\" renames \"The Harbor Swim,\" which it sits right next to."
+          },
+          {
+            "id": "ELA-RE-607-s2",
+            "text": "Sentence 2",
+            "explanation": "No error. \"Because the water stays cold even at the end of summer\" is a dependent clause with its own subject, and it is joined correctly to the main clause that begins \"many of the racers wear.\""
+          },
+          {
+            "id": "ELA-RE-607-s3",
+            "text": "Sentence 3",
+            "explanation": "No error. The long sentence has one subject, \"The course,\" with two verbs (\"begins\" and \"ends\"), and the clause beginning \"where volunteers wait\" correctly describes the beach."
+          },
+          {
+            "id": "ELA-RE-607-s4",
+            "text": "Sentence 4",
+            "explanation": "This is the sentence with the error. The opening phrase \"Shivering in the wind after more than an hour in the water\" describes the swimmers, but the word right after the comma is \"the warm blankets.\" Blankets do not shiver, so the modifier dangles."
+          }
+        ],
+        "zones": [
+          {
+            "id": "ELA-RE-607-z",
+            "prompt": "Needs to be revised"
+          }
+        ],
+        "correctMapping": {
+          "ELA-RE-607-z": "ELA-RE-607-s4"
+        },
+        "singlePlacement": true
+      },
+      "solutionExplanation": "Check what each opening phrase or clause attaches to. In sentence 4, the phrase \"Shivering in the wind after more than an hour in the water\" describes the swimmers, so the word right after the comma should name them. Instead it names \"the warm blankets,\" and blankets cannot shiver. That is a dangling modifier. A correct version would be: Shivering in the wind after more than an hour in the water, each racer stumbles up onto the sand and is glad to see the warm blankets. Sentences 1 to 3 are long but correctly built.\n\nTutor tip: Teach the student to ask, for any sentence that opens with a phrase and a comma, \"Who is doing this?\" and then check whether the answer is the word right after the comma.",
+      "commonTrap": "Students choose sentence 2 or sentence 3 because they are long and packed with clauses. Length is not an error; sentence 4 is the one whose opening phrase describes the wrong noun.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Standalone Item 3",
+        "skill": "Drag the number of the one sentence in a four-sentence paragraph that contains an error in construction (a dangling modifier) into a box (drag-to-box technology-enhanced item).",
+        "olderPrinting": "2023-2024 Form B Item 02"
+      },
+      "matchType": "close",
+      "originalityNote": "B Standalone 3 is the official drag-to-box version of this skill: a four-sentence paragraph, four sentence numbers in the pool, one box, and a dangling opening modifier as the only error. Close: same task and format, with our own invented topic (a harbor swimming race), our own stem, instruction and box label, and a dangling participial phrase that lands on a thing (blankets) instead of the people it describes. The flawed sentence is sentence 4, not the source's sentence 2. The coordinator asked for A Standalone 3, which has the same format, but its error is a pronoun that does not agree with its antecedent, not a modifier, run-on or fragment, so B Standalone 3 is cited as the same-skill source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 47,
+        "set": "SA",
+        "position": 47,
+        "difficulty": "hard",
+        "blueprintSkill": "E-STRUCT: find or fix the sentence with an error in construction (dangling modifier, run-on, fragment)"
+      },
+      "timeToSolve": 180,
+      "subject": "ELA",
+      "module": "2",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: sentence 4 (participial phrase 'Shivering...' lands on 'the warm blankets'). Same skill and drag-to-box format as B Standalone 3 (dangling opening modifier; source key sentence 2, ours 4). Confirmed A Standalone 3's error is a plural pronoun ('them') for the singular blobfish, so B SA3 is the right source. Sentences 1 to 3 have no error: S1 appositive next to its noun, S2 a complete sentence with a dependent 'Because' clause, S3 one subject with a compound verb plus a 'where' clause, not a run-on. Encoding (one block zone, four chips, singlePlacement) scores correctly in src/lib/indyDnd.ts and DndBlock.tsx."
+      }
+    },
+    {
+      "id": "ELA-RE-608",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-MOD"
+      ],
+      "stem": "Read the paragraph.\n\n(1) Founded by a small group of retired teachers in 1998, the Elmwood Rowing Club offers free lessons to any county resident between the ages of twelve and eighteen. (2) Pulling their oars together in the first minutes after sunrise, the pale morning light makes the water shimmer around the narrow boats as they glide down the quiet river. (3) New members spend their first two weeks on rowing machines in the boathouse, where coaches show them how to hold the oars and how to time each stroke. (4) Having mastered these basic skills, most students are ready to join a crew by the end of their first month, and many go on to race against other clubs.\n\nWhich sentence in the paragraph is constructed incorrectly and should be revised?",
+      "choices": [
+        {
+          "id": "ELA-RE-608-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Founded by a small group of retired teachers in 1998\" describes the club, and \"the Elmwood Rowing Club\" comes right after the comma. The modifier is attached to the right noun."
+        },
+        {
+          "id": "ELA-RE-608-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": true,
+          "explanation": "Correct. The opening phrase \"Pulling their oars together in the first minutes after sunrise\" describes the rowers, but the words after the comma are \"the pale morning light.\" Light cannot pull oars, so the modifier dangles."
+        },
+        {
+          "id": "ELA-RE-608-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": false,
+          "explanation": "Incorrect. The sentence has a clear subject, \"New members,\" and the clause beginning \"where coaches show them\" correctly describes the boathouse."
+        },
+        {
+          "id": "ELA-RE-608-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Having mastered these basic skills\" describes the students, and \"most students\" comes right after the comma. The second clause, joined by \"and,\" has its own subject, \"many.\""
+        }
+      ],
+      "solutionExplanation": "Three sentences open with a descriptive phrase, so each one must be checked. In sentence 1 the club was founded, and in sentence 4 the students have mastered the skills; both phrases are attached to the right noun. In sentence 2, the phrase \"Pulling their oars together\" should describe the rowers, but the sentence's subject is \"the pale morning light.\" A correct version would be: Pulling their oars together in the first minutes after sunrise, the rowers glide down the quiet river as the pale morning light makes the water shimmer around their boats.\n\nTutor tip: Have the student underline every opening phrase that ends in a comma, then draw an arrow to the noun right after the comma and ask whether that noun can do the action.",
+      "commonTrap": "Students choose sentence 4 because \"Having mastered\" looks like the kind of opening that often dangles. Here it is attached correctly to \"most students\"; the error is in sentence 2, where the light seems to be pulling the oars.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Standalone Item 1",
+        "skill": "Identify the sentence in a four-sentence paragraph that contains an error in construction (a dangling opening modifier).",
+        "olderPrinting": "2018-2019 Form A Item 03"
+      },
+      "matchType": "close",
+      "originalityNote": "D Standalone 1 asks which of four long sentences has a construction error; the error is an opening participial phrase attached to the wrong noun. Close: same structure and error type, with our own invented topic (a youth rowing club, not volunteering), our own stem, and two correct sentences that open with look-alike participial phrases (sentences 1 and 4) so the error cannot be found by scanning. The flawed sentence is sentence 2, not the source's sentence 1.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 48,
+        "set": "SA",
+        "position": 48,
+        "difficulty": "hard",
+        "blueprintSkill": "E-STRUCT: find or fix the sentence with an error in construction (dangling modifier, run-on, fragment)"
+      },
+      "timeToSolve": 150,
+      "subject": "ELA",
+      "module": "2",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B (sentence 2; 'Pulling their oars' lands on 'the pale morning light'). Same skill as D Standalone 1 (opening modifier attached to the wrong noun; source key A, ours B). Look-alike openers are correctly attached: 'Founded...' to 'the Elmwood Rowing Club', 'Having mastered...' to 'most students'. Sentences 1, 3 and 4 have no error. Not a near-twin of ELA-REB-001 (different topic and wording)."
+      }
+    },
+    {
+      "id": "ELA-RE-609",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-SEN",
+        "RE-CL"
+      ],
+      "stem": "Read these sentences.\n\n(1) The bridge over Mill Creek closed for repairs in March.\n(2) The repairs were expected to take two weeks.\n(3) The bridge did not reopen until July.\n\nWhich choice joins all three sentences into one sentence that shows most clearly how the ideas are related?",
+      "choices": [
+        {
+          "id": "ELA-RE-609-a",
+          "label": "A",
+          "text": "Because the repairs were expected to take two weeks, the bridge over Mill Creek closed in March and did not reopen until July.",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Because\" makes the two-week estimate the cause of the closing and the long delay. The estimate did not cause either one; the delay happened in spite of it."
+        },
+        {
+          "id": "ELA-RE-609-b",
+          "label": "B",
+          "text": "The repairs to the bridge over Mill Creek, which did not reopen until July, were expected to take two weeks when it closed in March.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The most important point, that the bridge stayed closed until July, is buried in a \"which\" clause, and the main clause is only about the estimate. The reader cannot tell that the delay is the point."
+        },
+        {
+          "id": "ELA-RE-609-c",
+          "label": "C",
+          "text": "Although the bridge over Mill Creek did not reopen until July, it had closed for repairs back in March, when the work was expected to take two weeks.",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"Although\" sets the reopening in July against the closing in March, but those two facts do not conflict. The real contrast is between the two-week estimate and the July reopening."
+        },
+        {
+          "id": "ELA-RE-609-d",
+          "label": "D",
+          "text": "The bridge over Mill Creek, which closed for repairs in March, did not reopen until July, even though the work was expected to take two weeks.",
+          "isCorrect": true,
+          "explanation": "Correct. The main clause states the key point, that the bridge did not reopen until July. The \"which\" clause adds when it closed, and \"even though\" shows the real contrast: the work took far longer than expected."
+        }
+      ],
+      "solutionExplanation": "First decide how the three ideas are related. The bridge closed in March (background), the repairs were expected to take two weeks (an expectation), and it did not reopen until July (what actually happened). The expectation and the outcome conflict, so they need a contrast word, and the outcome is the main point. Choice D puts the outcome in the main clause, tucks the background into a \"which\" clause, and links the expectation with \"even though.\"\n\nTutor tip: Have the student say which sentence would surprise a reader most, then check that the chosen answer puts that idea in the main clause and uses a connecting word that matches the relationship.",
+      "commonTrap": "Students choose C because it uses \"Although,\" a contrast word, and the ideas do involve a contrast. But C attaches the contrast to the wrong pair of facts (the closing and the reopening) instead of the estimate and the reopening.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Standalone Item 4",
+        "skill": "Choose the best way to combine three short sentences into one sentence that shows how the ideas relate.",
+        "olderPrinting": "2020-2021 Form A Item 01"
+      },
+      "matchType": "loose",
+      "originalityNote": "D Standalone 4 combines three short sentences; the key keeps the main idea in the main clause and subordinates the other two, while the wrong choices bury the main idea or join ideas loosely. Loose: same steps (find the relationships among three ideas, keep the main idea in the main clause, choose correct connectors), but our relationship is a contrast between an expectation and an outcome rather than a description of one example, our topic is invented, and our wrong choices use a false cause (A), a buried main idea (B) and a misplaced contrast (C). The key is D, not the source's C.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 49,
+        "set": "SA",
+        "position": 49,
+        "difficulty": "hard",
+        "blueprintSkill": "E-COMBINE: combine two or three short sentences to clarify how ideas relate"
+      },
+      "timeToSolve": 150,
+      "subject": "ELA",
+      "module": "2",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: D. Same skill as D Standalone 4 (combine three sentences, main idea in the main clause, precise connector); source key C, ours D. D is grammatical and uniquely best: outcome in the main clause, background in a 'which' clause, 'even though' for the expectation versus outcome. C's 'Although' is clearly wrong: closing in March and not reopening until July do not conflict, and C makes the background its main clause. A is a false cause; B buries the outcome and has an unclear 'which' and 'it'. Key is not the longest."
+      }
+    },
+    {
+      "id": "ELA-RE-610",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-SVA",
+        "RE-COM"
+      ],
+      "stem": "Read the paragraph.\n\n(1) Every spring, the students in Ms. Okafor's science class plant a vegetable garden in the empty lot behind their school. (2) The seeds for the garden are donated by a local hardware store, and the students start them indoors in paper cups on a sunny windowsill. (3) The list of crops that the class grows each year include tomatoes, green beans, peppers, squash, and two kinds of melon. (4) Most of the vegetables that ripen by the middle of June, are donated by the class to a food pantry a few blocks from the school.\n\nWhich pair of revisions corrects the errors in the paragraph?",
+      "choices": [
+        {
+          "id": "ELA-RE-610-a",
+          "label": "A",
+          "text": "Sentence 3: change include to includes, AND Sentence 4: delete the comma after June.",
+          "isCorrect": true,
+          "explanation": "Correct. In sentence 3 the subject is \"The list,\" which is singular, so the verb must be \"includes.\" In sentence 4 the comma after \"June\" separates the subject (\"Most of the vegetables that ripen by the middle of June\") from its verb \"are donated,\" so it must be deleted."
+        },
+        {
+          "id": "ELA-RE-610-b",
+          "label": "B",
+          "text": "Sentence 3: change include to includes, AND Sentence 2: delete the comma after store.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The first change is right, but the comma after \"store\" is needed: it comes before \"and\" where two complete sentences are joined. The comma error in sentence 4 is left in place."
+        },
+        {
+          "id": "ELA-RE-610-c",
+          "label": "C",
+          "text": "Sentence 1: change plant to plants, AND Sentence 4: delete the comma after June.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The second change is right, but the subject of sentence 1 is \"the students,\" so \"plant\" is correct; \"class\" is only part of the phrase that describes them. The agreement error in sentence 3 is left in place."
+        },
+        {
+          "id": "ELA-RE-610-d",
+          "label": "D",
+          "text": "Sentence 3: change grows to grow, AND Sentence 4: delete the comma after June.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The second change is right, but \"grows\" agrees with its own subject, \"the class.\" The verb that is wrong in sentence 3 is \"include,\" whose subject is \"The list.\""
+        }
+      ],
+      "solutionExplanation": "Check each verb against its subject and each comma against a rule. In sentence 3 the subject is \"The list,\" not \"crops,\" so the verb should be \"includes.\" In sentence 4 the subject is the long phrase \"Most of the vegetables that ripen by the middle of June,\" and no comma should separate it from \"are donated.\" Every other verb agrees (\"students ... plant,\" \"seeds ... are donated,\" \"the class grows\"), and the comma after \"store\" correctly joins two complete sentences with \"and.\" Only choice A makes both needed changes.\n\nTutor tip: Have the student test each half of each choice separately, writing \"yes\" or \"no\" above it. The answer is the only choice with two yeses.",
+      "commonTrap": "Students choose D because \"crops that the class grows\" looks like a plural noun with a singular verb. \"Grows\" belongs to \"the class\"; the plural noun \"crops\" is what pulls students into thinking the main verb \"include\" is correct.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Standalone Item 3",
+        "skill": "Choose the pair of revisions (a subject-verb agreement fix and a comma fix) that corrects a paragraph.",
+        "olderPrinting": "2019-2020 Form B Item 02"
+      },
+      "matchType": "loose",
+      "originalityNote": "C Standalone 3 asks which pair of revisions (one subject-verb agreement change and one comma change) corrects a paragraph. Loose: same steps (test the agreement half and the comma half of each pair, and choose the only pair where both are needed and correct), but our two errors sit in different sentences and each wrong pair has exactly one right half, so a student must check both halves. Our topic (a school garden) and every wording differ from the source and from bank item ELA-REB-004 (a tense-shift item citing B Standalone 4). The key is A, not the source's D.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 50,
+        "set": "SA",
+        "position": 50,
+        "difficulty": "very hard",
+        "blueprintSkill": "E-PAIR: choose the pair of revisions (agreement or tense plus a comma) that fixes a paragraph"
+      },
+      "timeToSolve": 150,
+      "subject": "ELA",
+      "module": "2",
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: A. Round 1: cited B Standalone 4, a tense-shift item; re-cited to C Standalone 3, which is the same skill (a subject-verb agreement fix plus a comma fix, both checked in each choice). Source key D, ours A. No copied wording: the source's comma error splits a compound verb inside a 'which' clause, ours splits a long subject from its verb; the source's wrong pairs are wrong in both halves, ours have one right half (subtler distractors, same two checks). Exactly one error each in sentences 3 and 4; the comma after 'store' joins two independent clauses. Very hard is honest."
+      }
+    }
+  ]
+}
