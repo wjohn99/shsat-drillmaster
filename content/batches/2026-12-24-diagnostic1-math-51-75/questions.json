@@ -1,0 +1,1930 @@
+{
+ "batch": "2026-12-24-diagnostic1-math-51-75",
+ "description": "Diagnostic 1 (SHSAT, Grade 8 students seeking Grade 9 entry), math blueprint slots 51 to 75 (the first 25 of the 50 math questions), in form order. Each item follows one cited official item's solving steps in the same order with its own setting, numbers and wording; wrong answers come from errors on the item's own numbers. Formats follow the slot list: 17 four-choice items, 1 table item (INDY-CGT), 4 numeric entry, 2 select-three, 1 drop-down.",
+ "diagnostic": {
+  "form": "Diagnostic 1",
+  "subject": "MATH",
+  "slots": "51-75",
+  "blueprint": "scratchpad blueprint/blueprint.md section 3; slots.json slots 51 to 75",
+  "idNote": "IDs are MATH-<TYPE>-5SS where SS is the blueprint slot (551 to 575); all were unused in content/ and src/data on 2026-12-24. Slots 76 to 100 can use 576 to 600 by the same scheme.",
+  "difficultyMix": {
+   "medium": 6,
+   "hard": 16,
+   "very hard": 3
+  },
+  "sourceNotes": "Slot 57 cites D Math 13 (listed second for the slot) because it matches the slot note; A Math 9 is a parallelogram exterior-angle item. Slot 64 uses three drop-downs, one per solving step of A Math 8, instead of the two the slot list proposed. Slot 75 uses select-three with listed ordered pairs (blueprint decision 1)."
+ },
+ "factCheck": [
+  {
+   "claim": "1 U.S. gallon = 128 U.S. fluid ounces (used in the solution of MATH-APP-565).",
+   "source": "NIST Handbook 44 (2026), Appendix C, General Tables of Units of Measurement: 1 gallon = 231 cubic inches = 128 fluid ounces (exactly). https://www.nist.gov/document/2026-nist-handbook-44-appendix-c"
+  }
+ ],
+ "reviewStatusValues": {
+  "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+  "final": "Also reviewed by a second team member. Badge removed."
+ },
+ "questions": [
+  {
+   "id": "MATH-APP-551",
+   "subject": "MATH",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "APP-RTD",
+    "NUM-RAT"
+   ],
+   "stem": "Volunteers at a food drive need to fill 540 envelopes with flyers. They filled the first 60 envelopes in 45 minutes. If they keep up that pace, how many hours will the rest of the envelopes take?",
+   "solutionExplanation": "The volunteers still have 540 − 60 = 480 envelopes to fill. They filled 60 envelopes in 45 minutes, which is 3/4 of an hour, so their rate is 60 ÷ 3/4 = 80 envelopes per hour. The remaining envelopes take 480 ÷ 80 = 6 hours.\n\nTutor tip: Ask the student to write the rate with its units (envelopes per hour) before dividing. If they chose 6 3/4, have them reread what \"the rest\" refers to; if 8, have them convert 45 minutes to hours; if 3.6, have them convert 360 minutes to hours by dividing by 60.",
+   "commonTrap": "Students divide all 540 envelopes by the hourly rate and get 6 3/4 hours, which is the time for the whole job, not for the envelopes that are left.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 33",
+    "skill": "Find the additional time to finish a job at a constant rate: subtract the part already done, find the hourly rate from a time given in minutes, and divide the remaining amount by the rate.",
+    "olderPrinting": "2018-2019 Form A Item 95"
+   },
+   "matchType": "close",
+   "originalityNote": "A 33: find how much of a job is left, find the hourly rate from a partial amount done in a number of minutes, and divide the amount left by that rate. This item keeps those steps in the same order with its own setting, numbers and wording. Its wrong answers come from errors on its own numbers (timing the whole job, treating the minutes as an hour, converting minutes to hours by moving the decimal point). The key letter differs from the source. Labeled close because it keeps the source structure.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 51,
+    "position": 51,
+    "difficulty": "medium",
+    "blueprintSkill": "PROPORTION: set up and solve a proportion or unit rate (which proportion works, scaling a rate)"
+   },
+   "timeToSolve": 90,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-APP-551-a",
+     "label": "A",
+     "text": "8 hours",
+     "isCorrect": false,
+     "explanation": "This treats 60 envelopes in 45 minutes as 60 envelopes per hour: 480 ÷ 60 = 8."
+    },
+    {
+     "id": "MATH-APP-551-b",
+     "label": "B",
+     "text": "6 3/4 hours",
+     "isCorrect": false,
+     "explanation": "This is the time for all 540 envelopes, 540 ÷ 80 = 6 3/4. The question asks only about the envelopes that are left."
+    },
+    {
+     "id": "MATH-APP-551-c",
+     "label": "C",
+     "text": "6 hours",
+     "isCorrect": true,
+     "explanation": "Correct. 480 envelopes ÷ 80 envelopes per hour = 6 hours."
+    },
+    {
+     "id": "MATH-APP-551-d",
+     "label": "D",
+     "text": "3.6 hours",
+     "isCorrect": false,
+     "explanation": "This works in minutes, 480 ÷ (60/45) = 360 minutes, then reads 360 minutes as 3.6 hours. An hour has 60 minutes, so 360 minutes is 6 hours."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: C (6 hours). Round 1 fixes applied: stem reworded away from bank MATH-APP-014, rate from 45 minutes, key no longer the longest choice. All four choices recomputed (6, 6 3/4, 8, 3.6); key letter differs from A Math 33 and from APP-014."
+   }
+  },
+  {
+   "id": "MATH-NUM-552",
+   "subject": "MATH",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "NUM-INT",
+    "NUM-EXP"
+   ],
+   "stem": "Evaluate the expression below.\n\n(300 − 8(−3)² + 22(−3)) ÷ (−3)",
+   "solutionExplanation": "Work inside the parentheses first. The exponent comes first: (−3)² = 9. Then multiply: 8 × 9 = 72 and 22 × (−3) = −66. Now add and subtract from left to right: 300 − 72 − 66 = 162. Finally divide: 162 ÷ (−3) = −54, since a positive number divided by a negative number is negative.\n\nTutor tip: Have the student rewrite the numerator one operation at a time. If they chose −102, ask what (−3) × (−3) equals; if −98, ask for the sign of 22 × (−3); if 54, ask for the sign of a positive divided by a negative.",
+   "commonTrap": "Students square −3 as −9, which turns −72 into +72 and leads to −102.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 20",
+    "skill": "Evaluate a fraction whose numerator has a negative base squared times a coefficient, a product with a negative factor, and a constant, divided by a negative number, using the order of operations.",
+    "olderPrinting": "2022-2023 Form B Item 79"
+   },
+   "matchType": "close",
+   "originalityNote": "D 20: evaluate an expression with a negative number squared and multiplied by a coefficient, a coefficient times a negative number and a constant, all divided by a negative number: exponent, then products, then left-to-right addition and subtraction, then the division. This item keeps those steps in order. Its expression has its own numbers and its own term order (constant first) and is written on one line with a division sign. Wrong answers come from errors on its own numbers. The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 52,
+    "position": 52,
+    "difficulty": "medium",
+    "blueprintSkill": "INT-OPS: integer and order-of-operations arithmetic with negatives and exponents"
+   },
+   "timeToSolve": 90,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-NUM-552-a",
+     "label": "A",
+     "text": "−102",
+     "isCorrect": false,
+     "explanation": "This squares −3 as −9, so −8 × (−9) = +72 and the numerator becomes 306. Then 306 ÷ (−3) = −102."
+    },
+    {
+     "id": "MATH-NUM-552-b",
+     "label": "B",
+     "text": "−98",
+     "isCorrect": false,
+     "explanation": "This writes 22 × (−3) as +66, so the numerator becomes 300 − 72 + 66 = 294. Then 294 ÷ (−3) = −98."
+    },
+    {
+     "id": "MATH-NUM-552-c",
+     "label": "C",
+     "text": "−54",
+     "isCorrect": true,
+     "explanation": "Correct. The numerator is 300 − 72 − 66 = 162, and 162 ÷ (−3) = −54."
+    },
+    {
+     "id": "MATH-NUM-552-d",
+     "label": "D",
+     "text": "54",
+     "isCorrect": false,
+     "explanation": "This finds the numerator, 162, correctly but divides by 3 instead of −3."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C (-54). Same steps as D Math 20 (exponent, products, left-to-right, divide by the negative base); terms reordered with the constant first and written with a division sign, so not a letter or number swap. Key letter and all choices differ from the source; distinct from bank NUM-101 and NUM-109."
+   }
+  },
+  {
+   "id": "MATH-ALG-553",
+   "subject": "MATH",
+   "module": "1",
+   "subtype": "INDY-EE",
+   "tags": [
+    "ALG-LIN"
+   ],
+   "stem": "Solve the equation below for p.\n\n−9 + 0.8p = 2.8p",
+   "solutionExplanation": "Subtract 0.8p from both sides: −9 = 2p. Divide both sides by 2: p = −4.5. Check: −9 + 0.8 × (−4.5) = −9 − 3.6 = −12.6, and 2.8 × (−4.5) = −12.6.\n\nTutor tip: Have the student check their value in both sides of the original equation. If they entered 4.5, ask for the sign of −9 ÷ 2; if −2.5, ask what operation removes 0.8p from the left side; if −18, ask what undoes multiplying by 2.",
+   "commonTrap": "Students lose the negative sign when dividing −9 by 2 and enter 4.5.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 3",
+    "skill": "Solve a linear equation with the variable on both sides and a negative constant: subtract the smaller variable term from both sides, then divide.",
+    "olderPrinting": "2018-2019 Form A Item 60"
+   },
+   "matchType": "close",
+   "originalityNote": "A 3: solve an equation with the variable on both sides and a negative constant by subtracting the smaller variable term from both sides and dividing. This item keeps those two steps in the same order, with decimal coefficients, the constant written first and the sides arranged differently from the source, and a non-integer answer, as a numeric entry. Its common wrong answers come from errors on its own numbers. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 53,
+    "position": 53,
+    "difficulty": "medium",
+    "blueprintSkill": "LIN-SOLVE: solve a linear equation (variables on both sides, fractions or decimals; includes ordering solution steps)"
+   },
+   "timeToSolve": 90,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "ee": {
+    "instruction": "Enter your answer as a number.",
+    "acceptableAnswers": [
+     "-4.5",
+     "-9/2"
+    ]
+   },
+   "commonWrongAnswers": [
+    {
+     "answer": "4.5",
+     "explanation": "This reaches −9 = 2p but divides to a positive answer. −9 ÷ 2 = −4.5."
+    },
+    {
+     "answer": "-2.5",
+     "explanation": "This adds 0.8p to both sides instead of subtracting it: −9 = 3.6p, so p = −2.5."
+    },
+    {
+     "answer": "-18",
+     "explanation": "This reaches −9 = 2p and multiplies by 2 instead of dividing."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: -4.5. Round 1 fix applied: written as -9 + 0.8p = 2.8p, so it is no longer a letter and number swap of A Math 3; same two steps. Common wrong answers recomputed. Leaving out '-4 1/2' is accepted because the grader strips spaces."
+   }
+  },
+  {
+   "id": "MATH-DAT-554",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "DAT-PROB",
+    "NUM-RAT"
+   ],
+   "stem": "Exactly 65 of the songs on a playlist are jazz songs. When one song on the playlist is played at random, the probability that it is a jazz song is 5/13. How many songs on the playlist are not jazz songs?",
+   "solutionExplanation": "Let t be the total number of songs. The probability of a jazz song is the number of jazz songs over the total, so 65/t = 5/13. Then 5t = 65 × 13 = 845, and t = 169. The songs that are not jazz number 169 − 65 = 104.\n\nTutor tip: Have the student say in words what the 13 in 5/13 stands for (a share of the whole playlist, not a count). If they chose 169, ask whether the question wants every song; if 8 or 40, ask them to write the proportion with 65 in it before computing.",
+   "commonTrap": "Students solve the proportion for the total, 169, and stop without subtracting the 65 jazz songs.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 15",
+    "skill": "Given the count of one kind of item and the probability of choosing that kind, set up a proportion to find the total, then subtract to find how many are not that kind.",
+    "olderPrinting": "2018-2019 Form A Item 73"
+   },
+   "matchType": "close",
+   "originalityNote": "A 15: given how many items of one kind there are and the probability of choosing that kind, write a proportion to find the total number of items and subtract to find the count of the other items. This item keeps those steps in the same order with its own setting, count and probability. Its wrong answers come from errors on its own numbers (stopping at the total, using the fraction terms as counts, multiplying the count by the complement). The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 54,
+    "position": 54,
+    "difficulty": "hard",
+    "blueprintSkill": "PROB-SIMPLE: probability of one event from counts, a table or a complement"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-DAT-554-a",
+     "label": "A",
+     "text": "8",
+     "isCorrect": false,
+     "explanation": "This uses the numbers in 5/13 as counts of songs, 13 − 5 = 8. The fraction compares jazz songs with all the songs, so it is not a count."
+    },
+    {
+     "id": "MATH-DAT-554-b",
+     "label": "B",
+     "text": "40",
+     "isCorrect": false,
+     "explanation": "This multiplies the 65 jazz songs by the chance of a non-jazz song, 8/13. That probability applies to the whole playlist, not to the jazz songs."
+    },
+    {
+     "id": "MATH-DAT-554-c",
+     "label": "C",
+     "text": "104",
+     "isCorrect": true,
+     "explanation": "Correct. The playlist has 169 songs, and 169 − 65 = 104 are not jazz."
+    },
+    {
+     "id": "MATH-DAT-554-d",
+     "label": "D",
+     "text": "169",
+     "isCorrect": false,
+     "explanation": "This is the total number of songs on the playlist. The 65 jazz songs still need to be subtracted."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C (104). Same steps as A Math 15 (proportion for the total, then subtract). Choices recomputed; none equals a source value; key letter differs from the source. Not a twin of bank DAT-208 or DAT-308."
+   }
+  },
+  {
+   "id": "MATH-NUM-555",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "NUM-RAT",
+    "ALG-LIN"
+   ],
+   "stem": "Rosa planted 656 flower bulbs, all tulips, daffodils and irises. The ratio of tulip bulbs to daffodil bulbs is 5:4, and the ratio of daffodil bulbs to iris bulbs is 6:7. How many daffodil bulbs did Rosa plant?",
+   "solutionExplanation": "Let d be the number of daffodil bulbs. From 5:4, the tulips are 5/4 of d, or 5d/4. From 6:7, the irises are 7/6 of d, or 7d/6. The three kinds add to 656: 5d/4 + d + 7d/6 = 656. With a denominator of 12, this is 15d/12 + 12d/12 + 14d/12 = 41d/12, so 41d/12 = 656 and d = 656 × 12 ÷ 41 = 192. (Check: 240 tulips, 192 daffodils and 224 irises make 656.)\n\nTutor tip: Have the student write each flower in terms of daffodils before adding. If they chose 164, ask whether the 4 in 5:4 and the 6 in 6:7 describe the same number of daffodils; if 224 or 240, have them reread which flower the question asks about.",
+   "commonTrap": "Students join the ratios as 5:4:7 without matching the daffodil terms, split 656 into 16 parts and get 164.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 5",
+    "skill": "Three numbers have a given sum, and two ratios share the middle number: write the other two numbers in terms of the shared one, substitute into the sum, and solve for the shared number.",
+    "olderPrinting": "2018-2019 Form A Item 74"
+   },
+   "matchType": "close",
+   "originalityNote": "A 5: three quantities have a known total, and two ratios share one quantity; write the other two in terms of the shared one from each ratio, substitute into the total, and solve for the shared quantity. This item keeps those steps in the same order. It puts the quantities in a context of its own, uses its own ratios and total, and its shared term takes different values in the two ratios, so the fraction work is harder. Wrong answers come from errors on its own numbers. The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 55,
+    "position": 55,
+    "difficulty": "very hard",
+    "blueprintSkill": "RATIO-PARTS: ratio with three parts or a total (part-to-part to part-to-whole, combining two ratios)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-NUM-555-a",
+     "label": "A",
+     "text": "164",
+     "isCorrect": false,
+     "explanation": "This joins the ratios as 5:4:7 without matching the daffodil terms (4 in one ratio, 6 in the other). Then 656 ÷ 16 = 41 and 4 × 41 = 164."
+    },
+    {
+     "id": "MATH-NUM-555-b",
+     "label": "B",
+     "text": "192",
+     "isCorrect": true,
+     "explanation": "Correct. 41d/12 = 656, so d = 192."
+    },
+    {
+     "id": "MATH-NUM-555-c",
+     "label": "C",
+     "text": "224",
+     "isCorrect": false,
+     "explanation": "This is the number of iris bulbs, 7/6 × 192. The question asks for daffodils."
+    },
+    {
+     "id": "MATH-NUM-555-d",
+     "label": "D",
+     "text": "240",
+     "isCorrect": false,
+     "explanation": "This is the number of tulip bulbs, 5/4 × 192. The question asks for daffodils."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: B (192). Same steps as A Math 5 (write both other quantities in terms of the shared one, substitute, solve); unequal shared terms make the fractions harder without adding a step. Hard rating confirmed."
+   }
+  },
+  {
+   "id": "MATH-DAT-556",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-EE",
+   "tags": [
+    "DAT-PROB"
+   ],
+   "stem": "At a bakery one morning, 15 customers bought both bread and a pastry. In all, 47 customers bought bread and 38 bought a pastry. The other 9 customers bought neither; they bought only coffee. How many customers came to the bakery that morning?",
+   "solutionExplanation": "The 47 bread buyers include the 15 who also bought a pastry, so 47 − 15 = 32 bought only bread. The 38 pastry buyers also include those 15, so 38 − 15 = 23 bought only a pastry. Add the four separate groups: 32 + 23 + 15 + 9 = 79 customers.\n\nTutor tip: Have the student draw two overlapping circles and fill in the overlap first. If they entered 94 or 109, ask how many times the 15 customers were counted; if 70, ask where the coffee-only customers go in the drawing.",
+   "commonTrap": "Students add 47 + 38 + 9 = 94, counting the 15 customers who bought both items twice.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 4",
+    "skill": "Find the total surveyed from two group totals, the number in both groups and the number in neither: find each \"only\" group, then add the only groups, the both group and the neither group.",
+    "olderPrinting": "2018-2019 Form A Item 61"
+   },
+   "matchType": "close",
+   "originalityNote": "A 4: from the totals of two overlapping groups, the number in both and the number in neither, find each \"only\" group by subtracting the overlap and add the four separate groups to get the total. This item keeps those steps in the same order with its own setting and numbers, gives the overlap first, and is a numeric entry like the source. Its common wrong answers come from errors on its own numbers. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 56,
+    "position": 56,
+    "difficulty": "hard",
+    "blueprintSkill": "VENN: overlapping groups: both, either or neither (survey counts)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "ee": {
+    "instruction": "Enter your answer as a whole number.",
+    "acceptableAnswers": [
+     "79"
+    ]
+   },
+   "commonWrongAnswers": [
+    {
+     "answer": "94",
+     "explanation": "This adds 47 + 38 + 9 and counts the 15 customers who bought both items twice."
+    },
+    {
+     "answer": "109",
+     "explanation": "This adds 47 + 38 + 15 + 9. The 15 customers who bought both are already inside the 47 and the 38."
+    },
+    {
+     "answer": "70",
+     "explanation": "This finds 32 + 23 + 15 = 70 customers who bought bread or a pastry but leaves out the 9 coffee-only customers."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: 79. Round 1 fixes applied: facts reordered (overlap first) away from bank MATH-DAT-302's frames, and 'The other 9' makes the neither group exhaustive. Same steps as A Math 4; common wrong answers recomputed."
+   }
+  },
+  {
+   "id": "MATH-GEO-557",
+   "subject": "MATH",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "GEO-TRI",
+    "GEO-ANG",
+    "ALG-LIN"
+   ],
+   "stem": "A straight ladder leans against a vertical wall, and the wall meets level ground at a right angle, so the ladder, the wall and the ground form a right triangle. The angle between the ladder and the ground measures (5x + 2)°, and the angle between the ladder and the wall measures (x + 10)°. What is the measure of the smaller of these two angles?",
+   "solutionExplanation": "The angles of a triangle add to 180°. One angle is the right angle, so the other two add to 90°: (5x + 2) + (x + 10) = 90. Then 6x + 12 = 90, 6x = 78 and x = 13. Substitute: 5(13) + 2 = 67° and 13 + 10 = 23°. The smaller angle is 23°.\n\nTutor tip: Have the student sketch the triangle and mark the right angle before writing an equation. If they chose 13, ask what the question asks for after x is found; if 38, ask what the two angles other than the right angle must add to; if 67, ask which angle is smaller.",
+   "commonTrap": "Students solve for x and choose 13 without substituting to find the angle measures.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 13",
+    "skill": "In a right triangle with the two acute angles given as expressions in x, use the 90° sum of the acute angles to solve for x, substitute, and report the smallest angle.",
+    "olderPrinting": "2022-2023 Form B Item 73"
+   },
+   "matchType": "loose",
+   "originalityNote": "D 13: in a right triangle whose two acute angles are given as expressions in x, set their sum equal to 90, solve for x, substitute into both expressions and report the smaller angle. This item keeps those steps in the same order with its own expressions and a real-world right triangle, and it gives the figure in words because the app does not show geometry figures. Its wrong answers come from errors on its own numbers. The key letter differs from the source. Labeled loose because the presentation differs. Slot 57 lists A Math 9 first; D 13 is cited because it is the listed source that matches the slot note (angle measures as expressions, solve for x, then report the asked angle).",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 57,
+    "position": 57,
+    "difficulty": "medium",
+    "blueprintSkill": "ANGLE-POLY: angles in triangles and parallelograms (solve for x)"
+   },
+   "timeToSolve": 90,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-GEO-557-a",
+     "label": "A",
+     "text": "13°",
+     "isCorrect": false,
+     "explanation": "This is the value of x, not an angle measure. Substitute x = 13 into both expressions."
+    },
+    {
+     "id": "MATH-GEO-557-b",
+     "label": "B",
+     "text": "23°",
+     "isCorrect": true,
+     "explanation": "Correct. x = 13, so the angles are 67° and 23°, and 23° is smaller."
+    },
+    {
+     "id": "MATH-GEO-557-c",
+     "label": "C",
+     "text": "38°",
+     "isCorrect": false,
+     "explanation": "This sets the two angles equal to 180 instead of 90: 6x + 12 = 180 gives x = 28, and the angles become 142° and 38°. The right angle already uses 90° of the triangle."
+    },
+    {
+     "id": "MATH-GEO-557-d",
+     "label": "D",
+     "text": "67°",
+     "isCorrect": false,
+     "explanation": "This is the larger of the two angles, the angle between the ladder and the ground."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: B (23). Citing D Math 13 instead of A Math 9 is correct: A 9 has no angle expressions and does not match the slot note. Same steps as D 13. Note: distractor scheme and key letter match bank MATH-GEO-006 (also D 13), but setting, numbers and wording differ."
+   }
+  },
+  {
+   "id": "MATH-APP-558",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "APP-PCT"
+   ],
+   "stem": "A bike shop pays $84.00 for a helmet. To set the selling price, the shop adds 135% of what it paid to that amount. A buyer then pays 5% sales tax on the selling price. What is the buyer's total cost for the helmet?",
+   "solutionExplanation": "The increase is 135% of $84.00: 84 × 1.35 = $113.40. The selling price is 84 + 113.40 = $197.40. The tax is 5% of the selling price: 197.40 × 0.05 = $9.87. The buyer pays 197.40 + 9.87 = $207.27.\n\nTutor tip: Have the student label each amount (increase, selling price, tax, total) as they find it. If they chose $119.07, ask whether $113.40 is the increase or the new price; if $100.11, have them write 135% as a decimal; if $197.40, have them reread the last sentence of the problem.",
+   "commonTrap": "Students multiply $84.00 by 1.35 and treat $113.40 as the selling price, forgetting to add the increase to the original cost, which leads to $119.07.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 19",
+    "skill": "Find the total paid when a cost is increased by a percent greater than 100% and sales tax is added: find the increase, add it to the cost, find the tax on the selling price, and add it.",
+    "olderPrinting": "2022-2023 Form B Item 114"
+   },
+   "matchType": "close",
+   "originalityNote": "D 19: a purchase cost is increased by a percent greater than 100% to set the selling price, and a sales tax is charged on the selling price; find the increase, add it to the cost, find the tax and add it. This item keeps those steps in the same order with its own setting, cost and percents. Its wrong answers come from errors on its own numbers (using the increase as the price, misplacing the decimal in 135%, leaving out the tax). The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 58,
+    "position": 58,
+    "difficulty": "hard",
+    "blueprintSkill": "PCT-TAX: sales tax, markup and down payment (multi-step percent)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-APP-558-a",
+     "label": "A",
+     "text": "$100.11",
+     "isCorrect": false,
+     "explanation": "This writes 135% as 0.135, so the increase is $11.34 and the selling price is $95.34. With tax, 95.34 × 1.05 = $100.11."
+    },
+    {
+     "id": "MATH-APP-558-b",
+     "label": "B",
+     "text": "$119.07",
+     "isCorrect": false,
+     "explanation": "This treats 84 × 1.35 = $113.40 as the selling price, without adding the original $84.00. With tax, 113.40 × 1.05 = $119.07."
+    },
+    {
+     "id": "MATH-APP-558-c",
+     "label": "C",
+     "text": "$197.40",
+     "isCorrect": false,
+     "explanation": "This is the selling price before tax. The buyer also pays the 5% tax of $9.87."
+    },
+    {
+     "id": "MATH-APP-558-d",
+     "label": "D",
+     "text": "$207.27",
+     "isCorrect": true,
+     "explanation": "Correct. The selling price is $197.40, and adding the $9.87 tax gives $207.27."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: D ($207.27). Same steps as D Math 19 (increase, add, tax, add). All four choices recomputed. Note: the 5% tax rate and key letter D are shared with bank MATH-APP-010; setting, cost and markup differ."
+   }
+  },
+  {
+   "id": "MATH-NUM-559",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "NUM-FR",
+    "NUM-INT"
+   ],
+   "stem": "Four signposts, A, B, C and D, stand along a straight east-west trail in that order from west to east. Each signpost's position is given in miles east of the visitor center, and a position west of the visitor center is negative. Signpost B is at 1 3/4. The distance from A to B is 2 2/3 miles, the distance from A to D is 9 1/6 miles, and the distance from C to D is 3 3/4 miles. What is the position of signpost C?",
+   "solutionExplanation": "Find A first. A is west of B, so A is at 1 3/4 − 2 2/3 = 21/12 − 32/12 = −11/12, which is 11/12 mile west of the visitor center. D is 9 1/6 miles east of A: −11/12 + 110/12 = 99/12 = 8 1/4. C is 3 3/4 miles west of D: 8 1/4 − 3 3/4 = 4 1/2. Signpost C is at 4 1/2.\n\nTutor tip: Have the student draw the trail with the visitor center at 0 and mark A on the west side. If they chose 6 1/3, ask which side of the visitor center A is on; if 7 1/6, ask which signpost the 9 1/6 miles starts from; if 8 1/4, ask which signpost they just located.",
+   "commonTrap": "Students find A as 11/12 instead of −11/12, dropping the negative sign when 2 2/3 is taken from 1 3/4, which leads to 6 1/3.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 47",
+    "skill": "On a number line with four points in order and one point's position given, use fractional segment lengths to find the first point (a negative position), then the last point, then the requested point.",
+    "olderPrinting": "2018-2019 Form A Item 111"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 47: four points lie in order on a number line, the position of one point and three fractional segment lengths are given; subtract to locate the first point, which falls at a negative position, add the long segment to locate the last point, and subtract to locate the asked point. This item keeps those steps in the same order, including the negative first position, with its own mixed numbers, and it describes the points in words as signposts on a trail measured from a visitor center instead of showing a figure. Its wrong answers come from errors on its own numbers. The key letter differs from the source. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 59,
+    "position": 59,
+    "difficulty": "very hard",
+    "blueprintSkill": "NUMLINE: positions and fractions on a number line"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-NUM-559-a",
+     "label": "A",
+     "text": "4 1/2",
+     "isCorrect": true,
+     "explanation": "Correct. A is at −11/12, D is at 8 1/4, and C is 3 3/4 miles west of D, at 4 1/2."
+    },
+    {
+     "id": "MATH-NUM-559-b",
+     "label": "B",
+     "text": "6 1/3",
+     "isCorrect": false,
+     "explanation": "This drops the negative sign on A and places it at 11/12. Then D is at 10 1/12 and C at 6 1/3."
+    },
+    {
+     "id": "MATH-NUM-559-c",
+     "label": "C",
+     "text": "7 1/6",
+     "isCorrect": false,
+     "explanation": "This measures the 9 1/6 miles from B instead of from A: 1 3/4 + 9 1/6 − 3 3/4 = 7 1/6."
+    },
+    {
+     "id": "MATH-NUM-559-d",
+     "label": "D",
+     "text": "8 1/4",
+     "isCorrect": false,
+     "explanation": "This is the position of D. C is 3 3/4 miles west of D."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: A (4 1/2). Round 1 fixes applied: A now falls at -11/12, restoring A Math 47's negative-position step, so the NUM-INT tag is supported. Trail setting avoids a letter swap of the source. All choices recomputed; none equals a source value; key letter differs."
+   }
+  },
+  {
+   "id": "MATH-ALG-560",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "ALG-LIT"
+   ],
+   "stem": "The equation 2s = (r + 8s) ÷ 7 relates r and s. Which expression gives r in terms of s?",
+   "solutionExplanation": "Multiply both sides by 7 to clear the division: 14s = r + 8s. Subtract 8s from both sides: r = 6s. Check with s = 1: r = 6, and (6 + 8) ÷ 7 = 2, which equals 2s.\n\nTutor tip: Have the student check their choice by substituting s = 1. If they chose −6s, ask what happens to the left side when the right side is multiplied by 7; if 22s, ask what operation removes +8s; if −42s, ask whether the 8s is divided by 7 too.",
+   "commonTrap": "Students subtract 8s from 2s without first multiplying by 7, which gives r = −6s.",
+   "pearsonSource": {
+    "form": "C",
+    "item": "Math Item 28",
+    "skill": "Solve an equation in which the sum of a variable and a multiple of a second variable, divided by a number, equals a multiple of the second variable: multiply both sides by the divisor, then subtract.",
+    "olderPrinting": "New Question"
+   },
+   "matchType": "loose",
+   "originalityNote": "C 28: an expression (one letter plus a multiple of another) divided by a number equals a multiple of the second letter; multiply both sides by the divisor, then subtract to isolate the first letter. This item keeps those steps in the same order with its own letters and numbers, puts the equation the other way around with a division sign, and is multiple choice instead of numeric entry. Its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 60,
+    "position": 60,
+    "difficulty": "hard",
+    "blueprintSkill": "LITERAL: solve a formula or equation for one letter in terms of others"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-ALG-560-a",
+     "label": "A",
+     "text": "r = −42s",
+     "isCorrect": false,
+     "explanation": "This subtracts 8s before clearing the division, as if only r were divided by 7: r = 7(2s − 8s) = −42s."
+    },
+    {
+     "id": "MATH-ALG-560-b",
+     "label": "B",
+     "text": "r = −6s",
+     "isCorrect": false,
+     "explanation": "This subtracts 8s from 2s without first multiplying both sides by 7."
+    },
+    {
+     "id": "MATH-ALG-560-c",
+     "label": "C",
+     "text": "r = 6s",
+     "isCorrect": true,
+     "explanation": "Correct. 14s = r + 8s, so r = 6s."
+    },
+    {
+     "id": "MATH-ALG-560-d",
+     "label": "D",
+     "text": "r = 22s",
+     "isCorrect": false,
+     "explanation": "This multiplies by 7 correctly but adds 8s to both sides instead of subtracting it: r = 14s + 8s."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C (r = 6s). Same steps as C Math 28 (multiply by the divisor, then subtract). Equation sides are reversed and division is written with a sign, so it is not a letter or number swap of the source. Distractors recomputed; s = 1 check holds."
+   }
+  },
+  {
+   "id": "MATH-DAT-561",
+   "subject": "MATH",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "DAT-PROB",
+    "NUM-FR"
+   ],
+   "stem": "A bag holds 12 letter tiles that are the same size and shape. Five of the tiles show vowels, and the other 7 show consonants. Marcus draws one tile from the bag without looking, and he also rolls a fair number cube with faces numbered 1 through 6. What is the probability that he draws a vowel and rolls a number greater than 4?",
+   "solutionExplanation": "The probability of drawing a vowel is 5/12, since 5 of the 12 equally likely tiles are vowels. Two faces of the cube, 5 and 6, are greater than 4, so that probability is 2/6 = 1/3. The draw and the roll do not affect each other, so multiply: 5/12 × 1/3 = 5/36.\n\nTutor tip: Have the student list the faces greater than 4 before writing that probability. If they chose 3/4, ask whether \"and\" makes the chance larger or smaller than each part; if 5/24, ask how many faces are greater than 4; if 7/18, ask why the tiles and faces can't be pooled into one group.",
+   "commonTrap": "Students add the two probabilities, 5/12 + 1/3 = 3/4, instead of multiplying for two events that both have to happen.",
+   "pearsonSource": {
+    "form": "C",
+    "item": "Math Item 12",
+    "skill": "Find the probability of two independent events both happening: find each probability from equally likely outcomes, then multiply.",
+    "olderPrinting": "New Question"
+   },
+   "matchType": "loose",
+   "originalityNote": "C 12: two independent random events; find the probability of the first from equally likely parts with a given label, find the probability of the second, and multiply. This item keeps those steps in the same order with its own setting and numbers. It is multiple choice instead of a point on a number line and is fully described in words. Its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 61,
+    "position": 61,
+    "difficulty": "medium",
+    "blueprintSkill": "PROB-COMPOUND: compound probability or sample space (independent events, without replacement)"
+   },
+   "timeToSolve": 90,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-DAT-561-a",
+     "label": "A",
+     "text": "5/36",
+     "isCorrect": true,
+     "explanation": "Correct. 5/12 × 1/3 = 5/36."
+    },
+    {
+     "id": "MATH-DAT-561-b",
+     "label": "B",
+     "text": "5/24",
+     "isCorrect": false,
+     "explanation": "This uses 1/2 for rolling a number greater than 4. Only 5 and 6 work, so that chance is 2/6 = 1/3."
+    },
+    {
+     "id": "MATH-DAT-561-c",
+     "label": "C",
+     "text": "7/18",
+     "isCorrect": false,
+     "explanation": "This pools the tiles and faces into one group: (5 + 2) ÷ (12 + 6) = 7/18. The two events have separate outcomes, so their probabilities are multiplied."
+    },
+    {
+     "id": "MATH-DAT-561-d",
+     "label": "D",
+     "text": "3/4",
+     "isCorrect": false,
+     "explanation": "This adds the two probabilities, 5/12 + 1/3 = 3/4. Both events must happen, so the probabilities are multiplied."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: A (5/36). Same steps as C Math 12 (each probability from equally likely outcomes, then multiply). Distractors recomputed; none equals the source probability. Not a twin of bank DAT-210."
+   }
+  },
+  {
+   "id": "MATH-NUM-562",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-EE",
+   "tags": [
+    "NUM-INT",
+    "ALG-LIN"
+   ],
+   "stem": "When two consecutive integers are added, the result is −35. Decrease the greater integer by 6 and increase the lesser integer by 4. Multiply the two results. What number do you get?",
+   "solutionExplanation": "Let n be the lesser integer, so the greater is n + 1. Then n + (n + 1) = −35, so 2n + 1 = −35, 2n = −36 and n = −18. The integers are −18 and −17; −18 is the lesser because it is farther left on the number line. Decrease the greater by 6: −17 − 6 = −23. Increase the lesser by 4: −18 + 4 = −14. The product is (−23) × (−14) = 322.\n\nTutor tip: Have the student place −18 and −17 on a number line to decide which is greater. If they entered 312, ask which of the two is farther right; if 286, ask what undoes \"+ 1\" in 2n + 1 = −35; if −322, ask for the sign of a negative times a negative.",
+   "commonTrap": "Students treat −18 as the greater integer because 18 is larger than 17, which gives (−24) × (−13) = 312.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 14",
+    "skill": "Find two consecutive integers from a negative sum, add a number to the smaller and subtract a number from the larger, and find the product of the results.",
+    "olderPrinting": "2018-2019 Form A Item 62"
+   },
+   "matchType": "close",
+   "originalityNote": "A 14: two consecutive integers have a negative sum; write and solve an equation for them, add a number to the smaller one, subtract a number from the larger one, and multiply the results. This item keeps those steps with its own sum and changes, names the change to the greater integer first, and is a numeric entry like the source. Its common wrong answers come from errors on its own numbers. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 62,
+    "position": 62,
+    "difficulty": "hard",
+    "blueprintSkill": "CONSEC-INT: consecutive integers (sums, greatest in terms of least)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "ee": {
+    "instruction": "Enter your answer as a whole number.",
+    "acceptableAnswers": [
+     "322"
+    ]
+   },
+   "commonWrongAnswers": [
+    {
+     "answer": "312",
+     "explanation": "This treats −18 as the greater integer, so it subtracts 6 from −18 and adds 4 to −17: (−24) × (−13) = 312."
+    },
+    {
+     "answer": "286",
+     "explanation": "This solves 2n + 1 = −35 by adding 1, so n = −17 and the integers become −17 and −16. Then (−22) × (−13) = 286."
+    },
+    {
+     "answer": "-322",
+     "explanation": "This finds −23 and −14 correctly but gives their product a negative sign. A negative times a negative is positive."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: 322. Round 1 fixes applied: reworded and reordered away from A Math 14 and bank MATH-ALG-006, and re-rated hard. Same steps; common wrong answers 312, 286 and -322 recomputed."
+   }
+  },
+  {
+   "id": "MATH-APP-563",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-CGT",
+   "tags": [
+    "APP-PCT",
+    "DAT-GR"
+   ],
+   "stem": "Every seventh and eighth grader at a school voted for one of two field-trip destinations. The table shows how the votes were split by grade.\n\nThe single cell of the table with the most votes holds what percent of all the votes cast?",
+   "solutionExplanation": "Add all four cells to get the total number of votes: 108 + 126 + 162 + 54 = 450. The cell with the most votes is eighth graders choosing the science museum, 162. As a percent of all votes, 162 ÷ 450 = 0.36, or 36%.\n\nTutor tip: Have the student circle the one cell they are using and the total they are dividing by. If they chose 60%, ask which total 270 is; if 48%, ask whether 216 is one cell or a whole row; if 12%, ask which cell has the most votes.",
+   "commonTrap": "Students divide 162 by the science museum column total, 270, and get 60%, instead of dividing by all 450 votes.",
+   "pearsonSource": {
+    "form": "C",
+    "item": "Math Item 31",
+    "skill": "From a two-by-two table of counts, find the grand total, identify the largest of the four groups, and express it as a percent of the grand total.",
+    "olderPrinting": "2022-2023 Form A Item 96"
+   },
+   "matchType": "close",
+   "originalityNote": "C 31: from a two-by-two table of counts, find the grand total, pick out the largest of the four cells, and write it as a percent of the grand total. This item keeps those steps in the same order with its own setting and counts. Its wrong answers come from errors on its own numbers (dividing by a column total, using a row total, choosing the smallest cell). The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 63,
+    "position": 63,
+    "difficulty": "hard",
+    "blueprintSkill": "PCT-OF: percent of a total from a table, graph or tolerance"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "cgt": {
+    "visual": {
+     "type": "table",
+     "caption": "Field Trip Votes",
+     "headers": [
+      "Grade",
+      "Science Museum",
+      "Aquarium"
+     ],
+     "rows": [
+      [
+       "Grade 7",
+       "108",
+       "126"
+      ],
+      [
+       "Grade 8",
+       "162",
+       "54"
+      ]
+     ]
+    }
+   },
+   "choices": [
+    {
+     "id": "MATH-APP-563-a",
+     "label": "A",
+     "text": "12%",
+     "isCorrect": false,
+     "explanation": "This uses the cell with the fewest votes, 54: 54 ÷ 450 = 12%. The question asks about the cell with the most votes."
+    },
+    {
+     "id": "MATH-APP-563-b",
+     "label": "B",
+     "text": "36%",
+     "isCorrect": true,
+     "explanation": "Correct. 162 ÷ 450 = 36%."
+    },
+    {
+     "id": "MATH-APP-563-c",
+     "label": "C",
+     "text": "48%",
+     "isCorrect": false,
+     "explanation": "This uses the whole Grade 8 row, 162 + 54 = 216, and 216 ÷ 450 = 48%. The question asks about one cell."
+    },
+    {
+     "id": "MATH-APP-563-d",
+     "label": "D",
+     "text": "60%",
+     "isCorrect": false,
+     "explanation": "This divides 162 by the science museum column total, 108 + 162 = 270, instead of by all 450 votes."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: B (36%). Same steps as C Math 31 (grand total, largest cell, percent). Table renders as INDY-CGT; distractors (column total, row total, smallest cell) recomputed; key letter and values differ from the source."
+   }
+  },
+  {
+   "id": "MATH-ALG-564",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-IC",
+   "tags": [
+    "ALG-LIN",
+    "ALG-EXP"
+   ],
+   "stem": "At the start of a canned-food drive, the Eastside food bank had 5 times as many cans as the Westside food bank. Eastside later shipped 20 cans to Westside, which left Eastside with 16 more cans than Westside.\n\nLet E be the number of cans Eastside had at the start, and let W be the number Westside had at the start. Choose from each drop-down to complete the solution.",
+   "solutionExplanation": "Eastside starts with 5 times as many cans as Westside, so E = 5W. After the shipment, Eastside has E − 20 cans and Westside has W + 20 cans. Eastside then has 16 more than Westside, so E − 20 = (W + 20) + 16, which is E − 20 = W + 36. Substitute E = 5W: 5W − 20 = W + 36. Then 4W = 56 and W = 14, so Eastside started with E = 5 × 14 = 70 cans. Check: after the shipment Eastside has 50 and Westside has 34, a difference of 16.\n\nTutor tip: Have the student make a before-and-after table for both food banks. If they chose W + 16, ask what happened to Westside's count; if W − 4, ask whether Westside sent cans or received them; if 14, ask which food bank the last blank is about.",
+   "commonTrap": "Students write E − 20 = W + 16, forgetting that the 20 cans Eastside shipped were added to Westside's count, which leads to 45.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 8",
+    "skill": "Two-quantity story: one person starts with a multiple of the other's amount, gives some to the other, then has a stated amount more; write the starting relation, write the equation after the transfer, substitute and solve for the starting amount.",
+    "olderPrinting": "2025-2026 Form A Item 66"
+   },
+   "matchType": "close",
+   "originalityNote": "A 8: one quantity starts as a multiple of another, then some is moved from the first to the second, after which the first exceeds the second by a stated amount; write the starting relation, write the after-transfer equation (adding the moved amount to the second), substitute, solve, and report the first quantity's starting amount. This item keeps those steps in the same order with its own setting, multiple and amounts, in a drop-down format with one drop-down per step as in the source but with short labeled lines of its own instead of the source's sentences. Every option comes from its own numbers, and the correct options sit in different positions from the source's. Labeled close. The slot asked for 2 drop-downs; this item uses 3 so that no solving step shown in the source is dropped.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 64,
+    "position": 64,
+    "difficulty": "hard",
+    "blueprintSkill": "WORD-ONEVAR: two-quantity or multi-step story solved with one variable (ages, costs, profit, shares)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "ic": {
+    "instruction": "Choose the correct answer from each drop-down.",
+    "segments": [
+     {
+      "type": "text",
+      "value": "Starting counts: E = "
+     },
+     {
+      "type": "slot",
+      "slotId": "s1"
+     },
+     {
+      "type": "text",
+      "value": ". Counts once the shipment arrives: E − 20 = "
+     },
+     {
+      "type": "slot",
+      "slotId": "s2"
+     },
+     {
+      "type": "text",
+      "value": ". Eastside's starting count: "
+     },
+     {
+      "type": "slot",
+      "slotId": "s3"
+     },
+     {
+      "type": "text",
+      "value": " cans."
+     }
+    ],
+    "slots": [
+     {
+      "slotId": "s1",
+      "options": [
+       {
+        "id": "s1-a",
+        "text": "W ÷ 5",
+        "explanation": "This reverses the relationship. Eastside had the larger amount, so E is 5 times W, not W divided by 5."
+       },
+       {
+        "id": "s1-b",
+        "text": "W + 5",
+        "explanation": "This reads \"5 times as many\" as \"5 more than.\" Eastside had 5 times as many cans, so E = 5W."
+       },
+       {
+        "id": "s1-c",
+        "text": "5W",
+        "explanation": "Correct. Eastside had 5 times as many cans as Westside."
+       }
+      ]
+     },
+     {
+      "slotId": "s2",
+      "options": [
+       {
+        "id": "s2-a",
+        "text": "W + 16",
+        "explanation": "This leaves Westside at W cans. Westside received the 20 cans, so it has W + 20, and Eastside has 16 more than that."
+       },
+       {
+        "id": "s2-b",
+        "text": "W + 36",
+        "explanation": "Correct. Westside has W + 20 cans after the shipment, and Eastside has 16 more: W + 20 + 16 = W + 36."
+       },
+       {
+        "id": "s2-c",
+        "text": "W − 4",
+        "explanation": "This subtracts the 20 cans from Westside as well: W − 20 + 16 = W − 4. Westside received the cans, so its count went up by 20."
+       }
+      ]
+     },
+     {
+      "slotId": "s3",
+      "options": [
+       {
+        "id": "s3-a",
+        "text": "70",
+        "explanation": "Correct. 5W − 20 = W + 36 gives W = 14, so E = 5 × 14 = 70."
+       },
+       {
+        "id": "s3-b",
+        "text": "45",
+        "explanation": "This comes from E − 20 = W + 16: 5W − 20 = W + 16 gives W = 9 and E = 45. Westside's count should include the 20 cans it received."
+       },
+       {
+        "id": "s3-c",
+        "text": "14",
+        "explanation": "This is W, the number of cans Westside had at the start. The last blank asks for Eastside, E = 5 × 14 = 70."
+       }
+      ]
+     }
+    ],
+    "correctMapping": {
+     "s1": "s1-c",
+     "s2": "s2-b",
+     "s3": "s3-a"
+    }
+   },
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: 5W, W + 36, 70. Round 1 fixes applied: stem and drop-down lines no longer reuse A Math 8's sentences or bank MATH-ALG-115's frames, and re-rated hard. Three drop-downs match the source's steps; correct positions differ from the source."
+   }
+  },
+  {
+   "id": "MATH-APP-565",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "NUM-RAT",
+    "APP-FIN"
+   ],
+   "stem": "A hardware store sells a 1-gallon can of paint for $44.51. The same paint is also sold in sample jars that each hold 8 fluid ounces, in packs of 3 jars for $10.89. If the store charged for a full gallon at the sample-pack price per fluid ounce, how many more dollars would that gallon cost than the 1-gallon can, rounded to the nearest dollar?",
+   "solutionExplanation": "One pack holds 3 × 8 = 24 fluid ounces for $10.89. A gallon is 128 fluid ounces, so set up a proportion: 10.89/24 = x/128, and x = 10.89 × 128 ÷ 24 = $58.08. That is 58.08 − 44.51 = $13.57 more than the can, which rounds to $14.\n\nTutor tip: Have the student write the ounces in one pack and the ounces in a gallon before setting up the proportion. If they chose $130, ask how many jars the $10.89 buys; if $58, have them reread what \"how many more\" compares; if $13, ask whether they rounded before subtracting or dropped the cents, and have them round only the final difference.",
+   "commonTrap": "Students use 8 fluid ounces for the $10.89 pack, as if it bought one jar, and get a gallon price of $174.24 and a difference of about $130.",
+   "pearsonSource": {
+    "form": "C",
+    "item": "Math Item 15",
+    "skill": "Find what a gallon would cost at the price of a multipack of small containers measured in fluid ounces: total ounces in the pack, proportion to 128 ounces, subtract another gallon price, and round to the nearest dollar.",
+    "olderPrinting": "2022-2023 Form A Item 61"
+   },
+   "matchType": "loose",
+   "originalityNote": "C 15: a multipack of small containers measured in fluid ounces has a price; find the total ounces in the pack, use a proportion to find the price of 128 ounces (the student supplies the gallon conversion), subtract the price of a gallon of another product, and round to the nearest dollar. This item keeps those steps in the same order with its own setting, sizes and prices, and it is multiple choice instead of numeric entry. Its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 65,
+    "position": 65,
+    "difficulty": "hard",
+    "blueprintSkill": "UNITCONV-RATE: convert a rate across units (miles per hour to feet per second, price per gallon)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-APP-565-a",
+     "label": "A",
+     "text": "$13",
+     "isCorrect": false,
+     "explanation": "This drops the cents from $13.57 instead of rounding, or rounds $58.08 and $44.51 to $58 and $45 before subtracting. Rounding only the final difference, $13.57, gives $14."
+    },
+    {
+     "id": "MATH-APP-565-b",
+     "label": "B",
+     "text": "$14",
+     "isCorrect": true,
+     "explanation": "Correct. A gallon at the sample price is $58.08, which is $13.57 more than the can, or about $14."
+    },
+    {
+     "id": "MATH-APP-565-c",
+     "label": "C",
+     "text": "$58",
+     "isCorrect": false,
+     "explanation": "This is the cost of a gallon at the sample-pack price, about $58.08, rounded. The question asks how much more it is than the $44.51 can."
+    },
+    {
+     "id": "MATH-APP-565-d",
+     "label": "D",
+     "text": "$130",
+     "isCorrect": false,
+     "explanation": "This treats the $10.89 pack as one 8-ounce jar: 10.89 × 128 ÷ 8 = $174.24, and 174.24 − 44.51 = $129.73, about $130."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 2,
+    "notes": "Solved cold: B ($14). Round 1 fixes applied: the gallon conversion is no longer given, as in C Math 15, and rounding before subtracting no longer reaches the key. All choices recomputed (13.57 rounds to 14; 58.08; 129.73)."
+   }
+  },
+  {
+   "id": "MATH-ALG-566",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "ALG-LIN"
+   ],
+   "stem": "Which inequality describes all the values of x that make 3x − 7 > 7x + 13 true?",
+   "solutionExplanation": "Subtract 7x from both sides: −4x − 7 > 13. Add 7 to both sides: −4x > 20. Divide both sides by −4 and reverse the inequality sign, because dividing by a negative number reverses the order: x < −5. Check x = −6: 3(−6) − 7 = −25 and 7(−6) + 13 = −29, and −25 > −29 is true.\n\nTutor tip: Have the student test one number from their answer in the original inequality. If they chose x > −5, ask what dividing by −4 does to the inequality sign; if x < 5, ask for the sign of 20 ÷ (−4); if x < −1.5, ask what undoes −7 on the left side.",
+   "commonTrap": "Students divide −4x > 20 by −4 without reversing the inequality sign and choose x > −5.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 10",
+    "skill": "Solve a linear inequality with x on both sides and the larger x-coefficient on the right: collect the x-terms on the left, collect the constants, and divide by the negative coefficient, reversing the sign.",
+    "olderPrinting": "2022-2023 Form B Item 70"
+   },
+   "matchType": "close",
+   "originalityNote": "D 10: solve a linear inequality with x on both sides and the larger x-coefficient on the right by collecting the x-terms on the left, collecting the constants, and dividing by the negative coefficient with the sign reversed. This item keeps those steps in the same order with its own coefficients and constants (the coefficients differ by more than 1, so the division is not by −1). Its wrong answers come from errors on its own numbers. The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 66,
+    "position": 66,
+    "difficulty": "hard",
+    "blueprintSkill": "INEQ-SOLVE: solve a one-variable inequality and show it on a number line (dividing by a negative, counting solutions)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-ALG-566-a",
+     "label": "A",
+     "text": "x > −5",
+     "isCorrect": false,
+     "explanation": "This divides −4x > 20 by −4 but keeps the > sign. Dividing by a negative number reverses the inequality."
+    },
+    {
+     "id": "MATH-ALG-566-b",
+     "label": "B",
+     "text": "x < −1.5",
+     "isCorrect": false,
+     "explanation": "This subtracts 7 from 13 instead of adding 7: −4x > 6, so x < −1.5."
+    },
+    {
+     "id": "MATH-ALG-566-c",
+     "label": "C",
+     "text": "x < 5",
+     "isCorrect": false,
+     "explanation": "This reverses the sign but gives 20 ÷ (−4) a positive value. The quotient is −5."
+    },
+    {
+     "id": "MATH-ALG-566-d",
+     "label": "D",
+     "text": "x < −5",
+     "isCorrect": true,
+     "explanation": "Correct. −4x > 20, and dividing by −4 reverses the sign: x < −5."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: D (x < -5). Same steps as D Math 10 (collect x on the left, collect constants, divide by the negative coefficient). Dividing by -4 instead of -1 is a harder version of the same step, so the harder lean is approved. Differs from bank ALG-032 and ALG-102."
+   }
+  },
+  {
+   "id": "MATH-GEO-567",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "GEO-ARV",
+    "GEO-CRC"
+   ],
+   "stem": "A square cork trivet is 8.25 inches on each side, with a circular hole 1.6 inches across cut from its middle. To the nearest hundredth of a square inch, how much cork is left?",
+   "solutionExplanation": "The square has area 8.25 × 8.25 = 68.0625 square inches. The hole's radius is half its diameter, 1.6 ÷ 2 = 0.8 inch, so its area is π × 0.8² = 0.64π, about 2.0096 square inches using 3.14. The cork left is 68.0625 − 2.0096 = 66.0529, which rounds to 66.05 square inches. Using 22/7 or the calculator value of π also rounds to 66.05.\n\nTutor tip: Have the student write r = 1.6 ÷ 2 before using the area formula. If they chose 60.02, ask whether 1.6 is the radius or the diameter; if 65.55, ask what the small 2 in πr² means; if 2.01, have them shade the region the question asks about.",
+   "commonTrap": "Students use the diameter, 1.6, as the radius, subtract π × 1.6² and get 60.02.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 8",
+    "skill": "Find the area of a square left after a circle of given diameter is cut from its center, to the nearest hundredth: square area, radius from diameter, circle area, subtract, round.",
+    "olderPrinting": "New Question"
+   },
+   "matchType": "loose",
+   "originalityNote": "D 8: a circle of given diameter is cut from the center of a square of given side; find the square's area, the radius and the circle's area, subtract, and round to the nearest hundredth. This item keeps those steps in the same order with its own setting and measurements, gives the figure in words, and is multiple choice instead of numeric entry. The rounded key is 66.05 whether π is taken as 3.14, 22/7, 3.1416 or the calculator value, and so is each wrong choice. Its wrong answers come from errors on its own numbers. Bank item MATH-GEO-013 cites the same source with a different setting, numbers and wording. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 67,
+    "position": 67,
+    "difficulty": "hard",
+    "blueprintSkill": "AREA-COMPOSITE: area of a shaded or composite region (including a hole cut from a square)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-GEO-567-a",
+     "label": "A",
+     "text": "2.01 square inches",
+     "isCorrect": false,
+     "explanation": "This is the area of the hole. The question asks for the cork around it."
+    },
+    {
+     "id": "MATH-GEO-567-b",
+     "label": "B",
+     "text": "60.02 square inches",
+     "isCorrect": false,
+     "explanation": "This uses the diameter as the radius: 68.0625 − π × 1.6² is about 60.02."
+    },
+    {
+     "id": "MATH-GEO-567-c",
+     "label": "C",
+     "text": "65.55 square inches",
+     "isCorrect": false,
+     "explanation": "This uses the radius without squaring it: 68.0625 − π × 0.8 is about 65.55."
+    },
+    {
+     "id": "MATH-GEO-567-d",
+     "label": "D",
+     "text": "66.05 square inches",
+     "isCorrect": true,
+     "explanation": "Correct. 68.0625 − 0.64π is about 66.05."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: D (66.05). Round 1 fix applied: setting, units, numbers and wording now differ from bank MATH-GEO-013. All four choices recomputed and give the same rounded values with pi as 3.14, 22/7, 3.1416 or the calculator value."
+   }
+  },
+  {
+   "id": "MATH-NUM-568",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-MS",
+   "tags": [
+    "NUM-INT"
+   ],
+   "stem": "Suppose r and t are integers, with r below zero and t above zero.\n\nWhich three expressions are greater than zero for every possible choice of r and t? Select three answers.",
+   "solutionExplanation": "Since r is negative, −r and −2r are positive. t − 2r is t + (−2r), a positive plus a positive, so it is always positive. (−t) ÷ r is a negative divided by a negative, so it is always positive. r × r is a negative times a negative, which is positive, and a positive times t is positive. The other two can fail: r + t is negative when r = −5 and t = 2, and r × (t − r) is a negative times a positive (t − r is positive), so it is always negative. The answers are t − 2r, (−t) ÷ r and r × r × t.\n\nTutor tip: Have the student test each expression with two pairs, such as r = −1, t = 5 and r = −5, t = 1, before deciding. If they chose r + t, show that the two pairs give different signs; if they chose r × (t − r), have them find the sign of t − r first.",
+   "commonTrap": "Students choose r + t because it is positive for some pairs, such as r = −1 and t = 5, without checking a pair where r is farther from zero than t.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 9",
+    "skill": "Given one negative integer and one positive integer, decide which expressions built from sums, differences, opposites, products and quotients must be positive.",
+    "olderPrinting": "New Question"
+   },
+   "matchType": "close",
+   "originalityNote": "D 9: given one negative and one positive integer, decide for each of five expressions whether it must be positive, using sign rules for opposites, differences, products and quotients, and select three. This item keeps that step for each expression with its own letters and its own expressions, none written in the source's forms, and it adds one expression whose sign depends on the values. The correct letters differ from the source's. Bank item MATH-NUM-307 cites the same source with different expressions. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 68,
+    "position": 68,
+    "difficulty": "very hard",
+    "blueprintSkill": "SIGN: sign of expressions with a negative and a positive integer (must be positive)"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-NUM-568-a",
+     "label": "A",
+     "text": "t − 2r",
+     "isCorrect": true,
+     "explanation": "Correct. −2r is positive because r is negative, so t − 2r is a positive plus a positive."
+    },
+    {
+     "id": "MATH-NUM-568-b",
+     "label": "B",
+     "text": "r + t",
+     "isCorrect": false,
+     "explanation": "This is not always positive. With r = −5 and t = 2, r + t = −3. Its sign depends on which number is farther from zero."
+    },
+    {
+     "id": "MATH-NUM-568-c",
+     "label": "C",
+     "text": "(−t) ÷ r",
+     "isCorrect": true,
+     "explanation": "Correct. −t is negative and r is negative, and a negative divided by a negative is positive."
+    },
+    {
+     "id": "MATH-NUM-568-d",
+     "label": "D",
+     "text": "r × (t − r)",
+     "isCorrect": false,
+     "explanation": "This is always negative. t − r is positive, and r is negative, so the product is negative."
+    },
+    {
+     "id": "MATH-NUM-568-e",
+     "label": "E",
+     "text": "r × r × t",
+     "isCorrect": true,
+     "explanation": "Correct. r × r is positive, and a positive times the positive t is positive."
+    }
+   ],
+   "ms": {
+    "selectCount": 3,
+    "instruction": "Select three answers."
+   },
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: A, C, E. Same skill and select-three format as D Math 9; expressions are not in the source's forms and the correct letters differ. The values-dependent r + t is a subtler distractor, not an added step. Not a twin of bank NUM-307."
+   }
+  },
+  {
+   "id": "MATH-DAT-569",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "DAT-STA",
+    "NUM-RAT"
+   ],
+   "stem": "A farm stand received 280 cartons of strawberries. The owner checked a random sample of 30 of the cartons and found mold in 9 of them; the rest had no mold. Based on the sample, about how many of the cartons the owner did not check have no mold?",
+   "solutionExplanation": "In the sample, 30 − 9 = 21 cartons had no mold, so the fraction without mold is 21/30 = 7/10. The owner did not check 280 − 30 = 250 cartons. The best prediction is 7/10 × 250 = 175 cartons without mold.\n\nTutor tip: Have the student underline the group the question asks about (the cartons not checked) before computing. If they chose 196, ask whether the 30 checked cartons belong in that group; if 166, ask how many of the checked cartons had no mold; if 250, ask whether all of those cartons are expected to be free of mold.",
+   "commonTrap": "Students apply 7/10 to all 280 cartons and choose 196, which still counts the 30 cartons that were already checked.",
+   "pearsonSource": {
+    "form": "C",
+    "item": "Math Item 39",
+    "skill": "Predict how many of the items not in a random sample have a trait: find the fraction of the sample with the trait (from the count without it), find how many items were not sampled, and multiply.",
+    "olderPrinting": "2022-2023 Form A Item 105"
+   },
+   "matchType": "close",
+   "originalityNote": "C 39: from a random sample in which some items have a defect, find the fraction without the defect, find how many items were not sampled, and multiply to predict how many of the unsampled items have no defect. This item keeps those steps in the same order with its own setting and numbers. Its wrong answers come from errors on its own numbers. The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 69,
+    "position": 69,
+    "difficulty": "hard",
+    "blueprintSkill": "PROB-PREDICT: predict from a sample or experimental probability (including capture and recapture)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-DAT-569-a",
+     "label": "A",
+     "text": "166",
+     "isCorrect": false,
+     "explanation": "This predicts for all 280 cartons, 196, then subtracts all 30 checked cartons. Only 21 of the checked cartons had no mold, so this removes too many."
+    },
+    {
+     "id": "MATH-DAT-569-b",
+     "label": "B",
+     "text": "175",
+     "isCorrect": true,
+     "explanation": "Correct. 7/10 of the 250 unchecked cartons is 175."
+    },
+    {
+     "id": "MATH-DAT-569-c",
+     "label": "C",
+     "text": "196",
+     "isCorrect": false,
+     "explanation": "This applies 7/10 to all 280 cartons, including the 30 that were already checked."
+    },
+    {
+     "id": "MATH-DAT-569-d",
+     "label": "D",
+     "text": "250",
+     "isCorrect": false,
+     "explanation": "This is the number of cartons the owner did not check. Based on the sample, only 7/10 of them are expected to have no mold."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: B (175). Same steps as C Math 39 (fraction without the defect, unsampled count, multiply). Choices recomputed; key letter differs from the source. Wording and choices differ from bank DAT-222 and DAT-304."
+   }
+  },
+  {
+   "id": "MATH-NUM-570",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "NUM-RAT",
+    "NUM-FR"
+   ],
+   "stem": "At a county fair, prize tokens can be traded at these rates.\n\n1 token = 6 tickets\n1 token = 2/5 of a voucher\n\nLena trades all 84 of her tickets and all 20 of her vouchers for tokens. How many tokens does she get in all?",
+   "solutionExplanation": "Tickets: 6 tickets make 1 token, so 84 tickets make 84 ÷ 6 = 14 tokens. Vouchers: 1 token is worth 2/5 of a voucher, so 1 voucher is worth 1 ÷ 2/5 = 5/2 tokens, and 20 vouchers make 20 × 5/2 = 50 tokens. In all, Lena gets 14 + 50 = 64 tokens.\n\nTutor tip: Ask the student whether a voucher is worth more or less than a token before computing. If they chose 22, have them restate \"1 token = 2/5 of a voucher\" as \"1 voucher = ? tokens\"; if 34, ask whether the 20 is still in vouchers; if 114, ask what the 2 in 2/5 does.",
+   "commonTrap": "Students multiply the 20 vouchers by 2/5 instead of dividing by it, get 8 tokens for the vouchers and a total of 22.",
+   "pearsonSource": {
+    "form": "B",
+    "item": "Math Item 4",
+    "skill": "With two exchange rates into one unit, one of them a unit fraction of the other item, convert each holding into that unit (divide for one, use the reciprocal of the fraction for the other) and add.",
+    "olderPrinting": "2025-2026 Form B Item 62"
+   },
+   "matchType": "loose",
+   "originalityNote": "B 4: two exchange rates express one unit in terms of two other items, one as a whole number and one as a fraction; convert each holding into the common unit (divide by the whole-number rate, divide by the fraction for the other) and add. This item keeps those steps in the same order with its own setting, rates and amounts, and it is multiple choice instead of numeric entry. Its wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 70,
+    "position": 70,
+    "difficulty": "very hard",
+    "blueprintSkill": "UNITCONV-CHAIN: chained equivalences (exchange rates, made-up coins)"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-NUM-570-a",
+     "label": "A",
+     "text": "22",
+     "isCorrect": false,
+     "explanation": "This multiplies the vouchers by 2/5 instead of dividing: 20 × 2/5 = 8, and 14 + 8 = 22. A voucher is worth more than a token, so 20 vouchers make more than 20 tokens."
+    },
+    {
+     "id": "MATH-NUM-570-b",
+     "label": "B",
+     "text": "34",
+     "isCorrect": false,
+     "explanation": "This converts the tickets but adds the 20 vouchers as if they were tokens: 14 + 20 = 34."
+    },
+    {
+     "id": "MATH-NUM-570-c",
+     "label": "C",
+     "text": "64",
+     "isCorrect": true,
+     "explanation": "Correct. 14 tokens from tickets plus 50 tokens from vouchers is 64."
+    },
+    {
+     "id": "MATH-NUM-570-d",
+     "label": "D",
+     "text": "114",
+     "isCorrect": false,
+     "explanation": "This multiplies the vouchers by 5 and ignores the 2 in 2/5: 20 × 5 = 100, and 14 + 100 = 114."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: C (64). Same steps as B Math 4 (divide by the whole-number rate, divide by the fraction rate, add). A non-unit fraction (2/5) makes it harder without adding a step; very hard rating accepted."
+   }
+  },
+  {
+   "id": "MATH-ALG-571",
+   "subject": "MATH",
+   "module": "1",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "ALG-EXP"
+   ],
+   "stem": "Add the three expressions 4(1.5k − 2), 9 − 2k and −3(k + 5). Which expression is equal to their sum in simplest form?",
+   "solutionExplanation": "Distribute: 4(1.5k − 2) = 6k − 8 and −3(k + 5) = −3k − 15. The sum is 6k − 8 + 9 − 2k − 3k − 15. Combine the k-terms: 6k − 2k − 3k = k. Combine the constants: −8 + 9 − 15 = −14. The sum is k − 14.\n\nTutor tip: Have the student draw an arrow from each number outside the parentheses to every term inside. If they chose k + 16, ask for the product of −3 and 5; if k + 6, ask whether the −3 multiplies the 5; if k − 8, ask whether the 4 multiplies the −2.",
+   "commonTrap": "Students multiply −3 by 5 and write +15, which changes the constant to +16.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 10",
+    "skill": "Find the sum of three linear expressions, two of them a number times a group (one with a negative multiplier and a decimal coefficient): distribute, then combine like terms.",
+    "olderPrinting": "2025-2026 Form A Item 68"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 10: add three linear expressions, two of which are a number times a group (one multiplier negative, one coefficient a decimal); distribute both, then combine the variable terms and the constants. This item keeps those steps in the same order with its own expressions, and it is a four-choice item instead of a select-two item. Its wrong answers come from errors on its own numbers (a sign error, distributing to only one term, twice). Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 71,
+    "position": 71,
+    "difficulty": "medium",
+    "blueprintSkill": "EXPR-SIMPLIFY: simplify or combine linear expressions (distribute a negative)"
+   },
+   "timeToSolve": 90,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-ALG-571-a",
+     "label": "A",
+     "text": "k − 14",
+     "isCorrect": true,
+     "explanation": "Correct. The k-terms add to k and the constants add to −14."
+    },
+    {
+     "id": "MATH-ALG-571-b",
+     "label": "B",
+     "text": "k − 8",
+     "isCorrect": false,
+     "explanation": "This multiplies only the 1.5k by 4 and leaves the −2 as it is: 6k − 2 + 9 − 2k − 3k − 15 = k − 8."
+    },
+    {
+     "id": "MATH-ALG-571-c",
+     "label": "C",
+     "text": "k + 6",
+     "isCorrect": false,
+     "explanation": "This multiplies only the k by −3 and leaves +5: 6k − 8 + 9 − 2k − 3k + 5 = k + 6."
+    },
+    {
+     "id": "MATH-ALG-571-d",
+     "label": "D",
+     "text": "k + 16",
+     "isCorrect": false,
+     "explanation": "This writes −3 × 5 as +15: 6k − 8 + 9 − 2k − 3k + 15 = k + 16."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: A (k - 14). Same steps as A Math 10 (distribute both groups, combine like terms). All distractors recomputed. B and C both distribute to one term only, but in different groups, so they are distinct errors with distinct values."
+   }
+  },
+  {
+   "id": "MATH-DAT-572",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "DAT-PROB"
+   ],
+   "stem": "A science club has 7 members, and 3 of them are eighth graders. The club will choose 3 of its members to present a project at a fair. How many different groups of 3 members include exactly one eighth grader?",
+   "solutionExplanation": "Call the eighth graders E1, E2 and E3 and the other members A, B, C and D. A group with exactly one eighth grader has one of the 3 eighth graders and two of the other 4 members. The pairs from A, B, C and D are AB, AC, AD, BC, BD and CD, which is 6 pairs. Each pair can go with any of the 3 eighth graders, so there are 3 × 6 = 18 groups.\n\nTutor tip: Have the student write out the six pairs of non-eighth graders as an organized list. If they chose 36, ask whether AB and BA are different groups; if 31, ask whether a group with two eighth graders fits \"exactly one\"; if 35, ask whether every group of 3 meets the condition.",
+   "commonTrap": "Students count ordered choices for the two other members, 4 × 3 = 12, and get 3 × 12 = 36, counting each group twice.",
+   "pearsonSource": {
+    "form": "D",
+    "item": "Math Item 35",
+    "skill": "Count the groups of a given size chosen from a set that contain exactly one member of a smaller subgroup, using an organized list.",
+    "olderPrinting": "2022-2023 Form B Item 98"
+   },
+   "matchType": "close",
+   "originalityNote": "D 35: count the groups of a fixed size, chosen from a set, that contain exactly one member of a named subgroup, by pairing each subgroup member with every possible set of the other members in an organized list. This item keeps that method with its own setting, set size and subgroup size, so the answer is not the source's. Its wrong answers come from errors on its own numbers (counting all groups, counting \"at least one,\" counting order). The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 72,
+    "position": 72,
+    "difficulty": "very hard",
+    "blueprintSkill": "COUNT: counting arrangements and combinations (pairs from n, digits without repeats, choices)"
+   },
+   "timeToSolve": 150,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-DAT-572-a",
+     "label": "A",
+     "text": "18",
+     "isCorrect": true,
+     "explanation": "Correct. 3 eighth graders × 6 pairs of other members = 18 groups."
+    },
+    {
+     "id": "MATH-DAT-572-b",
+     "label": "B",
+     "text": "31",
+     "isCorrect": false,
+     "explanation": "This counts groups with at least one eighth grader, 35 − 4 = 31, which includes groups with two or three eighth graders."
+    },
+    {
+     "id": "MATH-DAT-572-c",
+     "label": "C",
+     "text": "35",
+     "isCorrect": false,
+     "explanation": "This counts every possible group of 3 from 7 members, without the condition of exactly one eighth grader."
+    },
+    {
+     "id": "MATH-DAT-572-d",
+     "label": "D",
+     "text": "36",
+     "isCorrect": false,
+     "explanation": "This picks the two other members in order, 4 × 3 = 12, so each pair is counted twice: 3 × 12 = 36."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: A (18). Same organized-list method as D Math 35, with its own set and subgroup sizes. Choices recomputed (35 - 4 = 31 for at least one; ordered pairs give 36); none equals a source value; key letter differs."
+   }
+  },
+  {
+   "id": "MATH-NUM-573",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-EE",
+   "tags": [
+    "NUM-INT",
+    "NUM-FR"
+   ],
+   "stem": "Four stations lie along a straight east-west rail line. Their positions, in kilometers east of Central Station, are −6.4, −1.8, 0.6 and 5.2, where a position west of Central Station is negative. How many kilometers apart are the point halfway between the first two stations and the point halfway between the last two stations?",
+   "solutionExplanation": "The point halfway between the first two stations is their average: (−6.4 + (−1.8)) ÷ 2 = −8.2 ÷ 2 = −4.1, which is 4.1 km west of Central Station. The point halfway between the last two is (0.6 + 5.2) ÷ 2 = 5.8 ÷ 2 = 2.9, which is 2.9 km east. The distance between them is 2.9 − (−4.1) = 7 kilometers.\n\nTutor tip: Have the student mark both halfway points on a quick sketch of the rail line with Central Station at 0 and count across it. If they entered 1.2, ask which side of Central Station −4.1 is on; if 14, ask what step turns a sum of two positions into the halfway point; if −7, ask whether a distance can be negative.",
+   "commonTrap": "Students find the halfway points −4.1 and 2.9 but subtract 4.1 − 2.9 = 1.2, ignoring that the two points are on opposite sides of Central Station.",
+   "pearsonSource": {
+    "form": "B",
+    "item": "Math Item 35",
+    "skill": "Given four points on a number line, find the midpoint of each of two segments and the distance between the midpoints.",
+    "olderPrinting": "2018-2019 Form B Item 98"
+   },
+   "matchType": "loose",
+   "originalityNote": "B 35: four points on a number line are given by their coordinates; find the midpoint of each of two segments and then the distance between the two midpoints. This item keeps those steps in the same order, sets them on a rail line measured from a central station with west as negative, uses its own decimal positions, and is numeric entry instead of multiple choice. Its common wrong answers come from errors on its own numbers. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 73,
+    "position": 73,
+    "difficulty": "hard",
+    "blueprintSkill": "NUMLINE-MID: midpoints on a number line"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "ee": {
+    "instruction": "Enter your answer as a number.",
+    "acceptableAnswers": [
+     "7",
+     "7.0"
+    ]
+   },
+   "commonWrongAnswers": [
+    {
+     "answer": "1.2",
+     "explanation": "This finds the halfway points, −4.1 and 2.9, but treats −4.1 as 4.1 and subtracts: 4.1 − 2.9 = 1.2. The points are on opposite sides of Central Station, so the distance is 4.1 + 2.9."
+    },
+    {
+     "answer": "14",
+     "explanation": "This adds the positions of each pair of stations but does not divide by 2: 5.8 − (−8.2) = 14."
+    },
+    {
+     "answer": "-7",
+     "explanation": "This subtracts in the other order, −4.1 − 2.9 = −7. A distance is never negative."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: 7. Round 1 fix applied: the rail-line setting replaces the letter and number swap of B Math 35; same steps. Accepts 7 and 7.0. Common wrong answers 1.2, 14 and -7 recomputed."
+   }
+  },
+  {
+   "id": "MATH-APP-574",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "MC4_A-D",
+   "tags": [
+    "APP-PCT"
+   ],
+   "stem": "A used electric scooter loses 15% of its resale value every month, and each month's loss is figured from what it was worth when that month began. What percent of its original value is the scooter worth 2 months later?",
+   "solutionExplanation": "Losing 15% leaves 85% of the value at the start of the month, so each month multiplies the value by 0.85. After the first month the value is 0.85 of the original. After the second month it is 0.85 × 0.85 = 0.7225 of the original, which is 72.25%.\n\nTutor tip: Have the student start with a value of $100 and find the value after each month. If they chose 70%, ask whether the second 15% is taken from $100 or from $85; if 27.75%, ask whether the question wants the value kept or the value lost; if 2.25%, ask what fraction of the value is kept each month.",
+   "commonTrap": "Students add the two losses, 15% + 15% = 30%, and choose 70%, but the second loss is 15% of a smaller value.",
+   "pearsonSource": {
+    "form": "B",
+    "item": "Math Item 24",
+    "skill": "Find the percent of an original amount left after the same percent decrease is applied twice in a row, each time to the amount at the start of that period.",
+    "olderPrinting": "2018-2019 Form B Item 85"
+   },
+   "matchType": "close",
+   "originalityNote": "B 24: an amount decreases by the same percent in each of two periods, each time from the amount at the start of the period; multiply by the remaining fraction twice and write the result as a percent of the original. This item keeps those steps in the same order with its own setting, percent and wording. Its wrong answers come from errors on its own numbers (adding the decreases, giving the amount lost, multiplying the decreases). The key letter differs from the source. Labeled close.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 74,
+    "position": 74,
+    "difficulty": "hard",
+    "blueprintSkill": "PCT-CHANGE: percent increase, decrease or repeated percent change"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-APP-574-a",
+     "label": "A",
+     "text": "2.25%",
+     "isCorrect": false,
+     "explanation": "This multiplies the losses instead of the amounts kept: 0.15 × 0.15 = 0.0225."
+    },
+    {
+     "id": "MATH-APP-574-b",
+     "label": "B",
+     "text": "27.75%",
+     "isCorrect": false,
+     "explanation": "This is the percent of the value lost over 2 months, 100% − 72.25%. The question asks what the scooter is still worth."
+    },
+    {
+     "id": "MATH-APP-574-c",
+     "label": "C",
+     "text": "70%",
+     "isCorrect": false,
+     "explanation": "This subtracts 15% twice from 100%. The second loss is 15% of the lower value, so less is lost in the second month."
+    },
+    {
+     "id": "MATH-APP-574-d",
+     "label": "D",
+     "text": "72.25%",
+     "isCorrect": true,
+     "explanation": "Correct. 0.85 × 0.85 = 0.7225, or 72.25%."
+    }
+   ],
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 1,
+    "notes": "Solved cold: D (72.25%). Round 1 fix applied: the stem no longer reuses B Math 24's end-of-period sentence. Same steps; all choices recomputed; key letter differs from the source."
+   }
+  },
+  {
+   "id": "MATH-APP-575",
+   "subject": "MATH",
+   "module": "2",
+   "subtype": "INDY-MS",
+   "tags": [
+    "NUM-RAT",
+    "GEO-COO"
+   ],
+   "stem": "A hose fills a tank with water at a constant rate. After 6 minutes, the tank holds 7.5 gallons of water, and it was empty when the hose was turned on. Let x be the number of minutes the hose has been running and y be the number of gallons in the tank.\n\nWhich three points lie on the graph of this relationship? Select three answers.",
+   "solutionExplanation": "Find the rate: 7.5 ÷ 6 = 1.25 gallons per minute, so y = 1.25x. Check each point. (2, 2.5): 1.25 × 2 = 2.5, on the graph. (4, 5): 1.25 × 4 = 5, on the graph. (10, 12.5): 1.25 × 10 = 12.5, on the graph. (1, 0.8): 1.25 × 1 = 1.25, not 0.8. (8, 9.5): 1.25 × 8 = 10, not 9.5. (0, 1.25): 1.25 × 0 = 0, not 1.25.\n\nTutor tip: Have the student write y = 1.25x and test each point in it. If they chose (1, 0.8), ask which number goes on top when finding gallons per minute; if (8, 9.5), ask whether adding the same amount to x and y keeps the ratio; if (0, 1.25), ask how much water is in the tank after 0 minutes.",
+   "commonTrap": "Students find 6 ÷ 7.5 = 0.8 instead of 7.5 ÷ 6 and choose (1, 0.8) as the point for 1 minute.",
+   "pearsonSource": {
+    "form": "A",
+    "item": "Math Item 37",
+    "skill": "From one given pair of a proportional relationship, find the unit rate, write y = kx, and check which plotted points satisfy it.",
+    "olderPrinting": "2025-2026 Form A Item 99"
+   },
+   "matchType": "loose",
+   "originalityNote": "A 37: from one pair of values in a proportional relationship, find the unit rate, write y = kx, and check which of several points satisfy the equation. This item keeps those steps in the same order with its own setting and a decimal rate. The app cannot yet show a point-on-graph item, so the points are listed as ordered pairs in a select-three item (blueprint decision 1 for slot 75), with three correct points as in the source. Each wrong point comes from an error on its own numbers. Labeled loose because the presentation differs.",
+   "diagnostic": {
+    "form": "Diagnostic 1",
+    "slot": 75,
+    "position": 75,
+    "difficulty": "hard",
+    "blueprintSkill": "PROP-GRAPH: proportional relationship on a graph (choose the line, read or plot points, interpret a point)"
+   },
+   "timeToSolve": 120,
+   "reviewStatus": "provisional",
+   "originalAuthor": "Claude",
+   "revisedBy": [
+    "Claude (writer)"
+   ],
+   "revisionNotes": "New item.",
+   "createdAt": "2026-12-24T12:00:00Z",
+   "choices": [
+    {
+     "id": "MATH-APP-575-a",
+     "label": "A",
+     "text": "(1, 0.8)",
+     "isCorrect": false,
+     "explanation": "This uses 6 ÷ 7.5 = 0.8, which is minutes per gallon, not gallons per minute. After 1 minute the tank holds 1.25 gallons."
+    },
+    {
+     "id": "MATH-APP-575-b",
+     "label": "B",
+     "text": "(2, 2.5)",
+     "isCorrect": true,
+     "explanation": "Correct. 1.25 × 2 = 2.5."
+    },
+    {
+     "id": "MATH-APP-575-c",
+     "label": "C",
+     "text": "(4, 5)",
+     "isCorrect": true,
+     "explanation": "Correct. 1.25 × 4 = 5."
+    },
+    {
+     "id": "MATH-APP-575-d",
+     "label": "D",
+     "text": "(8, 9.5)",
+     "isCorrect": false,
+     "explanation": "This adds 2 to both numbers of (6, 7.5). Adding the same amount to x and y does not keep the ratio; 8 minutes gives 1.25 × 8 = 10 gallons."
+    },
+    {
+     "id": "MATH-APP-575-e",
+     "label": "E",
+     "text": "(0, 1.25)",
+     "isCorrect": false,
+     "explanation": "This puts the 1.25 gallons per minute at 0 minutes. The tank was empty when the hose was turned on, so the graph passes through (0, 0)."
+    },
+    {
+     "id": "MATH-APP-575-f",
+     "label": "F",
+     "text": "(10, 12.5)",
+     "isCorrect": true,
+     "explanation": "Correct. 1.25 × 10 = 12.5."
+    }
+   ],
+   "ms": {
+    "selectCount": 3,
+    "instruction": "Select three answers."
+   },
+   "independentReview": {
+    "reviewer": "independent-reviewer-d1-math-5175",
+    "reviewedAt": "2026-12-24",
+    "verdict": "pass",
+    "issuesFound": 0,
+    "notes": "Solved cold: B, C, F. Same steps as A Math 37 (unit rate from one pair, y = kx, test each point). Select-three with listed pairs is approved: the source has exactly three correct points and the app has no point-on-graph format. Each wrong point comes from a distinct error."
+   }
+  }
+ ]
+}
