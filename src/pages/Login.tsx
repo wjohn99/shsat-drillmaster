@@ -81,7 +81,7 @@ export default function Login() {
     void (async () => {
       setFormError(null);
       if (audience === "parent" && !studentEmailBlank && !studentEmailReady) {
-        setFormError("Enter the student's email.");
+        setFormError("Enter your child's email.");
         return;
       }
 
@@ -225,18 +225,18 @@ export default function Login() {
             ) : (
               <div className="space-y-3">
                 <div className="space-y-2">
-                  <Label htmlFor="student-email">Student email, first time only</Label>
+                  <Label htmlFor="student-email">Child's email, first visit only</Label>
                   <Input
                     id="student-email"
                     type="email"
                     autoComplete="off"
                     value={studentEmail}
                     onChange={(event) => setStudentEmail(event.target.value)}
-                    placeholder="student@email.com"
+                    placeholder="child@email.com"
                   />
                 </div>
                 <p className="text-xs text-muted-foreground">
-                  First time, enter your student's account email and sign in with your Google account. Returning parents leave this blank and sign in with your Google account.
+                  Sign in with your own Google account. First visit, enter your child's email. If you already have a parent account, leave this blank. Do not enter your own email.
                 </p>
               </div>
             )}

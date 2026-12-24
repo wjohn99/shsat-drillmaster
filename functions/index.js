@@ -350,11 +350,12 @@ exports.linkParentAccount = onCall({ region: "us-central1" }, async (request) =>
     );
   }
 
-  const [whitelistSnap, parentSnap, linkSnap, studentsSnap] = await Promise.all([
+  const [whitelistSnap, parentSnap, linkSnap, studentsSnap, ownBoardSnap] = await Promise.all([
     db.doc(`tutor_whitelist/${parentEmail}`).get(),
     db.doc(`users/${parentUid}`).get(),
     db.doc(`parent_links/${parentUid}`).get(),
     db.collection("users").where("role", "==", "student").get(),
+    db.doc(`workspace_boards/${parentUid}`).get(),
   ]);
 
   if (whitelistSnap.exists) {
@@ -362,7 +363,7 @@ exports.linkParentAccount = onCall({ region: "us-central1" }, async (request) =>
   }
 
   const existingRole = parentSnap.exists ? parentSnap.data().role : null;
-  if (existingRole === "student") {
+  if (existingRole === "student" && ownBoardSnap.exists) {
     throw new HttpsError(
       "failed-precondition",
       "This Google account is a student. Sign in as a student, or use the parent's own Google account.",
@@ -370,6 +371,9 @@ exports.linkParentAccount = onCall({ region: "us-central1" }, async (request) =>
   }
   if (existingRole === "tutor") {
     throw new HttpsError("failed-precondition", "This Google account is a tutor.");
+  }
+  if (existingRole === "demo") {
+    throw new HttpsError("failed-precondition", "This Google account is a demo account.");
   }
 
   const studentDoc = studentsSnap.docs.find(
@@ -429,7 +433,15 @@ exports.linkParentAccount = onCall({ region: "us-central1" }, async (request) =>
     },
     { merge: true },
   );
-  await grantParentReadAccess(parentUid, studentDoc.id);
+  try {
+    await grantParentReadAccess(parentUid, studentDoc.id);
+  } catch (err) {
+    logger.error("Parent linked, but assignment access could not be granted", {
+      parentUid,
+      studentUid: studentDoc.id,
+      err,
+    });
+  }
 
   return { studentUid: studentDoc.id, studentName };
 });

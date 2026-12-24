@@ -167,8 +167,14 @@ function parseUserProfile(snapshot: DocumentSnapshot): AppUserProfile {
 }
 
 const profileSyncs = new Map<string, Promise<AppUserProfile>>();
+let interactiveSignIn: Promise<AppUserProfile> | null = null;
 
 export function syncUserProfile(firebaseUser: User): Promise<AppUserProfile> {
+  // Popup sign-in notifies the auth listener before the popup promise returns.
+  // The listener must wait for the staged parent/tutor/demo intent instead of
+  // creating a student profile that later blocks parent linking.
+  if (interactiveSignIn) return interactiveSignIn;
+
   const current = profileSyncs.get(firebaseUser.uid);
   if (current) return current;
 
@@ -177,7 +183,7 @@ export function syncUserProfile(firebaseUser: User): Promise<AppUserProfile> {
   // Firestore rejected it, so a red error flashed as the first write logged them in.
   const promise = withTimeout(
     writeUserProfile(firebaseUser),
-    15000,
+    60000,
     new Error("Signed in, but loading your profile timed out. Refresh and try again."),
   ).finally(() => {
     if (profileSyncs.get(firebaseUser.uid) === promise) {
@@ -186,6 +192,19 @@ export function syncUserProfile(firebaseUser: User): Promise<AppUserProfile> {
   });
   profileSyncs.set(firebaseUser.uid, promise);
   return promise;
+}
+
+async function readApprovedParentLink(uid: string): Promise<boolean> {
+  const snapshot = await getDoc(doc(getFirebaseDb(), "parent_links", uid));
+  return snapshot.exists() && snapshot.data().status === "approved";
+}
+
+async function finishParentProfile(firebaseUser: User): Promise<AppUserProfile> {
+  const linked = await getDoc(doc(getFirebaseDb(), "users", firebaseUser.uid));
+  if (!linked.exists()) {
+    throw new Error("Parent account was not created.");
+  }
+  return parseUserProfile(linked);
 }
 
 async function writeUserProfile(firebaseUser: User): Promise<AppUserProfile> {
@@ -201,6 +220,11 @@ async function writeUserProfile(firebaseUser: User): Promise<AppUserProfile> {
   const existingRole = existing.exists() ? (existing.data().role as UserRole) : null;
   const emailNorm = normalizeEmail(email);
   const whitelisted = await isEmailWhitelisted(emailNorm);
+  const approvedParentLink = whitelisted ? false : await readApprovedParentLink(firebaseUser.uid);
+  const typedOwnEmail = Boolean(intent?.studentEmail && intent.studentEmail === emailNorm);
+  const returningParent = Boolean(
+    (intent?.returning && !intent.studentEmail) || typedOwnEmail,
+  );
 
   let role: UserRole;
   if (intent?.tutor) {
@@ -231,50 +255,37 @@ async function writeUserProfile(firebaseUser: User): Promise<AppUserProfile> {
   } else if (whitelisted) {
     clearStagedParentSignIn();
     role = "tutor";
-  } else if (intent?.returning && !intent.studentEmail) {
+  } else if (returningParent) {
     clearStagedParentSignIn();
-    if (existingRole === "student") {
+    if (existingRole === "parent" || approvedParentLink) {
+      role = "parent";
+    } else if (typedOwnEmail) {
+      await discardParentSignIn(firebaseUser, existing.exists());
+      throw new Error(
+        "Enter your child's email, not yours. Then sign in with your own Google account.",
+      );
+    } else if (existingRole === "student") {
       await firebaseSignOut(getFirebaseAuth());
       throw new Error(
         "This Google account is a student. Sign in as a student, or use the parent's own Google account.",
       );
-    }
-    if (existingRole !== "parent") {
+    } else {
       await discardParentSignIn(firebaseUser, existing.exists());
       throw new Error(
-        "This Google account is not a parent account yet. Enter the student's email, then click Sign in with Google. No account was created.",
+        "This Google account is not a parent account yet. Enter your child's email, then click Sign in with Google. No account was created.",
       );
     }
-    role = "parent";
   } else if (intent?.studentEmail) {
-    if (intent.studentEmail === emailNorm) {
-      clearStagedParentSignIn();
-      await discardParentSignIn(firebaseUser, existing.exists());
-      throw new Error(
-        "This Google account matches the student email. Use the parent's own Google account.",
-      );
-    }
-    if (existingRole === "student") {
-      clearStagedParentSignIn();
-      await firebaseSignOut(getFirebaseAuth());
-      throw new Error(
-        "This Google account is a student. Sign in as a student, or use the parent's own Google account.",
-      );
-    }
     try {
       await linkParentAccount(intent.studentEmail);
     } catch (err) {
       clearStagedParentSignIn();
-      await discardParentSignIn(firebaseUser, existing.exists());
+      await discardParentSignIn(firebaseUser, existing.exists() || approvedParentLink);
       throw err;
     }
     clearStagedParentSignIn();
-    const linked = await getDoc(userRef);
-    if (!linked.exists()) {
-      throw new Error("Parent account was not created.");
-    }
-    return parseUserProfile(linked);
-  } else if (existingRole === "parent") {
+    return finishParentProfile(firebaseUser);
+  } else if (existingRole === "parent" || approvedParentLink) {
     role = "parent";
   } else if (existingRole === "demo") {
     role = "demo";
@@ -364,18 +375,43 @@ export async function completeGoogleRedirect(): Promise<AppUserProfile | null> {
 }
 
 export async function signInWithGoogle(intent?: ParentSignInIntent): Promise<AppUserProfile> {
-  if (intent) {
-    stageParentSignIn(intent);
-  } else {
-    clearStagedParentSignIn();
+  const run = (async () => {
+    if (intent) {
+      stageParentSignIn(intent);
+    } else {
+      clearStagedParentSignIn();
+    }
+    const auth = getFirebaseAuth();
+    const result = await signInWithPopup(
+      auth,
+      googleAuthProvider,
+      browserPopupRedirectResolver,
+    );
+    return syncUserProfileAfterPopup(result.user);
+  })();
+  interactiveSignIn = run;
+  try {
+    return await run;
+  } finally {
+    if (interactiveSignIn === run) interactiveSignIn = null;
   }
-  const auth = getFirebaseAuth();
-  const result = await signInWithPopup(
-    auth,
-    googleAuthProvider,
-    browserPopupRedirectResolver,
-  );
-  return syncUserProfile(result.user);
+}
+
+function syncUserProfileAfterPopup(firebaseUser: User): Promise<AppUserProfile> {
+  const current = profileSyncs.get(firebaseUser.uid);
+  if (current) return current;
+
+  const promise = withTimeout(
+    writeUserProfile(firebaseUser),
+    60000,
+    new Error("Signed in, but loading your profile timed out. Refresh and try again."),
+  ).finally(() => {
+    if (profileSyncs.get(firebaseUser.uid) === promise) {
+      profileSyncs.delete(firebaseUser.uid);
+    }
+  });
+  profileSyncs.set(firebaseUser.uid, promise);
+  return promise;
 }
 
 export async function signOut(): Promise<void> {
