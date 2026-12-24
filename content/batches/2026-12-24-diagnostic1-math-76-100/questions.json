@@ -1,0 +1,1863 @@
+{
+  "batch": "2026-12-24-diagnostic1-math-76-100",
+  "description": "Diagnostic 1 (SHSAT, Grade 8 students seeking Grade 9 entry), math blueprint slots 76 to 100 (the second 25 of the 50 math questions), in form order. Each item follows one cited official item's solving steps in the same order with its own setting, numbers and wording; wrong answers come from errors on the item's own numbers. Formats follow the slot list: 20 four-choice items, 3 numeric entry, 1 select-two, 1 drag-and-drop.",
+  "diagnostic": {
+    "form": "Diagnostic 1",
+    "subject": "MATH",
+    "slots": "76-100",
+    "blueprint": "scratchpad blueprint/blueprint.md section 3; slots.json slots 76 to 100",
+    "idNote": "IDs are MATH-<TYPE>-5SS where SS is the blueprint slot (576 to 600); all were unused in content/ and src/data on 2026-12-24.",
+    "difficultyMix": {
+      "hard": 19,
+      "medium": 3,
+      "very hard": 3
+    },
+    "sourceNotes": "Slot 79 cites B Math 15 (listed third for the slot) because it matches the ring-area note; B Math 28 is a single circle area. Slot 86 is rated hard rather than the slot's very hard: the source is three direct steps (cube volume, prism volume, subtract) and a very hard rating would need an added step. Slot 94 follows C Math 10, which has no algebraic expression, so none was added despite the slot note. Slot 99 follows C Math 47, which asks only for the constant, so no equation was added despite the slot note. Slot 87 cites C Math 14 (listed second for the slot) because A Math 17 never evaluates its expression."
+  },
+  "factCheck": [],
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "questions": [
+    {
+      "id": "MATH-DAT-576",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "Over a stretch of 6 weeks, Dara read a mean of 54 pages per week. Her brother Felix read exactly as many pages in all as Dara did, but he spread his reading over 9 weeks.\n\nWhat was the mean number of pages Felix read per week?",
+      "solutionExplanation": "Dara's total is her mean times her number of weeks: 54 × 6 = 324 pages. Felix read the same 324 pages over 9 weeks, so his mean is 324 ÷ 9 = 36 pages per week.\n\nTutor tip: Have the student say out loud that a mean times its count gives the total, and find Dara's total before anything else. If they chose 81, ask whether spreading the same pages over more weeks should raise or lower the weekly mean; if they chose 21.6, ask whose weeks belong in Felix's mean.",
+      "commonTrap": "Students multiply 54 by 9 and divide by 6, which raises the mean even though the same pages are spread over more weeks.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 7",
+        "skill": "Find one group's sum from its mean and count, then the mean of a second group with the same sum and a different count.",
+        "olderPrinting": "2018-2019 Form A Item 65"
+      },
+      "matchType": "close",
+      "originalityNote": "A 7: find a total from one mean and its count, then divide that total by a second count to get the second mean. This item keeps those two steps in the same order with its own setting and numbers. Bank items MATH-DAT-201 and MATH-DAT-207 cite the same source with a missing-value and a regraded-score setup; this one keeps the source's same-total structure in a reading setting. Each wrong answer comes from an error on this item's numbers. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 76,
+        "position": 76,
+        "difficulty": "hard",
+        "blueprintSkill": "MEAN-SUM: mean and sum relationships (same total, missing value)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-DAT-576-a",
+          "label": "A",
+          "text": "21.6",
+          "isCorrect": false,
+          "explanation": "This divides 324 by 6 + 9 = 15 weeks. Felix's mean uses only his own 9 weeks."
+        },
+        {
+          "id": "MATH-DAT-576-b",
+          "label": "B",
+          "text": "36",
+          "isCorrect": true,
+          "explanation": "Correct. 54 × 6 = 324 pages, and 324 ÷ 9 = 36."
+        },
+        {
+          "id": "MATH-DAT-576-c",
+          "label": "C",
+          "text": "51",
+          "isCorrect": false,
+          "explanation": "This subtracts the 3 extra weeks from the mean: 54 − 3. The total has to be shared over 9 weeks, so divide 324 by 9."
+        },
+        {
+          "id": "MATH-DAT-576-d",
+          "label": "D",
+          "text": "81",
+          "isCorrect": false,
+          "explanation": "This computes 54 × 9 ÷ 6. Spreading the same pages over more weeks lowers the mean; 324 ÷ 9 = 36."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B (36). Same two steps as A Math 7 (total from mean and count, then divide by the new count). Choices recomputed; none equals a source value; key letter differs. Reviewer rates it medium to hard."
+      }
+    },
+    {
+      "id": "MATH-NUM-577",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "NUM-FR"
+      ],
+      "stem": "Find h/k + (g/h) ÷ (k/g) for g = 2, h = 6, and k = 7.\n\nEnter your answer as a fraction in lowest terms.",
+      "solutionExplanation": "Substitute: 6/7 + (2/6) ÷ (7/2). Simplify the division first. 2/6 = 1/3, and dividing by 7/2 means multiplying by 2/7: 1/3 × 2/7 = 2/21. Now add, using 21 as the common denominator: 6/7 = 18/21, so 18/21 + 2/21 = 20/21.\n\nTutor tip: Have the student rewrite the division as a product with the reciprocal before doing any adding, and write the common denominator before adding. If they entered 2/7, show that adding tops and bottoms of 6/7 and 2/21 gives a smaller number than 6/7, which cannot be right.",
+      "commonTrap": "Students multiply (2/6) by (7/2) instead of by its reciprocal, which gives 7/6 for the second part and 85/42 in all.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 50",
+        "skill": "Substitute three given values into a sum of a fraction and a quotient of two fractions, simplify the quotient, then add the fractions.",
+        "olderPrinting": "2025-2026 Form A Item 114"
+      },
+      "matchType": "close",
+      "originalityNote": "A 50: substitute three values into an expression that adds a fraction and a quotient of two fractions, simplify the quotient, then add with a common denominator and enter a fraction. This item keeps those steps in the same order. The expression is arranged differently (the plain fraction comes first, and the quotient is built from different variable pairs), with its own letters and values. Bank items MATH-APP-111 and MATH-APP-112 cite the same source with other arrangements. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 77,
+        "position": 77,
+        "difficulty": "hard",
+        "blueprintSkill": "FRAC-OPS: fraction and mixed-number arithmetic, including substituting into a fraction expression"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "ee": {
+        "instruction": "Enter your answer as a fraction.",
+        "acceptableAnswers": [
+          "20/21"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "85/42",
+          "explanation": "This multiplies 2/6 by 7/2 instead of by 2/7. Dividing by 7/2 means multiplying by its reciprocal, which gives 2/21."
+        },
+        {
+          "answer": "2/7",
+          "explanation": "This adds the tops and the bottoms of 6/7 and 2/21 (8/28). Write 6/7 as 18/21 first, then add: 20/21."
+        },
+        {
+          "answer": "2/21",
+          "explanation": "This is only the value of (g/h) ÷ (k/g). The expression also adds h/k = 6/7 = 18/21."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: 20/21. Same steps as A Math 50 (substitute, simplify the quotient with the reciprocal, add with a common denominator). Expression differs from A 50 and bank APP-111/112. Common wrong answers 85/42, 2/7 and 2/21 recomputed; lowest-terms instruction makes 20/21 the only form."
+      }
+    },
+    {
+      "id": "MATH-ALG-578",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "A climbing gym charges a one-time sign-up fee of $18.40 and $6.25 for each class. Priya will not spend more than $75.00 in all.\n\nUsing c for the number of classes Priya takes, write an inequality for her total cost staying within her limit.",
+      "solutionExplanation": "The classes cost $6.25 each, so c classes cost 6.25c dollars. Adding the one-time fee gives a total of 18.40 + 6.25c dollars. \"Will not spend more than $75.00\" means the total is less than or equal to 75.00, so the inequality is 18.40 + 6.25c ≤ 75.00.\n\nTutor tip: Have the student say what each number is (once, or per class) before writing anything, then translate \"not more than\" into a symbol. If they wrote 6.25c ≤ 75.00, ask where the sign-up fee goes; if they used <, ask whether spending exactly $75.00 is allowed.",
+      "commonTrap": "Students write 18.40c + 6.25 ≤ 75.00, attaching the variable to the one-time fee instead of to the per-class cost.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 41",
+        "skill": "Write an inequality for a purchase with a one-time cost plus a cost per item and an upper spending limit.",
+        "olderPrinting": "New Question"
+      },
+      "matchType": "close",
+      "originalityNote": "C 41: write an inequality for a one-time cost plus a per-item cost that may not exceed a spending limit. This item keeps those steps with its own setting and amounts and states the limit with \"not ... more than\" instead of the source's phrase. Bank item MATH-ALG-025 cites the same source with a capacity setting and multiple choice. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 78,
+        "position": 78,
+        "difficulty": "hard",
+        "blueprintSkill": "WRITE-INEQ: write an inequality from a context (at least, at most, budget)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "ee": {
+        "instruction": "Enter your inequality.",
+        "acceptableAnswers": [
+          "18.40+6.25c≤75.00",
+          "75.00≥18.40+6.25c",
+          "6.25c+18.40≤75.00",
+          "75.00≥6.25c+18.40",
+          "18.40+6.25c≤75",
+          "75≥18.40+6.25c",
+          "6.25c+18.40≤75",
+          "75≥6.25c+18.40",
+          "18.4+6.25c≤75.00",
+          "75.00≥18.4+6.25c",
+          "6.25c+18.4≤75.00",
+          "75.00≥6.25c+18.4",
+          "18.4+6.25c≤75",
+          "75≥18.4+6.25c",
+          "6.25c+18.4≤75",
+          "75≥6.25c+18.4"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "18.40+6.25c<75.00",
+          "explanation": "This uses <. \"Not more than $75.00\" allows exactly $75.00, so use ≤."
+        },
+        {
+          "answer": "6.25c≤75.00",
+          "explanation": "This leaves out the $18.40 sign-up fee, which Priya pays once along with the classes."
+        },
+        {
+          "answer": "18.40c+6.25≤75.00",
+          "explanation": "This multiplies the one-time fee by c. The $6.25 is paid for each class, so it is the number multiplied by c."
+        },
+        {
+          "answer": "18.40+6.25c≥75.00",
+          "explanation": "This reverses the symbol. The total must be at most $75.00, so use ≤."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: 18.40 + 6.25c <= 75.00. Same step as C Math 41. Accepted forms cover both orders, both sides and dropped zeros; the grader normalizes <= and spaces. Common wrong answers recomputed."
+      }
+    },
+    {
+      "id": "MATH-GEO-579",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-CRC"
+      ],
+      "stem": "The top of a round cake is a circle with a radius of 9 inches. A baker fills a circle of strawberries whose center is the center of the cake top, and that circle has a circumference of 8π inches. Chocolate covers everything else on the top.\n\nHow many square inches of the top are covered with chocolate?",
+      "solutionExplanation": "The whole top has area π × 9² = 81π square inches. For the strawberry circle, 2πr = 8π, so r = 4, and its area is π × 4² = 16π square inches. The chocolate part is 81π − 16π = 65π square inches.\n\nTutor tip: Have the student label each circle with its radius before finding any area. If they chose 73π, point out that 8π is a length around the circle, not an area; if they chose 25π, have them compare (9 − 4)² with 9² − 4² to see they differ.",
+      "commonTrap": "Students subtract 8π straight from 81π, treating the circumference of the inner circle as its area.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 15",
+        "skill": "Find the area of a large circle from its radius, find a smaller circle's radius from its circumference and then its area, and subtract to get the uncovered region.",
+        "olderPrinting": "2018-2019 Form B Item 74"
+      },
+      "matchType": "close",
+      "originalityNote": "B 15: find the large circle's area from its radius, find the small circle's radius from its circumference, find its area, then subtract. This item keeps those steps in the same order with its own setting and numbers. Bank item MATH-GEO-005 cites the same source with a park setting and MATH-GEO-021 with a walkway; this one is a food setting with its own wording. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 79,
+        "position": 79,
+        "difficulty": "hard",
+        "blueprintSkill": "CIRCLE: circle area and circumference (radius facts, ring area, in terms of pi)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-GEO-579-a",
+          "label": "A",
+          "text": "17π",
+          "isCorrect": false,
+          "explanation": "This uses 8 as the inner radius, as if the circumference were πr. With 2πr = 8π, r = 4."
+        },
+        {
+          "id": "MATH-GEO-579-b",
+          "label": "B",
+          "text": "25π",
+          "isCorrect": false,
+          "explanation": "This subtracts the radii first: (9 − 4)² = 25. Find each area, then subtract: 81π − 16π."
+        },
+        {
+          "id": "MATH-GEO-579-c",
+          "label": "C",
+          "text": "65π",
+          "isCorrect": true,
+          "explanation": "Correct. 81π − 16π = 65π."
+        },
+        {
+          "id": "MATH-GEO-579-d",
+          "label": "D",
+          "text": "73π",
+          "isCorrect": false,
+          "explanation": "This subtracts the circumference 8π from 81π. The strawberry region's area is 16π, not 8π."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: C (65 pi). Citing B Math 15 over B Math 28 is correct; B 28 is a single circle area. Steps identical to B 15. Note: distractor scheme and key letter match bank MATH-GEO-005, but setting, numbers and wording differ."
+      }
+    },
+    {
+      "id": "MATH-APP-580",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "A trail mix is made of peanuts, raisins, almonds, and chocolate chips, mixed by weight in the ratio 9 : 5 : 4 : 2, in that order. One batch of the mix weighs 2.5 kilograms.\n\nHow many kilograms of almonds are in one batch?",
+      "solutionExplanation": "Add the parts of the ratio: 9 + 5 + 4 + 2 = 20. Almonds are 4 of the 20 parts, so they are 4/20 = 1/5 of the weight. 1/5 × 2.5 = 0.5 kilogram.\n\nTutor tip: Have the student write the fraction of the whole (part over sum of all parts) before multiplying. If they chose 0.625, ask whether the four ingredients have equal shares; if they chose 0.125, ask how many parts the almonds have.",
+      "commonTrap": "Students divide 2.5 by 4 because there are four ingredients, ignoring the ratio.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 22",
+        "skill": "Add the terms of a four-part ratio, write one part as a fraction of the total, and multiply by the total amount.",
+        "olderPrinting": "2018-2019 Form B Item 81"
+      },
+      "matchType": "close",
+      "originalityNote": "B 22: add the terms of a four-part ratio, write one ingredient's share as a fraction of that sum, and multiply by the total. This item keeps those steps in the same order with its own setting, ratio and total. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 80,
+        "position": 80,
+        "difficulty": "medium",
+        "blueprintSkill": "RATIO-PARTS: ratio with three parts or a total (part-to-part to part-to-whole, combining two ratios)"
+      },
+      "timeToSolve": 90,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-580-a",
+          "label": "A",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This multiplies the almonds' 4 parts by 2.5. The 4 parts must first be divided by all 20 parts."
+        },
+        {
+          "id": "MATH-APP-580-b",
+          "label": "B",
+          "text": "0.625",
+          "isCorrect": false,
+          "explanation": "This splits 2.5 kilograms equally among the 4 ingredients. The ratio gives almonds 4 of 20 parts, not 1 of 4."
+        },
+        {
+          "id": "MATH-APP-580-c",
+          "label": "C",
+          "text": "0.5",
+          "isCorrect": true,
+          "explanation": "Correct. 4/20 × 2.5 = 0.5."
+        },
+        {
+          "id": "MATH-APP-580-d",
+          "label": "D",
+          "text": "0.125",
+          "isCorrect": false,
+          "explanation": "This is 2.5 ÷ 20, the weight of one part. Almonds have 4 parts: 4 × 0.125 = 0.5."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: C (0.5). Same steps as B Math 22 (sum the four parts, part over sum, times total). Choices recomputed; none equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-APP-581",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT",
+        "GEO-QUAD"
+      ],
+      "stem": "A map shows a four-sided garden plot. On the map, the sides of the plot measure 3 centimeters, 4 centimeters, 6 centimeters, and 7 centimeters. The real plot has a perimeter of 50 meters.\n\nHow long is the longest side of the real plot, in meters?",
+      "solutionExplanation": "The perimeter on the map is 3 + 4 + 6 + 7 = 20 centimeters. It stands for 50 meters, so each centimeter on the map stands for 50 ÷ 20 = 2.5 meters. Sides scale by the same factor as the perimeter, so the longest side, 7 centimeters, is 7 × 2.5 = 17.5 meters.\n\nTutor tip: Have the student write the scale as \"1 cm stands for ___ m\" before using it. If they chose 2.8, ask which way the scale goes (map to real); if they chose 7.5, ask them to reread which side the question asks for.",
+      "commonTrap": "Students divide 20 by 50 to get 0.4 and multiply 7 by it, getting 2.8, a real side shorter than the plot itself could have.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 11",
+        "skill": "Find a drawing's perimeter, use the actual perimeter to get the scale factor, then scale one side.",
+        "olderPrinting": "2022-2023 Form B Item 71"
+      },
+      "matchType": "close",
+      "originalityNote": "D 11: add the sides of a scale drawing to get its perimeter, compare it with the actual perimeter to get the scale factor, then scale one side. This item keeps those steps in the same order with its own shape (four sides), units, numbers, and the side asked for. Bank item MATH-APP-223 cites the same source with an area question. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 81,
+        "position": 81,
+        "difficulty": "hard",
+        "blueprintSkill": "SCALE: scale drawings and scale factors"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-581-a",
+          "label": "A",
+          "text": "2.8",
+          "isCorrect": false,
+          "explanation": "This uses 20 ÷ 50 = 0.4 as the scale, which turns meters into centimeters. Each map centimeter stands for 50 ÷ 20 = 2.5 meters."
+        },
+        {
+          "id": "MATH-APP-581-b",
+          "label": "B",
+          "text": "7.5",
+          "isCorrect": false,
+          "explanation": "This scales the shortest side, 3 centimeters. The longest side is 7 centimeters: 7 × 2.5 = 17.5."
+        },
+        {
+          "id": "MATH-APP-581-c",
+          "label": "C",
+          "text": "12.5",
+          "isCorrect": false,
+          "explanation": "This divides the 50-meter perimeter by 4 as if all four sides were equal."
+        },
+        {
+          "id": "MATH-APP-581-d",
+          "label": "D",
+          "text": "17.5",
+          "isCorrect": true,
+          "explanation": "Correct. 7 × 2.5 = 17.5 meters."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: D (17.5). Same steps as D Math 11 (drawing perimeter, scale factor from actual perimeter, scale one side). Choices recomputed; key letter differs; distinct from bank APP-223."
+      }
+    },
+    {
+      "id": "MATH-NUM-582",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT"
+      ],
+      "stem": "The number n is an integer, and n + 5 is an even integer.\n\nWhich expression is even for every such value of n?",
+      "solutionExplanation": "Since n + 5 is even and 5 is odd, n must be odd (odd + odd = even). Check each choice with n odd. 7n + 2: 7n is odd × odd = odd, and odd + 2 is odd. 3n: odd × odd is odd. n + 4: odd + even is odd. 5n + 3: 5n is odd, and odd + odd = even. So 5n + 3 must be even.\n\nTutor tip: Have the student decide whether n is odd or even first, then test the choices with one odd value such as n = 1 or n = 3. If they chose 3n, ask what n + 5 being even says about n; if they chose 7n + 2, ask what odd × odd gives.",
+      "commonTrap": "Students see the word \"even\" and assume n is even, which makes 3n look even.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 25",
+        "skill": "From the parity of n plus or minus a constant, find the parity of n, then decide which expression in n must be even.",
+        "olderPrinting": "2018-2019 Form B Item 86"
+      },
+      "matchType": "close",
+      "originalityNote": "B 25: from the parity of a variable plus or minus a constant, find the variable's parity, then test which listed expression must have a given parity. This item keeps those two steps with its own given expression, its own parity for the variable (odd rather than even), and its own choices, none of which is a source choice. The correct letter differs from the source's. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 82,
+        "position": 82,
+        "difficulty": "very hard",
+        "blueprintSkill": "PARITY: odd and even reasoning with expressions"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-NUM-582-a",
+          "label": "A",
+          "text": "7n + 2",
+          "isCorrect": false,
+          "explanation": "This treats odd × odd as even. With n odd, 7n is odd, and odd + 2 is odd."
+        },
+        {
+          "id": "MATH-NUM-582-b",
+          "label": "B",
+          "text": "3n",
+          "isCorrect": false,
+          "explanation": "This assumes n is even because n + 5 is even. n must be odd, and odd × 3 is odd."
+        },
+        {
+          "id": "MATH-NUM-582-c",
+          "label": "C",
+          "text": "n + 4",
+          "isCorrect": false,
+          "explanation": "This assumes n + 4 matches n + 5. With n odd, n + 4 is odd + even = odd."
+        },
+        {
+          "id": "MATH-NUM-582-d",
+          "label": "D",
+          "text": "5n + 3",
+          "isCorrect": true,
+          "explanation": "Correct. With n odd, 5n is odd, and odd + 3 is even."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: D (5n + 3). Round 1 fix applied: 7n + 2 replaces 2n + 1 (a letter swap of B Math 25's choice); with n odd it is odd. All four choices rechecked with n odd."
+      }
+    },
+    {
+      "id": "MATH-ALG-583",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Below, the equation −0.25(x − 20) = 18 is solved for x in three steps, with one number missing from each step.\n\nMove the correct number into each box. Not all numbers will be used.",
+      "solutionExplanation": "Distribute −0.25: −0.25 × x = −0.25x and −0.25 × (−20) = +5, so −0.25x + 5 = 18. Subtract 5 from both sides: −0.25x = 13. Divide both sides by −0.25: x = −52. Check: −0.25(−52 − 20) = −0.25 × (−72) = 18.\n\nTutor tip: Have the student write the sign of each product when distributing before simplifying. If they placed −5 in the first box, review that a negative times a negative is positive; if they placed 52 in the last box, have them check the answer in the original equation.",
+      "commonTrap": "Students distribute −0.25 over (x − 20) and write −5 instead of +5, then carry the sign error through to x = −92.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 27",
+        "skill": "Complete the steps of solving a linear equation with a negative decimal coefficient on a binomial: distribute, undo the constant, divide.",
+        "olderPrinting": "2025-2026 Form A Item 88"
+      },
+      "matchType": "close",
+      "originalityNote": "A 27: complete three steps of solving an equation where a negative decimal multiplies a binomial: distribute, move the constant, divide by the coefficient. This item keeps those three steps and the drag-and-drop format, with the product on the left side, a subtraction inside the parentheses, and its own numbers. Bank items MATH-ALG-002 and MATH-ALG-109 cite the same source in other formats and forms, and no answer here matches theirs. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 83,
+        "position": 83,
+        "difficulty": "hard",
+        "blueprintSkill": "LIN-SOLVE: solve a linear equation (variables on both sides, fractions or decimals; includes ordering solution steps)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "dnd": {
+        "instruction": "Move the correct number into each box. Not all numbers will be used.",
+        "pool": [
+          {
+            "id": "MATH-ALG-583-p1",
+            "text": "5",
+            "explanation": "Correct for the first box. −0.25 × (−20) = +5, so the left side becomes −0.25x + 5."
+          },
+          {
+            "id": "MATH-ALG-583-p2",
+            "text": "−5",
+            "explanation": "Wrong. This multiplies −0.25 by 20 instead of by −20. A negative times a negative is positive: +5."
+          },
+          {
+            "id": "MATH-ALG-583-p3",
+            "text": "13",
+            "explanation": "Correct for the second box. Subtract 5 from both sides: 18 − 5 = 13."
+          },
+          {
+            "id": "MATH-ALG-583-p4",
+            "text": "23",
+            "explanation": "Wrong. This adds 5 to 18 instead of subtracting it, or it comes after writing the constant as −5."
+          },
+          {
+            "id": "MATH-ALG-583-p5",
+            "text": "−52",
+            "explanation": "Correct for the third box. 13 ÷ (−0.25) = −52."
+          },
+          {
+            "id": "MATH-ALG-583-p6",
+            "text": "52",
+            "explanation": "Wrong. This divides 13 by 0.25 and drops the negative sign of −0.25."
+          },
+          {
+            "id": "MATH-ALG-583-p7",
+            "text": "−92",
+            "explanation": "Wrong. This comes from writing the constant as −5: then −0.25x = 23 and x = −92."
+          },
+          {
+            "id": "MATH-ALG-583-p8",
+            "text": "−3.25",
+            "explanation": "Wrong. This multiplies 13 by −0.25 instead of dividing by it."
+          }
+        ],
+        "zones": [
+          {
+            "id": "z1",
+            "prompt": "−0.25x + ☐ = 18"
+          },
+          {
+            "id": "z2",
+            "prompt": "−0.25x = ☐"
+          },
+          {
+            "id": "z3",
+            "prompt": "x = ☐"
+          }
+        ],
+        "correctMapping": {
+          "z1": "MATH-ALG-583-p1",
+          "z2": "MATH-ALG-583-p3",
+          "z3": "MATH-ALG-583-p5"
+        }
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: 5, 13, -52. Round 1 fix applied: new equation -0.25(x - 20) = 18 no longer shares bank ALG-002's answer. Check: -0.25 x (-72) = 18. Every pool value recomputed; none matches A Math 27's pool."
+      }
+    },
+    {
+      "id": "MATH-DAT-584",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A soccer team has 10 forwards and 8 defenders. To pick two captains, the coach draws one name at random from a hat, sets it aside, and then draws a second name from the names that remain.\n\nWhat is the probability that no defender is picked as a captain?",
+      "solutionExplanation": "No defender means both names belong to forwards. The first draw is a forward with probability 10/18. That name is set aside, so 17 names remain and 9 are forwards: the second draw is a forward with probability 9/17. Multiply: 10/18 × 9/17 = 90/306 = 5/17.\n\nTutor tip: Have the student restate \"no defender\" as \"both forwards\" and write how many names and forwards are left after the first draw. If they chose 25/81, ask whether the first name goes back into the hat; if they chose 125/153, ask what \"not both defenders\" includes.",
+      "commonTrap": "Students keep 10/18 for the second draw and get 25/81, as if the first name went back into the hat.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 19",
+        "skill": "Restate \"both not in one group\" as \"both in the other group\" and multiply two dependent probabilities for drawing without replacement.",
+        "olderPrinting": "2018-2019 Form A Item 78"
+      },
+      "matchType": "close",
+      "originalityNote": "A 19: restate a \"not in one group\" event as \"both from the other group,\" then multiply the probability for the first draw by the reduced probability for the second draw without replacement. This item keeps those steps with its own setting and numbers. Bank items MATH-DAT-211 (exactly one) and MATH-DAT-307 cite the same source; this item uses a different setting, group sizes and wording. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 84,
+        "position": 84,
+        "difficulty": "hard",
+        "blueprintSkill": "PROB-COMPOUND: compound probability or sample space (independent events, without replacement)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-DAT-584-a",
+          "label": "A",
+          "text": "28/153",
+          "isCorrect": false,
+          "explanation": "This is the probability that both captains are defenders: 8/18 × 7/17. The question asks for no defenders."
+        },
+        {
+          "id": "MATH-DAT-584-b",
+          "label": "B",
+          "text": "5/17",
+          "isCorrect": true,
+          "explanation": "Correct. 10/18 × 9/17 = 5/17."
+        },
+        {
+          "id": "MATH-DAT-584-c",
+          "label": "C",
+          "text": "25/81",
+          "isCorrect": false,
+          "explanation": "This uses 10/18 for both draws, as if the first name were put back. Only 17 names and 9 forwards are left for the second draw."
+        },
+        {
+          "id": "MATH-DAT-584-d",
+          "label": "D",
+          "text": "125/153",
+          "isCorrect": false,
+          "explanation": "This is 1 minus the chance that both are defenders, which is the chance of \"not both defenders.\" That includes picking one defender."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B (5/17). Same steps as A Math 19 (restate no defender as both forwards, multiply without replacement). Choices recomputed. Reviewer rates it hard rather than very hard. Wording differs from bank DAT-211 and DAT-307."
+      }
+    },
+    {
+      "id": "MATH-APP-585",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "APP-RTD"
+      ],
+      "stem": "A freight train covered 342 miles in 6 hours. A passenger train covered 222 miles in 3 hours.\n\nBy how many miles per hour was the passenger train's average speed greater than the freight train's?",
+      "solutionExplanation": "Find each average speed. Freight: 342 ÷ 6 = 57 miles per hour. Passenger: 222 ÷ 3 = 74 miles per hour. The difference is 74 − 57 = 17 miles per hour.\n\nTutor tip: Have the student find each speed separately before comparing. If they chose 40, ask whether 120 miles in 3 hours is anyone's speed; if they chose 131, ask which operation \"greater than by how much\" calls for.",
+      "commonTrap": "Students subtract the distances and the times first (120 ÷ 3 = 40), which is not either train's speed.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 34",
+        "skill": "Find two mean speeds from distance and time, then subtract them.",
+        "olderPrinting": "2018-2019 Form B Item 97"
+      },
+      "matchType": "close",
+      "originalityNote": "B 34: divide distance by time for each of two travelers, then subtract the mean speeds. This item keeps those steps with its own setting and numbers. Bank items MATH-APP-216 (round trip) and MATH-APP-303 (printing rates) cite the same source; this one uses trains and its own question wording. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 85,
+        "position": 85,
+        "difficulty": "medium",
+        "blueprintSkill": "RATE: distance-rate-time and unit price comparisons"
+      },
+      "timeToSolve": 90,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-585-a",
+          "label": "A",
+          "text": "17",
+          "isCorrect": true,
+          "explanation": "Correct. 74 − 57 = 17."
+        },
+        {
+          "id": "MATH-APP-585-b",
+          "label": "B",
+          "text": "20",
+          "isCorrect": false,
+          "explanation": "This divides the 120-mile difference in distance by 6 hours. Find each speed first, then subtract."
+        },
+        {
+          "id": "MATH-APP-585-c",
+          "label": "C",
+          "text": "40",
+          "isCorrect": false,
+          "explanation": "This divides the difference in distances (120) by the difference in times (3). Neither train went 120 miles in 3 hours."
+        },
+        {
+          "id": "MATH-APP-585-d",
+          "label": "D",
+          "text": "131",
+          "isCorrect": false,
+          "explanation": "This adds the two speeds, 57 + 74. \"How many more\" calls for subtraction."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: A (17). Same steps as B Math 34 (two mean speeds, subtract). Choices recomputed; key letter differs from the source. Wording differs from bank APP-303."
+      }
+    },
+    {
+      "id": "MATH-GEO-586",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-EE",
+      "tags": [
+        "GEO-3D"
+      ],
+      "stem": "A packing insert starts as a solid foam cube with edges 15 centimeters long. A square channel, 4 centimeters by 4 centimeters, is cut straight through the cube from the top face to the bottom face, so the channel is 15 centimeters long. The channel's sides are parallel to the cube's sides.\n\nHow many cubic centimeters of foam are left?",
+      "solutionExplanation": "The cube's volume is 15 × 15 × 15 = 3,375 cubic centimeters. The channel is a rectangular prism 4 by 4 by 15, with volume 4 × 4 × 15 = 240 cubic centimeters. The foam left is 3,375 − 240 = 3,135 cubic centimeters.\n\nTutor tip: Have the student sketch the cube with the channel and label all three dimensions of the channel before computing. If they entered 3,311, ask how long the channel is; if they entered 3,359, ask whether 16 is a volume or an area.",
+      "commonTrap": "Students subtract 4 × 4 × 4 = 64, treating the channel as a small cube instead of a prism as long as the cube is tall.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 42",
+        "skill": "Find a cube's volume, find the volume of a square-based prism removed through it, and subtract.",
+        "olderPrinting": "2022-2023 Form B Item 58"
+      },
+      "matchType": "close",
+      "originalityNote": "C 42: find the volume of a cube, find the volume of a square prism removed from it, then subtract. This item keeps those steps in the same order with its own setting and numbers, and the figure is described in words. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 86,
+        "position": 86,
+        "difficulty": "hard",
+        "blueprintSkill": "VOLUME: volume of rectangular prisms and cubes (including a hollowed-out prism)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "ee": {
+        "instruction": "Enter your answer as a whole number.",
+        "acceptableAnswers": [
+          "3135"
+        ]
+      },
+      "commonWrongAnswers": [
+        {
+          "answer": "3311",
+          "explanation": "This removes a 4 by 4 by 4 cube (64). The channel runs the full 15 centimeters, so it is 4 × 4 × 15 = 240."
+        },
+        {
+          "answer": "3359",
+          "explanation": "This subtracts only the 16-square-centimeter opening. The channel's volume is 16 × 15 = 240."
+        },
+        {
+          "answer": "3615",
+          "explanation": "This adds the channel's volume. Cutting the channel removes foam, so subtract 240."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: 3135. Same three steps as C Math 42 (cube, prism hole, subtract). Hard rating accepted: the source has no step that would honestly support very hard. Common wrong answers recomputed."
+      }
+    },
+    {
+      "id": "MATH-NUM-587",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-EXP"
+      ],
+      "stem": "Evaluate |x³ + 3x² + 6| − |x + 2x − 3| when x = −5.",
+      "solutionExplanation": "Substitute −5 for x. Exponents first: x³ = (−5)(−5)(−5) = −125 and x² = (−5)(−5) = 25, so 3x² = 75. The first absolute value is |−125 + 75 + 6| = |−44| = 44. The second is |−5 + 2(−5) − 3| = |−5 − 10 − 3| = |−18| = 18. Then 44 − 18 = 26.\n\nTutor tip: Have the student write (−5) in parentheses everywhere x appears, then evaluate exponents, products, the value inside each pair of bars, and only then subtract. If they chose 176, have them square −5 with the parentheses; if they chose 62 or −26, point out that each pair of bars makes its value positive before the subtraction.",
+      "commonTrap": "Students square −5 as −25, which turns 3x² into −75 and gives |−194| − 18 = 176.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 14",
+        "skill": "Substitute a negative value for x in two absolute value expressions with powers and multiples of x, evaluate exponents, then products, take each absolute value, and subtract.",
+        "olderPrinting": "2022-2023 Form A Item 79"
+      },
+      "matchType": "close",
+      "originalityNote": "C 14: substitute a negative value of x into two absolute value expressions built from powers and multiples of x, evaluate exponents and products, take each absolute value, and subtract. This item keeps those steps in the same order with its own value of x, its own expressions (including a constant inside each pair of bars), its own stem wording and its own choices. Bank items MATH-ALG-022 and MATH-ALG-028 cite the same source with other values and expressions. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 87,
+        "position": 87,
+        "difficulty": "hard",
+        "blueprintSkill": "INT-ABS: expressions with absolute value"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-NUM-587-a",
+          "label": "A",
+          "text": "176",
+          "isCorrect": false,
+          "explanation": "This squares −5 as −25. (−5)² = 25, so 3x² = 75 and the first absolute value is |−44| = 44."
+        },
+        {
+          "id": "MATH-NUM-587-b",
+          "label": "B",
+          "text": "62",
+          "isCorrect": false,
+          "explanation": "This drops the bars on the second term and subtracts −18. Its absolute value is 18, so the result is 44 − 18."
+        },
+        {
+          "id": "MATH-NUM-587-c",
+          "label": "C",
+          "text": "−26",
+          "isCorrect": false,
+          "explanation": "This drops all the bars: −44 − (−18) = −26. Each absolute value is positive: 44 − 18."
+        },
+        {
+          "id": "MATH-NUM-587-d",
+          "label": "D",
+          "text": "26",
+          "isCorrect": true,
+          "explanation": "Correct. 44 − 18 = 26."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: D (26). Round 1 fixes applied: now cites C Math 14, which has the substitution, powers, absolute values and subtraction, so no step is added; key no longer longest. 176, 62 and -26 recomputed; none equals a C 14 or bank ALG-022/028 choice or a stem number."
+      }
+    },
+    {
+      "id": "MATH-APP-588",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "INDY-MS",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "Five tables show the number of hours worked and the total amount earned, in dollars, for five different jobs.\n\nIn which two tables is the amount earned proportional to the number of hours worked? Select two answers.",
+      "solutionExplanation": "A table is proportional when earnings ÷ hours is the same for every row. Table B: 30 ÷ 4, 45 ÷ 6, 67.5 ÷ 9 and 105 ÷ 14 all equal 7.5. Table E: 50 ÷ 4, 75 ÷ 6, 112.5 ÷ 9 and 175 ÷ 14 all equal 12.5. Table A gives 9, then about 8.3. Table C gives 9 for three rows but 128 ÷ 14 is about 9.1. Table D gives 7.5, then 7. The answers are B and E.\n\nTutor tip: Have the student divide in every row, not only the first two. If they chose C, have them finish the last row; if they chose A or D, show that a steady rise in earnings is not enough when the ratio changes.",
+      "commonTrap": "Students check only the first two or three rows of table C, where the ratio is 9, and miss that the last row breaks the pattern.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 16",
+        "skill": "For each of several tables, divide the second quantity by the first in every row and keep the tables where the ratio never changes.",
+        "olderPrinting": "2025-2026 Form B Item 75"
+      },
+      "matchType": "close",
+      "originalityNote": "B 16: compute y ÷ x for every row of each table and select the two tables whose ratio is constant. This item keeps that step and the select-two format with its own setting, values and wrong tables, and the two correct letters differ from the source's. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 88,
+        "position": 88,
+        "difficulty": "hard",
+        "blueprintSkill": "PROP-TABLE: identify proportional relationship or constant of proportionality from a table"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-588-a",
+          "label": "A",
+          "text": "Table A. Hours: 4, 6, 9, 14. Amount earned ($): 36, 50, 71, 106.",
+          "isCorrect": false,
+          "explanation": "Not proportional. 36 ÷ 4 = 9 but 50 ÷ 6 is about 8.3. Earnings go up by the same $7 per hour, but there is an extra $8, so the ratio is not constant."
+        },
+        {
+          "id": "MATH-APP-588-b",
+          "label": "B",
+          "text": "Table B. Hours: 4, 6, 9, 14. Amount earned ($): 30, 45, 67.5, 105.",
+          "isCorrect": true,
+          "explanation": "Correct. Every row gives 7.5 dollars per hour."
+        },
+        {
+          "id": "MATH-APP-588-c",
+          "label": "C",
+          "text": "Table C. Hours: 4, 6, 9, 14. Amount earned ($): 36, 54, 81, 128.",
+          "isCorrect": false,
+          "explanation": "Not proportional. The first three rows give 9, but 128 ÷ 14 is about 9.14, not 9."
+        },
+        {
+          "id": "MATH-APP-588-d",
+          "label": "D",
+          "text": "Table D. Hours: 4, 6, 9, 14. Amount earned ($): 30, 42, 54, 66.",
+          "isCorrect": false,
+          "explanation": "Not proportional. Earnings rise by $12 each row, but 30 ÷ 4 = 7.5 and 42 ÷ 6 = 7."
+        },
+        {
+          "id": "MATH-APP-588-e",
+          "label": "E",
+          "text": "Table E. Hours: 4, 6, 9, 14. Amount earned ($): 50, 75, 112.5, 175.",
+          "isCorrect": true,
+          "explanation": "Correct. Every row gives 12.5 dollars per hour."
+        }
+      ],
+      "ms": {
+        "selectCount": 2,
+        "instruction": "Select two answers."
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B and E. Same step as B Math 16 (ratio in every row of each table), select-two kept. All five tables recomputed; correct letters differ from the source; table C's last row is a fair near-miss."
+      }
+    },
+    {
+      "id": "MATH-DAT-589",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "A box plot shows the number of minutes each student in a class spent on homework one evening. The left whisker begins at 12. The box begins at 19 and ends at 31, with a line inside the box at 25. The right whisker ends at 47.\n\nWhat is the range of the data minus the interquartile range (IQR)?",
+      "solutionExplanation": "The range is the maximum minus the minimum: 47 − 12 = 35. The IQR is the upper quartile minus the lower quartile, which are the ends of the box: 31 − 19 = 12. The difference is 35 − 12 = 23.\n\nTutor tip: Have the student label the five numbers (minimum, lower quartile, median, upper quartile, maximum) before computing. If they chose 29, ask what the line inside the box shows; if they chose 16, ask where the lower quartile is.",
+      "commonTrap": "Students use the median line as one end of the IQR (31 − 25 = 6) and get 35 − 6 = 29.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 49",
+        "skill": "Read the minimum, maximum and quartiles from a box plot, find the range and the IQR, and subtract.",
+        "olderPrinting": "New Question"
+      },
+      "matchType": "loose",
+      "originalityNote": "C 49: read the five values from a box plot, compute the range and the interquartile range, and subtract. This item keeps those steps in the same order with its own setting and values; the box plot is described in words and the answer is multiple choice instead of the source's drag-and-drop. Labeled loose because the format differs.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 89,
+        "position": 89,
+        "difficulty": "hard",
+        "blueprintSkill": "BOXPLOT: box plot range and interquartile range"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-DAT-589-a",
+          "label": "A",
+          "text": "29",
+          "isCorrect": false,
+          "explanation": "This uses the median as one end of the IQR (31 − 25 = 6). The IQR runs from 19 to 31, the ends of the box."
+        },
+        {
+          "id": "MATH-DAT-589-b",
+          "label": "B",
+          "text": "23",
+          "isCorrect": true,
+          "explanation": "Correct. 35 − 12 = 23."
+        },
+        {
+          "id": "MATH-DAT-589-c",
+          "label": "C",
+          "text": "16",
+          "isCorrect": false,
+          "explanation": "This uses the minimum, 12, as the lower quartile (31 − 12 = 19). The lower quartile is the left end of the box, 19."
+        },
+        {
+          "id": "MATH-DAT-589-d",
+          "label": "D",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This uses the median as the low end of the range (47 − 25 = 22). The range runs from the minimum, 12."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B (23). Same steps as C Math 49 (range, IQR, subtract). The word description keeps the skill of naming the five-number summary from box-plot features; it drops only reading a whole-number scale, and the app cannot show a figure in MC. MC instead of drag-and-drop is accepted."
+      }
+    },
+    {
+      "id": "MATH-ALG-590",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "The inequality 2 > x/3 > −4 is graphed on a number line.\n\nWhich description matches the graph?",
+      "solutionExplanation": "The inequality is written from greatest to least. Multiply all three parts by 3 (a positive number, so the symbols stay the same): 6 > x > −12. In the usual order this is −12 < x < 6. Both symbols are strict, so the circles at −12 and 6 are open, and the numbers between them are shaded.\n\nTutor tip: Have the student rewrite the inequality from least to greatest before multiplying, then check one shaded value, such as x = 0, and one unshaded value, such as x = 9, in the original. If they chose the two rays, ask whether x must be between the numbers or outside them.",
+      "commonTrap": "Students divide by 3 instead of multiplying, which gives a short segment from −4/3 to 2/3.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 13",
+        "skill": "Clear the fraction in a two-sided inequality by multiplying every part, then match the interval to a number line.",
+        "olderPrinting": "2018-2019 Form A Item 71"
+      },
+      "matchType": "close",
+      "originalityNote": "A 13: multiply every part of a two-sided inequality with x over a number to isolate x, then choose the number line with open circles and the segment between them. This item keeps those steps with its own numbers and writes the inequality from greatest to least, so it is not a swap of the source's form. The number lines are described in words. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 90,
+        "position": 90,
+        "difficulty": "very hard",
+        "blueprintSkill": "INEQ-COMPOUND: compound or two-sided inequality on a number line"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-ALG-590-a",
+          "label": "A",
+          "text": "Open circles at −12 and 6, with the segment between them shaded",
+          "isCorrect": true,
+          "explanation": "Correct. 2 > x/3 > −4 means −12 < x < 6."
+        },
+        {
+          "id": "MATH-ALG-590-b",
+          "label": "B",
+          "text": "Closed circles at −12 and 6, with the segment between them shaded",
+          "isCorrect": false,
+          "explanation": "This includes −12 and 6. The symbols are >, not ≥, so the circles are open."
+        },
+        {
+          "id": "MATH-ALG-590-c",
+          "label": "C",
+          "text": "Open circles at −4/3 and 2/3, with the segment between them shaded",
+          "isCorrect": false,
+          "explanation": "This divides −4 and 2 by 3. To undo x/3, multiply each part by 3."
+        },
+        {
+          "id": "MATH-ALG-590-d",
+          "label": "D",
+          "text": "Open circles at −12 and 6, with the arrows to the left of −12 and to the right of 6 shaded",
+          "isCorrect": false,
+          "explanation": "This shades the numbers outside the interval. x must be less than 6 and greater than −12 at the same time, so it is between them."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: A (-12 < x < 6, open circles). Same steps as A Math 13 (multiply every part, choose the number line). Writing it greatest to least is not a letter or number swap. Number-line choices in words keep the skill. Very hard accepted."
+      }
+    },
+    {
+      "id": "MATH-NUM-591",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FAC"
+      ],
+      "stem": "The mailboxes in an apartment building are numbered 43 through 97, including both 43 and 97. Of all these mailbox numbers, just 56, 70, and 84 are divisible by both 2 and 7.\n\nHow many of the mailbox numbers are divisible by neither 2 nor 7?",
+      "solutionExplanation": "There are 97 − 43 + 1 = 55 mailbox numbers. Remove the even ones: the odd numbers from 43 to 97 are 43, 45, ..., 97, which is 28 numbers. Of those odd numbers, the multiples of 7 are 49, 63, 77, and 91. Removing them leaves 28 − 4 = 24 numbers divisible by neither 2 nor 7.\n\nTutor tip: Have the student count the numbers in an inclusive list as last − first + 1, then remove the evens and only then look for odd multiples of 7. If they chose 21, show that 56, 70, and 84 were removed twice; if they chose 28, ask whether 49 belongs in the answer.",
+      "commonTrap": "Students subtract all 27 even numbers and all 7 multiples of 7 from 55 and get 21, removing 56, 70, and 84 twice.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 35",
+        "skill": "In an inclusive range, remove the multiples of 2, then remove the odd multiples of the other number, and count what is left.",
+        "olderPrinting": "2018-2019 Form A Item 97"
+      },
+      "matchType": "close",
+      "originalityNote": "A 35: in an inclusive range, remove the even numbers, then remove the remaining multiples of the second number, and count what is left; the stem also gives the numbers that are multiples of both. This item keeps those steps with its own setting, range and second divisor, and it names the common multiples instead of giving their count. Bank items MATH-NUM-003, MATH-DAT-112 and MATH-NUM-216 cite the same source with other settings, ranges and divisors. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 91,
+        "position": 91,
+        "difficulty": "very hard",
+        "blueprintSkill": "COUNT-MULTIPLES: counting integers in a range (inclusive ranges, multiples of both or neither)"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-NUM-591-a",
+          "label": "A",
+          "text": "28",
+          "isCorrect": false,
+          "explanation": "This removes the even numbers but not the odd multiples of 7 (49, 63, 77 and 91)."
+        },
+        {
+          "id": "MATH-NUM-591-b",
+          "label": "B",
+          "text": "24",
+          "isCorrect": true,
+          "explanation": "Correct. 28 odd numbers minus 49, 63, 77 and 91 leaves 24."
+        },
+        {
+          "id": "MATH-NUM-591-c",
+          "label": "C",
+          "text": "23",
+          "isCorrect": false,
+          "explanation": "This counts 97 − 43 = 54 numbers. An inclusive list from 43 to 97 has 55 numbers."
+        },
+        {
+          "id": "MATH-NUM-591-d",
+          "label": "D",
+          "text": "21",
+          "isCorrect": false,
+          "explanation": "This subtracts 27 multiples of 2 and 7 multiples of 7 from 55, removing 56, 70 and 84 twice. Add those 3 back: 24."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: B (24). Round 1 fix applied: range 43 to 97 no longer matches bank NUM-003's key or choices. 55 numbers, 28 odd, minus 49, 63, 77, 91. Distractors 28, 23 and 21 recomputed. Optional: choice C's note could add 'so 27 odd numbers, 27 - 4 = 23'."
+      }
+    },
+    {
+      "id": "MATH-ALG-592",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIN"
+      ],
+      "stem": "Mira and Theo each played four rounds of a game and finished with the same total score.\n\nMira's scores: 7, a, 12, 10\nTheo's scores: 15, b, 11, 12\n\nWhat is the value of b − a?",
+      "solutionExplanation": "Mira's total is 7 + a + 12 + 10 = a + 29. Theo's total is 15 + b + 11 + 12 = b + 38. The totals are equal: a + 29 = b + 38. Subtract a and 38 from both sides: b − a = 29 − 38 = −9. (For example, a = 10 and b = 1 work, and 1 − 10 = −9.)\n\nTutor tip: Have the student write both totals with the letter kept in, set them equal, and move terms so that b − a stands alone. If they chose 9, ask which letter has the larger value; if they chose 0, have them try a = b in both totals.",
+      "commonTrap": "Students find a − b = 9 and give that, or subtract in the wrong order, choosing 9 instead of −9.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 3",
+        "skill": "Write each set's sum with its unknown, set the sums equal, and rearrange to get the difference of the unknowns.",
+        "olderPrinting": "2022-2023 Form B Item 66"
+      },
+      "matchType": "close",
+      "originalityNote": "D 3: write the sum of each of two lists with one unknown each, set the sums equal, and rearrange to find the difference of the unknowns without finding either one. This item keeps those steps in the same order and gives the lists a game setting with its own numbers; it asks for b − a. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 92,
+        "position": 92,
+        "difficulty": "hard",
+        "blueprintSkill": "EXPR-EVAL: evaluate or find an expression’s value from a given equation (x − y, x/y, substitution)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-ALG-592-a",
+          "label": "A",
+          "text": "−9",
+          "isCorrect": true,
+          "explanation": "Correct. a + 29 = b + 38, so b − a = 29 − 38 = −9."
+        },
+        {
+          "id": "MATH-ALG-592-b",
+          "label": "B",
+          "text": "0",
+          "isCorrect": false,
+          "explanation": "This assumes equal totals mean a = b. The known scores add to different totals (29 and 38), so a and b differ by 9."
+        },
+        {
+          "id": "MATH-ALG-592-c",
+          "label": "C",
+          "text": "9",
+          "isCorrect": false,
+          "explanation": "This is a − b. Since a + 29 = b + 38, a is the larger number, so b − a is negative."
+        },
+        {
+          "id": "MATH-ALG-592-d",
+          "label": "D",
+          "text": "67",
+          "isCorrect": false,
+          "explanation": "This adds all six known scores. The question asks for b − a, which comes from setting the totals equal."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: A (-9). Same steps as D Math 3 (two sums with unknowns, set equal, rearrange for the difference). Choices recomputed; key letter differs; game setting added."
+      }
+    },
+    {
+      "id": "MATH-APP-593",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-FR",
+        "APP-RTD"
+      ],
+      "stem": "Working at a steady pace, a painter covers 3/8 of a wall in 5/6 of an hour.\n\nWhat fraction of the wall does the painter cover in 1 hour?",
+      "solutionExplanation": "The unit rate is wall covered ÷ hours: (3/8) ÷ (5/6) = 3/8 × 6/5 = 18/40 = 9/20 of the wall per hour.\n\nTutor tip: Have the student say the rate in words (\"wall per hour\") and put the matching quantity on top before dividing. If they chose 20/9, ask whether one hour could cover more than the whole wall at this pace; if they chose 7/16, show that 1 hour is 6/5 of 5/6 of an hour, not 1/6 more of the wall amount.",
+      "commonTrap": "Students multiply 3/8 by 5/6 and get 5/16, which is less than the 3/8 covered in under an hour.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Math Item 24",
+        "skill": "Find a unit rate by dividing one fraction by another (a complex fraction).",
+        "olderPrinting": "2022-2023 Form B Item 84"
+      },
+      "matchType": "close",
+      "originalityNote": "D 24: divide one fraction by another to find an amount per one unit of time. This item keeps that step with its own setting and fractions. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 93,
+        "position": 93,
+        "difficulty": "hard",
+        "blueprintSkill": "RATE-FRAC: unit rate with fractions (complex fractions)"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-593-a",
+          "label": "A",
+          "text": "5/16",
+          "isCorrect": false,
+          "explanation": "This multiplies 3/8 by 5/6. Covering more in a full hour than in 5/6 of an hour means the answer must be more than 3/8."
+        },
+        {
+          "id": "MATH-APP-593-b",
+          "label": "B",
+          "text": "20/9",
+          "isCorrect": false,
+          "explanation": "This divides 5/6 by 3/8, which gives hours per wall, not wall per hour."
+        },
+        {
+          "id": "MATH-APP-593-c",
+          "label": "C",
+          "text": "9/20",
+          "isCorrect": true,
+          "explanation": "Correct. 3/8 ÷ 5/6 = 3/8 × 6/5 = 9/20."
+        },
+        {
+          "id": "MATH-APP-593-d",
+          "label": "D",
+          "text": "7/16",
+          "isCorrect": false,
+          "explanation": "This adds 1/6 of 3/8 to 3/8 because 1/6 of an hour is left. The extra 1/6 hour is 1/5 of the 5/6 hour, so it adds 1/5 of 3/8."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: C (9/20). Same step as D Math 24 (divide one fraction by another for a unit rate). All four choices recomputed."
+      }
+    },
+    {
+      "id": "MATH-GEO-594",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "GEO-ANG",
+        "GEO-TRI"
+      ],
+      "stem": "Lines j and k are parallel, and both fall from upper left to lower right. A horizontal line t crosses line k at point R and line j at point Q, with R to the left of Q. Point T is on line k above line t, and point U is on line t to the left of R, so that segment TU is perpendicular to line t. In triangle RTU, angle RTU measures 58°.\n\nAngle y is the angle at Q between the part of line t to the right of Q and the part of line j above line t. What is the value of y?",
+      "solutionExplanation": "In right triangle RTU, angle U is 90° and angle T is 58°, so angle TRU is 180° − 90° − 58° = 32°. At R, the angle between the part of line t to the right of R and line k above t is supplementary to it: 180° − 32° = 148°. Lines j and k are parallel, so the matching angle at Q is a corresponding angle and also measures 148°. So y = 148.\n\nTutor tip: Have the student draw the figure from the description and mark each angle as it is found. If they chose 32, ask which side of line j angle y is on; if they chose 122, ask which vertex the 58° angle is at; if they chose 328, ask how many degrees a straight line makes.",
+      "commonTrap": "Students stop at the 32° angle of the triangle and choose it, without noticing that angle y opens on the other side of the line.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 10",
+        "skill": "Find the missing angle of a right triangle formed by a transversal, take its supplement along a straight line, then use corresponding angles at the other parallel line.",
+        "olderPrinting": "2022-2023 Form A Item 75"
+      },
+      "matchType": "close",
+      "originalityNote": "C 10: use the angle sum of a right triangle formed with a transversal, take the supplement of the angle found along a straight line, then use corresponding angles to move it to the other parallel line. This item keeps those three steps in the same order with a mirrored arrangement (the parallel lines fall to the right, and the triangle and the asked angle sit on the opposite sides), its own angle and letters, and a description in words. The slot note mentions an expression, but the source has none, so none was added. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 94,
+        "position": 94,
+        "difficulty": "hard",
+        "blueprintSkill": "ANGLE-PARALLEL: angles formed by parallel lines and a transversal"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-GEO-594-a",
+          "label": "A",
+          "text": "328",
+          "isCorrect": false,
+          "explanation": "This subtracts 32 from 360, as if the angles at R made a full turn. Angles along a straight line add to 180°."
+        },
+        {
+          "id": "MATH-GEO-594-b",
+          "label": "B",
+          "text": "148",
+          "isCorrect": true,
+          "explanation": "Correct. 180 − 32 = 148, and corresponding angles are equal."
+        },
+        {
+          "id": "MATH-GEO-594-c",
+          "label": "C",
+          "text": "122",
+          "isCorrect": false,
+          "explanation": "This subtracts 58 from 180 as if the 58° angle were on line t. First find angle TRU = 32° in the triangle."
+        },
+        {
+          "id": "MATH-GEO-594-d",
+          "label": "D",
+          "text": "32",
+          "isCorrect": false,
+          "explanation": "This is angle TRU in the triangle. Angle y opens to the other side of line j, so it is the supplement, 180 − 32."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: B (148). Round 1 fix applied: new letters, mirrored layout and 58 degree angle, so it no longer transcribes C Math 10's figure. Checked the description is consistent (TRU = 32, supplement 148, corresponding at Q). Choices recomputed."
+      }
+    },
+    {
+      "id": "MATH-DAT-595",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-PROB"
+      ],
+      "stem": "A reading club asked each of its members how many library books they borrowed last month.\n\nBooks borrowed: number of members\n0 books: 8\n1 book: 12\n2 books: 11\n3 books: 6\n4 or more books: 8\n\nOne member of the club is chosen at random. What is the probability that this member borrowed at least 3 books last month?",
+      "solutionExplanation": "The total number of members is 8 + 12 + 11 + 6 + 8 = 45. \"At least 3 books\" means 3 books or more, so count the rows for 3 books and 4 or more books: 6 + 8 = 14. The probability is 14/45.\n\nTutor tip: Have the student list which rows \"at least 3\" includes before adding anything, and find the total of every row for the denominator. If they chose 8/45, ask whether a member who borrowed exactly 3 books counts; if they chose 14/31, ask how many members could have been chosen.",
+      "commonTrap": "Students read \"at least 3\" as \"more than 3\" and count only the 4-or-more row, giving 8/45.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Math Item 27",
+        "skill": "From a frequency table, add all counts for the total, add the counts in the rows that meet an \"at least\" condition, and divide.",
+        "olderPrinting": "2018-2019 Form B Item 89"
+      },
+      "matchType": "close",
+      "originalityNote": "B 27: add all the counts in a frequency table, add the counts in the rows that satisfy an \"at least\" condition (including a final \"or more\" row), and divide. This item keeps those steps with its own setting, five rows instead of four, and its own threshold. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 95,
+        "position": 95,
+        "difficulty": "hard",
+        "blueprintSkill": "PROB-SIMPLE: probability of one event from counts, a table or a complement"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-DAT-595-a",
+          "label": "A",
+          "text": "5/9",
+          "isCorrect": false,
+          "explanation": "This includes the 2-book row: (11 + 6 + 8)/45. \"At least 3\" starts at 3 books."
+        },
+        {
+          "id": "MATH-DAT-595-b",
+          "label": "B",
+          "text": "14/31",
+          "isCorrect": false,
+          "explanation": "This divides by the 31 members who borrowed fewer than 3 books. The denominator is all 45 members."
+        },
+        {
+          "id": "MATH-DAT-595-c",
+          "label": "C",
+          "text": "14/45",
+          "isCorrect": true,
+          "explanation": "Correct. (6 + 8)/45 = 14/45."
+        },
+        {
+          "id": "MATH-DAT-595-d",
+          "label": "D",
+          "text": "8/45",
+          "isCorrect": false,
+          "explanation": "This counts only the 4-or-more row. \"At least 3\" also includes members who borrowed exactly 3 books."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: C (14/45). Round 1 fix applied: library-books setting replaces the hockey-goals setting of D Math 39 and differs from B Math 27's pets. Same steps as B 27; choices recomputed; hard rating accepted."
+      }
+    },
+    {
+      "id": "MATH-ALG-596",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-EXP"
+      ],
+      "stem": "A farm stand sold k jars of honey on Friday. Saturday's sales were 5 times Friday's. The two days' sales combined were 9 more than Sunday's sales.\n\nWhich expression gives Sunday's sales, in jars?",
+      "solutionExplanation": "Saturday's sales are 5k. Friday and Saturday combined are k + 5k = 6k. That total is 9 more than Sunday's sales, so Sunday is 9 less than 6k: 6k − 9.\n\nTutor tip: Have the student write each day's amount as an expression, one day per line, and then say which amount is larger in the last sentence before choosing + or −. If they chose 6k + 9, ask whether Sunday sold more or fewer jars than the two days combined.",
+      "commonTrap": "Students see \"9 more\" and add, writing 6k + 9, though the sentence says the two-day total is the larger amount.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 5",
+        "skill": "Write one quantity as a multiple of another, add them, and then adjust the total by a stated difference to express a third quantity.",
+        "olderPrinting": "New Question"
+      },
+      "matchType": "close",
+      "originalityNote": "C 5: write a second quantity as a multiple of the first, add the two, and use a \"more than\" comparison with a third quantity to express that quantity. This item keeps those steps in the same order and the same direction of comparison, with its own setting and numbers. It is multiple choice instead of the source's entry box. Bank items MATH-ALG-024 and MATH-ALG-026 cite the same source with other settings and sentence frames. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 96,
+        "position": 96,
+        "difficulty": "hard",
+        "blueprintSkill": "WRITE-EXPR: write an expression from a context"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-ALG-596-a",
+          "label": "A",
+          "text": "6k − 9",
+          "isCorrect": true,
+          "explanation": "Correct. k + 5k = 6k, and Sunday is 9 less than that."
+        },
+        {
+          "id": "MATH-ALG-596-b",
+          "label": "B",
+          "text": "6k + 9",
+          "isCorrect": false,
+          "explanation": "This adds 9. The two-day total is 9 more than Sunday, so Sunday is 9 less: 6k − 9."
+        },
+        {
+          "id": "MATH-ALG-596-c",
+          "label": "C",
+          "text": "5k − 9",
+          "isCorrect": false,
+          "explanation": "This leaves out Friday's k jars from the two-day total."
+        },
+        {
+          "id": "MATH-ALG-596-d",
+          "label": "D",
+          "text": "2k − 4",
+          "isCorrect": false,
+          "explanation": "This reads \"5 times Friday's\" as \"5 more than Friday's,\" so Saturday becomes k + 5."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: A (6k - 9). Round 1 fix applied: reworded with C Math 5's 'more than' direction, so it is no longer a near-twin of bank ALG-026. Same steps as C 5; 6k + 9, 5k - 9 and 2k - 4 recomputed."
+      }
+    },
+    {
+      "id": "MATH-NUM-597",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-INT",
+        "NUM-RAT"
+      ],
+      "stem": "A straight east-west road is marked in blocks, with the town square at 0, east as positive and west as negative. A bakery is at −14 and a library is at 26. Going east from the bakery, a school and then a park lie between them. The distances bakery to school, school to park, and park to library are in the ratio 3 : 2 : 3.\n\nHow many blocks is it from the bakery to the park?",
+      "solutionExplanation": "The whole distance from the bakery to the library is 26 − (−14) = 40 blocks. The ratio has 3 + 2 + 3 = 8 parts, so each part is 40 ÷ 8 = 5 blocks. Bakery to park covers the first two segments, 3 + 2 = 5 parts, so it is 5 × 5 = 25 blocks.\n\nTutor tip: Have the student find the full length first (subtracting a negative), then the size of one part. If they chose 7.5, show that 26 − 14 is the distance from 14 to 26, not from −14; if they chose 1, ask whether the question wants a position or a distance, and which place it ends at.",
+      "commonTrap": "Students compute 26 − 14 = 12 instead of 26 − (−14) = 40, so each part is 1.5 and the answer is 7.5.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 39",
+        "skill": "Find the length between two points on a number line, divide it by the sum of a three-part ratio, and add the parts that make up the asked segment.",
+        "olderPrinting": "2018-2019 Form A Item 101"
+      },
+      "matchType": "close",
+      "originalityNote": "A 39: find the distance between the endpoints on a number line, split it by a three-part ratio, and add the parts for the segment asked. This item keeps those steps in the same order and gives the number line a road setting with its own endpoints and ratio. Bank item MATH-NUM-103 cites the same source with a vertical lake setting and other numbers. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 97,
+        "position": 97,
+        "difficulty": "hard",
+        "blueprintSkill": "NUMLINE-RATIO: segment ratios and lengths on a line or number line"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-NUM-597-a",
+          "label": "A",
+          "text": "1",
+          "isCorrect": false,
+          "explanation": "This is the school's position, −14 + 15. The question asks for the distance from the bakery to the park."
+        },
+        {
+          "id": "MATH-NUM-597-b",
+          "label": "B",
+          "text": "7.5",
+          "isCorrect": false,
+          "explanation": "This uses 26 − 14 = 12 as the full distance. From −14 to 26 is 26 − (−14) = 40."
+        },
+        {
+          "id": "MATH-NUM-597-c",
+          "label": "C",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "This is only the school-to-park segment (2 parts). Bakery to park also includes bakery to school."
+        },
+        {
+          "id": "MATH-NUM-597-d",
+          "label": "D",
+          "text": "25",
+          "isCorrect": true,
+          "explanation": "Correct. 40 ÷ 8 = 5 blocks per part, and 5 parts make 25."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: D (25). Round 1 fixes applied: endpoints -14 and 26 with ratio 3:2:3 no longer share bank NUM-103's key; hyphen replaces the en dash. 1, 7.5 and 10 recomputed; none equals an A Math 39 value."
+      }
+    },
+    {
+      "id": "MATH-DAT-598",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "DAT-STA"
+      ],
+      "stem": "Three classes took part in a trivia contest. For each class, the lowest score and the range of scores are listed below.\n\nClass A: lowest score 41, range 17\nClass B: lowest score 38, range 14\nClass C: lowest score 46, range 26\n\nTaking the scores of all three classes as one data set, what is the range?",
+      "solutionExplanation": "Each class's highest score is its lowest score plus its range. Class A: 41 + 17 = 58. Class B: 38 + 14 = 52. Class C: 46 + 26 = 72. Over all three classes, the highest score is 72 and the lowest is 38. The overall range is 72 − 38 = 34.\n\nTutor tip: Have the student find each class's highest score first, then circle the overall highest and overall lowest. If they chose 19 or 57, ask whether a range can be found by combining other ranges.",
+      "commonTrap": "Students average the three ranges to get 19, as if the combined range were a typical class range.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Math Item 40",
+        "skill": "Add each group's lowest score and range to get its highest score, then subtract the overall lowest score from the overall highest.",
+        "olderPrinting": "2018-2019 Form A Item 103"
+      },
+      "matchType": "close",
+      "originalityNote": "A 40: add each group's lowest score and range to find its highest score, then subtract the lowest of all scores from the highest of all scores. This item keeps those steps with its own setting and numbers. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 98,
+        "position": 98,
+        "difficulty": "hard",
+        "blueprintSkill": "STATS-RANGE: range of combined data sets"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-DAT-598-a",
+          "label": "A",
+          "text": "34",
+          "isCorrect": true,
+          "explanation": "Correct. 72 − 38 = 34."
+        },
+        {
+          "id": "MATH-DAT-598-b",
+          "label": "B",
+          "text": "19",
+          "isCorrect": false,
+          "explanation": "This averages the three ranges. The combined range comes from the overall highest and lowest scores."
+        },
+        {
+          "id": "MATH-DAT-598-c",
+          "label": "C",
+          "text": "57",
+          "isCorrect": false,
+          "explanation": "This adds the three ranges. The classes' scores overlap, so their ranges do not add."
+        },
+        {
+          "id": "MATH-DAT-598-d",
+          "label": "D",
+          "text": "72",
+          "isCorrect": false,
+          "explanation": "This is the highest score. Subtract the lowest score, 38, to get the range."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: A (34). Same steps as A Math 40 (each highest = lowest + range, then overall range). Choices recomputed; none equals a source value; key letter differs."
+      }
+    },
+    {
+      "id": "MATH-APP-599",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "NUM-RAT"
+      ],
+      "stem": "A slow leak drains water from a tank. The amount of water lost, in liters, is proportional to the number of hours since the leak began. In 24 hours, the tank lost 18 liters.\n\nFind the constant of proportionality for this relationship, in liters per hour.",
+      "solutionExplanation": "The constant of proportionality is liters lost ÷ hours: 18 ÷ 24 = 0.75 liter per hour.\n\nTutor tip: Have the student read the units \"liters per hour\" aloud and put liters on top. If they chose 1 1/3, ask what 24 ÷ 18 measures (hours per liter).",
+      "commonTrap": "Students divide 24 by 18 and get 1 1/3, which is hours per liter.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 47",
+        "skill": "Find the constant of proportionality by dividing the dependent quantity by the independent quantity for one given pair.",
+        "olderPrinting": "2022-2023 Form A Item 112"
+      },
+      "matchType": "close",
+      "originalityNote": "C 47: divide the dependent quantity by the independent quantity for one given pair to get the constant of proportionality. This item keeps that single step with its own setting and numbers. The slot note also mentions the equation; the source asks only for the constant, so no equation was added. Bank items MATH-APP-208 and MATH-APP-302 cite the same source with other settings. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 99,
+        "position": 99,
+        "difficulty": "medium",
+        "blueprintSkill": "PROP-EQ: constant of proportionality and the equation y = kx from a context"
+      },
+      "timeToSolve": 90,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-APP-599-a",
+          "label": "A",
+          "text": "432",
+          "isCorrect": false,
+          "explanation": "This multiplies 18 by 24. The constant is liters divided by hours."
+        },
+        {
+          "id": "MATH-APP-599-b",
+          "label": "B",
+          "text": "6",
+          "isCorrect": false,
+          "explanation": "This subtracts 18 from 24. A constant of proportionality is a quotient."
+        },
+        {
+          "id": "MATH-APP-599-c",
+          "label": "C",
+          "text": "1 1/3",
+          "isCorrect": false,
+          "explanation": "This divides 24 by 18, which is hours per liter. Liters per hour is 18 ÷ 24."
+        },
+        {
+          "id": "MATH-APP-599-d",
+          "label": "D",
+          "text": "0.75",
+          "isCorrect": true,
+          "explanation": "Correct. 18 ÷ 24 = 0.75."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: D (0.75). Round 1 fixes applied: the w = kh sentence is gone, so the stem matches C Math 47's single step, and the key is no longer the longest choice. 432, 6 and 1 1/3 recomputed."
+      }
+    },
+    {
+      "id": "MATH-ALG-600",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "ALG-LIT"
+      ],
+      "stem": "A club leader uses this formula to find b, the number of extra tables needed for a dinner:\n\nb = u/c − s\n\nIn the formula, u is the number of guests, c is the number of guests who fit at each table, and s is the number of tables already set up.\n\nWhich formula gives u in terms of b, c, and s?",
+      "solutionExplanation": "Start with b = u/c − s. Add s to both sides: b + s = u/c. Multiply both sides by c: u = c(b + s).\n\nTutor tip: Have the student first get the fraction u/c alone on one side, then undo the division. If they chose u = c(b − s), have them say what undoes subtracting s; if they chose u = cb + s, show that c must multiply both b and s.",
+      "commonTrap": "Students subtract s instead of adding it when moving it across, writing u/c = b − s, which gives u = c(b − s).",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Math Item 38",
+        "skill": "Solve a supplied formula with a variable over another variable plus or minus a term for the variable in the numerator: isolate the fraction, then multiply by the denominator.",
+        "olderPrinting": "2022-2023 Form A Item 104"
+      },
+      "matchType": "close",
+      "originalityNote": "C 38: in a supplied formula, move the other term to isolate the fraction, then multiply both sides by its denominator to solve for the numerator variable. This item keeps those two operations in the same order with its own setting and letters; the term is subtracted from the fraction, so it is added back. Labeled close.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 100,
+        "position": 100,
+        "difficulty": "hard",
+        "blueprintSkill": "LITERAL: solve a formula or equation for one letter in terms of others"
+      },
+      "timeToSolve": 120,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "MATH-ALG-600-a",
+          "label": "A",
+          "text": "u = c(b − s)",
+          "isCorrect": false,
+          "explanation": "This subtracts s from b. To undo \"− s,\" add s to both sides: u/c = b + s."
+        },
+        {
+          "id": "MATH-ALG-600-b",
+          "label": "B",
+          "text": "u = (b + s)/c",
+          "isCorrect": false,
+          "explanation": "This divides by c instead of multiplying. Undo \"divided by c\" by multiplying by c."
+        },
+        {
+          "id": "MATH-ALG-600-c",
+          "label": "C",
+          "text": "u = c(b + s)",
+          "isCorrect": true,
+          "explanation": "Correct. b + s = u/c, so u = c(b + s)."
+        },
+        {
+          "id": "MATH-ALG-600-d",
+          "label": "D",
+          "text": "u = cb + s",
+          "isCorrect": false,
+          "explanation": "This multiplies only b by c. Both b and s must be multiplied: c(b + s) = cb + cs."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-math-5175",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: C (u = c(b + s)). Round 1 fix applied: b = u/c - s isolates the fraction in one move, matching C Math 38's two operations. Choices recomputed. Choice A's form matches the source key's shape, but it is this item's main sign-error trap, so it is accepted."
+      }
+    }
+  ]
+}
