@@ -1,0 +1,1507 @@
+{
+  "batch": "2026-12-24-diagnostic1-ela-sets-5-7",
+  "description": "Diagnostic 1 (SHSAT, Grade 8 students seeking Grade 9 entry), ELA sets E5, E6 and E7, blueprint slots 28 to 46 (19 items). Three original passages: RC-P605 'Cutting the Pond' (literary nonfiction, a reflective memoir essay in the register of an early-1900s essay: a man looks back on the winter ice harvests of his boyhood and what their end meant), RC-P606 'What the Brook Carried Away' (informational, life and earth science study: the Hubbard Brook Ecosystem Study, its 1965 to 1966 Watershed 2 cutting experiment and the acid rain record), and RE-P601 'Mail Beneath the Streets' (student-style revising passage, 23 numbered sentences in 5 paragraphs, on New York City's pneumatic tube mail, 1897 to 1953). Items ELA-RC-628 to ELA-RC-640 and ELA-RE-601 to ELA-RE-606 in diagnostic order. Each item cites the slot's primary official source (Fall 2026 form and item, with Kenny Tan's older printing) and carries a close or loose label under RULES.md. Mix per blueprint: 2 medium (634, 601), 13 hard, 4 very hard (632, 633, 640, 606); 18 MC4 and 1 INDY-DND drag-to-box transition (slot 42). MC keys: A 3, B 5, C 5, D 5; the key is never the uniquely longest choice, and no key letter matches its cited source's key. Written by Claude (writer only). Provisional until independent review, Jed's spot check and a second team member's review. Not committed.",
+  "diagnostic": {
+    "form": "Diagnostic 1",
+    "subject": "ELA",
+    "slots": "28-46",
+    "sets": [
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "blueprint": "scratchpad blueprint/blueprint.md sections 3 and 6; slots.json slots 28 to 46",
+    "idNote": "IDs ELA-RC-628 to 640, ELA-RE-601 to 606 and passages RC-P605, RC-P606, RE-P601 were unused in content/ and src/data on 2026-12-24. ELA-RE-6xx and RE-P6xx follow the 600s Diagnostic 1 pattern of ELA-RC-601 to 627 (the bank's revising items use ELA-RE-101 to 120 and RE-P101 to 104). Later sets should start at ELA-RC-641 / ELA-RE-607 / RC-P607 / RE-P602 or coordinate.",
+    "dndNote": "ELA-RE-602 follows the official drag-to-box transition item: one inline box (beforeText '(18)', afterText the rest of sentence 18) and four transitions in the pool, with singlePlacement true, as in the existing revising-passage DnD items ELA-RE-108 and ELA-RE-114 and the inline zones of the math batches. Sentence 18 is printed in the passage without a transition, as the official passage prints its sentence 5.",
+    "sourceKeyNote": "Source keys used for the key-letter check (writer's solve, checked against the 2023-24 Form A answer key for D Set 3 items): C 2-1 C, C 3-7 C, C 2-3 A, A 5-6 A (confirmed in the Form A booklet), B 1-7 A, D 3-4 C, D 1-2 D, D 1-3 C, B 5-5 C, D 3-6 C, D 3-5 A, D 3-2 D, C 6-9 C, A 7-1 A, A 7-2 'Unfortunately,' (fourth in the pool), D 7-2 B, D 6-2 D, D 7-4 D, D 7-6 B."
+  },
+  "passageMetrics": {
+    "method": "Measured by script with textstat 0.7.3 (lexicon_count, sentence_count, flesch_kincaid_grade, dale_chall) and the vowel-group syllable heuristic used in the blueprint's levels.py, on the numbered paragraphs only with paragraph numbers removed (RC-P605 and RC-P606; the E5 intro note and title are excluded), and on the sentences of RE-P601 with the sentence numbers removed. Official comparators measured the same way from the Fall 2026 explanation booklets.",
+    "RC_P605": {
+      "target": "900-1,000 words, FK about 10 (blueprint E5)",
+      "numberedParagraphWords": 995,
+      "fkTextstat": 10.5,
+      "fkHeuristic": 11.5,
+      "daleChall": 7.29,
+      "sentences": 36,
+      "paragraphs": 9
+    },
+    "RC_P606": {
+      "target": "850-950 words, FK 11-12 (coordinator; blueprint decision 4 says grade 10 to 11)",
+      "numberedParagraphWords": 950,
+      "fkTextstat": 11.1,
+      "daleChall": 8.63,
+      "sentences": 41,
+      "paragraphs": 11,
+      "fkHeuristic": 12.0
+    },
+    "RE_P601": {
+      "target": "420-470 words, 22-24 numbered sentences, 4-5 paragraphs, grade 8-9",
+      "words": 449,
+      "numberedSentences": 23,
+      "paragraphs": 5,
+      "fkTextstat": 8.5,
+      "fkHeuristic": 9.8,
+      "daleChall": 7.45
+    },
+    "officialComparison": "Fall C Set 2 (Brooke essay) 973 words, FK 9.2 textstat; Fall C Set 3 (Zitkala-Sa memoir) 880 words, FK 8.6; Fall D Set 7 revising passage 370 words, FK 10.1; informational comparators from the Sets 1-2 batch: Fall D Set 1 12.8, Fall A Set 4 8.7. RC-P605 is as long as the official literary essays and about one grade above them; RC-P606 matches the E1 and E4 passages (11.1, 11.2); RE-P601 is at the top of the official revising length range and inside the grade 8-9 target."
+  },
+  "reviewStatusValues": {
+    "provisional": "Written and validated; awaiting independent review, Jed's spot check, and a second team member's review. Tutor-only Provisional badge in the app.",
+    "final": "Also reviewed by a second team member. Badge removed."
+  },
+  "factCheck": [
+    "Checked 2026-12-24 by the writer (Claude) with live web searches (result summaries; a direct fetch of en.wikipedia.org was blocked by this session's network). The independent reviewer must re-check each claim live. All three passages are original DrillMaster writing; no sentence is taken from any source, and no real person is quoted. Topic check: 'ice harvest', 'icehouse', 'Hubbard Brook', 'watershed', 'acid rain', 'nitrate', 'deforest', 'pneumatic' and 'post office' appear in none of the 20 official tests (stuy texts and Fall 2026 booklets) and in no bank passage (content/ and src/data). The blueprint's open question 2 tree-rings passage was dropped by decision 2 (it overlaps official tree-ring material); RC-P606 is not about tree rings and does not reuse it.",
+    "RC-P605 Cutting the Pond: the narrator, his family, the Pratt brothers, Mr. Hollis, the farm and the town are invented. Background only, stated generally: New England farms and towns cut pond ice in winter; snow was scraped off because it slows thickening and clouds the ice; a horse-drawn marker scored a grid and an ice plow deepened the grooves; blocks were sawed and floated along open channels to shore; icehouses were insulated with sawdust; manufactured ice and later mechanical refrigeration replaced natural ice in the early 1900s (Billings Farm 'The Winter Crop: Harvesting Ice'; New Hampshire Magazine 'The Winter Crop'; Farm Collector 'Ice Harvesting in the 19th Century' and 'The Coldest Harvest'; mass.gov Quabbin Reservoir kiosk poster 'Historic Ice Harvesting'; Christian Science Monitor 2003 'How they used to save winter for summer'; Wikipedia 'Ice trade', via search summaries). The father's 10-inch and 14-inch thresholds are a character's judgment, not a stated standard.",
+    "RC-P606 What the Brook Carried Away. Hubbard Brook Experimental Forest, White Mountains, New Hampshire, established by the U.S. Forest Service in 1955; Hubbard Brook Ecosystem Study begun in 1963 by F. Herbert Bormann and Gene Likens (Dartmouth), Robert Pierce (Forest Service) and Noye Johnson (geologist), using the small-watershed approach of comparing inputs in rain and snow with stream outputs (Likens, 2003 Blue Planet Prize essay, af-info.or.jp; Wikipedia 'Hubbard Brook Experimental Forest' via search; USDA Forest Service Hubbard Brook page). Relatively watertight bedrock, so water leaves only by stream discharge or evapotranspiration; V-notch weirs gauge the streams (hubbardbrook.org online book, Hydrology chapter; ESA TIEE teaching resource 'impermeable bedrock'). Weekly sampling since 1963 (HBWatER dataset description via search). Undisturbed forest retains nitrogen (Likens et al. 1970; general HBES summaries; hedged as 'comparatively little'). Watershed 2: 15.6 ha (about 39 acres), all vegetation cut November 18 to December 31, 1965, nothing removed, herbicides to suppress regrowth (sources differ on start date and length; cutting ran from November 18 to December 31, 1965, so the passage says 'In late 1965'; it says 'For the next three summers' for the herbicide treatment, matching the Hubbard Brook Watershed 2 page's 'three years of devegetation' and the Cary Institute worksheet); Watershed 6 the undisturbed reference (hubbardbrook.org 'Watershed 2'; Likens, Bormann, Johnson, Fisher and Pierce 1970, Ecological Monographs 40, abstract via agris.fao.org and osti.gov 6502139). Results: annual streamflow up 39 to 40 percent the first year (paper 39 percent; Watershed 2 page 40 percent; the passage says 'about 40 percent more water than expected', the expected value coming from the pre-cut calibration); nitrate 41-fold the undisturbed level the first year and 56-fold the second, exceeding drinking-water health levels almost continuously (passage: 'roughly forty times', 'higher still', 'often exceeding'); calcium, magnesium, potassium and sodium rose; stream hydrogen ion up about 5-fold (pH 5.1 to 4.3), so 'more acidic' (1970 abstract). Cause: altered nitrogen cycle, nitrification with no uptake by plants (1970 abstract; the passage hedges 'possibly faster than before'). Acid rain: first samples in 1963 very acidic (pH 3.7 for the first sample in one source, about 4.1 average in another; passage 'a pH near 4, many times more acidic than rain falling through clean air'); linked to sulfur and nitrogen oxides from burning fossil fuels upwind; Likens and Bormann, Science, 1974, 'Acid Rain: A Serious Regional Environmental Problem' (USDA Forest Service NRS article 'Cleaning the air: Hubbard Brook's legacy in the fight against acid rain'; Science History Institute 'Whatever Happened to Acid Rain?'; Cary Institute 'Acid rain'). 'More than six decades' from 1963 to 2026 (arithmetic). Paragraph 2's added sentence (minerals dissolved in water cannot leave through the air, so they depart almost entirely by the stream) follows from the input-output method: evapotranspiration removes water but not dissolved solutes, so stream export is the measured output of dissolved minerals (hubbardbrook.org Hydrology chapter; ESA TIEE input/output description).",
+    "RE-P601 Mail Beneath the Streets. New York pneumatic tube mail ran 1897 to 1953, about 27 miles of tubes linking 22 post offices in Manhattan and the General Post Office in Brooklyn; canisters moved at about 35 mph (one source says 30) and held several hundred letters (500 in one Smithsonian source, 600 in another and in Wikipedia; the passage and item ELA-RE-603's key say 'several hundred'); Brooklyn link halted April 1950 for repairs and never restored; rest of the system suspended in 1953 as too expensive and not resumed; the tubes were owned by a private company and leased by the Post Office; the Post Office began replacing horse-drawn wagons with motor vehicles by about 1918; one account gives a 40-minute wagon route cut to 7 minutes (passage: 'According to one account'); the system carried many thousands of letters a day at its peak (one source gives 95,000; the passage says 'many thousands'); some tubes remain underground (Smithsonian National Postal Museum 'Pneumatic Tube Mail'; Smithsonian Magazine 'When a Labyrinth of Pneumatic Tubes Shuttled Mail Beneath the Streets of New York City'; USPS 'Pneumatic Tubes' history PDF; Wikipedia 'Pneumatic tube mail in New York City'; The Real Deal 2015 'A look at what's left of NYC's pneumatic tubes', all via search summaries). Sentence 9: the New York Public Library's main building used pneumatic tubes to send book requests from the reading room to the stacks (Atlas Obscura 'Pneumatic System of the New York Public Library'). Distractor sentences in ELA-RE-601 and ELA-RE-603 that are not in the passage: the 1890s planning of the first subway (Rapid Transit Commission planning in the 1890s; the subway opened in 1904), messenger boys carrying urgent letters, and hospital pneumatic tubes are general knowledge and are wrong answers for reasons of organization, not of fact."
+  ],
+  "passages": [
+    {
+      "id": "RC-P605",
+      "title": "Cutting the Pond",
+      "sourceMeta": "Original DrillMaster passage (literary nonfiction: a reflective memoir essay written in the register of an early-1900s essay), written by Claude for Diagnostic 1 Set E5. The narrator, his family, the neighbors and the farm are invented; background facts about ice harvesting are in this batch's factCheck notes.",
+      "body": "Before electric refrigerators were common, many farm families in the northern United States cut ice from frozen ponds each winter and stored it for use in the summer. In this essay, the writer looks back on the ice harvests of his boyhood on a New England farm.\n\nCutting the Pond\n\n1 Every January of my boyhood, when the cold had lasted long enough to make the pond trustworthy, my father would walk out upon it with an auger and bore a hole near the middle. He would kneel, measure the ice with a notched stick, and frown at it as a doctor frowns at a thermometer. Ten inches would not do; fourteen would do very well. When at last he stood and nodded toward the barn, we understood that the harvest had begun, and that for the next week nobody on our farm would be entirely warm.\n\n2 The neighbors arrived the following morning, for no family could cut a pond alone. The Pratt brothers brought their team, and old Mr. Hollis brought the long saws that he kept greased in his shed all year for this single purpose and no other. First the snow had to be scraped away, since snow lying on the ice prevents it from thickening and spoils its clearness. Then a horse dragged the marker across the bare surface, and after it the plow, deepening the grooves with every pass, until the whole pond was laid out in squares like the floor of some enormous kitchen; only then did the men take up the saws.\n\n3 I was eleven the first year I was permitted to help, and I remember being disappointed at how little the work resembled what I had imagined, for I had pictured something swift and daring, and it proved instead to be slow, wet, and endlessly repeated. The men sawed along the grooves, a stroke and a breath, a stroke and a breath, and the ice surrendered each block reluctantly, as if it had grown attached to the pond. We boys pushed the freed cakes along a channel of open water with long poles, guiding them toward the shore, where the horses waited to drag them up the wooden ramp. By noon my mittens were frozen stiff, and my hands inside them had ceased reporting to me altogether.\n\n4 There was danger, too, for the open channel widened as the day went on, and its edges grew treacherous where the water had worked beneath them. Once I saw Mr. Hollis step back from his saw onto just such a rim, and in an instant he was in the pond to his waist, though the Pratt brothers had hauled him out before I fairly understood what had happened. He stood on the ice with water streaming from his coat, remarked only that the pond was colder than he remembered, and walked to the house to change. Within the hour he was sawing again, and nobody made a story of it at supper. Still, I noticed that my father moved me to the shore end of the channel for the remainder of the week.\n\n5 The icehouse stood behind our barn, a windowless building whose double walls were packed with sawdust. As the blocks came in, the men stacked them in close rows, leaving a narrow space next to the walls, and they shoveled more sawdust into every crevice and over every layer, so that the finished pile, buried and dark, looked like nothing at all. Yet my mother called the icehouse our summer cellar, and she guarded its door as carefully as any banker guards a vault, for whatever lay inside had to last until the first frost of autumn.\n\n6 All summer we drew upon that store: every morning someone dug out a block, rinsed the sawdust from it, and carried it to the icebox in the kitchen, where it kept the milk sweet and the butter firm through the most oppressive weather. On the hottest afternoons of August my mother would chip a little into a pitcher of water, and we drank it on the porch while the fields shimmered in the heat. I do not believe I ever lifted that cold glass without remembering, for a moment, the stiff mittens and the gray January light. The comfort of July, I came gradually to understand, had been cut out of the pond in winter by weary men with wet sleeves.\n\n7 The ice company came to our town when I was nineteen and built a plant beside the railroad tracks, where enormous machines froze water in steel cans day and night, regardless of the weather, and its wagon was soon calling at every door twice a week. Within a few years most of our neighbors had abandoned their ponds. My father held out longer than the rest, partly from habit and partly, I suspect, from pride, but eventually he too paid for his ice like everyone else, and the icehouse became a shed for tools while the saws were left to rust.\n\n8 That was nearly forty years ago, and I have had time to consider what was lost and what was not. I will not pretend that I miss the cold, or the danger, or the ache that settled in my shoulders for a week after every harvest. The manufactured ice was cleaner, it arrived without a single frozen finger, and any sensible man would have made the exchange my father made. Yet I notice that my grandchildren, who take their ice from a humming box in the kitchen, have no notion of where cold comes from; to them it is simply there, like daylight. To us it was a crop, planted by the winter and gathered by our own hands, and we knew to the last block how much of it we possessed.\n\n9 Occasionally, on a still morning in January, I walk down to the old pond and study the ice, and I find that I still judge it as my father did, estimating its thickness and imagining the grooves running across it. Then I return to the house, where the refrigerator hums, and I am grateful for it; but I do not take the hum for granted, as I suspect I would if I had never sawed a block myself."
+    },
+    {
+      "id": "RC-P606",
+      "title": "What the Brook Carried Away",
+      "sourceMeta": "Original DrillMaster passage (informational, life and earth science study: the Hubbard Brook Ecosystem Study, its Watershed 2 experiment and the acid rain record), written by Claude for Diagnostic 1 Set E6. Real-world facts and sources are in this batch's factCheck notes.",
+      "body": "1 In 1963, a small group of scientists began a study in the White Mountains of New Hampshire that, in one form or another, continues today. Their laboratory was the Hubbard Brook Experimental Forest, a stretch of hardwood forest that the United States Forest Service had set aside for research in 1955. Their central question sounded simple: what happens to the water and the dissolved minerals that enter a forest, and how much of each does the forest retain? Answering it, however, required a method for accounting for an entire landscape at once.\n\n2 The study's founders, the ecologists F. Herbert Bormann and Gene Likens of Dartmouth College, together with the Forest Service hydrologist Robert Pierce and the geologist Noye Johnson, decided to treat small valleys as their units of measurement. Each valley, or watershed, collects the rain and snow that fall on it and drains them through a single stream. Hubbard Brook offered an unusual advantage. Beneath its thin, stony soils lies bedrock that is nearly watertight, so very little water escapes by seeping downward. Water that falls on a watershed there has essentially two exits: it can return to the air, evaporating from the ground or passing out through the leaves of plants, or it can flow out through the stream. Minerals dissolved in the water cannot leave through the air, so they depart almost entirely by the stream.\n\n3 That geology made each watershed something like a household with a single door. At the mouth of each small stream, the researchers relied on a concrete dam with a V-shaped notch, called a weir, which allowed the flow of water to be measured precisely. Every week, workers collected samples of rain and snow and samples of stream water for chemical analysis. By comparing what arrived from the sky with what departed through the stream, the researchers could calculate a budget for each mineral nutrient: how much entered, how much left, and therefore how much the forest kept.\n\n4 The early budgets revealed that an undisturbed forest is remarkably thrifty, hoarding much of the nitrogen it receives and passing it among soil, roots, leaves, and fallen litter rather than letting it drain away. Nitrogen is one of the nutrients that plants need most and that forest soils often hold in short supply. It entered the forest dissolved in rain and snow, yet comparatively little of it left in the streams.\n\n5 Yet observations of a healthy forest, however careful, could not by themselves reveal which part of the system was doing the hoarding. Perhaps the living plants were responsible, or perhaps the soil simply bound nutrients regardless of what grew in it. To separate those possibilities, the team designed a bold experiment.\n\n6 In late 1965, every tree and shrub on one watershed, known as Watershed 2, was cut down across its roughly 39 acres. Nothing was hauled away; the trunks and branches were left lying where they fell, so that the soil would not be torn up by logging equipment. For the next three summers, herbicides were applied to prevent new plants from growing. Meanwhile, a neighboring watershed of similar size and slope, Watershed 6, was left untouched, so that the two streams could be compared side by side through the same seasons.\n\n7 The results were striking: in the first year after the cutting, the stream draining Watershed 2 carried about 40 percent more water than expected, because there were no longer leaves to return moisture to the air. The change in its chemistry was far greater, for the concentration of nitrate, a form of nitrogen, rose to roughly forty times its level in undisturbed streams, and in the second year it climbed higher still, often exceeding the level considered safe for drinking water. Losses of calcium, potassium, and other minerals increased as well, and the stream water became more acidic.\n\n8 The explanation lay in the soil, where, in an intact forest, roots absorb nitrate almost as quickly as soil microbes produce it from decaying leaves and wood. On Watershed 2, the microbes kept working, possibly faster than before in the sun-warmed ground, but nothing remained alive to absorb what they released. The nitrate, along with the minerals that accompanied it, washed downhill into the brook. Within a few years, the watershed lost nutrients that the forest had accumulated over many years, nutrients that new trees would need when they eventually grew back. The experiment demonstrated that the living plants, not the soil alone, held the forest's budget together.\n\n9 The weekly samples also produced a discovery that the founders had not set out to make. From the very first collections in 1963, the rain falling on Hubbard Brook proved far more acidic than the researchers expected, with a pH near 4, many times more acidic than rain falling through clean air. A single sample could have been a fluke, but sample after sample, season after season, told the same story.\n\n10 Because their record was continuous, Likens and Bormann could show that the acidity was persistent rather than accidental, and they linked it to sulfur and nitrogen pollution released by burning coal and oil, often hundreds of miles upwind. In 1974 they published their argument that acid rain was not a local curiosity but a serious problem across an entire region. Their measurements became important evidence in the long public debate over air pollution that followed.\n\n11 More than six decades after the first samples were taken, the weekly collections at Hubbard Brook continue. Each new bottle of stream water adds little on its own; taken together, however, the bottles form one of the longest unbroken records of their kind, a record that has repeatedly answered questions that no one thought to ask when it began."
+    },
+    {
+      "id": "RE-P601",
+      "title": "Mail Beneath the Streets",
+      "sourceMeta": "Original DrillMaster revising passage (student-style informational essay with numbered sentences, on New York City's pneumatic tube mail, 1897 to 1953), written by Claude for Diagnostic 1 Set E7. It contains the planned revising needs the set tests: no topic sentence in paragraph 1, a missing transition at sentence 18, a misplaced sentence 15, an off-focus sentence 9 and no concluding sentence. Real-world facts and sources are in this batch's factCheck notes.",
+      "body": "(1) Today, a message can cross New York City in less than a second. (2) In the 1890s, however, a letter mailed in one part of Manhattan could take hours to reach another part of the same island. (3) Most mail traveled in horse-drawn wagons that had to push through streets crowded with carriages, streetcars, delivery carts, and people on foot. (4) A single traffic jam could hold up hundreds of important business letters for an entire afternoon, and customers had no way of knowing when their mail would finally arrive.\n\n(5) The system used a network of iron tubes buried beneath the city's busiest streets. (6) Letters were packed into metal canisters that fit snugly inside the tubes. (7) Powerful air compressors in the post offices then pushed the canisters through the tubes at about 35 miles per hour. (8) When a canister arrived at the next station, a clerk lifted it out, opened it, and sorted the letters inside. (9) The New York Public Library also used pneumatic tubes, which sent readers' book requests from its main reading room to the shelves below. (10) Some of the letters then went out with carriers for delivery, while others were loaded into a new canister for the next part of their trip.\n\n(11) The tubes saved postal workers and their customers a great deal of time. (12) They also eased the crowding on the streets, since every canister that traveled underground meant less mail for the wagons above. (13) Over the years after the system opened in 1897, the network grew to about 27 miles of tubes, linking 22 post offices in Manhattan with the General Post Office in Brooklyn. (14) At their busiest, the tubes carried many thousands of letters every day, a load that kept clerks at every station busy from morning until night. (15) According to one account, a trip that took a mail wagon about 40 minutes took a canister only about 7.\n\n(16) The tubes were fast, but they were never cheap. (17) A private company owned them, and the Post Office had to pay that company rent for every mile of tube that it used, year after year. (18) Postal officials began to ask whether the tubes were really worth the price. (19) Meanwhile, the Post Office was starting to replace its slow horse-drawn wagons with motor trucks. (20) A truck could carry far more mail than a canister, and unlike the tubes, it could travel to any address that a road could reach.\n\n(21) Service between Manhattan and Brooklyn stopped in 1950 for repairs and was never restored. (22) In 1953, the Post Office shut down the rest of the system, calling it too expensive to keep. (23) Some of the old tubes are said to remain under the streets today, empty and mostly forgotten."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ELA-RC-628",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-INF"
+      ],
+      "passageId": "RC-P605",
+      "stem": "In paragraph 1, the author says that his father would \"frown at it as a doctor frowns at a thermometer.\" What does this comparison suggest about the father?",
+      "solutionExplanation": "The comparison is to a doctor reading a thermometer, a person who studies a measurement closely because a decision depends on it. The sentences that follow show the father doing the same thing: \"Ten inches would not do; fourteen would do very well.\" Only after this judgment does he nod toward the barn and start the harvest. So the simile shows a careful, expert judgment on which the safety of the work depends.\n\nTutor tip: Ask the student what a doctor does with a thermometer reading (decides what to do next), then have them find the sentence in paragraph 1 where the father makes his decision.",
+      "commonTrap": "Students who read \"frown\" as displeasure choose the dislike choice. In the comparison, the frown is the look of someone concentrating on a measurement, not someone who dreads the work.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 2 Item 1",
+        "skill": "Explain the effect of a comparison in a quoted sentence of a literary nonfiction excerpt (what the comparison conveys about its subject in context).",
+        "olderPrinting": "2018-2019 Form B Item 26"
+      },
+      "matchType": "loose",
+      "originalityNote": "C 2-1 asks for the effect of a comparison in a quoted sentence of a literary essay. Same skill and steps (find what is compared, read the comparison against its context, name what it conveys). Loose: our stem quotes the phrase inside the question rather than as a separate excerpt, the comparison is a simile about a person's manner rather than a description of a landscape, and each distractor misreads our simile (a literal doctor, frown as dislike, the instrument as distrust of experience). The source's key idea (uniformity) and its key letter are not used.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 28,
+        "set": "E5",
+        "position": 28,
+        "difficulty": "hard",
+        "blueprintSkill": "R-FIG: meaning or effect of a comparison, simile, personification or image"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-628-a",
+          "label": "A",
+          "text": "He was worried that someone in the family had become ill during the long spell of cold weather.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This takes \"doctor\" literally. Nobody in the essay is sick; the father is studying the ice, and the comparison describes how he looks at it."
+        },
+        {
+          "id": "ELA-RC-628-b",
+          "label": "B",
+          "text": "He judged the ice with serious, practiced care, since its thickness decided whether work could begin.",
+          "isCorrect": true,
+          "explanation": "Correct. A doctor reads a thermometer to decide what must be done. The father reads his notched stick the same way: \"Ten inches would not do; fourteen would do very well,\" and only then does he nod toward the barn."
+        },
+        {
+          "id": "ELA-RC-628-c",
+          "label": "C",
+          "text": "He disliked the ice harvest and dreaded the long week of cold, tiring labor that it was sure to bring.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads the frown as unhappiness about the harvest. The frown belongs to the moment of measuring, and nothing in paragraph 1 shows that the father dislikes the work."
+        },
+        {
+          "id": "ELA-RC-628-d",
+          "label": "D",
+          "text": "He trusted measuring tools more than the knowledge he had gained from many winters on the pond.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The thermometer is part of the comparison, not a sign of distrust. In paragraph 9 the author still judges the ice \"as my father did, estimating its thickness,\" which shows the father's judgment was a practiced skill."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B. Same skill as C Set 2 Item 1 (effect of a comparison in context); source key C, ours B. Each distractor is one misreading of the simile (literal doctor, frown as dislike, instrument as distrust). Quotes verbatim. Hard is fair."
+      }
+    },
+    {
+      "id": "ELA-RC-629",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-MI"
+      ],
+      "passageId": "RC-P605",
+      "stem": "Read this sentence from paragraph 8.\n\nThat was nearly forty years ago, and I have had time to consider what was lost and what was not.\n\nWhat role does this sentence play in the organization of the essay?",
+      "solutionExplanation": "Paragraphs 1 to 7 narrate the harvests and their end. The sentence \"That was nearly forty years ago\" jumps to the present, and \"what was lost and what was not\" announces the reflection that follows: the author admits that the new ice was better, then names what his grandchildren no longer understand. The sentence is the hinge between the account of the past and the reflection on it.\n\nTutor tip: Have the student label each paragraph \"then\" or \"now.\" The sentence sits exactly where the labels change.",
+      "commonTrap": "Students who connect the sentence to the paragraph just before it choose the ice-company choice. That paragraph already told about the company; this sentence steps back from it.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 3 Item 7",
+        "skill": "Explain how a quoted sentence fits into the overall structure of a memoir excerpt.",
+        "olderPrinting": "2020-2021 Form B Item 49"
+      },
+      "matchType": "loose",
+      "originalityNote": "C 3-7 asks how one quoted sentence from a memoir fits the excerpt's overall structure. Same skill and steps (place the sentence in the sequence of the essay and name the shift it makes). Loose: our sentence turns the essay from past events to present reflection, while the source's sentence contrasts two parts of a day; the stem is reworded, and each distractor misplaces our sentence in our essay (the ice company, a return to the opening, regret for the father's choice). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 29,
+        "set": "E5",
+        "position": 29,
+        "difficulty": "hard",
+        "blueprintSkill": "R-SENT-FUNC: how a quoted sentence or paragraph fits the structure and develops ideas"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-629-a",
+          "label": "A",
+          "text": "It introduces the ice company as the cause that brought the harvests on the family's farm to an end at last.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The ice company and the end of the harvests are already described in paragraph 7. The sentence looks back on those events; it does not introduce them."
+        },
+        {
+          "id": "ELA-RC-629-b",
+          "label": "B",
+          "text": "It returns the essay to its opening scene, in which the father tests the thickness of the ice.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The essay does come back to the pond in paragraph 9, but this sentence does not describe the pond or the father's test. It looks back over forty years."
+        },
+        {
+          "id": "ELA-RC-629-c",
+          "label": "C",
+          "text": "It reveals that the author regrets his father's choice to stop cutting the pond and buy his ice.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The author says the opposite: \"any sensible man would have made the exchange my father made.\" What he weighs is what was lost, not whether the choice was wrong."
+        },
+        {
+          "id": "ELA-RC-629-d",
+          "label": "D",
+          "text": "It marks a turn from telling about the harvests and how they ended to reflecting on what their end meant.",
+          "isCorrect": true,
+          "explanation": "Correct. Paragraphs 1 to 7 tell what happened, ending with the icehouse turned into a tool shed. This sentence moves to the present (\"nearly forty years ago\") and announces the weighing of \"what was lost and what was not\" that fills paragraphs 8 and 9."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: D. Same skill as C Set 3 Item 7 (how a quoted sentence fits the overall structure); source key C, ours D. The sentence is the then/now hinge between paragraphs 1 to 7 and 8 to 9; each distractor misplaces it. Quotes verbatim."
+      }
+    },
+    {
+      "id": "ELA-RC-630",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV",
+        "RC-INF"
+      ],
+      "passageId": "RC-P605",
+      "stem": "The men who cut the ice tend to make light of the dangers of their work. Which sentence from the essay provides the strongest support for this idea?",
+      "solutionExplanation": "Making light of a danger means treating it as less serious than it is. After falling into the freezing pond, Mr. Hollis \"remarked only that the pond was colder than he remembered,\" an understatement, and he is back at work within the hour. The other sentences show that the danger was real, that the father guarded against it, or that the author admits it.\n\nTutor tip: Have the student test each choice with one question: does this sentence show someone's attitude toward the danger, and is that attitude casual?",
+      "commonTrap": "Students choose the sentence about Mr. Hollis falling in because it is the most dramatic moment of danger in the essay. That sentence shows the accident itself, not how the men treated it afterward.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 2 Item 3",
+        "skill": "Choose the sentence from a literary essay that best supports a stated idea.",
+        "olderPrinting": "2018-2019 Form B Item 28"
+      },
+      "matchType": "close",
+      "originalityNote": "C 2-3 asks which quoted sentence from a literary essay best supports a stated idea. Close: same structure (a stated idea and four quoted sentences with paragraph numbers), with our own idea (the men make light of danger) and four sentences from our essay. Each wrong sentence is on the topic of danger but supports a different idea. Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 30,
+        "set": "E5",
+        "position": 30,
+        "difficulty": "hard",
+        "blueprintSkill": "R-EVID: pick the sentence, detail or lines that best support a stated idea or claim"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-630-a",
+          "label": "A",
+          "text": "\"Once I saw Mr. Hollis step back from his saw onto just such a rim, and in an instant he was in the pond to his waist, though the Pratt brothers had hauled him out before I fairly understood what had happened.\" (paragraph 4)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence shows the accident itself and how quickly the men acted. It says nothing about how anyone spoke of the danger afterward."
+        },
+        {
+          "id": "ELA-RC-630-b",
+          "label": "B",
+          "text": "\"Still, I noticed that my father moved me to the shore end of the channel for the remainder of the week.\" (paragraph 4)",
+          "isCorrect": false,
+          "explanation": "Incorrect. The father quietly takes the danger seriously by moving his son to safety. This shows caution, not that the danger is treated lightly."
+        },
+        {
+          "id": "ELA-RC-630-c",
+          "label": "C",
+          "text": "\"He stood on the ice with water streaming from his coat, remarked only that the pond was colder than he remembered, and walked to the house to change.\" (paragraph 4)",
+          "isCorrect": true,
+          "explanation": "Correct. Mr. Hollis has just fallen into the pond to his waist, yet he \"remarked only\" that it was cold, a joking understatement, and goes off to change as if nothing serious had happened."
+        },
+        {
+          "id": "ELA-RC-630-d",
+          "label": "D",
+          "text": "\"I will not pretend that I miss the cold, or the danger, or the ache that settled in my shoulders for a week after every harvest.\" (paragraph 8)",
+          "isCorrect": false,
+          "explanation": "Incorrect. Here the grown author names the danger plainly as something he does not miss. He is being frank about it, not making light of it."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: C. Same skill as C Set 2 Item 3; source key A, ours C. Round 1: D's explanation said the author was not one of the working men, though he worked the harvest as a boy; clause removed. Quotes verbatim."
+      }
+    },
+    {
+      "id": "ELA-RC-631",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-INF"
+      ],
+      "passageId": "RC-P605",
+      "stem": "Paragraphs 5 and 6 describe how the family stored the ice and used it during the summer. How do these paragraphs help develop a central idea of the essay?",
+      "solutionExplanation": "Paragraph 5 shows the ice being buried in sawdust and guarded \"for whatever lay inside had to last until the first frost of autumn.\" Paragraph 6 shows what it bought: cold milk, firm butter and iced water in August. The author states the link himself: \"The comfort of July ... had been cut out of the pond in winter by weary men with wet sleeves.\" Together the paragraphs develop the idea that summer's ease was earned by winter's labor, which returns in paragraph 8, where the ice is a crop \"gathered by our own hands.\"\n\nTutor tip: Ask the student to find the last sentence of paragraph 6 and say in their own words how July and January are connected.",
+      "commonTrap": "Students who focus on the vivid banker comparison choose the choice about the mother. The comparison shows how valuable the ice was, not that she was more careful than the father.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 5 Item 6",
+        "skill": "Explain how the details in a group of paragraphs of a literary nonfiction excerpt help convey a central idea.",
+        "olderPrinting": "2019-2020 Form B Item 34"
+      },
+      "matchType": "loose",
+      "originalityNote": "A 5-6 asks how the details in a stated group of paragraphs of a 1914 literary nonfiction excerpt convey a central idea. Same skill and steps (gather the details in the stated paragraphs, then connect them to an idea that runs through the whole essay). Loose: our stem names what the paragraphs describe and asks what they contribute; the details are about storing and using ice rather than an action scene, and the distractors misread our paragraphs (the mother versus the father, storing as the dangerous part, a preference for summer). Our key idea and key position differ from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 31,
+        "set": "E5",
+        "position": 31,
+        "difficulty": "hard",
+        "blueprintSkill": "R-CI-PART: how a paragraph, section, set of details or lines conveys or develops a central idea"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-631-a",
+          "label": "A",
+          "text": "They indicate that the family preferred summer to winter because the winter work was so cold and unpleasant.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The paragraphs connect summer comfort to winter work; they do not rank the seasons. The author never says the family preferred one season to the other."
+        },
+        {
+          "id": "ELA-RC-631-b",
+          "label": "B",
+          "text": "They suggest that the author's mother managed the farm's supplies more carefully than his father did.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The mother guards the icehouse door \"as carefully as any banker guards a vault,\" but the essay never compares her care with the father's. The father is shown judging the ice with great care in paragraph 1."
+        },
+        {
+          "id": "ELA-RC-631-c",
+          "label": "C",
+          "text": "They show that the family had more ice than it needed and could use it freely all summer long.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The ice was scarce, not plentiful: whatever lay inside \"had to last until the first frost of autumn,\" the mother guarded the icehouse door \"as carefully as any banker guards a vault,\" and on the hottest afternoons she chipped only \"a little\" into the pitcher."
+        },
+        {
+          "id": "ELA-RC-631-d",
+          "label": "D",
+          "text": "They show that the ease of summer depended on hard labor that had been done months earlier, in the cold.",
+          "isCorrect": true,
+          "explanation": "Correct. The ice kept \"the milk sweet and the butter firm,\" and the cold glass on the porch reminds the author of \"the stiff mittens and the gray January light.\" Paragraph 6 ends by saying that \"The comfort of July\" had been \"cut out of the pond in winter.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: D. Same skill as A Set 5 Item 6; source key A (confirmed in the Form A booklet). Round 1: key was A, matching the source, and choice C mirrored the source's danger distractor. Choices A and D swapped (key now D); C replaced with a plentiful-ice misreading contradicted by paragraphs 5 and 6."
+      }
+    },
+    {
+      "id": "ELA-RC-632",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-ANL",
+        "RC-TXT"
+      ],
+      "passageId": "RC-P605",
+      "stem": "Which choice best describes the main technique the author uses to show his view of the end of the ice harvests?",
+      "solutionExplanation": "The author's view is mixed: the change was sensible, but it cost an understanding. He conveys it by balancing two kinds of statements. He admits the hardships plainly (\"I will not pretend that I miss the cold\") and accepts the trade, then turns with \"Yet\" to what was lost, since his grandchildren have \"no notion of where cold comes from.\" The final paragraph repeats the balance: he is \"grateful\" for the refrigerator but does not \"take the hum for granted.\"\n\nTutor tip: Have the student find the word \"Yet\" in paragraph 8 and the word \"but\" in paragraph 9, and explain what is on each side of each word.",
+      "commonTrap": "Students who notice that the author calls the new ice better choose the praise choice. They stop before the \"Yet\" sentence that shows what he thinks was lost.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 1 Item 7",
+        "skill": "Identify the main way an author conveys his point of view throughout an excerpt.",
+        "olderPrinting": "2024-2025 Form B Item 57"
+      },
+      "matchType": "loose",
+      "originalityNote": "B 1-7 asks how the author mainly conveys his point of view across a whole excerpt, with four methods as choices. Same skill and steps (find the author's view, then identify the technique that carries it through the essay rather than in one paragraph). Loose: our stem is a direct question about one subject (the end of the harvests) and our essay is a memoir, not a nature essay; each distractor names a technique or claim that our essay uses only once or contradicts. Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 32,
+        "set": "E5",
+        "position": 32,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-AUTH-POV: how the author (or narrator) conveys a point of view or perspective"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-632-a",
+          "label": "A",
+          "text": "Listing the steps of the harvest in careful order so that readers can judge its worth for themselves",
+          "isCorrect": false,
+          "explanation": "Incorrect. The steps of the harvest appear in paragraphs 2 and 3, but they describe the work rather than express the author's view of its end. The author gives his own judgment directly in paragraphs 8 and 9."
+        },
+        {
+          "id": "ELA-RC-632-b",
+          "label": "B",
+          "text": "Praising the ice company's machines as a clear improvement that left nothing of real value behind",
+          "isCorrect": false,
+          "explanation": "Incorrect. The author grants that the manufactured ice was cleaner, but he then says his grandchildren \"have no notion of where cold comes from,\" so something of value was lost."
+        },
+        {
+          "id": "ELA-RC-632-c",
+          "label": "C",
+          "text": "Pairing frank admissions of the work's hardships with regret that later people take cold for granted",
+          "isCorrect": true,
+          "explanation": "Correct. He will \"not pretend\" to miss \"the cold, or the danger, or the ache,\" and he calls the trade sensible, yet he notes that his grandchildren think cold is \"simply there, like daylight,\" while he does not \"take the hum for granted.\""
+        },
+        {
+          "id": "ELA-RC-632-d",
+          "label": "D",
+          "text": "Contrasting his father's stubborn pride with the neighbors' quick acceptance of the ice company",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 7 mentions the father's pride in one sentence, but that contrast is a detail of the story, not the way the author conveys his own view of what the change meant."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: C. Same skill as B Set 1 Item 7; source key A, ours C. Round 1: stem copied the source frame ('conveys his point of view mainly by'); reworded, and choices no longer start with 'by'. Very hard is fair."
+      }
+    },
+    {
+      "id": "ELA-RC-633",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-INF"
+      ],
+      "passageId": "RC-P605",
+      "stem": "In paragraph 8, why does the author most likely describe the ice as \"a crop\"?",
+      "solutionExplanation": "The word comes right after the author describes his grandchildren, to whom cold is \"simply there, like daylight.\" Calling the ice \"a crop, planted by the winter and gathered by our own hands\" presents it as something that had to be raised and harvested through work, and \"we knew to the last block how much of it we possessed\" adds the careful planning that came with it. The word sets up the contrast at the center of the paragraph.\n\nTutor tip: Ask the student what a farmer must do to get a crop, then have them find the sentence just before \"crop\" and explain how it differs.",
+      "commonTrap": "Students who think of farm crops as something sold choose the money choice. The essay shows the ice being stored for the family's own icebox, never sold.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 4",
+        "skill": "Explain why the author uses one specific word in a paragraph.",
+        "olderPrinting": "2023-2024 Form A Item 55"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 3-4 asks why the author uses one quoted word in a stated paragraph. Same skill and steps (read the word in its sentence, connect it to the ideas around it, and name its purpose). Loose: our word is a metaphor (\"crop\") in a memoir, not a verb of speech in a science article; the stem is a direct why-question, and each distractor misreads \"crop\" on our page (selling it, a less healthy product, a ranking of farm work). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 33,
+        "set": "E5",
+        "position": 33,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-PURPOSE: why the author includes a detail, quotation or word"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-633-a",
+          "label": "A",
+          "text": "to suggest that the family earned money each winter by selling the blocks of ice that they cut",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"crop\" as a cash crop. The essay never mentions selling ice; the family stored it for its own use, and later the father \"paid for his ice like everyone else.\""
+        },
+        {
+          "id": "ELA-RC-633-b",
+          "label": "B",
+          "text": "to stress that the family earned its supply of cold through its own seasonal labor",
+          "isCorrect": true,
+          "explanation": "Correct. A crop is grown and harvested. The author says the ice was \"planted by the winter and gathered by our own hands,\" which contrasts with the grandchildren, to whom cold is \"simply there, like daylight.\""
+        },
+        {
+          "id": "ELA-RC-633-c",
+          "label": "C",
+          "text": "to show that the author's father valued the ice harvest more than any of his other work on the farm",
+          "isCorrect": false,
+          "explanation": "Incorrect. The essay never compares the ice harvest with the farm's other work, so this ranking is unsupported."
+        },
+        {
+          "id": "ELA-RC-633-d",
+          "label": "D",
+          "text": "to argue that natural ice from the pond was healthier than the ice made by the company's machines",
+          "isCorrect": false,
+          "explanation": "Incorrect. The author says the opposite about quality: \"The manufactured ice was cleaner.\" The word \"crop\" is about how the ice was obtained, not about its purity."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: B. Same skill as D Set 3 Item 4; source key C, ours B. Round 1: the key lifted 'simply there' from the preceding sentence; reworded so the purpose must be inferred. Very hard is now fair."
+      }
+    },
+    {
+      "id": "ELA-RC-634",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-MI",
+        "RC-INF"
+      ],
+      "passageId": "RC-P606",
+      "stem": "The Watershed 2 experiment is described in paragraphs 6 and 7. Which central idea does this account help develop?",
+      "solutionExplanation": "Paragraph 6 describes the experiment: every plant on Watershed 2 was cut and kept from regrowing, while Watershed 6 was left alone for comparison. Paragraph 7 gives the results: more water, about forty times as much nitrate, and greater losses of other minerals. With the plants gone, the nutrients left. The details develop the passage's central idea, which paragraph 8 states: \"the living plants, not the soil alone, held the forest's budget together.\"\n\nTutor tip: Have the student say in one sentence what was removed and what changed. The answer to the question is the connection between those two things.",
+      "commonTrap": "Students who remember that the soil was protected choose the soil choice. The soil was protected on purpose, so that any change could be blamed on the missing plants.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 1 Item 2",
+        "skill": "Explain how the details of an experiment described in a paragraph convey a central idea of an informational passage.",
+        "olderPrinting": "2019-2020 Form B Item 37"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 1-2 asks how the details of an experiment in one paragraph convey a central idea. Same skill and steps (read what the experiment did and found, then state the idea it supports). Loose: our stem names the experiment and asks which central idea its details develop; the experiment is a field study of a forest rather than a memory test, and each distractor misreads our paragraphs (soil damage, herbicides as the cause, evaporation reversed). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 34,
+        "set": "E6",
+        "position": 34,
+        "difficulty": "medium",
+        "blueprintSkill": "R-CI-PART: how a paragraph, section, set of details or lines conveys or develops a central idea"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-634-a",
+          "label": "A",
+          "text": "A forest's living plants are what keep its nutrients from washing away.",
+          "isCorrect": true,
+          "explanation": "Correct. Once every plant was cut and regrowth was stopped, the stream's nitrate rose to \"roughly forty times\" its usual level and other minerals were lost too. Removing the plants is what let the nutrients go."
+        },
+        {
+          "id": "ELA-RC-634-b",
+          "label": "B",
+          "text": "Cutting a forest changes its stream very little unless the soil itself is damaged.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The researchers kept the soil from being \"torn up by logging equipment,\" yet the stream still changed sharply. This choice reverses what the results show."
+        },
+        {
+          "id": "ELA-RC-634-c",
+          "label": "C",
+          "text": "The herbicides sprayed on the land, not the loss of trees, polluted the stream.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The herbicides were used only \"to prevent new plants from growing.\" The passage explains the nitrate by the absence of living roots, in paragraph 8."
+        },
+        {
+          "id": "ELA-RC-634-d",
+          "label": "D",
+          "text": "A forest sends more of its water into the air after it is cut than before.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reverses the result. The stream carried \"about 40 percent more water\" because there were \"no longer leaves to return moisture to the air.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: A. Same skill as D Set 1 Item 2 (how an experiment's details convey a central idea); source key D, ours A. Distractors reverse or misattribute the results (soil, herbicides, evaporation). Paragraph 8 states the idea. Medium is fair."
+      }
+    },
+    {
+      "id": "ELA-RC-635",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-MI"
+      ],
+      "passageId": "RC-P606",
+      "stem": "Read this sentence from paragraph 5.\n\nYet observations of a healthy forest, however careful, could not by themselves reveal which part of the system was doing the hoarding.\n\nHow does this sentence function in the structure of the passage?",
+      "solutionExplanation": "Paragraph 3 explains how the budgets were calculated, and paragraph 4 describes what they showed: an undisturbed forest keeps most of its nitrogen. The sentence begins with \"Yet\" and says what those observations could not show, which part of the forest does the keeping. Paragraph 5 then names two possibilities, and paragraph 6 describes the experiment that separates them. The sentence is the bridge from observation to experiment.\n\nTutor tip: Ask the student what question is left open by the sentence, then have them find the paragraph where the researchers try to answer it.",
+      "commonTrap": "Students read \"Yet\" and \"could not\" as criticism and choose the doubt choice. The sentence accepts the observations as careful and only marks what they could not explain.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 1 Item 3",
+        "skill": "Explain how a quoted sentence contributes to the structure and development of ideas in an informational passage.",
+        "olderPrinting": "2019-2020 Form B Item 40"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 1-3 asks how a quoted sentence contributes to the structure and development of ideas, with choices that relate it to earlier and later paragraphs. Same skill and steps (relate the sentence to the paragraphs before it and to what it sets up after it). Loose: our sentence names a limit of observation that leads into an experiment, while the source's sentence introduces a concern before a rebuttal; the stem is reworded, and each distractor misreads our sentence (doubt about the budgets, a personal disagreement, the acid rain section). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 35,
+        "set": "E6",
+        "position": 35,
+        "difficulty": "hard",
+        "blueprintSkill": "R-SENT-FUNC: how a quoted sentence or paragraph fits the structure and develops ideas"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-635-a",
+          "label": "A",
+          "text": "It casts doubt on the accuracy of the early nutrient budgets, which the later experiment proves to be wrong.",
+          "isCorrect": false,
+          "explanation": "Incorrect. \"However careful\" accepts that the observations were careful. The sentence questions what they could explain, not whether they were accurate, and the experiment never overturns the budgets."
+        },
+        {
+          "id": "ELA-RC-635-b",
+          "label": "B",
+          "text": "It points out a limit of the observations described in paragraphs 3 and 4, which leads to the experiment that follows.",
+          "isCorrect": true,
+          "explanation": "Correct. The budgets showed that the forest keeps its nitrogen but not which part keeps it. The next sentence names the two possibilities, and the last sentence of paragraph 5 announces the experiment designed \"To separate those possibilities,\" which paragraph 6 describes."
+        },
+        {
+          "id": "ELA-RC-635-c",
+          "label": "C",
+          "text": "It shifts the passage from a scientific account to a personal disagreement among the researchers about how the forest works.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The two \"perhaps\" possibilities in paragraph 5 are explanations the team set out to test, not opinions held by researchers who disagreed."
+        },
+        {
+          "id": "ELA-RC-635-d",
+          "label": "D",
+          "text": "It introduces the discovery about rain that the researchers made from their weekly samples.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The acid rain discovery comes in paragraphs 9 and 10. This sentence is about the nitrogen the forest keeps, the \"hoarding\" described in paragraph 4."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: B. Same skill as D Set 1 Item 3; source key C, ours B. Round 1: B's explanation put 'To separate those possibilities' in paragraph 6 (it ends paragraph 5), and the solution said paragraph 3 showed results; both fixed."
+      }
+    },
+    {
+      "id": "ELA-RC-636",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-VOC",
+        "RC-INF"
+      ],
+      "passageId": "RC-P606",
+      "stem": "Read this sentence from paragraph 4.\n\nThe early budgets revealed that an undisturbed forest is remarkably thrifty, hoarding much of the nitrogen it receives and passing it among soil, roots, leaves, and fallen litter rather than letting it drain away.\n\nTogether, what do the words \"thrifty\" and \"hoarding\" suggest about how an undisturbed forest treats nitrogen?",
+      "solutionExplanation": "Two steps are needed. First, both words describe how people treat something scarce and valuable: \"thrifty\" means wasting little, and \"hoarding\" means gathering and holding on. Second, the passage shows why that fits nitrogen: it is one of the nutrients plants need most, and forest soils \"often hold\" it \"in short supply.\" The sentence then shows the forest keeping it in use, passing it among soil, roots, leaves and litter \"rather than letting it drain away.\" Together the words suggest that the forest treats nitrogen as precious and keeps it circulating instead of losing it.\n\nTutor tip: Ask the student what kinds of things a thrifty person saves, then have them find the sentence in paragraph 4 that says why nitrogen is worth saving.",
+      "commonTrap": "Students who know that hoarders keep things out of use choose the locked-away choice. The same sentence says the nitrogen keeps moving among soil, roots and leaves.",
+      "pearsonSource": {
+        "form": "B",
+        "item": "Passage Set 5 Item 5",
+        "skill": "Explain the idea that two specific words in a quoted sentence convey in an informational passage.",
+        "olderPrinting": "2020-2021 Form B Item 31"
+      },
+      "matchType": "close",
+      "originalityNote": "B 5-5 asks what idea two named words in a quoted sentence convey. Close: same structure (one quoted sentence, two named words, four ideas), with our own sentence and words (\"thrifty\" and \"hoarding\" about a forest's nutrients). The stem is reworded, the idea differs from the source's, and each distractor misreads one of our words (thrift as poverty, hoarding as locking away for good, a shift of subject to the researchers). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 36,
+        "set": "E6",
+        "position": 36,
+        "difficulty": "hard",
+        "blueprintSkill": "R-WORD-EFFECT: effect of specific words or phrases on tone, mood or meaning"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-636-a",
+          "label": "A",
+          "text": "It grows slowly because its soils hold too little nitrogen for its trees and other plants.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This reads \"thrifty\" as poor. The passage says soils \"often hold\" nitrogen \"in short supply,\" but the words describe how well the forest keeps what it gets, not slow growth."
+        },
+        {
+          "id": "ELA-RC-636-b",
+          "label": "B",
+          "text": "It surprised the researchers by receiving much more nitrogen in its rain and snow than expected.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The words describe what the forest does with nitrogen, not how much arrives. The passage reports no surprise about the amount of nitrogen in rain."
+        },
+        {
+          "id": "ELA-RC-636-c",
+          "label": "C",
+          "text": "It locks its nitrogen away for good, so that its own living plants can never make any use of it.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This takes \"hoarding\" too far. The same sentence says the forest keeps \"passing it among soil, roots, leaves, and fallen litter,\" so the nitrogen stays in use."
+        },
+        {
+          "id": "ELA-RC-636-d",
+          "label": "D",
+          "text": "It treats nitrogen as scarce and valuable, so it keeps the nutrient in use instead of losing it.",
+          "isCorrect": true,
+          "explanation": "Correct. People are thrifty with, and hoard, what is scarce and worth keeping. Nitrogen is a nutrient that forest soils \"often hold in short supply,\" and the forest passes it among its parts \"rather than letting it drain away,\" so the nutrient stays in use."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 2,
+        "notes": "Solved cold: D. Same skill as B Set 5 Item 5; source key C, ours D. Round 1: synonym pair with a definition-style key (medium) and a stem that copied the source frame. Key now combines both words with 'in short supply' context; stem reworded; key ties B and C for length. Hard is fair."
+      }
+    },
+    {
+      "id": "ELA-RC-637",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-INF",
+        "RC-ANL"
+      ],
+      "passageId": "RC-P606",
+      "stem": "Over the years of the experiment, what was the most significant result of the loss of plants for the soil of Watershed 2?",
+      "solutionExplanation": "Follow the chain in paragraphs 7 and 8. With the plants gone, no roots absorbed the nitrate that microbes kept producing. The nitrate and other minerals washed into the brook, so the soil lost nutrients \"that the forest had accumulated over many years, nutrients that new trees would need when they eventually grew back.\" That loss is the lasting result for the soil.\n\nTutor tip: Have the student draw the chain as boxes and arrows (plants gone, nitrate not absorbed, nitrate washes away) and point to the last box.",
+      "commonTrap": "Students who find the sentence about microbes producing nitrate choose the build-up choice. That is a middle step; the next sentence says the nitrate washed away.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 6",
+        "skill": "Identify how a change most affected something over time in an informational passage (the eventual effect of a chain of causes, not an intermediate step).",
+        "olderPrinting": "2023-2024 Form A Item 57"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 3-6 asks how a change most affected a population over time; its key is the end of a cause chain and one distractor is an intermediate step. Same skill and steps (trace the chain from cause to the effect that lasts, and reject a step partway along it). Loose: our chain is plants removed, nitrate produced with nothing to absorb it, nutrients washed out, soil left poorer; the stem is reworded, and the distractors misread our paragraphs (logging damage, microbes stopping, nitrate building up). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 37,
+        "set": "E6",
+        "position": 37,
+        "difficulty": "hard",
+        "blueprintSkill": "R-CAUSE: cause and effect between events or ideas (how X influenced Y)"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-637-a",
+          "label": "A",
+          "text": "The soil lost nutrients that had built up over many years and that new trees would later need.",
+          "isCorrect": true,
+          "explanation": "Correct. With \"nothing remained alive to absorb\" the nitrate, it and other minerals \"washed downhill into the brook,\" so the watershed \"lost nutrients that the forest had accumulated over many years, nutrients that new trees would need.\""
+        },
+        {
+          "id": "ELA-RC-637-b",
+          "label": "B",
+          "text": "The soil was packed down and torn up by the heavy machines used to remove the trees.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Nothing was hauled away, and the trees were left where they fell \"so that the soil would not be torn up by logging equipment.\""
+        },
+        {
+          "id": "ELA-RC-637-c",
+          "label": "C",
+          "text": "The soil produced more nitrate than before, and the nitrate collected in the ground.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This stops partway through the chain. The nitrate did not collect; it \"washed downhill into the brook,\" which is why the soil ended up poorer."
+        },
+        {
+          "id": "ELA-RC-637-d",
+          "label": "D",
+          "text": "The soil's microbes died once leaves stopped falling, so the decay of leaves and wood in the ground came to a halt.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage says the opposite: \"the microbes kept working, possibly faster than before in the sun-warmed ground.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: A. Same skill as D Set 3 Item 6; source key C, ours A. Round 1: the intermediate-step distractor sat at D, the same letter and role as the source's; C and D swapped."
+      }
+    },
+    {
+      "id": "ELA-RC-638",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-EV",
+        "RC-INF"
+      ],
+      "passageId": "RC-P606",
+      "stem": "The researchers designed their experiment so that any change in the stream could not simply be blamed on an unusual year. Which sentence from the passage best supports this idea?",
+      "solutionExplanation": "To rule out an unusual year, the researchers needed something to compare with that went through the same weather. Watershed 6, \"left untouched\" and compared \"through the same seasons,\" provides that. Any difference between the two streams then comes from the cutting, not from the weather.\n\nTutor tip: Ask the student how the researchers would know if the experiment had happened in a very rainy year. Then have them find the watershed that answers the question.",
+      "commonTrap": "Students choose the sentence about leaving the trees in place because it also explains a design choice. That choice protects the soil; it says nothing about an unusual year.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 5",
+        "skill": "Choose the sentence from an informational passage that best supports a stated idea about a study.",
+        "olderPrinting": "2023-2024 Form A Item 56"
+      },
+      "matchType": "close",
+      "originalityNote": "D 3-5 asks which quoted sentence best supports a stated idea, with four sentences from the passage as choices. Close: same structure, with our own idea (the design rules out an unusual year) and four sentences from our passage. The idea requires an inference about the purpose of a comparison watershed, and the strongest distractor supports a different design choice (protecting the soil). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 38,
+        "set": "E6",
+        "position": 38,
+        "difficulty": "hard",
+        "blueprintSkill": "R-EVID: pick the sentence, detail or lines that best support a stated idea or claim"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-638-a",
+          "label": "A",
+          "text": "\"By comparing what arrived from the sky with what departed through the stream, the researchers could calculate a budget for each mineral nutrient: how much entered, how much left, and therefore how much the forest kept.\" (paragraph 3)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence explains how a nutrient budget was calculated for any watershed. It does not show how the researchers ruled out an unusual year."
+        },
+        {
+          "id": "ELA-RC-638-b",
+          "label": "B",
+          "text": "\"Meanwhile, a neighboring watershed of similar size and slope, Watershed 6, was left untouched, so that the two streams could be compared side by side through the same seasons.\" (paragraph 6)",
+          "isCorrect": true,
+          "explanation": "Correct. An untouched watershed going through \"the same seasons\" shows what an ordinary stream did that year. If only the cut watershed changed, the weather cannot explain the change."
+        },
+        {
+          "id": "ELA-RC-638-c",
+          "label": "C",
+          "text": "\"Nothing was hauled away; the trunks and branches were left lying where they fell, so that the soil would not be torn up by logging equipment.\" (paragraph 6)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This design choice rules out a different explanation, damage to the soil. It does nothing to separate the effect of cutting from the effect of an unusual year."
+        },
+        {
+          "id": "ELA-RC-638-d",
+          "label": "D",
+          "text": "\"Because their record was continuous, Likens and Bormann could show that the acidity was persistent rather than accidental, and they linked it to sulfur and nitrogen pollution released by burning coal and oil, often hundreds of miles upwind.\" (paragraph 10)",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence is about the acid rain record, not the Watershed 2 experiment. Its phrase \"persistent rather than accidental\" sounds like the idea, but it describes a different finding."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B. Same skill as D Set 3 Item 5 (sentence that best supports a stated idea); source key A, ours B. The control watershed is the only choice that rules out an unusual year; C supports a different design choice and D a different finding. All four quotes verbatim with correct paragraph numbers."
+      }
+    },
+    {
+      "id": "ELA-RC-639",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-INF"
+      ],
+      "passageId": "RC-P606",
+      "stem": "What is the purpose of the information about the bedrock beneath Hubbard Brook in paragraph 2?",
+      "solutionExplanation": "Paragraph 2 says the bedrock is \"nearly watertight,\" so water has \"essentially two exits\": the air or the stream. Minerals cannot go with the water that returns to the air, so \"they depart almost entirely by the stream.\" Paragraph 3 builds on this (\"That geology made each watershed something like a household with a single door\") and explains that the weirs measured each stream and samples were analyzed for minerals. The bedrock details explain why measuring the stream was enough to calculate each mineral's budget.\n\nTutor tip: Have the student read the first sentence of paragraph 3 and explain what \"That geology\" refers to and why it matters for the minerals.",
+      "commonTrap": "Students who see the word \"dam\" in paragraph 3 think the dams held water in. The bedrock already did that; the weirs only measured the flow.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 3 Item 2",
+        "skill": "Explain why the author includes certain details in a paragraph of an informational passage.",
+        "olderPrinting": "2023-2024 Form A Item 53"
+      },
+      "matchType": "loose",
+      "originalityNote": "D 3-2 asks why the author includes certain details in a paragraph. Same skill and steps (find the details, then see what they make possible or explain later in the passage). Loose: our details are geological (watertight bedrock) and their purpose is to explain why a measurement method works, while the source's details are a conversation; the distractors misread our paragraph (thin soils, bedrock as the nutrient keeper, the weir's purpose). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 39,
+        "set": "E6",
+        "position": 39,
+        "difficulty": "hard",
+        "blueprintSkill": "R-PURPOSE: why the author includes a detail, quotation or word"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-639-a",
+          "label": "A",
+          "text": "to show that the forest's thin, stony soils could not hold enough water for trees to grow well",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage mentions \"thin, stony soils\" only to locate the bedrock. It never says the trees lacked water."
+        },
+        {
+          "id": "ELA-RC-639-b",
+          "label": "B",
+          "text": "to suggest that the bedrock, rather than the plants, kept nutrients from leaving the forest",
+          "isCorrect": false,
+          "explanation": "Incorrect. The bedrock keeps water from seeping down, but the experiment shows that \"the living plants, not the soil alone,\" held the nutrients."
+        },
+        {
+          "id": "ELA-RC-639-c",
+          "label": "C",
+          "text": "to explain why measuring each stream could account for nearly all the minerals leaving a watershed",
+          "isCorrect": true,
+          "explanation": "Correct. Because \"very little water escapes by seeping downward,\" water has \"essentially two exits,\" the air and the stream. Water that returns to the air leaves its dissolved minerals behind, so the stream is the minerals' only way out, and measuring it shows what each watershed lost."
+        },
+        {
+          "id": "ELA-RC-639-d",
+          "label": "D",
+          "text": "to explain why the researchers had to build concrete dams to stop water from escaping into the ground",
+          "isCorrect": false,
+          "explanation": "Incorrect. The bedrock already keeps water from seeping away. The weirs were built to measure the flow of each stream, not to hold water in."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: C. Same skill as D Set 3 Item 2; source key D, ours C. Round 1: key said the stream accounts for nearly all water leaving, contradicting the passage's two exits; key now says minerals, supported by the new paragraph 2 sentence and paragraph 3. Key not longest."
+      }
+    },
+    {
+      "id": "ELA-RC-640",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RC-TXT",
+        "RC-MI"
+      ],
+      "passageId": "RC-P606",
+      "stem": "Paragraphs 9 and 10 describe the discovery of acid rain at Hubbard Brook. Why is this section important to the passage as a whole?",
+      "solutionExplanation": "The passage is about what patient measurement can reveal. Paragraphs 9 and 10 show the weekly samples, collected to study the forest's budget, uncovering acid rain, and they stress that only a continuous record could show the acidity was \"persistent rather than accidental.\" The final paragraph draws the connection: the long record \"has repeatedly answered questions that no one thought to ask when it began.\" The acid rain section is the clearest example of that idea.\n\nTutor tip: Have the student read paragraph 11 first, then ask which earlier section is the best example of what it describes.",
+      "commonTrap": "Students who connect the acidic stream in paragraph 7 with the acid rain in paragraph 9 choose the cause choice. The passage gives a different cause for the stream's change: the plants were gone.",
+      "pearsonSource": {
+        "form": "C",
+        "item": "Passage Set 6 Item 9",
+        "skill": "Explain why a section of two paragraphs is important to an informational excerpt as a whole.",
+        "olderPrinting": "New Question"
+      },
+      "matchType": "loose",
+      "originalityNote": "C 6-9 asks how a two-paragraph discussion is important to the excerpt as a whole. Same skill and steps (find what the section says, then connect it to the idea that unites the whole passage). Loose: our section is a second discovery from a long record, while the source's section is about who developed a crop; the stem is reworded, and each distractor misreads the role of our section (a false cause link to Watershed 2, abandoning the forest work, a ranking of the two findings). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 40,
+        "set": "E6",
+        "position": 40,
+        "difficulty": "very hard",
+        "blueprintSkill": "R-SENT-FUNC: how a quoted sentence or paragraph fits the structure and develops ideas"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RC-640-a",
+          "label": "A",
+          "text": "It shows that acid rain falling on Watershed 2 caused the nutrient losses measured in the experiment.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage explains the losses by the missing plants: \"nothing remained alive to absorb\" the nitrate. It never links acid rain to the Watershed 2 results."
+        },
+        {
+          "id": "ELA-RC-640-b",
+          "label": "B",
+          "text": "It reveals that the researchers gave up studying the forest to focus on air pollution instead.",
+          "isCorrect": false,
+          "explanation": "Incorrect. Paragraph 11 says the weekly collections \"continue.\" Nothing suggests that the forest study was abandoned."
+        },
+        {
+          "id": "ELA-RC-640-c",
+          "label": "C",
+          "text": "It implies that the deforestation experiment mattered less than the founders believed at the time.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage never compares the importance of the two findings. It calls the experiment's results \"striking\" and presents acid rain as a second discovery, not a replacement."
+        },
+        {
+          "id": "ELA-RC-640-d",
+          "label": "D",
+          "text": "It shows that the long, steady record built to study the forest also exposed a problem no one sought.",
+          "isCorrect": true,
+          "explanation": "Correct. The acid rain finding came from \"The weekly samples,\" a discovery \"the founders had not set out to make,\" and only a \"continuous\" record could prove it. Paragraph 11 states the larger idea: the record \"has repeatedly answered questions that no one thought to ask when it began.\""
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: D. Same skill as C Set 6 Item 9 (why a two-paragraph section matters to the whole); source key C (confirmed in the Form C booklet; the batch's sourceKeyNote says B), ours D. A is a real trap (acidic stream in paragraph 7), and the passage gives a different cause. Very hard is acceptable."
+      }
+    },
+    {
+      "id": "ELA-RE-601",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-ORG"
+      ],
+      "passageId": "RE-P601",
+      "stem": "The writer wants to add a sentence at the end of the first paragraph (after sentence 4) to introduce the main topic of the passage. Which sentence best does this?",
+      "solutionExplanation": "The first paragraph describes a problem, slow mail in crowded streets, but never says what the passage is about. Paragraphs 2 to 5 are all about the underground tubes, and sentence 5 begins \"The system\" as if a system had already been named. The sentence that names the tube system and links it to the problem introduces the topic and makes sentence 5 clear.\n\nTutor tip: Have the student read sentence 5 aloud and ask which system it means. The best introduction answers that question.",
+      "commonTrap": "Students who choose the subway sentence notice that it fits the traffic problem. But the passage never discusses the subway, so it introduces the wrong topic.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 7 Item 1",
+        "skill": "Choose the sentence that should be added to the end of the first paragraph of a revising passage to introduce the topic of the passage.",
+        "olderPrinting": "2020-2021 Form A Item 11"
+      },
+      "matchType": "close",
+      "originalityNote": "A 7-1 asks which sentence added after the opening sentences of a revising passage best introduces its topic. Close: same structure (an opening paragraph that sets up a problem but never names the topic, four candidate sentences), with our own passage, a four-sentence opening, our own stem wording, and distractors drawn from our passage (a detail about wagons, the modern hook, a related but different city project). Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 41,
+        "set": "E7",
+        "position": 41,
+        "difficulty": "medium",
+        "blueprintSkill": "RV-INTRO: add or choose a sentence that introduces the topic or claim"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RE-601-a",
+          "label": "A",
+          "text": "Horse-drawn wagons were the most common way to carry mail through American cities at the time.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This adds another detail about the wagons described in sentence 3. It does not name the tubes, which the rest of the passage is about."
+        },
+        {
+          "id": "ELA-RE-601-b",
+          "label": "B",
+          "text": "Messages sent today travel far faster than any letter could, no matter how it was carried.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This returns to the modern messages in sentence 1, which only open the passage. The passage is about the tube system of the past."
+        },
+        {
+          "id": "ELA-RE-601-c",
+          "label": "C",
+          "text": "To solve this problem, New York's post offices began sending mail through tubes powered by air.",
+          "isCorrect": true,
+          "explanation": "Correct. It names the topic that paragraphs 2 to 5 develop, and its opening words tie it to the traffic delays in sentences 2 to 4. It also gives \"The system\" in sentence 5 something to refer to."
+        },
+        {
+          "id": "ELA-RE-601-d",
+          "label": "D",
+          "text": "Traffic in the 1890s was so heavy that city leaders were also starting to plan New York's first subway.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The subway is a different project. Nothing later in the passage is about the subway, so this sentence would point readers toward the wrong topic."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: C. Same skill as A Set 7 Item 1 (sentence that introduces the topic); source key A, ours C. Only C names the tube system that sentence 5 calls 'The system'. Medium is fair."
+      }
+    },
+    {
+      "id": "ELA-RE-602",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "INDY-DND",
+      "tags": [
+        "RE-ORG",
+        "RE-WC"
+      ],
+      "passageId": "RE-P601",
+      "stem": "Sentence 18 needs a transition that shows how it is connected to sentence 17. Which transition should begin sentence 18?",
+      "solutionExplanation": "Read sentences 17 and 18 together. Sentence 17 says the Post Office had to pay rent for every mile of tube, year after year. Sentence 18 says officials began to ask whether the tubes were worth the price. The rent is the reason for the question, so sentence 18 is a result of sentence 17, and \"Consequently,\" shows that relationship.\n\nTutor tip: Have the student join the two sentences with \"because\" (officials began to ask whether the tubes were worth it because the Post Office had to pay rent). If \"because\" works, a result transition fits.",
+      "commonTrap": "Students who read sentence 18 against sentence 16 (\"The tubes were fast\") choose \"Even so.\" The transition must connect sentence 18 to sentence 17, which gives the cost, not the speed.",
+      "pearsonSource": {
+        "form": "A",
+        "item": "Passage Set 7 Item 2",
+        "skill": "Drag the transition word or phrase that shows the relationship between two sentences of a revising passage into a box at the start of the second sentence (drag-to-box technology-enhanced item).",
+        "olderPrinting": "2025-2026 Form A Item 50"
+      },
+      "matchType": "close",
+      "originalityNote": "A 7-2 is a drag-to-box item: four transitions, one box at the start of a numbered sentence, and the student chooses the one that shows how it relates to the sentence before it. Close: same task and format, with our own sentence pair (a cost leads officials to question the tubes), our own stem wording, and four transitions that differ from the source's four. Our key is a cause-and-effect transition in the third pool position; each wrong transition names a relationship a student could wrongly see in our sentences.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 42,
+        "set": "E7",
+        "position": 42,
+        "difficulty": "hard",
+        "blueprintSkill": "RV-TRANS: choose the transition for the start of a sentence"
+      },
+      "timeToSolve": 180,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "dnd": {
+        "instruction": "Drag one transition into the box.",
+        "pool": [
+          {
+            "id": "ELA-RE-602-p1",
+            "text": "For instance,",
+            "explanation": "Not used. \"For instance\" would make sentence 18 an example of sentence 17. Officials questioning the tubes is not an example of the company charging rent; it is what happened because of the rent."
+          },
+          {
+            "id": "ELA-RE-602-p2",
+            "text": "Likewise,",
+            "explanation": "Not used. \"Likewise\" would say that sentence 18 describes something similar to sentence 17. The two sentences describe a cost and a reaction to it, which are not alike."
+          },
+          {
+            "id": "ELA-RE-602-p3",
+            "text": "Consequently,",
+            "explanation": "Correct. Sentence 17 gives a cause (the Post Office had to pay rent \"for every mile of tube that it used, year after year\"), and sentence 18 gives the result (officials asked whether the tubes were \"really worth the price\")."
+          },
+          {
+            "id": "ELA-RE-602-p4",
+            "text": "Even so,",
+            "explanation": "Not used. \"Even so\" signals a result that happens in spite of what came before. Officials did not question the tubes in spite of the rent; they questioned them because of it. A student who links sentence 18 back to \"The tubes were fast\" in sentence 16 may choose this."
+          }
+        ],
+        "zones": [
+          {
+            "id": "ELA-RE-602-z18",
+            "beforeText": "(18)",
+            "afterText": "postal officials began to ask whether the tubes were really worth the price."
+          }
+        ],
+        "correctMapping": {
+          "ELA-RE-602-z18": "ELA-RE-602-p3"
+        },
+        "singlePlacement": true
+      },
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: Consequently (rent in 17 causes the question in 18). Same skill and drag-to-box format as A Set 7 Item 2; source key is the fourth pool item, ours the third. Encoding checked against src/lib/indyDnd.ts and DndBlock.tsx: one inline zone with singlePlacement true scores exactly like a one-zone item (filled count 1, placed equals mapping); dropping a second chip replaces the first. New in the bank (ELA-RE-108 and 114 use one chip and four zones) but renders and scores correctly."
+      }
+    },
+    {
+      "id": "ELA-RE-603",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-ORG"
+      ],
+      "passageId": "RE-P601",
+      "stem": "The writer wants to add a sentence right after sentence 6 that gives more information about the idea in that sentence. Which sentence best does this?",
+      "solutionExplanation": "Sentence 6 introduces a new idea, the metal canisters that held the letters. A supporting sentence should tell more about those canisters. Only the sentence about how many letters a canister could hold does that, and it flows into sentence 7, which explains how the canisters moved.\n\nTutor tip: Have the student underline the subject of sentence 6 (canisters) and check which choice is also about that subject.",
+      "commonTrap": "Students choose the sentence about the tube network because it is about the same system. It supports sentence 5, not sentence 6, so it would not follow sentence 6 well.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 7 Item 2",
+        "skill": "Choose the sentence that should be added to follow and support a given sentence in a revising passage.",
+        "olderPrinting": "2018-2019 Form A Item 05"
+      },
+      "matchType": "close",
+      "originalityNote": "D 7-2 asks which sentence should be added to follow and support a numbered sentence that introduces a piece of equipment. Close: same structure (a numbered sentence, four candidate sentences, the key adds detail about that sentence's subject), with our own passage and stem wording. The distractors are drawn from our passage: one supports a different sentence of the same paragraph, one belongs with the opening problem, and one jumps to the present. Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 43,
+        "set": "E7",
+        "position": 43,
+        "difficulty": "hard",
+        "blueprintSkill": "RV-SUPPORT: add a sentence that follows and supports a given sentence or paragraph"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RE-603-a",
+          "label": "A",
+          "text": "Each canister could hold several hundred letters, so a single trip moved a large amount of mail.",
+          "isCorrect": true,
+          "explanation": "Correct. Sentence 6 introduces the canisters that carried the letters. This sentence tells how much mail one canister held, which adds directly to that idea and leads into sentence 7, where the canisters are pushed through the tubes."
+        },
+        {
+          "id": "ELA-RE-603-b",
+          "label": "B",
+          "text": "The tubes connected the post offices to one another rather than to people's homes and businesses.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence is about where the tube network went, the idea of sentence 5, not about the canisters in sentence 6."
+        },
+        {
+          "id": "ELA-RE-603-c",
+          "label": "C",
+          "text": "Before the tubes existed, some businesses paid messenger boys to rush urgent letters across town.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This sentence belongs with the problem described in the first paragraph. Placed after sentence 6, it would interrupt the explanation of how the tubes worked."
+        },
+        {
+          "id": "ELA-RE-603-d",
+          "label": "D",
+          "text": "Today, many hospitals use similar tubes to send medicine and lab samples from floor to floor.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This jumps to the present day and to hospitals. It does not support sentence 6, which is about the mail canisters of the past."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: A. Same skill as D Set 7 Item 2 (sentence that follows and supports a given sentence); source key B, ours A. B supports sentence 5, C belongs with paragraph 1, D jumps to the present. 'Several hundred' letters is supported (500 to 600 in Smithsonian sources)."
+      }
+    },
+    {
+      "id": "ELA-RE-604",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-ORG"
+      ],
+      "passageId": "RE-P601",
+      "stem": "To improve the organization of the third paragraph (sentences 11 to 15), sentence 15 should be moved to which position?",
+      "solutionExplanation": "Sentence 15 compares travel times: about 40 minutes by wagon and about 7 by tube. That is evidence for the claim in sentence 11 that the tubes \"saved postal workers and their customers a great deal of time.\" Moving sentence 15 to follow sentence 11 puts the evidence right after the claim, and sentence 12 (\"They also eased the crowding\") can then add the next benefit.\n\nTutor tip: Ask the student which sentence in the paragraph makes the claim that sentence 15 proves, then place sentence 15 right after it.",
+      "commonTrap": "Students see the word \"wagon\" in sentence 15 and place it after sentence 12, which mentions wagons. The sentence is about time saved, which is the claim in sentence 11.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 6 Item 2",
+        "skill": "Choose where a sentence should be moved to improve the organization of a stated paragraph in a revising passage.",
+        "olderPrinting": "2019-2020 Form B Item 05"
+      },
+      "matchType": "close",
+      "originalityNote": "D 6-2 asks where a supporting sentence at the end of a stated paragraph should be moved so that it follows the claim it supports. Close: same structure (a misplaced supporting sentence at the end of a paragraph and four positions), with our own passage, our own stem wording, and our own positions. Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 44,
+        "set": "E7",
+        "position": 44,
+        "difficulty": "hard",
+        "blueprintSkill": "RV-MOVE: move a sentence to improve a paragraph's organization"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RE-604-a",
+          "label": "A",
+          "text": "before sentence 11",
+          "isCorrect": false,
+          "explanation": "Incorrect. Sentence 11 states the claim that the tubes saved time. A travel time placed before it would offer evidence before the reader knows what it is evidence for."
+        },
+        {
+          "id": "ELA-RE-604-b",
+          "label": "B",
+          "text": "between sentences 11 and 12",
+          "isCorrect": true,
+          "explanation": "Correct. Sentence 11 claims that the tubes \"saved postal workers and their customers a great deal of time.\" Sentence 15 gives the evidence for that claim, a 40-minute wagon trip cut to about 7 minutes, so it belongs right after it."
+        },
+        {
+          "id": "ELA-RE-604-c",
+          "label": "C",
+          "text": "between sentences 12 and 13",
+          "isCorrect": false,
+          "explanation": "Incorrect. Sentence 12 is about easing crowded streets. Sentence 15 mentions a wagon, but it supports the claim about time in sentence 11, not the claim about traffic."
+        },
+        {
+          "id": "ELA-RE-604-d",
+          "label": "D",
+          "text": "between sentences 13 and 14",
+          "isCorrect": false,
+          "explanation": "Incorrect. Sentence 13 is about how large the network grew. The travel time would still be separated from the claim about saving time that it supports."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: B. Same skill as D Set 6 Item 2 (where to move a misplaced supporting sentence); source key D, ours B. Sentence 15 is evidence for the time claim in 11. The 40 to 7 minute figure is attested in several sources and hedged ('According to one account')."
+      }
+    },
+    {
+      "id": "ELA-RE-605",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-ORG"
+      ],
+      "passageId": "RE-P601",
+      "stem": "Which sentence in the second paragraph (sentences 5 to 10) strays from the focus of the paragraph and should be deleted?",
+      "solutionExplanation": "The second paragraph explains, step by step, how the tube system moved mail: the tubes, the canisters, the compressors, the clerk at the station, and what happened to the letters next. Sentence 9 turns to the New York Public Library's tubes for book requests. It is about pneumatic tubes, but not about the mail, and it separates sentence 8 from sentence 10, which continues the letters' trip.\n\nTutor tip: Have the student state the paragraph's focus in four words (how the mail moved) and test each sentence against it.",
+      "commonTrap": "Students keep sentence 9 because it mentions pneumatic tubes, the subject of the passage. A sentence can be about the passage's subject and still leave the focus of its own paragraph.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 7 Item 4",
+        "skill": "Choose the sentence that shifts away from the main topic of a stated paragraph of a revising passage and should be removed.",
+        "olderPrinting": "2018-2019 Form A Item 07"
+      },
+      "matchType": "close",
+      "originalityNote": "D 7-4 asks which sentence in a stated paragraph shifts away from that paragraph's topic and should be removed. Close: same structure (four sentence numbers from one paragraph), with our own passage and stem wording. The off-focus sentence stays on the passage's broader topic (pneumatic tubes in New York) but leaves the paragraph's focus (how the mail moved), as the blueprint note asks. Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 45,
+        "set": "E7",
+        "position": 45,
+        "difficulty": "hard",
+        "blueprintSkill": "RV-IRREL: find the sentence that is irrelevant and should be deleted"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RE-605-a",
+          "label": "A",
+          "text": "sentence 7",
+          "isCorrect": false,
+          "explanation": "Incorrect. Sentence 7 explains how the canisters moved through the tubes, a central step in how the mail system worked."
+        },
+        {
+          "id": "ELA-RE-605-b",
+          "label": "B",
+          "text": "sentence 8",
+          "isCorrect": false,
+          "explanation": "Incorrect. Sentence 8 tells what happened when a canister reached the next station, the next step in the mail's trip."
+        },
+        {
+          "id": "ELA-RE-605-c",
+          "label": "C",
+          "text": "sentence 9",
+          "isCorrect": true,
+          "explanation": "Correct. Sentence 9 is about the library's tubes for book requests, not the mail system. It also breaks the sequence: sentence 10 (\"Some of the letters then went out\") continues directly from the sorting in sentence 8."
+        },
+        {
+          "id": "ELA-RE-605-d",
+          "label": "D",
+          "text": "sentence 10",
+          "isCorrect": false,
+          "explanation": "Incorrect. Sentence 10 finishes the letters' trip, out with carriers or on to another canister, so it belongs in the paragraph."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 0,
+        "notes": "Solved cold: C. Same skill as D Set 7 Item 4 (sentence that shifts from a paragraph's focus); source key D, ours C. Sentence 9 stays on pneumatic tubes but leaves the mail sequence, as the blueprint note asks. NYPL tube fact checked (Atlas Obscura)."
+      }
+    },
+    {
+      "id": "ELA-RE-606",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "tags": [
+        "RE-ORG"
+      ],
+      "passageId": "RE-P601",
+      "stem": "The writer wants to add a final sentence after sentence 23 that brings the passage to a close by summing up its main idea. Which sentence best does this?",
+      "solutionExplanation": "A good conclusion sums up the passage's main idea without adding a new claim. The passage explains a problem (mail slowed by crowded streets), the solution (underground tubes that moved mail quickly), and how the system ended. The sentence about hidden tubes that served a crowded city for more than fifty years ties all of these together. The other choices pass judgment, guess, or generalize from one detail.\n\nTutor tip: Have the student check each choice against the first and last paragraphs. The best conclusion connects to both.",
+      "commonTrap": "Students choose the sentence about inventions being soon forgotten because it echoes the last words of sentence 23, \"mostly forgotten.\" But the passage shows the tubes in use for more than fifty years and ending for reasons of cost, so the sentence misstates the main idea.",
+      "pearsonSource": {
+        "form": "D",
+        "item": "Passage Set 7 Item 6",
+        "skill": "Choose the concluding sentence that should be added at the end of a revising passage to support the topic it presents.",
+        "olderPrinting": "2018-2019 Form A Item 09"
+      },
+      "matchType": "close",
+      "originalityNote": "D 7-6 asks which concluding sentence added after the last sentence best supports the passage's topic. Close: same structure (four candidate final sentences), with our own passage and stem wording. Our distractors come from our passage: a verdict the passage does not support, a speculation built on the rent detail, and an overgeneralization from the truck detail. Key position differs from the source.",
+      "diagnostic": {
+        "form": "Diagnostic 1",
+        "slot": 46,
+        "set": "E7",
+        "position": 46,
+        "difficulty": "very hard",
+        "blueprintSkill": "RV-CONCL: choose the concluding sentence that best supports the passage"
+      },
+      "timeToSolve": 150,
+      "reviewStatus": "provisional",
+      "originalAuthor": "Claude",
+      "revisedBy": [
+        "Claude (writer)"
+      ],
+      "revisionNotes": "New item.",
+      "createdAt": "2026-12-24T12:00:00Z",
+      "choices": [
+        {
+          "id": "ELA-RE-606-a",
+          "label": "A",
+          "text": "Although the tubes were fast, their high cost shows that the city never should have built them in the first place.",
+          "isCorrect": false,
+          "explanation": "Incorrect. The passage presents the tubes as a successful solution that served the city for decades. Nothing in it supports the verdict that they should never have been built."
+        },
+        {
+          "id": "ELA-RE-606-b",
+          "label": "B",
+          "text": "If the Post Office had owned the tubes itself, they might still be carrying mail beneath the city today.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This guess builds on the rent detail in sentence 17 alone. It ignores the trucks in sentences 19 and 20 and introduces a new claim instead of summing up the passage."
+        },
+        {
+          "id": "ELA-RE-606-c",
+          "label": "C",
+          "text": "Like many inventions, the pneumatic tubes were exciting when they were new but were soon forgotten.",
+          "isCorrect": false,
+          "explanation": "Incorrect. This misreads sentence 23, where the old tubes are \"mostly forgotten\" today, as the point of the whole passage. The tubes were not soon forgotten: they carried mail from 1897 to 1953, and the passage explains why they ended (cost and trucks), not that people lost interest. The comparison to many inventions is also a new claim the passage never supports."
+        },
+        {
+          "id": "ELA-RE-606-d",
+          "label": "D",
+          "text": "For more than fifty years, hidden tubes helped a crowded city move its mail faster than its streets could.",
+          "isCorrect": true,
+          "explanation": "Correct. It covers the whole passage: the crowded streets of the first paragraph, the tubes' speed in the middle paragraphs, and their long life, from the opening in 1897 to the shutdown in 1953."
+        }
+      ],
+      "independentReview": {
+        "reviewer": "independent-reviewer-d1-ela-57",
+        "reviewedAt": "2026-12-24",
+        "verdict": "pass",
+        "issuesFound": 1,
+        "notes": "Solved cold: D. Same skill as D Set 7 Item 6; source key B, ours D. Round 1: wrong choices were all surface-eliminable (hard). C replaced with a 'soon forgotten' conclusion that echoes sentence 23 but misstates 56 years of service. Very hard is now fair."
+      }
+    }
+  ]
+}
