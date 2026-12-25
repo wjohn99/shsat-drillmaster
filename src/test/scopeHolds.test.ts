@@ -142,12 +142,18 @@ describe("diagnostic form safety", () => {
     );
   });
 
-  it("blocks only the too-close slots until their reviewed rewrites land", () => {
-    // Dec 17, 2026: thirteen diagnostic math versions are hidden (6, then 7 more after the group re-check) as too close to official items.
-    // Two more (off-test skills) are held too, so the form serves 50 ELA + 35 math until reviewed rewrites (higher contentVersion) clear them.
-    // Three diagnostic ELA items were hidden on Dec 17 by the ELA mirror check (wrong answers rebuilt from the official item).
-    expect([...exam.ela.heldIds].sort()).toEqual(COPY_HELD_DIAGNOSTIC_ELA);
-    expect([...exam.math.heldIds].sort()).toEqual([...COPY_HELD_DIAGNOSTIC_MATH, ...OFF_TEST_HELD_DIAGNOSTIC_MATH].sort());
-    expect(exam.isComplete).toBe(false);
+  it("serves the Dec 17 held slots once their clearing rewrites are in the catalog", () => {
+    // Holds stay on the list. A slot returns only when the served contentVersion reaches clearedByContentVersion.
+    expect(exam.ela.heldIds).toEqual([]);
+    expect(exam.math.heldIds).toEqual([]);
+    expect(exam.ela.questions).toHaveLength(50);
+    expect(exam.math.questions).toHaveLength(50);
+    expect(exam.isComplete).toBe(true);
+    const served = new Map([...exam.ela.questions, ...exam.math.questions].map((q) => [q.id, q]));
+    for (const id of [...COPY_HELD_DIAGNOSTIC_ELA, ...COPY_HELD_DIAGNOSTIC_MATH, ...OFF_TEST_HELD_DIAGNOSTIC_MATH]) {
+      const hold = GRADE8_SCOPE_HOLDS.find((h) => h.track === "diagnostic" && h.id === id);
+      expect(hold?.clearedByContentVersion, id).toBeTruthy();
+      expect(served.get(id)?.contentVersion, id).toBeGreaterThanOrEqual(hold!.clearedByContentVersion!);
+    }
   });
 });

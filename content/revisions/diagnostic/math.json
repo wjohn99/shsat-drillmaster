@@ -1,6 +1,6 @@
 {
   "track": "diagnostic",
-  "description": "Revisions to the 50 diagnostic MATH items from the 2026-10-17 content audit. Same IDs in the same form slots; past scores are stored, not regraded. Includes three Grade 8 scope rewrites of held slots (MATH-ALG-001, MATH-ALG-006, MATH-GEO-001), distractor rebuilds, and feedback corrections with per-choice explanations. Built only from the diagnostic originals; no bank stem, key or explanation is used.",
+  "description": "Revisions to the 50 diagnostic MATH items from the 2026-10-17 content audit. Same IDs in the same form slots; past scores are stored, not regraded. Includes three Grade 8 scope rewrites of held slots (MATH-ALG-001, MATH-ALG-006, MATH-GEO-001), distractor rebuilds, and feedback corrections with per-choice explanations. Built only from the diagnostic originals; no bank stem, key or explanation is used. Dec 24, 2026: hold-clearing rewrites for the 15 diagnostic math slots hidden on Dec 17.",
   "questions": [
     {
       "id": "MATH-APP-001",
@@ -1389,6 +1389,802 @@
         "MATH:diagnostic:MATH-DAT-DX06:1"
       ],
       "revisionNotes": "Feedback only (optional finding adopted). Choice D's explanation now states the independence condition for multiplying probabilities, matching the full solution; Choice B's 'Correct.' now shows the calculation. Other explanations, stem, choices, IDs and key unchanged."
+    },
+    {
+      "id": "MATH-APP-001",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "A printer produces 18 flyers every 4 minutes. At this constant rate, how many flyers will it produce in 30 minutes?",
+      "solutionExplanation": "In 30 minutes there are 30 ÷ 4 = 7.5 groups of 4 minutes. Each group produces 18 flyers, so the printer produces 7.5 × 18 = 135 flyers.",
+      "commonTrap": "Multiplying 18 by 3, treating 30 minutes as three 10-minute groups and ignoring the 4-minute rate.",
+      "choices": [
+        {
+          "id": "MATH-APP-001-v3-a",
+          "label": "A",
+          "text": "54",
+          "isCorrect": false,
+          "explanation": "54 = 18 × 3. This treats 30 minutes as three groups of 10 minutes. The printer's rate is given for every 4 minutes, not every 10."
+        },
+        {
+          "id": "MATH-APP-001-v3-b",
+          "label": "B",
+          "text": "90",
+          "isCorrect": false,
+          "explanation": "90 = 18 × 5. This divides 30 by 6 instead of by 4. The number of 4-minute groups in 30 minutes is 7.5, not 5."
+        },
+        {
+          "id": "MATH-APP-001-v3-c",
+          "label": "C",
+          "text": "120",
+          "isCorrect": false,
+          "explanation": "120 = 4 × 30. This multiplies the 4 minutes in the rate by the total time. Those 4 minutes tell how long 18 flyers take, not how many flyers are made."
+        },
+        {
+          "id": "MATH-APP-001-v3-d",
+          "label": "D",
+          "text": "135",
+          "isCorrect": true,
+          "explanation": "Correct. 30 ÷ 4 = 7.5, and 7.5 × 18 = 135."
+        }
+      ],
+      "tags": [
+        "APP-RTD"
+      ],
+      "createdAt": "2026-06-26T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-APP-001"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the two-worker slide-rate setup. Version 3 asks for one printer's output over 30 minutes. Key D, 135. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-APP-008",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "A museum ticket costs $16. On Tuesday the price is reduced by 25%. What is the Tuesday price?",
+      "solutionExplanation": "A 25% reduction means the ticket costs 75% of $16. 0.75 × 16 = 12, so the Tuesday price is $12.",
+      "commonTrap": "Reporting the $4 discount instead of the price the visitor pays.",
+      "choices": [
+        {
+          "id": "MATH-APP-008-v2-a",
+          "label": "A",
+          "text": "$4.00",
+          "isCorrect": false,
+          "explanation": "$4.00 is 25% of $16, the amount taken off. The question asks for the Tuesday price after that reduction."
+        },
+        {
+          "id": "MATH-APP-008-v2-b",
+          "label": "B",
+          "text": "$12.00",
+          "isCorrect": true,
+          "explanation": "Correct. 25% of $16 is $4, and $16 − $4 = $12. Equivalently, 0.75 × 16 = 12."
+        },
+        {
+          "id": "MATH-APP-008-v2-c",
+          "label": "C",
+          "text": "$20.00",
+          "isCorrect": false,
+          "explanation": "$20.00 adds 25% of $16 to the original price. The ticket is reduced, not increased."
+        },
+        {
+          "id": "MATH-APP-008-v2-d",
+          "label": "D",
+          "text": "$15.75",
+          "isCorrect": false,
+          "explanation": "$15.75 subtracts 25 cents from $16. A 25% reduction is 25% of $16, which is $4, not $0.25."
+        }
+      ],
+      "tags": [
+        "APP-PCT"
+      ],
+      "createdAt": "2026-07-12T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-APP-008"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 1 used a markup followed by a discount. Version 2 asks for one 25% reduction on a $16 ticket. Key B, $12. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-APP-012",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "Keisha earns $12.50 per hour. Last week she worked 16 hours. She spent $40 of her pay on a transit card. How much of her pay was left?",
+      "solutionExplanation": "Keisha earned 12.50 × 16 = 200 dollars. After spending $40, she had 200 − 40 = 160 dollars left.",
+      "commonTrap": "Stopping at the $200 earned and forgetting to subtract the $40 transit card.",
+      "choices": [
+        {
+          "id": "MATH-APP-012-v3-a",
+          "label": "A",
+          "text": "$28.50",
+          "isCorrect": false,
+          "explanation": "$28.50 adds the hourly rate and the hours, 12.50 + 16. Pay is the rate times the hours, not the sum."
+        },
+        {
+          "id": "MATH-APP-012-v3-b",
+          "label": "B",
+          "text": "$160.00",
+          "isCorrect": true,
+          "explanation": "Correct. 12.50 × 16 = 200, and 200 − 40 = 160."
+        },
+        {
+          "id": "MATH-APP-012-v3-c",
+          "label": "C",
+          "text": "$200.00",
+          "isCorrect": false,
+          "explanation": "$200.00 is the pay before the transit card. The question asks how much was left after the $40 purchase."
+        },
+        {
+          "id": "MATH-APP-012-v3-d",
+          "label": "D",
+          "text": "$240.00",
+          "isCorrect": false,
+          "explanation": "$240.00 adds the $40 to the $200 earned. The $40 was spent, so it is subtracted."
+        }
+      ],
+      "tags": [
+        "APP-FIN"
+      ],
+      "createdAt": "2026-07-12T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-APP-012"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the simple-interest account total. Version 3 asks for leftover pay after a purchase. Key B, $160. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-NUM-002",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "The sum of two integers is −5. Their product is −36. What is the greater of the two integers?",
+      "solutionExplanation": "The pairs that multiply to −36 include 1 and −36, 2 and −18, 3 and −12, 4 and −9, 6 and −6, and the pairs with the signs swapped. Only −9 and 4 add to −5. The greater integer is 4.",
+      "commonTrap": "Choosing −9, the lesser integer, or choosing 9 after dropping the negative sign.",
+      "choices": [
+        {
+          "id": "MATH-NUM-002-v2-a",
+          "label": "A",
+          "text": "−9",
+          "isCorrect": false,
+          "explanation": "−9 is one of the two integers, but it is the lesser one. The question asks for the greater integer, 4."
+        },
+        {
+          "id": "MATH-NUM-002-v2-b",
+          "label": "B",
+          "text": "−4",
+          "isCorrect": false,
+          "explanation": "−4 is the opposite of the greater integer. A student who finds −9 and 4, then reports the opposite of 4, gets −4. The question asks for the greater integer, 4."
+        },
+        {
+          "id": "MATH-NUM-002-v2-c",
+          "label": "C",
+          "text": "4",
+          "isCorrect": true,
+          "explanation": "Correct. −9 + 4 = −5 and (−9) × 4 = −36. The greater integer is 4."
+        },
+        {
+          "id": "MATH-NUM-002-v2-d",
+          "label": "D",
+          "text": "9",
+          "isCorrect": false,
+          "explanation": "9 and −4 add to 5. The sum in the problem is −5, so the greater integer is 4, not 9."
+        }
+      ],
+      "tags": [
+        "NUM-INT"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-NUM-002"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 1 used consecutive integers summing to −7. Version 2 gives a sum and a product and asks for the greater integer. Key C, 4. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-NUM-004",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "What is the least common multiple of 8 and 12?",
+      "solutionExplanation": "Multiples of 8 include 8, 16, 24, 32. Multiples of 12 include 12, 24, 36. The least number in both lists is 24.",
+      "commonTrap": "Giving the greatest common factor, 4, instead of the least common multiple.",
+      "choices": [
+        {
+          "id": "MATH-NUM-004-v3-a",
+          "label": "A",
+          "text": "4",
+          "isCorrect": false,
+          "explanation": "4 is the greatest common factor of 8 and 12. The question asks for the least common multiple."
+        },
+        {
+          "id": "MATH-NUM-004-v3-b",
+          "label": "B",
+          "text": "24",
+          "isCorrect": true,
+          "explanation": "Correct. 24 is a multiple of both 8 and 12, and no smaller positive number is."
+        },
+        {
+          "id": "MATH-NUM-004-v3-c",
+          "label": "C",
+          "text": "48",
+          "isCorrect": false,
+          "explanation": "48 is a common multiple of 8 and 12, but it is not the least. 24 is smaller and is also a common multiple."
+        },
+        {
+          "id": "MATH-NUM-004-v3-d",
+          "label": "D",
+          "text": "96",
+          "isCorrect": false,
+          "explanation": "96 = 8 × 12. The product is a common multiple, but it is not the least. The least common multiple is 24."
+        }
+      ],
+      "tags": [
+        "NUM-FAC"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-NUM-004"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 counted factors of 72 in an interval. Version 3 asks for the least common multiple of 8 and 12. Key B, 24. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-APP-009",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "A map scale shows 2 centimeters for every 5 kilometers. How many kilometers are represented by 8 centimeters?",
+      "solutionExplanation": "The scale is 2 centimeters to 5 kilometers. 8 centimeters is 8 ÷ 2 = 4 times as long, so it represents 4 × 5 = 20 kilometers.",
+      "commonTrap": "Multiplying 8 by 2 and getting 16, using the centimeter number as a multiplier instead of the scale ratio.",
+      "choices": [
+        {
+          "id": "MATH-APP-009-v2-a",
+          "label": "A",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "10 = 8 + 2. The scale is a ratio, so the kilometers are found by multiplying, not by adding the centimeter lengths."
+        },
+        {
+          "id": "MATH-APP-009-v2-b",
+          "label": "B",
+          "text": "16",
+          "isCorrect": false,
+          "explanation": "16 = 8 × 2. This multiplies by the 2 centimeters in the scale. Each 2 centimeters stands for 5 kilometers, so 8 centimeters stands for 20 kilometers."
+        },
+        {
+          "id": "MATH-APP-009-v2-c",
+          "label": "C",
+          "text": "20",
+          "isCorrect": true,
+          "explanation": "Correct. 8 ÷ 2 = 4, and 4 × 5 = 20."
+        },
+        {
+          "id": "MATH-APP-009-v2-d",
+          "label": "D",
+          "text": "40",
+          "isCorrect": false,
+          "explanation": "40 = 8 × 5. This uses 5 kilometers for each centimeter. The scale is 5 kilometers for every 2 centimeters, so 8 centimeters is 20 kilometers."
+        }
+      ],
+      "tags": [
+        "NUM-RAT"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-APP-009"
+      ],
+      "revisionNotes": "Hold-clearing rewrite to an on-test ratio skill. Version 1 was a catch-up distance problem. Version 2 uses a map scale. Tag changes from APP-RTD to NUM-RAT. Key C, 20. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-ALG-014",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "A gym charges a $25 membership fee plus $8 for each class. Luis has $90. What is the greatest number of classes he can take?",
+      "solutionExplanation": "After the $25 fee, Luis has 90 − 25 = 65 dollars for classes. Each class costs $8, and 65 ÷ 8 = 8.125. He can pay for 8 classes, which cost 8 × 8 = 64 dollars, and he cannot pay for 9 classes, which would cost 72 dollars.",
+      "commonTrap": "Rounding 8.125 up to 9. Nine classes cost $72, and $25 + $72 = $97, which is more than $90.",
+      "choices": [
+        {
+          "id": "MATH-ALG-014-v3-a",
+          "label": "A",
+          "text": "7",
+          "isCorrect": false,
+          "explanation": "7 classes cost 7 × 8 = 56 dollars, and 25 + 56 = 81, which is within $90. Luis can still afford one more class, so 7 is not the greatest number."
+        },
+        {
+          "id": "MATH-ALG-014-v3-b",
+          "label": "B",
+          "text": "8",
+          "isCorrect": true,
+          "explanation": "Correct. 25 + 8 × 8 = 25 + 64 = 89, which is within $90. Nine classes would cost 25 + 72 = 97."
+        },
+        {
+          "id": "MATH-ALG-014-v3-c",
+          "label": "C",
+          "text": "9",
+          "isCorrect": false,
+          "explanation": "9 classes cost 9 × 8 = 72 dollars, and 25 + 72 = 97, which is more than $90."
+        },
+        {
+          "id": "MATH-ALG-014-v3-d",
+          "label": "D",
+          "text": "11",
+          "isCorrect": false,
+          "explanation": "11 = 90 ÷ 8, ignoring the $25 fee and dropping the remainder. The fee must be paid first."
+        }
+      ],
+      "tags": [
+        "ALG-LIN"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-ALG-014"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the age-inequality translation. Version 3 asks for the greatest number of classes under a budget. Key B, 8. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-ALG-024",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "The sum of three consecutive even integers is 54. What is the largest of the three integers?",
+      "solutionExplanation": "Let the integers be n, n + 2, and n + 4. Then 3n + 6 = 54, so 3n = 48 and n = 16. The integers are 16, 18, and 20. The largest is 20.",
+      "commonTrap": "Stopping at 16, the smallest of the three integers, instead of the largest.",
+      "choices": [
+        {
+          "id": "MATH-ALG-024-v3-a",
+          "label": "A",
+          "text": "16",
+          "isCorrect": false,
+          "explanation": "16 is the smallest of the three integers. The question asks for the largest, 20."
+        },
+        {
+          "id": "MATH-ALG-024-v3-b",
+          "label": "B",
+          "text": "18",
+          "isCorrect": false,
+          "explanation": "18 is the middle integer. The largest is 20."
+        },
+        {
+          "id": "MATH-ALG-024-v3-c",
+          "label": "C",
+          "text": "20",
+          "isCorrect": true,
+          "explanation": "Correct. 16 + 18 + 20 = 54, and 20 is the largest."
+        },
+        {
+          "id": "MATH-ALG-024-v3-d",
+          "label": "D",
+          "text": "22",
+          "isCorrect": false,
+          "explanation": "If the largest were 22, the integers would be 18, 20, and 22, which sum to 60, not 54."
+        }
+      ],
+      "tags": [
+        "ALG-LIN"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-ALG-024"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the sticker-transfer equation. Version 3 asks for the largest of three consecutive even integers that sum to 54. Key C, 20. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-ALG-016",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "If 3(x − 4) = 18, what is the value of x + 5?",
+      "solutionExplanation": "Divide both sides by 3: x − 4 = 6. Add 4: x = 10. Then x + 5 = 15.",
+      "commonTrap": "Finding x = 10 and stopping, without adding 5.",
+      "choices": [
+        {
+          "id": "MATH-ALG-016-v3-a",
+          "label": "A",
+          "text": "6",
+          "isCorrect": false,
+          "explanation": "6 is the value of x − 4 after dividing 18 by 3. The question asks for x + 5, which is 15."
+        },
+        {
+          "id": "MATH-ALG-016-v3-b",
+          "label": "B",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "10 is the value of x. The question asks for x + 5, so 5 must still be added."
+        },
+        {
+          "id": "MATH-ALG-016-v3-c",
+          "label": "C",
+          "text": "15",
+          "isCorrect": true,
+          "explanation": "Correct. x = 10, and 10 + 5 = 15."
+        },
+        {
+          "id": "MATH-ALG-016-v3-d",
+          "label": "D",
+          "text": "11",
+          "isCorrect": false,
+          "explanation": "11 = 6 + 5. This adds 5 to x − 4 instead of to x. After finding x = 10, x + 5 = 15."
+        }
+      ],
+      "tags": [
+        "ALG-LIN"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-ALG-016"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the m · t = 84 evaluation. Version 3 solves 3(x − 4) = 18 and asks for x + 5. Key C, 15. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-ALG-020",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "Which expression is equivalent to 4(2x − 3) − 2(x + 5)?",
+      "solutionExplanation": "Distribute: 4(2x − 3) = 8x − 12 and 2(x + 5) = 2x + 10. Subtract: 8x − 12 − 2x − 10 = 6x − 22.",
+      "commonTrap": "Distributing the 2 but not the minus sign, which turns −10 into +10 and gives 6x − 2.",
+      "choices": [
+        {
+          "id": "MATH-ALG-020-v3-a",
+          "label": "A",
+          "text": "6x − 22",
+          "isCorrect": true,
+          "explanation": "Correct. 8x − 12 − 2x − 10 = 6x − 22."
+        },
+        {
+          "id": "MATH-ALG-020-v3-b",
+          "label": "B",
+          "text": "6x − 2",
+          "isCorrect": false,
+          "explanation": "6x − 2 comes from writing −2(x + 5) as −2x + 10. The minus sign applies to both terms, so the result is −2x − 10 and the constant is −22."
+        },
+        {
+          "id": "MATH-ALG-020-v3-c",
+          "label": "C",
+          "text": "8x − 22",
+          "isCorrect": false,
+          "explanation": "8x − 22 keeps 8x and never subtracts the 2x from 2(x + 5). The x-terms combine to 6x."
+        },
+        {
+          "id": "MATH-ALG-020-v3-d",
+          "label": "D",
+          "text": "6x − 12",
+          "isCorrect": false,
+          "explanation": "6x − 12 distributes 4(2x − 3) but drops the −10 from −2(x + 5). Both constants must be combined: −12 − 10 = −22."
+        }
+      ],
+      "tags": [
+        "ALG-EXP"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-ALG-020"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the factored form of (1/2)x + 6 − (x − 4). Version 3 asks for the simplified form of 4(2x − 3) − 2(x + 5). Key A. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-GEO-001",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "In triangle ABC, AB = AC. Angle A measures 40°. What is the measure of angle B?",
+      "solutionExplanation": "The angles of a triangle sum to 180°, so angles B and C together measure 180° − 40° = 140°. Because AB = AC, angles B and C are equal. Each measures 140° ÷ 2 = 70°.",
+      "commonTrap": "Stopping at 140°, the sum of the two base angles, without splitting that sum in half.",
+      "choices": [
+        {
+          "id": "MATH-GEO-001-v3-a",
+          "label": "A",
+          "text": "40°",
+          "isCorrect": false,
+          "explanation": "40° is the given measure of angle A. Angle B is a base angle of the isosceles triangle, not a copy of angle A."
+        },
+        {
+          "id": "MATH-GEO-001-v3-b",
+          "label": "B",
+          "text": "70°",
+          "isCorrect": true,
+          "explanation": "Correct. 180 − 40 = 140, and 140 ÷ 2 = 70."
+        },
+        {
+          "id": "MATH-GEO-001-v3-c",
+          "label": "C",
+          "text": "100°",
+          "isCorrect": false,
+          "explanation": "100° would leave 40° for angle C, so angles B and C would not be equal. Equal sides AB and AC require equal base angles."
+        },
+        {
+          "id": "MATH-GEO-001-v3-d",
+          "label": "D",
+          "text": "140°",
+          "isCorrect": false,
+          "explanation": "140° is the sum of angles B and C. Angle B is half of that sum, 70°."
+        }
+      ],
+      "tags": [
+        "GEO-TRI"
+      ],
+      "createdAt": "2026-07-12T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-GEO-001"
+      ],
+      "revisionNotes": "Hold-clearing rewrite to an on-test triangle skill. Version 2 found an altitude from two area expressions. Version 3 uses the triangle angle sum and equal base angles. No Pythagorean theorem. Key B, 70°. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-DAT-003",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "A spinner is divided into 8 equal sections. 3 sections are blue, 2 are yellow, and 3 are green. If the spinner is spun once, what is the probability that it lands on yellow?",
+      "solutionExplanation": "There are 2 yellow sections out of 8 equal sections, so the probability is 2/8 = 1/4.",
+      "commonTrap": "Choice D is tempting because there are three colors, so a student may treat yellow as 1 of 3 colors and choose 1/3. The sections are equal, and yellow has 2 of 8 sections.",
+      "choices": [
+        {
+          "id": "MATH-DAT-003-v3-a",
+          "label": "A",
+          "text": "1/4",
+          "isCorrect": true,
+          "explanation": "Correct. 2 yellow sections out of 8 is 2/8 = 1/4."
+        },
+        {
+          "id": "MATH-DAT-003-v3-b",
+          "label": "B",
+          "text": "1/8",
+          "isCorrect": false,
+          "explanation": "1/8 is the probability of landing on one particular section. There are 2 yellow sections, so the probability is 2/8."
+        },
+        {
+          "id": "MATH-DAT-003-v3-c",
+          "label": "C",
+          "text": "3/8",
+          "isCorrect": false,
+          "explanation": "3/8 is the probability of blue, or of green. The question asks for yellow, which has 2 sections."
+        },
+        {
+          "id": "MATH-DAT-003-v3-d",
+          "label": "D",
+          "text": "1/3",
+          "isCorrect": false,
+          "explanation": "1/3 treats the three colors as equally likely. The sections are equal, and yellow has 2 of 8 sections, not 1 of 3 colors."
+        }
+      ],
+      "tags": [
+        "DAT-PROB"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-DAT-003"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the not-red marble probability. Version 3 asks for the probability of yellow on an 8-section spinner. Key A, 1/4. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-DAT-DX05",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "A code uses 2 letters followed by 1 digit. Each letter can be A, B, or C, and the digit can be 1, 2, 3, or 4. Letters may repeat. How many different codes are possible?",
+      "solutionExplanation": "There are 3 choices for the first letter, 3 for the second letter, and 4 for the digit. The number of codes is 3 × 3 × 4 = 36.",
+      "commonTrap": "Using 3 × 2 × 4 = 24, treating the letters as if they cannot repeat.",
+      "choices": [
+        {
+          "id": "MATH-DAT-DX05-v2-a",
+          "label": "A",
+          "text": "10",
+          "isCorrect": false,
+          "explanation": "10 = 3 + 3 + 4. Independent choices are multiplied, not added."
+        },
+        {
+          "id": "MATH-DAT-DX05-v2-b",
+          "label": "B",
+          "text": "24",
+          "isCorrect": false,
+          "explanation": "24 = 3 × 2 × 4. This assumes the second letter cannot match the first. The problem allows letters to repeat, so the second letter also has 3 choices."
+        },
+        {
+          "id": "MATH-DAT-DX05-v2-c",
+          "label": "C",
+          "text": "36",
+          "isCorrect": true,
+          "explanation": "Correct. 3 × 3 × 4 = 36."
+        },
+        {
+          "id": "MATH-DAT-DX05-v2-d",
+          "label": "D",
+          "text": "48",
+          "isCorrect": false,
+          "explanation": "48 = 3 × 4 × 4. This uses 4 choices for the second letter. The second character is a letter, so it has 3 choices."
+        }
+      ],
+      "tags": [
+        "DAT-PROB"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-DAT-DX05"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 1 counted sandwich combinations. Version 2 counts codes with repetition allowed. Key C, 36. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-DAT-DX07",
+      "subject": "MATH",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "stem": "A bag has 5 red chips and 3 blue chips. Two chips are drawn at random without replacement. What is the probability that both chips are red?",
+      "solutionExplanation": "The probability that the first chip is red is 5/8. After one red chip is removed, 4 of the remaining 7 chips are red. The probability is 5/8 × 4/7 = 20/56 = 5/14.",
+      "commonTrap": "Multiplying 5/8 by 5/8, as if the first chip were put back.",
+      "choices": [
+        {
+          "id": "MATH-DAT-DX07-v2-a",
+          "label": "A",
+          "text": "5/14",
+          "isCorrect": true,
+          "explanation": "Correct. 5/8 × 4/7 = 20/56 = 5/14."
+        },
+        {
+          "id": "MATH-DAT-DX07-v2-b",
+          "label": "B",
+          "text": "25/64",
+          "isCorrect": false,
+          "explanation": "25/64 = 5/8 × 5/8. That would be correct if the first chip were replaced. The draw is without replacement, so the second fraction is 4/7."
+        },
+        {
+          "id": "MATH-DAT-DX07-v2-c",
+          "label": "C",
+          "text": "5/8",
+          "isCorrect": false,
+          "explanation": "5/8 is the probability that the first chip is red. The question asks for both chips to be red."
+        },
+        {
+          "id": "MATH-DAT-DX07-v2-d",
+          "label": "D",
+          "text": "4/7",
+          "isCorrect": false,
+          "explanation": "4/7 is the probability that the second chip is red after a red chip has already been drawn. Both draws must be counted."
+        }
+      ],
+      "tags": [
+        "DAT-PROB"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-DAT-DX07"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 1 asked for at least one prime on cards 1 through 10. Version 2 asks for two red chips without replacement. Key A, 5/14. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "MATH-DAT-DX08",
+      "subject": "MATH",
+      "module": "1",
+      "subtype": "INDY-CGT",
+      "stem": "The table shows the number of books sold at a fair each day.\n\nWhat is the mean number of books sold per day?",
+      "solutionExplanation": "The five daily totals are 8, 14, 11, 7, and 20. Their sum is 60. The mean is 60 ÷ 5 = 12 books per day.",
+      "commonTrap": "Choosing 11, the middle entry in the unsorted table, instead of adding the five values and dividing by 5.",
+      "choices": [
+        {
+          "id": "MATH-DAT-DX08-v2-a",
+          "label": "A",
+          "text": "11",
+          "isCorrect": false,
+          "explanation": "11 is Wednesday's total, the middle row of the table as printed. The mean uses all five days: 60 ÷ 5 = 12."
+        },
+        {
+          "id": "MATH-DAT-DX08-v2-b",
+          "label": "B",
+          "text": "12",
+          "isCorrect": true,
+          "explanation": "Correct. 8 + 14 + 11 + 7 + 20 = 60, and 60 ÷ 5 = 12."
+        },
+        {
+          "id": "MATH-DAT-DX08-v2-c",
+          "label": "C",
+          "text": "14",
+          "isCorrect": false,
+          "explanation": "14 is Tuesday's total. A student who reports the second-highest day instead of the mean of all five days gets 14."
+        },
+        {
+          "id": "MATH-DAT-DX08-v2-d",
+          "label": "D",
+          "text": "20",
+          "isCorrect": false,
+          "explanation": "20 is Friday's total, the greatest value. A student who reports the greatest number of books sold instead of the mean gets 20."
+        }
+      ],
+      "cgt": {
+        "visual": {
+          "type": "table",
+          "headers": [
+            "Day",
+            "Books Sold"
+          ],
+          "rows": [
+            [
+              "Monday",
+              "8"
+            ],
+            [
+              "Tuesday",
+              "14"
+            ],
+            [
+              "Wednesday",
+              "11"
+            ],
+            [
+              "Thursday",
+              "7"
+            ],
+            [
+              "Friday",
+              "20"
+            ]
+          ]
+        }
+      },
+      "tags": [
+        "DAT-STA"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:MATH-DAT-DX08"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 1 asked for the mean from a pets frequency table. Version 2 uses a daily sales table and asks for the mean. Tag DAT-STA. Key B, 12. New choice IDs. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
     }
   ]
 }

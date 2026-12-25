@@ -25,6 +25,14 @@ export function roleCanStartDiagnostic(
   return role === "tutor" || role === "demo" || diagnosticAssigned;
 }
 
+/** Live tutors can pause or restart a diagnostic while testing. Demo and student sittings cannot. */
+export function tutorCanPauseOrRestartDiagnostic(
+  role: string | undefined,
+  viewAsStudent = false,
+): boolean {
+  return role === "tutor" && !viewAsStudent;
+}
+
 export function studentCanStartDiagnostic(input: {
   role?: string | null;
   profileAssigned?: boolean;

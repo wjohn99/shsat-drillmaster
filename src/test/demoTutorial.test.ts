@@ -3,8 +3,12 @@ import { loadQuestionCatalogSync } from "@/data/questionCatalog";
 import { isFormatTagCode } from "@/data/taggingScheme";
 import {
   DEMO_TUTORIAL_QUESTION_ID,
+  DEMO_TUTORIAL_SAMPLE_ELA_CORRECT,
+  DEMO_TUTORIAL_SAMPLE_MATH_CORRECT,
   DEMO_TUTORIAL_STEPS,
   DEMO_TUTORIAL_WORKSHEET_TITLE,
+  buildDemoTutorialDiagnosticSession,
+  isDemoTutorialDiagnosticSample,
   isDemoTutorialSessionCardTitle,
   isTutorialStepLocation,
   pickDemoTutorialAlgebraQuestionIds,
@@ -21,9 +25,12 @@ import {
 const QUESTION = `/question/${DEMO_TUTORIAL_QUESTION_ID}`;
 
 describe("demo tutorial flow", () => {
-  it("walks DrillMaster first and leaves Workspace as the last step", () => {
+  it("walks DrillMaster and leaves the worksheet builder as the last step", () => {
     const ids = DEMO_TUTORIAL_STEPS.map((step) => step.id);
     expect(ids).toEqual([
+      "open-diagnostic",
+      "diagnostic-start",
+      "diagnostic-results",
       "open-bank",
       "choose-skill",
       "practice-question",
@@ -34,14 +41,20 @@ describe("demo tutorial flow", () => {
       "question-notes",
       "prebuilt-or-own",
       "build-worksheet",
-      "workspace-complement",
     ]);
-    const drillmasterSteps = DEMO_TUTORIAL_STEPS.filter(
-      (step) => step.route !== "/workspace" && step.route !== "first-sample-board",
+    expect(ids.indexOf("diagnostic-results")).toBeLessThan(ids.indexOf("open-bank"));
+    expect(DEMO_TUTORIAL_STEPS.every((step) => step.route !== "/workspace")).toBe(true);
+    expect(DEMO_TUTORIAL_STEPS.every((step) => step.route !== "first-sample-board")).toBe(true);
+    expect(DEMO_TUTORIAL_STEPS.some((step) => /workspace/i.test(`${step.title} ${step.body}`))).toBe(
+      false,
     );
-    expect(drillmasterSteps.length).toBeGreaterThan(1);
-    expect(DEMO_TUTORIAL_STEPS.at(-1)?.route).toBe("/workspace");
-    expect(DEMO_TUTORIAL_STEPS[1]?.via).toBe("nav-question-bank");
+    expect(DEMO_TUTORIAL_STEPS.at(-1)?.id).toBe("build-worksheet");
+    expect(DEMO_TUTORIAL_STEPS.find((step) => step.id === "diagnostic-start")?.via).toBe(
+      "nav-practice",
+    );
+    expect(DEMO_TUTORIAL_STEPS.find((step) => step.id === "choose-skill")?.via).toBe(
+      "nav-question-bank",
+    );
     expect(DEMO_TUTORIAL_STEPS.find((step) => step.id === "prebuilt-or-own")?.via).toBe(
       "nav-worksheets",
     );
@@ -55,10 +68,37 @@ describe("demo tutorial flow", () => {
     expect(tutorialWorksheetSurface(DEMO_TUTORIAL_STEPS.find((step) => step.id === "prebuilt-or-own"))).toBe(
       "home",
     );
-    expect(
-      tutorialWorksheetSurface(DEMO_TUTORIAL_STEPS.find((step) => step.id === "workspace-complement")),
-    ).toBe(null);
     expect(DEMO_TUTORIAL_STEPS.some((step) => /—/.test(`${step.title} ${step.body}`))).toBe(false);
+    const results = DEMO_TUTORIAL_STEPS.find((step) => step.id === "diagnostic-results");
+    expect(isDemoTutorialDiagnosticSample(tutorialSearch(results!) ?? "")).toBe(true);
+    expect(
+      isTutorialStepLocation("/practice/diagnostic", "", DEMO_TUTORIAL_STEPS.find((step) => step.id === "diagnostic-start"), null),
+    ).toBe(true);
+    expect(
+      isTutorialStepLocation(
+        "/practice/diagnostic",
+        "?sample=tutorial",
+        results,
+        null,
+      ),
+    ).toBe(true);
+  });
+
+  it("builds a sample diagnostic with beginner ELA and Math scores", () => {
+    const session = buildDemoTutorialDiagnosticSession("demo-tutor");
+    const ela = session.events.filter((event) => event.subject === "ELA");
+    const math = session.events.filter((event) => event.subject === "MATH");
+    expect(ela.length).toBeGreaterThan(0);
+    expect(math.length).toBeGreaterThan(0);
+    expect(ela.filter((event) => event.correct)).toHaveLength(
+      Math.min(DEMO_TUTORIAL_SAMPLE_ELA_CORRECT, ela.length),
+    );
+    expect(math.filter((event) => event.correct)).toHaveLength(
+      Math.min(DEMO_TUTORIAL_SAMPLE_MATH_CORRECT, math.length),
+    );
+    expect(session.sessionType).toBe("diagnostic");
+    expect(session.isBaseline).toBe(true);
+    expect(session.events.every((event) => event.elapsedSeconds > 0)).toBe(true);
   });
 
   it("uses one question for practice, then the same question with the answer open", () => {

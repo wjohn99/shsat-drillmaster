@@ -1,6 +1,6 @@
 {
   "track": "diagnostic",
-  "description": "ELA revisions to the fixed diagnostic form (2026-10-17 content audit). Feedback-only fixes keep every ID and key; substantive revisions (RC-BRB-001-Q3, RC-BRB-001-Q7, RC-DX-INF1-Q7, RC-DX-MEM-Q2) keep the item ID in the same form slot and give changed choices new -v2- IDs. Passage RC-BRB-001 paragraph 6 corrected. Diagnostic copies only: never bank content.",
+  "description": "ELA revisions to the fixed diagnostic form (2026-10-17 content audit). Feedback-only fixes keep every ID and key; substantive revisions (RC-BRB-001-Q3, RC-BRB-001-Q7, RC-DX-INF1-Q7, RC-DX-MEM-Q2) keep the item ID in the same form slot and give changed choices new -v2- IDs. Passage RC-BRB-001 paragraph 6 corrected. Diagnostic copies only: never bank content. Dec 24, 2026: hold-clearing rewrites for ELA-REB-003, ELA-REB-005, and RE-DX-P1-Q5, plus a wording fix for ELA-REB-001.",
   "questions": [
     {
       "id": "RC-BRB-001-Q3",
@@ -612,6 +612,211 @@
         "RE:diagnostic:ELA-REB-005:1"
       ],
       "revisionNotes": "Diagnostic version only (bank ELA-REB-005 is different content and is not touched). Fixed the two comma splices in the solution (choice A and choice B sentences now use a colon). Choice C feedback no longer says \"and\" expresses no logical connection; it says \"and\" adds an idea but does not make the causal relationship explicit. The trap's overbroad \"So is the only conjunction\" is limited to the four choices. Key B, all IDs, stem and choices unchanged."
+    },
+    {
+      "id": "ELA-REB-003",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "Jordan told Sam that he had left the notebook in the lab. Jordan was the one who had left the notebook.\n\nWhich revision makes the sentence clear and keeps that meaning?",
+      "solutionExplanation": "The original sentence uses \"he,\" which could mean Jordan or Sam. The stem says Jordan left the notebook, so the revision must name Jordan as the person who left it. Choice A does that and keeps the rest of the sentence.",
+      "commonTrap": "Choice B also replaces \"he\" with a name, so it looks clear. It names Sam, but the stem says Jordan left the notebook.",
+      "choices": [
+        {
+          "id": "ELA-REB-003-v3-a",
+          "label": "A",
+          "text": "Jordan told Sam that Jordan had left the notebook in the lab.",
+          "isCorrect": true,
+          "explanation": "Correct. \"Jordan\" replaces the vague \"he,\" and the sentence still says that Jordan left the notebook."
+        },
+        {
+          "id": "ELA-REB-003-v3-b",
+          "label": "B",
+          "text": "Jordan told Sam that Sam had left the notebook in the lab.",
+          "isCorrect": false,
+          "explanation": "This revision is clear, but it changes the meaning. The stem says Jordan left the notebook, not Sam."
+        },
+        {
+          "id": "ELA-REB-003-v3-c",
+          "label": "C",
+          "text": "Jordan told him that he had left the notebook in the lab.",
+          "isCorrect": false,
+          "explanation": "\"Him\" and \"he\" are both unclear. The sentence still does not say who left the notebook."
+        },
+        {
+          "id": "ELA-REB-003-v3-d",
+          "label": "D",
+          "text": "He told Sam that Jordan had left the notebook in the lab.",
+          "isCorrect": false,
+          "explanation": "This names Jordan as the person who left the notebook, but \"He\" at the start is still vague. It could refer to Jordan or to someone else."
+        }
+      ],
+      "tags": [
+        "RE-PRO"
+      ],
+      "createdAt": "2026-06-26T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:ELA-REB-003"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the official four-sentence vague-pronoun layout. Version 3 uses a different stem and original choices. The stem states that Jordan left the notebook, so only choice A is correct. New choice IDs -v3-a to -v3-d. Diagnostic copy only. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "ELA-REB-005",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "Read these sentences.\n\n(1) Nia missed the bus.\n(2) She arrived late to rehearsal.\n\nWhich sentence best combines the ideas and shows how they are related?",
+      "solutionExplanation": "Missing the bus is the reason Nia arrived late. Choice B uses \"so\" to show that result. The other choices join the sentences but reverse the cause, treat the events as happening at the same time, or signal a contrast the sentences do not support.",
+      "commonTrap": "Choice A uses \"for,\" which can show a reason, but it reverses the relationship. Arriving late did not cause Nia to miss the bus.",
+      "choices": [
+        {
+          "id": "ELA-REB-005-v3-a",
+          "label": "A",
+          "text": "Nia missed the bus, for she arrived late to rehearsal.",
+          "isCorrect": false,
+          "explanation": "\"For\" presents the second clause as the reason for the first. Nia did not miss the bus because she arrived late. She arrived late because she missed the bus."
+        },
+        {
+          "id": "ELA-REB-005-v3-b",
+          "label": "B",
+          "text": "Nia missed the bus, so she arrived late to rehearsal.",
+          "isCorrect": true,
+          "explanation": "Correct. \"So\" shows that missing the bus led to the late arrival."
+        },
+        {
+          "id": "ELA-REB-005-v3-c",
+          "label": "C",
+          "text": "Nia missed the bus; meanwhile, she arrived late to rehearsal.",
+          "isCorrect": false,
+          "explanation": "\"Meanwhile\" suggests the two events happened at the same time. Missing the bus happened first and led to the late arrival."
+        },
+        {
+          "id": "ELA-REB-005-v3-d",
+          "label": "D",
+          "text": "Nia missed the bus, yet she arrived late to rehearsal.",
+          "isCorrect": false,
+          "explanation": "\"Yet\" signals a contrast. Arriving late is the expected result of missing the bus, not a surprising contrast."
+        }
+      ],
+      "tags": [
+        "RE-SEN"
+      ],
+      "createdAt": "2026-06-26T12:00:00Z",
+      "contentVersion": 3,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:ELA-REB-005"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 2 kept the official piano-practice combining item and its but/and/although traps. Version 3 uses a new pair of sentences and original distractors. Key B. New choice IDs -v3-a to -v3-d. Diagnostic copy only. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "RE-DX-P1-Q5",
+      "subject": "ELA",
+      "module": "2",
+      "subtype": "MC4_A-D",
+      "passageId": "RE-DX-P1",
+      "stem": "Which sentence in the fourth paragraph is least related to the difficulties of building a rooftop farm?",
+      "solutionExplanation": "The fourth paragraph is about why building a rooftop farm is difficult. Sentences 15, 16, and 18 all deal with those difficulties: roof strength, water, and the weight of ordinary soil. Sentence 17 says many farmers think the effort is worth it. That comment is the least related to the difficulties.",
+      "commonTrap": "Sentence 18 is tempting because it is out of order. It still responds to the weight problem in sentence 15, so it belongs to the discussion of building difficulties. Sentence 17 is the sentence that changes the subject.",
+      "choices": [
+        {
+          "id": "RE-DX-P1-Q5-v2-a",
+          "label": "A",
+          "text": "sentence 15",
+          "isCorrect": false,
+          "explanation": "Sentence 15 names a real challenge: the roof must hold the weight of soil, water, and equipment. It supports the paragraph."
+        },
+        {
+          "id": "RE-DX-P1-Q5-v2-b",
+          "label": "B",
+          "text": "sentence 16",
+          "isCorrect": false,
+          "explanation": "Sentence 16 names another challenge: farmers need a reliable way to pump water to the roof. It supports the paragraph."
+        },
+        {
+          "id": "RE-DX-P1-Q5-v2-c",
+          "label": "C",
+          "text": "sentence 17",
+          "isCorrect": true,
+          "explanation": "Correct. Sentence 17 says the effort is worth it. That comment is the least related to the difficulties of building the farm."
+        },
+        {
+          "id": "RE-DX-P1-Q5-v2-d",
+          "label": "D",
+          "text": "sentence 18",
+          "isCorrect": false,
+          "explanation": "Sentence 18 is out of order, but it still belongs to the building-difficulty discussion because it responds to the weight problem in sentence 15."
+        }
+      ],
+      "tags": [
+        "RE-ORG"
+      ],
+      "createdAt": "2026-09-17T12:00:00Z",
+      "contentVersion": 2,
+      "changeType": "scope-rewrite",
+      "auditFindings": [
+        "HOLD:diagnostic:RE-DX-P1-Q5"
+      ],
+      "revisionNotes": "Hold-clearing rewrite. Version 1 asked where to move sentence 18, matching an official organization setup. Version 2 asks which sentence in the fourth paragraph is least related to the difficulties of building a rooftop farm. Key is sentence 17. Passage unchanged. New choice IDs -v2-a to -v2-d. Stays provisional.",
+      "reviewStatus": "provisional",
+      "timeToSolve": 90
+    },
+    {
+      "id": "ELA-REB-001",
+      "subject": "ELA",
+      "module": "1",
+      "subtype": "MC4_A-D",
+      "stem": "Which sentence contains an error in its construction and should be revised?\n\n(1) Marcus had always wanted to visit the Museum of Natural History, so his parents surprised him with tickets for his birthday. \n(2) Rushing through the entrance, the dinosaur fossils were the first things Marcus noticed. \n(3) He spent nearly two hours in the fossil hall, sketching the bones in his notebook. \n(4) By the end of the day, Marcus had decided that paleontology was his favorite subject in science.",
+      "solutionExplanation": "Sentence 1 is not the answer. The two independent clauses are properly joined with a comma and the coordinating conjunction \"so.\" There is no error in construction.  Sentence 2 contains the error. This sentence contains a dangling modifier. The opening participial phrase \"Rushing through the entrance\" must logically describe the subject of the main clause that follows it. Here that subject is \"the dinosaur fossils,\" and fossils cannot rush anywhere. A corrected version would read: \"Rushing through the entrance, Marcus immediately noticed the dinosaur fossils.\"  Sentence 3 is not the answer. The participial phrase \"sketching the bones in his notebook\" describes \"He,\" the subject of the sentence, who is Marcus. There is no error in construction.  Sentence 4 is not the answer. The opening phrase \"By the end of the day\" is a time phrase that tells when Marcus had decided; it does not describe a person, so the subject-attachment rule for participial phrases does not apply to it. The sentence is correctly built.",
+      "commonTrap": "Sentence 4 opens with an introductory phrase, \"By the end of the day,\" which can look like the opening phrase in sentence 2. But it is a time phrase that tells when Marcus had decided, not an -ing phrase describing someone's action, so it does not need to attach to a particular person. An introductory phrase is not automatically an error.",
+      "choices": [
+        {
+          "id": "ELA-REB-001-a",
+          "label": "A",
+          "text": "sentence 1",
+          "isCorrect": false,
+          "explanation": "Sentence 1 has no construction error. The two independent clauses are joined with a comma and \"so.\""
+        },
+        {
+          "id": "ELA-REB-001-b",
+          "label": "B",
+          "text": "sentence 2",
+          "isCorrect": true,
+          "explanation": "Correct. Sentence 2 has a dangling modifier. \"Rushing through the entrance\" must describe the subject, but the subject is \"the dinosaur fossils.\""
+        },
+        {
+          "id": "ELA-REB-001-c",
+          "label": "C",
+          "text": "sentence 3",
+          "isCorrect": false,
+          "explanation": "Sentence 3 has no construction error. \"Sketching the bones in his notebook\" describes \"He,\" which refers to Marcus."
+        },
+        {
+          "id": "ELA-REB-001-d",
+          "label": "D",
+          "text": "sentence 4",
+          "isCorrect": false,
+          "explanation": "Sentence 4 has no construction error. \"By the end of the day\" tells when Marcus decided. It is a time phrase, not a dangling modifier."
+        }
+      ],
+      "tags": [
+        "RE-SEN"
+      ],
+      "timeToSolve": 90,
+      "createdAt": "2026-06-26T12:00:00Z",
+      "reviewStatus": "provisional",
+      "contentVersion": 3,
+      "changeType": "feedback",
+      "auditFindings": [
+        "WORD:diagnostic:ELA-REB-001:2"
+      ],
+      "revisionNotes": "Feedback only. The solution said \"Sentence 2 is correct\" under the keyed sentence, which reads as a mistake in review. It now says sentence 2 contains the error. Per-choice explanations added. Stem, choices, IDs, and key B unchanged. Stays provisional."
     }
   ],
   "passages": [

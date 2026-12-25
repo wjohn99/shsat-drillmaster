@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import type { Question } from "@/types";
 import type { AssembledDiagnosticExam } from "@/lib/shsatDiagnostic";
 import { SHSAT_DIAGNOSTIC_SPEC } from "@/data/shsatDiagnosticForm";
@@ -13,8 +13,16 @@ vi.mock("@/components/question/ReportQuestionButton", () => ({
   ReportQuestionButton: () => null,
 }));
 
+const examLock = vi.hoisted(() => ({
+  handler: null as null | (() => void),
+}));
+
 vi.mock("@/contexts/ExamLockContext", () => ({
-  useExamLock: () => ({ setExamLeaveHandler: vi.fn() }),
+  useExamLock: () => ({
+    setExamLeaveHandler: (handler: (() => void) | null) => {
+      examLock.handler = handler;
+    },
+  }),
 }));
 
 vi.mock("@/lib/diagnosticProgressService", () => ({
@@ -34,7 +42,10 @@ import { DiagnosticExamRunner } from "@/components/diagnostic/DiagnosticExamRunn
 import { saveDiagnosticProgress } from "@/lib/diagnosticProgressService";
 import { persistDiagnosticSave } from "@/lib/diagnosticExamStorage";
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  examLock.handler = null;
+});
 
 const SECRET_STEM = "SECRET_DIAGNOSTIC_STEM_SHOULD_HIDE_ON_PAUSE";
 const SECRET_PASSAGE = "SECRET_DIAGNOSTIC_PASSAGE_SHOULD_HIDE_ON_PAUSE";
@@ -83,9 +94,10 @@ describe("DiagnosticExamRunner pause privacy", () => {
     render(
       <DiagnosticExamRunner
         exam={exam}
-        userId="student-1"
+        userId="tutor-1"
         firstSection="MATH"
         deadlineAt={Date.now() + 60 * 60 * 1000}
+        allowPause
         onExit={() => {}}
         onComplete={() => {}}
       />,
@@ -105,6 +117,31 @@ describe("DiagnosticExamRunner pause privacy", () => {
     expect(screen.queryByText(SECRET_STEM)).toBeNull();
     expect(screen.queryByText(SECRET_PASSAGE)).toBeNull();
     expect(screen.queryByRole("alertdialog")).toBeNull();
+  });
+
+  it("keeps students and demo sittings in the exam with no pause control", () => {
+    render(
+      <DiagnosticExamRunner
+        exam={exam}
+        userId="student-1"
+        firstSection="MATH"
+        deadlineAt={Date.now() + 60 * 60 * 1000}
+        onExit={() => {}}
+        onComplete={() => {}}
+      />,
+    );
+
+    expect(screen.queryByRole("button", { name: "Pause" })).toBeNull();
+    expect(screen.getByText(SECRET_STEM)).toBeTruthy();
+    act(() => {
+      examLock.handler?.();
+    });
+    expect(screen.getByTestId("diagnostic-stay-screen")).toBeTruthy();
+    expect(screen.getByRole("dialog", { name: "This diagnostic stays open" })).toBeTruthy();
+    expect(screen.queryByRole("button", { name: "Pause and save" })).toBeNull();
+    fireEvent.click(screen.getByRole("button", { name: "Keep working" }));
+    expect(screen.queryByTestId("diagnostic-stay-screen")).toBeNull();
+    expect(screen.getByText(SECRET_STEM)).toBeTruthy();
   });
 
   it("marks an answered question in bold without showing whether it was correct", () => {

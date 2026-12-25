@@ -30,6 +30,12 @@ const MATH_STRANDS: Array<{ id: DiagnosticStrandId; label: string }> = [
   { id: "app", label: "Applied (APP)" },
 ];
 
+export function diagnosticStrandForEvent(
+  event: Pick<SessionAnalyticsEvent, "tags" | "subject">,
+): DiagnosticStrandId | null {
+  return strandFromTags(event.tags, event.subject);
+}
+
 function strandFromTags(tags: string[], subject: SessionAnalyticsEvent["subject"]): DiagnosticStrandId | null {
   const content = tags.filter((tag) => !isFormatTagCode(tag));
   for (const tag of content) {
@@ -73,7 +79,7 @@ export function computeDiagnosticStrands(events: SessionAnalyticsEvent[]): {
 } {
   const buckets = new Map<DiagnosticStrandId, SessionAnalyticsEvent[]>();
   for (const event of events) {
-    const strand = strandFromTags(event.tags, event.subject);
+    const strand = diagnosticStrandForEvent(event);
     if (!strand) continue;
     const list = buckets.get(strand) ?? [];
     list.push(event);

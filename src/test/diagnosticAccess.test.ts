@@ -4,6 +4,7 @@ import {
   diagnosticProspects,
   isDiagnosticSignupSearch,
   studentCanStartDiagnostic,
+  tutorCanPauseOrRestartDiagnostic,
 } from "@/lib/diagnosticAccess";
 
 describe("diagnostic signup access", () => {
@@ -18,6 +19,14 @@ describe("diagnostic signup access", () => {
     expect(studentCanStartDiagnostic({ role: "student", profileAssigned: true })).toBe(true);
     expect(studentCanStartDiagnostic({ role: "student", boardAssigned: true })).toBe(true);
     expect(studentCanStartDiagnostic({ role: "tutor" })).toBe(true);
+  });
+
+  it("lets only a live tutor pause or restart a diagnostic", () => {
+    expect(tutorCanPauseOrRestartDiagnostic("tutor")).toBe(true);
+    expect(tutorCanPauseOrRestartDiagnostic("tutor", true)).toBe(false);
+    expect(tutorCanPauseOrRestartDiagnostic("demo")).toBe(false);
+    expect(tutorCanPauseOrRestartDiagnostic("student")).toBe(false);
+    expect(tutorCanPauseOrRestartDiagnostic("parent")).toBe(false);
   });
 
   it("lists signup students who do not have a board yet", () => {

@@ -3,8 +3,10 @@ import {
   WORKSHEET_SELF_SCOPE_ID,
 } from "@/lib/worksheetProgressStorage";
 import {
+  assignToStudentNavState,
   openCurrentWorksheetNavState,
   parseWorksheetAttemptParam,
+  studentPracticeNavState,
   worksheetAttemptSearch,
 } from "@/types/worksheetsNavigation";
 import type { WorksheetAssignment } from "@/types/assignment";
@@ -22,6 +24,30 @@ describe("worksheet attempt URL", () => {
     expect(openCurrentWorksheetNavState(assignment, { returnTo: "/dashboard" })).toEqual({
       openAssignment: assignment,
       returnTo: "/dashboard",
+    });
+  });
+
+  it("opens tutor and student builders with suggested diagnostic skills", () => {
+    expect(
+      assignToStudentNavState("student-1", {
+        returnTo: "/practice/diagnostic",
+        suggestedTagCodes: ["RE-PRO", "ALG-LIN"],
+      }),
+    ).toEqual({
+      openTutorBuild: true,
+      assignToStudentUid: "student-1",
+      returnTo: "/practice/diagnostic",
+      suggestedTagCodes: ["RE-PRO", "ALG-LIN"],
+    });
+    expect(
+      studentPracticeNavState({
+        returnTo: "/practice/diagnostic",
+        suggestedTagCodes: ["RE-PRO", "ALG-LIN"],
+      }),
+    ).toEqual({
+      openStudentBuild: true,
+      returnTo: "/practice/diagnostic",
+      suggestedTagCodes: ["RE-PRO", "ALG-LIN"],
     });
   });
 

@@ -1,3 +1,8 @@
+import { Timestamp } from "firebase/firestore";
+import { assembleDiagnosticExam, diagnosticExamQuestions } from "@/lib/shsatDiagnostic";
+import type { Question } from "@/types";
+import type { PracticeSessionRecord } from "@/types/practiceSession";
+import type { SessionAnalyticsEvent } from "@/types/sessionAnalytics";
 import { assignToStudentNavState, type WorksheetsLocationState } from "@/types/worksheetsNavigation";
 
 export type DemoTutorialReveal = "roadmap" | "session-card";
@@ -38,13 +43,44 @@ export const DEMO_TUTORIAL_QUESTION_ID = "ELA-REB-002";
 
 const TUTORIAL_QUESTION = `/question/${DEMO_TUTORIAL_QUESTION_ID}`;
 
+/** Query that opens the sample diagnostic sitting used in the onboarding tour. */
+export const DEMO_TUTORIAL_DIAGNOSTIC_SAMPLE_SEARCH = "sample=tutorial";
+
+/** Typical first-sitting scores for the sample results step. */
+export const DEMO_TUTORIAL_SAMPLE_ELA_CORRECT = 14;
+export const DEMO_TUTORIAL_SAMPLE_MATH_CORRECT = 28;
+
 export const DEMO_TUTORIAL_STEPS: DemoTutorialStep[] = [
+  {
+    id: "open-diagnostic",
+    route: "/dashboard",
+    target: "nav-practice",
+    title: "Start with the diagnostic",
+    body: "The diagnostic comes first. It shows where a student stands before you choose practice.",
+  },
+  {
+    id: "diagnostic-start",
+    route: "/practice/diagnostic",
+    search: "",
+    target: "diagnostic-intro",
+    via: "nav-practice",
+    title: "The SHSAT diagnostic",
+    body: "Students take this full form once. Open it here to see the same start page they see.",
+  },
+  {
+    id: "diagnostic-results",
+    route: "/practice/diagnostic",
+    search: DEMO_TUTORIAL_DIAGNOSTIC_SAMPLE_SEARCH,
+    target: "diagnostic-results",
+    title: "What you get after the diagnostic",
+    body: "This sample sitting shows a summary of strengths, weak skills, and the next worksheet to build. The charts and item review sit below.",
+  },
   {
     id: "open-bank",
     route: "/dashboard",
     target: "nav-question-bank",
-    title: "Start in the question bank",
-    body: "Question Bank is where DrillMaster starts. You choose a subject, module, and skill there. Workspace keeps the class record, and we will look at it at the end.",
+    title: "Then open the question bank",
+    body: "After the diagnostic, Question Bank is where you choose a subject, module, and skill.",
   },
   {
     id: "choose-skill",
@@ -117,14 +153,6 @@ export const DEMO_TUTORIAL_STEPS: DemoTutorialStep[] = [
     via: "assign-worksheet",
     title: "Create your own",
     body: "Assign to student opens the builder. Pick the skills from the lesson, then set how many questions to send. In the demo the students are samples. With a real class, this is the same screen.",
-  },
-  {
-    id: "workspace-complement",
-    route: "/workspace",
-    target: "sample-boards",
-    via: "nav-workspace",
-    title: "Workspace keeps the class record",
-    body: "This part is complementary. Avery, Jordan, and Sam are sample students. An assigned worksheet can show up on a student's board, with notes and results. Start from the question bank and worksheets. The board is where that work is kept.",
   },
 ];
 
@@ -215,6 +243,82 @@ export function worksheetsStateForTutorial(
     returnTo,
     suggestedTagCodes: DEMO_TUTORIAL_ALGEBRA_TAGS,
   });
+}
+
+function correctIndexes(count: number, want: number): Set<number> {
+  const picked = new Set<number>();
+  const target = Math.min(Math.max(want, 0), count);
+  for (let index = 0; index < target; index += 1) {
+    picked.add(Math.floor((index * count) / target));
+  }
+  let cursor = 0;
+  while (picked.size < target && cursor < count) {
+    picked.add(cursor);
+    cursor += 1;
+  }
+  return picked;
+}
+
+function sampleChoiceAnswer(question: Question, wantCorrect: boolean): string | undefined {
+  const choices = question.choices;
+  if (!choices?.length) return undefined;
+  if (wantCorrect) return choices.find((choice) => choice.isCorrect)?.id;
+  return choices.find((choice) => !choice.isCorrect)?.id;
+}
+
+function sampleEventsFor(
+  questions: Question[],
+  correctCount: number,
+): SessionAnalyticsEvent[] {
+  const correct = correctIndexes(questions.length, correctCount);
+  return questions.map((question, index) => {
+    const isCorrect = correct.has(index);
+    const answer = sampleChoiceAnswer(question, isCorrect);
+    return {
+      questionId: question.id,
+      subject: question.subject,
+      module: question.module,
+      correct: isCorrect,
+      elapsedSeconds: 42 + (index % 6) * 9,
+      tags: question.tags.map((tag) => tag.code),
+      contentVersion: question.contentVersion ?? 1,
+      ...(answer ? { answer } : {}),
+    };
+  });
+}
+
+/** A finished diagnostic with beginner-level scores, for the onboarding tour. */
+export function buildDemoTutorialDiagnosticSession(userId: string): PracticeSessionRecord {
+  const exam = assembleDiagnosticExam();
+  const ela = sampleEventsFor(exam.ela.questions, DEMO_TUTORIAL_SAMPLE_ELA_CORRECT);
+  const math = sampleEventsFor(exam.math.questions, DEMO_TUTORIAL_SAMPLE_MATH_CORRECT);
+  const events = [...ela, ...math];
+  const correctCount = events.filter((event) => event.correct).length;
+  const questions = diagnosticExamQuestions(exam);
+  return {
+    id: "demo-tutorial-sample-diagnostic",
+    userId,
+    sessionType: "diagnostic",
+    assignmentId: null,
+    tutorUid: null,
+    title: "Sample diagnostic",
+    tagCodes: [...new Set(events.flatMap((event) => event.tags))],
+    questionIds: questions.map((question) => question.id),
+    questionsAnswered: events.length,
+    correctCount,
+    accuracyPct: events.length === 0 ? 0 : Math.round((correctCount / events.length) * 100),
+    totalTimeSeconds: Number(events.reduce((sum, event) => sum + event.elapsedSeconds, 0).toFixed(1)),
+    events,
+    completedAt: Timestamp.fromMillis(Date.UTC(2026, 9, 2, 16, 0)),
+    endedReason: "submit",
+    attemptNumber: 1,
+    isBaseline: true,
+  };
+}
+
+export function isDemoTutorialDiagnosticSample(search: string): boolean {
+  const query = search.startsWith("?") ? search.slice(1) : search;
+  return new URLSearchParams(query).get("sample") === "tutorial";
 }
 
 function storageKey(uid: string): string {

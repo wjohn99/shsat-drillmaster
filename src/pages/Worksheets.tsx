@@ -898,6 +898,9 @@ const Worksheets = () => {
       }
       openTutorBuild();
     } else if (navState.openStudentBuild && role === "student") {
+      if (navState.suggestedTagCodes?.length) {
+        setSelectedCodes(navState.suggestedTagCodes);
+      }
       openStudentBuild();
     } else if (navState.autoStartAssignment && role === "student") {
       startAssignedWorksheet(

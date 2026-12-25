@@ -70,5 +70,29 @@
     "disposition": "fixed",
     "revision": "diagnostic:ELA-REB-005@2",
     "note": "Comma splices fixed; and described as not making the causal relationship explicit; only-so claim limited to the four choices. Feedback only; key B; diagnostic copy only."
+  },
+  {
+    "key": "HOLD:diagnostic:ELA-REB-003",
+    "disposition": "fixed",
+    "revision": "diagnostic:ELA-REB-003@3",
+    "note": "Version 3 replaces the official vague-pronoun layout with an original revision item. Key A. Stays provisional."
+  },
+  {
+    "key": "HOLD:diagnostic:ELA-REB-005",
+    "disposition": "fixed",
+    "revision": "diagnostic:ELA-REB-005@3",
+    "note": "Version 3 replaces the official combining item and its traps with original sentences. Key B. Stays provisional."
+  },
+  {
+    "key": "HOLD:diagnostic:RE-DX-P1-Q5",
+    "disposition": "fixed",
+    "revision": "diagnostic:RE-DX-P1-Q5@2",
+    "note": "Version 2 asks which sentence interrupts the fourth paragraph instead of where to move sentence 18. Key C. Stays provisional."
+  },
+  {
+    "key": "WORD:diagnostic:ELA-REB-001:2",
+    "disposition": "fixed",
+    "revision": "diagnostic:ELA-REB-001@3",
+    "note": "Version 3 changes \"Sentence 2 is correct\" to \"Sentence 2 contains the error\" and adds per-choice explanations. Key B. Stays provisional."
   }
 ]

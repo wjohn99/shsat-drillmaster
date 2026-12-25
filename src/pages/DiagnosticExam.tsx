@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
+import { Link, Navigate, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { ArrowLeft, CheckCircle2, Clock, Loader2, TimerOff } from "lucide-react";
 import { Header } from "@/components/layout/Header";
 import { Badge } from "@/components/ui/badge";
@@ -20,8 +20,10 @@ import { DiagnosticExamRunner } from "@/components/diagnostic/DiagnosticExamRunn
 import { DiagnosticItemReview } from "@/components/diagnostic/DiagnosticItemReview";
 import { DiagnosticModuleBreakdown } from "@/components/diagnostic/DiagnosticModuleBreakdown";
 import { DiagnosticStrandBreakdown } from "@/components/diagnostic/DiagnosticStrandBreakdown";
+import { DiagnosticSummaryCard } from "@/components/diagnostic/DiagnosticSummaryCard";
 import { SessionResultsDashboard } from "@/components/session/SessionResultsDashboard";
 import { useAuth } from "@/contexts/AuthContext";
+import { useDemoTutorial } from "@/contexts/DemoTutorialContext";
 import { useViewAsStudent } from "@/contexts/ViewAsStudentContext";
 import {
   missedQuestionIds,
@@ -56,6 +58,7 @@ import {
   diagnosticAttemptLabel,
   orderDiagnosticSessionsOldestFirst,
 } from "@/lib/diagnosticReport";
+import { buildDiagnosticSummary, diagnosticSummaryAudience } from "@/lib/diagnosticSummary";
 import { completedMs } from "@/lib/diagnosticResultLabel";
 import {
   fetchPracticeSessionsForStudent,
@@ -63,6 +66,11 @@ import {
   savePracticeSession,
 } from "@/lib/practiceSessionService";
 import { fetchWorkspaceBoard } from "@/lib/workspaceService";
+import {
+  DEMO_TUTORIAL_STEPS,
+  buildDemoTutorialDiagnosticSession,
+  isDemoTutorialDiagnosticSample,
+} from "@/lib/demoTutorial";
 import {
   assembleDiagnosticExam,
   buildDiagnosticCompletionEvents,
@@ -76,6 +84,7 @@ import {
   diagnosticAssignmentStatusLine,
   isPermissionDenied,
   roleCanStartDiagnostic,
+  tutorCanPauseOrRestartDiagnostic,
 } from "@/lib/diagnosticAccess";
 import type { DiagnosticCompareTarget } from "@/lib/diagnosticCompare";
 import { toast } from "@/hooks/use-toast";
@@ -87,15 +96,26 @@ type Phase = "intro" | "exam" | "timesup" | "results";
 export default function DiagnosticExam() {
   const navigate = useNavigate();
   const location = useLocation();
-  const { profile } = useAuth();
+  const [searchParams] = useSearchParams();
+  const { profile, isDemoMode } = useAuth();
   const { viewAs } = useViewAsStudent();
+  const { active: tutorialActive, stepIndex: tutorialStepIndex } = useDemoTutorial();
+  const tutorialWantsDiagnosticIntro =
+    tutorialActive && DEMO_TUTORIAL_STEPS[tutorialStepIndex]?.id === "diagnostic-start";
   const exam = useMemo(() => assembleDiagnosticExam(), []);
   const reviewNav = location.state as {
     reviewSession?: PracticeSessionRecord;
     compareDiagnostics?: DiagnosticCompareTarget;
     returnTo?: string;
   } | null;
-  const reviewFromNav = reviewNav?.reviewSession;
+  const sampleTutorial =
+    isDemoTutorialDiagnosticSample(searchParams.toString()) &&
+    (profile?.role === "demo" || isDemoMode);
+  const sampleSession = useMemo(
+    () => (sampleTutorial && profile ? buildDemoTutorialDiagnosticSession(profile.uid) : null),
+    [profile, sampleTutorial],
+  );
+  const reviewFromNav = reviewNav?.reviewSession ?? sampleSession ?? undefined;
   const reviewStudentUid =
     (profile?.role === "tutor" || profile?.role === "demo") &&
     reviewFromNav?.userId &&
@@ -104,13 +124,17 @@ export default function DiagnosticExam() {
       : undefined;
 
   const initialSave =
-    !reviewFromNav && profile ? loadDiagnosticSave(profile.uid) : null;
+    !reviewFromNav && !tutorialWantsDiagnosticIntro && profile
+      ? loadDiagnosticSave(profile.uid)
+      : null;
   const resumeLiveExam = isLiveDiagnosticExam(initialSave);
   const [phase, setPhase] = useState<Phase>(
     reviewFromNav ? "results" : resumeLiveExam ? "exam" : "intro",
   );
   const [progress, setProgress] = useState<DiagnosticExamSave | null>(initialSave);
-  const [progressLoading, setProgressLoading] = useState(Boolean(profile) && !reviewFromNav);
+  const [progressLoading, setProgressLoading] = useState(
+    Boolean(profile) && !reviewFromNav && !tutorialWantsDiagnosticIntro,
+  );
   const [firstSection, setFirstSection] = useState<DiagnosticSubject>(
     progress?.firstSection ?? "ELA",
   );
@@ -134,11 +158,13 @@ export default function DiagnosticExam() {
   const [confirmStartOver, setConfirmStartOver] = useState(false);
   const [confirmRetake, setConfirmRetake] = useState(false);
   const [attemptLabel, setAttemptLabel] = useState(
-    reviewFromNav?.isBaseline || reviewFromNav?.attemptNumber === 1
-      ? "First diagnostic"
-      : reviewFromNav?.attemptNumber
-        ? `Attempt ${reviewFromNav.attemptNumber}`
-        : "Diagnostic results",
+    sampleTutorial
+      ? "Sample diagnostic"
+      : reviewFromNav?.isBaseline || reviewFromNav?.attemptNumber === 1
+        ? "First diagnostic"
+        : reviewFromNav?.attemptNumber
+          ? `Attempt ${reviewFromNav.attemptNumber}`
+          : "Diagnostic results",
   );
   const [currentAttemptMeta, setCurrentAttemptMeta] = useState<{
     number: number;
@@ -159,7 +185,7 @@ export default function DiagnosticExam() {
   const restoredOnLoadRef = useRef(false);
 
   useEffect(() => {
-    if (!profile || reviewFromNav) {
+    if (!profile || reviewFromNav || tutorialWantsDiagnosticIntro) {
       setProgressLoading(false);
       return;
     }
@@ -202,7 +228,33 @@ export default function DiagnosticExam() {
     return () => {
       cancelled = true;
     };
-  }, [profile, reviewFromNav]);
+  }, [profile, reviewFromNav, tutorialWantsDiagnosticIntro]);
+
+  useEffect(() => {
+    if (reviewFromNav) {
+      setEvents(reviewFromNav.events ?? []);
+      setEndedReason(reviewFromNav.endedReason);
+      setAccountSessions([reviewFromNav]);
+      setAttemptLabel(
+        sampleTutorial
+          ? "Sample diagnostic"
+          : reviewFromNav.isBaseline || reviewFromNav.attemptNumber === 1
+            ? "First diagnostic"
+            : reviewFromNav.attemptNumber
+              ? `Attempt ${reviewFromNav.attemptNumber}`
+              : "Diagnostic results",
+      );
+      setCurrentAttemptMeta({
+        number: reviewFromNav.attemptNumber ?? 1,
+        isBaseline: Boolean(reviewFromNav.isBaseline || reviewFromNav.attemptNumber === 1),
+      });
+      setProgressLoading(false);
+      setPhase("results");
+      return;
+    }
+    if (!tutorialWantsDiagnosticIntro) return;
+    setPhase("intro");
+  }, [reviewFromNav, sampleTutorial, tutorialWantsDiagnosticIntro]);
 
   useEffect(() => {
     if (!profile) return;
@@ -268,6 +320,7 @@ export default function DiagnosticExam() {
   const showDiagnosticLockMessage =
     profile?.role === "student" && assignmentLoaded && !diagnosticAssigned;
   const canPreview = exam.elaReady > 0 && exam.mathReady > 0;
+  const canPauseOrRestart = tutorCanPauseOrRestartDiagnostic(profile?.role, Boolean(viewAs));
   const orderedAccountSessions = useMemo(
     () => orderDiagnosticSessionsOldestFirst(accountSessions),
     [accountSessions],
@@ -329,6 +382,19 @@ export default function DiagnosticExam() {
   const moduleBreakdown = useMemo(
     () => computeDiagnosticModuleBreakdown(resultsEvents),
     [resultsEvents],
+  );
+  const summaryAudience = diagnosticSummaryAudience({
+    role: profile?.role,
+    viewAsStudent: Boolean(viewAs),
+  });
+  const diagnosticSummary = useMemo(
+    () =>
+      buildDiagnosticSummary({
+        events: resultsEvents,
+        audience: summaryAudience,
+        endedReason: displayedEndedReason,
+      }),
+    [resultsEvents, summaryAudience, displayedEndedReason],
   );
 
   const persistAndUploadResults = async (
@@ -444,6 +510,7 @@ export default function DiagnosticExam() {
 
   const beginFreshExam = () => {
     if (!profile || !canPreview || !canStartNew) return;
+    if (progress && !canPauseOrRestart) return;
     void (async () => {
       if (progress) await eraseInProgress();
       setConfirmRetake(false);
@@ -486,6 +553,7 @@ export default function DiagnosticExam() {
   const startNew = () => {
     if (!canStartNew) return;
     if (progress) {
+      if (!canPauseOrRestart) return;
       setConfirmStartOver(true);
       return;
     }
@@ -631,6 +699,7 @@ export default function DiagnosticExam() {
         firstSection={firstSection}
         deadlineAt={deadlineAt || Date.now() + SHSAT_DIAGNOSTIC_SPEC.standardMinutes * 60 * 1000}
         initialSave={progress}
+        allowPause={canPauseOrRestart}
         onExit={() => {
           setProgress(profile ? loadDiagnosticSave(profile.uid) : null);
           setPhase("intro");
@@ -715,7 +784,13 @@ export default function DiagnosticExam() {
     return (
       <div className="min-h-screen">
         <Header />
-        <div className="container py-8">
+        <div className="container py-8" data-tour="diagnostic-results">
+          {sampleTutorial ? (
+            <p className="mb-4 text-sm text-muted-foreground">
+              Sample sitting for a student who just finished. Use the summary and next steps
+              before opening the question bank.
+            </p>
+          ) : null}
           <SessionResultsDashboard
             title={attemptLabel === "Diagnostic results" ? "Diagnostic results" : `Diagnostic results · ${attemptLabel}`}
             events={resultsEvents}
@@ -741,6 +816,23 @@ export default function DiagnosticExam() {
                 value: `${resultsEvents.filter((e) => e.correct).length}/${resultsEvents.length}`,
               },
             ]}
+            leadSection={
+              diagnosticSummary ? (
+                <DiagnosticSummaryCard
+                  summary={diagnosticSummary}
+                  audience={summaryAudience}
+                  worksheetStudentUid={reviewStudentUid}
+                  worksheetReturnTo={reviewNav?.returnTo ?? "/practice/diagnostic"}
+                  practiceMissedHref={
+                    canPracticeMisses ? practiceMissedQuestionsHref(missedIds) : undefined
+                  }
+                  practiceMissedLabel={
+                    canPracticeMisses ? practiceMissedQuestionsLabel(missedIds.length) : undefined
+                  }
+                  showActions={!viewAs && profile?.role !== "parent"}
+                />
+              ) : null
+            }
             extraSections={
               <div className="space-y-4">
                 <DiagnosticModuleBreakdown
@@ -758,41 +850,35 @@ export default function DiagnosticExam() {
             }
             tagTableTitle="Fine-grained tags"
             footnote={
-              <div className="space-y-2">
-                {displayedEndedReason === "time" ? (
-                  <p className="text-sm text-foreground">
-                    Time ran out. Unanswered items were scored as incorrect.
-                  </p>
-                ) : null}
-                {saving ? (
-                  <p className="text-sm text-muted-foreground">Saving to your account…</p>
-                ) : saveError ? (
-                  <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-                    <p className="text-sm text-destructive">
-                      Saved on this device. Account sync failed: {saveError}
+              displayedEndedReason === "time" || saving || saveError ? (
+                <div className="space-y-2">
+                  {displayedEndedReason === "time" ? (
+                    <p className="text-sm text-foreground">
+                      Time ran out. Unanswered items were scored as incorrect.
                     </p>
-                    <Button
-                      size="sm"
-                      variant="outline"
-                      onClick={() =>
-                        void persistAndUploadResults(events, displayedEndedReason ?? "submit", {
-                          appendLocal: false,
-                        })
-                      }
-                    >
-                      Retry save
-                    </Button>
-                  </div>
-                ) : (
-                  <p className="text-sm text-muted-foreground">
-                    {attemptLabel === "First diagnostic"
-                      ? "This sitting is saved as the first diagnostic (baseline). Later sittings will not replace it."
-                      : `${attemptLabel} is saved separately from the first diagnostic.`}{" "}
-                    Official SHSAT scores are scaled by item difficulty. These numbers are raw
-                    Module 1 / Module 2 accuracy and time on this fixed form.
-                  </p>
-                )}
-              </div>
+                  ) : null}
+                  {saving ? (
+                    <p className="text-sm text-muted-foreground">Saving to your account…</p>
+                  ) : saveError ? (
+                    <div className="flex flex-col sm:flex-row sm:items-center gap-2">
+                      <p className="text-sm text-destructive">
+                        Saved on this device. Account sync failed: {saveError}
+                      </p>
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        onClick={() =>
+                          void persistAndUploadResults(events, displayedEndedReason ?? "submit", {
+                            appendLocal: false,
+                          })
+                        }
+                      >
+                        Retry save
+                      </Button>
+                    </div>
+                  ) : null}
+                </div>
+              ) : undefined
             }
             footerActions={
               <div className="flex flex-col items-start gap-2">
@@ -840,7 +926,7 @@ export default function DiagnosticExam() {
   return (
     <div className="min-h-screen">
       <Header />
-      <div className="container py-8 max-w-3xl">
+      <div className="container py-8 max-w-3xl" data-tour="diagnostic-intro">
           {progressLoading ? (
             <div className="mb-6 flex items-center gap-2 text-sm text-muted-foreground">
               <Loader2 className="h-4 w-4 animate-spin" />
@@ -868,54 +954,6 @@ export default function DiagnosticExam() {
 
           <Card className="mb-6">
             <CardHeader>
-              <CardTitle>Form status</CardTitle>
-              <CardDescription>
-                Fall 2026 launch form: 50 ELA items (reading passages, revising/editing, and
-                standalone sentences) and 50 Math items, in official section order.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="grid sm:grid-cols-2 gap-4">
-              <div className="rounded-lg border p-4">
-                <p className="text-sm text-muted-foreground">ELA</p>
-                <p className="text-2xl font-bold">
-                  {exam.elaReady}/{SHSAT_DIAGNOSTIC_SPEC.elaCount}
-                </p>
-                {exam.ela.missingIds.length > 0 ? (
-                  <p className="text-xs text-destructive mt-1">
-                    Missing {exam.ela.missingIds.length} listed ID
-                    {exam.ela.missingIds.length === 1 ? "" : "s"}
-                  </p>
-                ) : null}
-                {exam.ela.heldIds.length > 0 ? (
-                  <p className="text-xs text-destructive mt-1">
-                    {exam.ela.heldIds.length} slot
-                    {exam.ela.heldIds.length === 1 ? "" : "s"} held for review
-                  </p>
-                ) : null}
-              </div>
-              <div className="rounded-lg border p-4">
-                <p className="text-sm text-muted-foreground">Math</p>
-                <p className="text-2xl font-bold">
-                  {exam.mathReady}/{SHSAT_DIAGNOSTIC_SPEC.mathCount}
-                </p>
-                {exam.math.missingIds.length > 0 ? (
-                  <p className="text-xs text-destructive mt-1">
-                    Missing {exam.math.missingIds.length} listed ID
-                    {exam.math.missingIds.length === 1 ? "" : "s"}
-                  </p>
-                ) : null}
-                {exam.math.heldIds.length > 0 ? (
-                  <p className="text-xs text-destructive mt-1">
-                    {exam.math.heldIds.length} slot
-                    {exam.math.heldIds.length === 1 ? "" : "s"} held for review
-                  </p>
-                ) : null}
-              </div>
-            </CardContent>
-          </Card>
-
-          <Card className="mb-6">
-            <CardHeader>
               <CardTitle>Exam rules</CardTitle>
             </CardHeader>
             <CardContent className="space-y-3 text-sm text-muted-foreground">
@@ -927,10 +965,14 @@ export default function DiagnosticExam() {
               </p>
               <p>Standalone ELA items and all Math items lock as soon as you advance.</p>
               <p>No answer key until you submit the full exam. Time is shared across both sections.</p>
-              <p>
-                Pause and save stops the timer and stores this attempt in your account. You can
-                resume on another computer.
-              </p>
+              {canPauseOrRestart ? (
+                <p>
+                  Pause and save stops the timer and stores this attempt in your account. You can
+                  resume on another computer.
+                </p>
+              ) : (
+                <p>The timer keeps running until you submit or time runs out.</p>
+              )}
             </CardContent>
           </Card>
 
@@ -945,7 +987,9 @@ export default function DiagnosticExam() {
                     ? "The clock finished while you were away. Unanswered items will count as incorrect."
                     : progress.paused
                       ? `The timer is stopped. Your place is saved${resumePlace ? ` at ${resumePlace}` : ""}.`
-                      : `This attempt is saved to your account${resumePlace ? ` at ${resumePlace}` : ""}. Pause to stop the timer.`}
+                      : canPauseOrRestart
+                        ? `This attempt is saved to your account${resumePlace ? ` at ${resumePlace}` : ""}. Pause to stop the timer.`
+                        : `This attempt is saved to your account${resumePlace ? ` at ${resumePlace}` : ""}. The timer keeps running.`}
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -978,7 +1022,7 @@ export default function DiagnosticExam() {
                 ) : (
                   <div className="flex flex-wrap gap-2">
                     <Button onClick={resume}>Resume diagnostic</Button>
-                    {!progress.paused ? (
+                    {canPauseOrRestart && !progress.paused ? (
                       <Button
                         variant="outline"
                         onClick={() => void writeProgress(withPausedClock(progress))}
@@ -1033,11 +1077,14 @@ export default function DiagnosticExam() {
 
           <Card>
             <CardHeader>
-              <CardTitle>{progress ? "Start over" : "Start"}</CardTitle>
+              <CardTitle>
+                {progress ? (canPauseOrRestart ? "Start over" : "Sitting in progress") : "Start"}
+              </CardTitle>
               {progress ? (
                 <CardDescription>
-                  Starting over erases the in-progress exam from this device and your account.
-                  Resume above unless you mean to throw those answers away.
+                  {canPauseOrRestart
+                    ? "Starting over erases the in-progress exam from this device and your account. Resume above unless you mean to throw those answers away."
+                    : "Resume the exam above. This sitting stays open until you submit or time runs out."}
                 </CardDescription>
               ) : null}
             </CardHeader>
@@ -1099,7 +1146,7 @@ export default function DiagnosticExam() {
                 </p>
               ) : null}
 
-              {progress && !saveExpired ? (
+              {progress && !saveExpired && canPauseOrRestart ? (
                 <Button
                   className="w-full"
                   size="lg"

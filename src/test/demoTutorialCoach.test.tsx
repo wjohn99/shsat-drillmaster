@@ -81,14 +81,14 @@ describe("DemoTutorialCoach", () => {
     render(
       <MemoryRouter initialEntries={["/dashboard"]}>
         <a
-          data-tour="nav-question-bank"
-          href="/question-bank"
+          data-tour="nav-practice"
+          href="/practice"
           onClick={(event) => {
             event.preventDefault();
             onClick();
           }}
         >
-          Question Bank
+          Practice
         </a>
         <DemoTutorialCoach />
       </MemoryRouter>,
@@ -114,16 +114,16 @@ describe("DemoTutorialCoach", () => {
   });
 
   it("drops the highlight when Back lands before the step target exists", async () => {
-    tutorial.stepIndex = 10;
+    tutorial.stepIndex = 12;
     const { rerender } = render(
-      <MemoryRouter initialEntries={["/workspace"]}>
-        <div data-tour="sample-boards">Boards</div>
+      <MemoryRouter initialEntries={["/worksheets"]}>
+        <div data-tour="worksheet-skills">Skills</div>
         <DemoTutorialCoach />
       </MemoryRouter>,
     );
-    const boards = document.querySelector<HTMLElement>('[data-tour="sample-boards"]');
-    expect(boards).toBeTruthy();
-    mockRect(boards!, { top: 180, left: 48, width: 360, height: 160 });
+    const skills = document.querySelector<HTMLElement>('[data-tour="worksheet-skills"]');
+    expect(skills).toBeTruthy();
+    mockRect(skills!, { top: 180, left: 48, width: 360, height: 160 });
 
     await waitFor(() => {
       const hole = document.querySelector<HTMLElement>("[data-tour-hole]");
@@ -132,10 +132,10 @@ describe("DemoTutorialCoach", () => {
       expect(hole?.getAttribute("rx")).toBe("16");
     });
 
-    tutorial.stepIndex = 9;
+    tutorial.stepIndex = 11;
     rerender(
-      <MemoryRouter initialEntries={["/workspace"]}>
-        <div data-tour="sample-boards">Boards</div>
+      <MemoryRouter initialEntries={["/worksheets"]}>
+        <div data-tour="worksheet-skills">Skills</div>
         <DemoTutorialCoach />
       </MemoryRouter>,
     );

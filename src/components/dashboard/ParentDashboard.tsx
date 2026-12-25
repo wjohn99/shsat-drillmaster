@@ -10,6 +10,7 @@ import { StatusPill, diagnosticStatusTone, worksheetStatusTone } from "@/compone
 import { DiagnosticItemReview } from "@/components/diagnostic/DiagnosticItemReview";
 import { DiagnosticModuleBreakdown } from "@/components/diagnostic/DiagnosticModuleBreakdown";
 import { DiagnosticStrandBreakdown } from "@/components/diagnostic/DiagnosticStrandBreakdown";
+import { DiagnosticSummaryCard } from "@/components/diagnostic/DiagnosticSummaryCard";
 import { SessionResultsDashboard } from "@/components/session/SessionResultsDashboard";
 import { useAuth } from "@/contexts/AuthContext";
 import { fetchAssignmentsForParent } from "@/lib/assignmentService";
@@ -22,6 +23,7 @@ import {
   computeDiagnosticModuleBreakdown,
   computeDiagnosticStrands,
 } from "@/lib/diagnosticReport";
+import { buildDiagnosticSummary } from "@/lib/diagnosticSummary";
 import { fetchDiagnosticProgressDocument } from "@/lib/diagnosticProgressService";
 import { assembleDiagnosticExam } from "@/lib/shsatDiagnostic";
 import { fetchParentLink, type ParentLink } from "@/lib/parentLinkService";
@@ -133,8 +135,14 @@ export function ParentDashboard() {
     return {
       modules: computeDiagnosticModuleBreakdown(latestDiagnostic.events),
       strands: computeDiagnosticStrands(latestDiagnostic.events),
+      summary: buildDiagnosticSummary({
+        events: latestDiagnostic.events,
+        audience: "parent",
+        endedReason: latestDiagnostic.endedReason,
+        studentName: studentName === "your student" ? undefined : studentName,
+      }),
     };
-  }, [latestDiagnostic]);
+  }, [latestDiagnostic, studentName]);
   const assignmentSessions = useMemo(
     () => sessions.filter((session) => session.sessionType === "assignment"),
     [sessions],
@@ -331,6 +339,15 @@ export function ParentDashboard() {
                         1 and Module 2 accuracy and time on this fixed form.
                       </p>
                     )
+                  }
+                  leadSection={
+                    diagnosticReport?.summary ? (
+                      <DiagnosticSummaryCard
+                        summary={diagnosticReport.summary}
+                        audience="parent"
+                        showActions={false}
+                      />
+                    ) : null
                   }
                   extraSections={
                     diagnosticReport ? (

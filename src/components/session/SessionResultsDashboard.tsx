@@ -122,6 +122,8 @@ export interface SessionResultsDashboardProps {
   /** Shown under the charts (e.g. streak explanation for Blitz). */
   footnote?: ReactNode;
   extraSections?: ReactNode;
+  /** Shown under the score tiles and kept visible when details are collapsed. */
+  leadSection?: ReactNode;
   tagTableTitle?: string;
   /** Keep summary metrics visible and tuck charts, tables, and extra sections behind a closed toggle. */
   collapseDetails?: boolean;
@@ -140,6 +142,7 @@ export function SessionResultsDashboard({
   footerActions,
   footnote,
   extraSections,
+  leadSection,
   tagTableTitle = "Tags & skills",
   collapseDetails = false,
 }: SessionResultsDashboardProps) {
@@ -356,6 +359,8 @@ export function SessionResultsDashboard({
             </div>
           ))}
         </div>
+
+        {leadSection}
 
         {collapseDetails ? (
           <Accordion type="single" collapsible>

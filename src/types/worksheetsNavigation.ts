@@ -61,6 +61,19 @@ export function assignToStudentNavState(
   };
 }
 
+export function studentPracticeNavState(options?: {
+  returnTo?: string;
+  suggestedTagCodes?: string[];
+}): WorksheetsLocationState {
+  return {
+    openStudentBuild: true,
+    ...(options?.returnTo ? { returnTo: options.returnTo } : {}),
+    ...(options?.suggestedTagCodes?.length
+      ? { suggestedTagCodes: options.suggestedTagCodes }
+      : {}),
+  };
+}
+
 export function openCurrentWorksheetNavState(
   assignment: WorksheetAssignment,
   options?: { returnTo?: string },

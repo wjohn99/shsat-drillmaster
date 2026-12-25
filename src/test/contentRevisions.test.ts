@@ -86,7 +86,11 @@ describe("revision files", () => {
       const original = originals[track].get(rev.id);
       expect(original, "revision targets an ID that does not exist in this track").toBeDefined();
       expect(rev.subject).toBe(original!.subject);
-      expect(rev.contentVersion).toBe((original!.contentVersion ?? 1) + 1);
+      const earlier = questionRevisions
+        .filter((other) => other.track === track && other.rev.id === rev.id && other.rev.contentVersion < rev.contentVersion)
+        .sort((a, b) => b.rev.contentVersion - a.rev.contentVersion)[0];
+      const previous = (earlier?.rev ?? original!) as Question;
+      expect(rev.contentVersion).toBe((previous.contentVersion ?? 1) + 1);
       expect(["feedback", "substantive", "scope-rewrite", "metadata"]).toContain(rev.changeType);
       expect(rev.auditFindings.length).toBeGreaterThan(0);
       for (const key of rev.auditFindings) expect(findingKeys.has(key), `unknown finding ${key}`).toBe(true);
@@ -94,16 +98,16 @@ describe("revision files", () => {
       expect(rev.reviewStatus, "a revision is never human approval").not.toBe("final");
       expect(JSON.stringify(rev)).not.toBe(JSON.stringify(original));
 
-      const before = answerUnits(original!);
+      const before = answerUnits(previous);
       const after = answerUnits(rev as unknown as Question);
       if (rev.changeType === "feedback" || rev.changeType === "metadata") {
         expect(taskSignature(rev as unknown as Question), "feedback revisions keep the task and key").toBe(
-          taskSignature(original!),
+          taskSignature(previous),
         );
       } else {
         for (const [id, signature] of after) {
           if (before.has(id)) {
-            expect(signature, `changed content reuses ID ${id}; give it a new -v2 ID`).toBe(before.get(id));
+            expect(signature, `changed content reuses ID ${id}; give it a new versioned ID`).toBe(before.get(id));
           }
         }
       }

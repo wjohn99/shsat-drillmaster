@@ -49,6 +49,8 @@ interface DiagnosticExamRunnerProps {
   firstSection: DiagnosticSubject;
   deadlineAt: number;
   initialSave?: DiagnosticExamSave | null;
+  /** Live tutors can pause while testing. Students and demo sittings stay in the exam. */
+  allowPause?: boolean;
   onExit: () => void;
   onComplete: (events: SessionAnalyticsEvent[], reason: DiagnosticEndReason) => void;
 }
@@ -63,6 +65,7 @@ export function DiagnosticExamRunner({
   firstSection,
   deadlineAt,
   initialSave,
+  allowPause = false,
   onExit,
   onComplete,
 }: DiagnosticExamRunnerProps) {
@@ -338,7 +341,7 @@ export function DiagnosticExamRunner({
   }, [userId]);
 
   const pauseAndLeave = useCallback(async () => {
-    if (finishedRef.current || leavingRef.current || pausing) return;
+    if (!allowPause || finishedRef.current || leavingRef.current || pausing) return;
     leavingRef.current = true;
     setPausing(true);
     if (remoteSaveTimerRef.current) {
@@ -365,7 +368,7 @@ export function DiagnosticExamRunner({
     } finally {
       setPausing(false);
     }
-  }, [onExit, persistProgress, pausing, userId]);
+  }, [allowPause, onExit, persistProgress, pausing, userId]);
 
   useEffect(() => {
     const flush = () => {
@@ -655,7 +658,7 @@ export function DiagnosticExamRunner({
     </div>
   );
 
-  if (confirmExit) {
+  if (confirmExit && allowPause) {
     return (
       <div
         data-testid="diagnostic-pause-screen"
@@ -699,10 +702,12 @@ export function DiagnosticExamRunner({
       <div className="container flex min-h-0 flex-1 flex-col overflow-hidden px-4">
         <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 py-2">
           <div className="flex min-w-0 items-center gap-3">
-            <Button variant="ghost" disabled={pausing} onClick={() => setConfirmExit(true)}>
-              <ArrowLeft className="h-4 w-4 mr-2" />
-              Pause
-            </Button>
+            {allowPause ? (
+              <Button variant="ghost" disabled={pausing} onClick={() => setConfirmExit(true)}>
+                <ArrowLeft className="h-4 w-4 mr-2" />
+                Pause
+              </Button>
+            ) : null}
             <div className="min-w-0">
               <h1 className="truncate text-xl font-bold">{exam.spec.name}</h1>
               <p className="text-sm text-muted-foreground">
@@ -912,6 +917,28 @@ export function DiagnosticExamRunner({
                   <ArrowRight className="h-4 w-4 ml-2" />
                 </Button>
               )}
+            </div>
+          </div>
+        </div>
+      ) : null}
+      {confirmExit && !allowPause ? (
+        <div
+          data-testid="diagnostic-stay-screen"
+          className="fixed inset-0 z-[80] flex items-center justify-center px-6"
+          style={{ backgroundColor: "hsl(var(--background))" }}
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="diagnostic-stay-title"
+        >
+          <div className="w-full max-w-lg space-y-4">
+            <h2 id="diagnostic-stay-title" className="text-lg font-semibold">
+              This diagnostic stays open
+            </h2>
+            <p className="text-sm text-muted-foreground">
+              You cannot pause or leave until you submit or time runs out. The timer keeps running.
+            </p>
+            <div className="flex justify-end">
+              <Button onClick={() => setConfirmExit(false)}>Keep working</Button>
             </div>
           </div>
         </div>
